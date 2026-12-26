@@ -173,6 +173,12 @@ function pairedDemo(){
 // Read down a column across tasks, or open one study to inspect its full evidence chain.
 const stages = ['Pretraining','Task training','Validation','Return and abstention'];
 const pathways = {
+  annular:['Mitral suture points','Sharan et al. · M042 · AdaptOR',['S170','S171','S172'],
+    'Sharan’s team tested separate operative and simulator configurations. These scores cannot isolate a benefit from pretraining.',
+    'A U-Net learned one heatmap for all suture points. Wider target peaks made close points harder to separate. AdaptOR counts left and right frames separately and removes their pairing links.',
+    'Point F1 was 0.4798 in fourfold validation on 2,376 operative images and 0.7734 in fivefold validation on 2,708 simulator images. On an additional operative test the team reported 0.4290.',
+    'Frame-level matches cannot show that the same point returns. AdaptOR lists CC BY-NC-SA and requires approval. Group by case or session before splitting.'],
+
   valve:['Mitral valve','Stereo endoscopy · M038',['S161'],
     'Mellert and colleagues started from S2M2-S, a pretrained stereo network.',
     'Experts outlined tools and valve leaflets. A larger model supplied depth-related disparity labels. The team trained the segmentation head first, then updated the whole network.',
@@ -235,6 +241,8 @@ const pathways = {
     'We never matched individual points. A center can stay fixed while points trade places. The labels cannot score visibility between endpoints, wrong identities or time to return.']
 };
 function showPathway(key){
+  $('#annular').hidden = key!=='annular';
+  if(key==='annular') showAnnular();
   $('#margin').hidden = key!=='margin';
   if(key==='margin') showMargin();
   $('#radius').hidden = key!=='radius';
@@ -443,5 +451,41 @@ function showMargin(){
   scene.value='primary';
   metric.value='substitute';
   scene.onchange=metric.onchange=draw;
+  draw();
+}
+
+function showAnnular(){
+  const measure = $('#ap-measure'), light = $('#ap-light'), cover = $('#ap-cover');
+  const notes = {
+    exact:'Both marks matched once with no extra calls.',
+    merge:'One peak falls within reach of both marks. This could also mean one mark was missed. The circles cannot overlap at 14 or 22 px.',
+    abstain:'The filter returned no points on a two-mark image.',
+    single:'One mark matched with no extra calls. Gap describes the original pair before removal.',
+    split:'Two or more calls on a one-mark control. An extra glint can count as a split.'
+  };
+  function draw(){
+    const m = measure.value;
+    const kind = ['single','split'].includes(m) ? 'single' : 'pair';
+    const rows = atlasData.annular.filter(d=>d.kind===kind && (!light.value || light.value===d.light)
+      && (!cover.value || cover.value===d.cover));
+    const totals = [0,0];
+    let n = 0;
+    $('#ap-chart').innerHTML = [5,9,14,22].map(gap=>{
+      const bars = ['fine','broad'].map((reader,i)=>{
+        const group = rows.filter(d=>d.reader===reader && d.gap===gap);
+        const sum = key=>group.reduce((acc,d)=>acc+d[key],0);
+        const count = sum(m==='single' ? 'exact' : m);
+        const images = sum('images');
+        totals[i] += count;
+        if(i===0) n += images;
+        return '<div class="ap-bar"><span>'+(i?'Broad':'Fine')+'</span><i aria-hidden="true" style="--rate:'+
+          (100*count/images)+'%"></i><b>'+count+'/'+images+'</b></div>';
+      }).join('');
+      return '<div class="ap-gap"><strong>'+gap+' px</strong><div>'+bars+'</div></div>';
+    }).join('');
+    $('#ap-note').textContent = measure.selectedOptions[0].text+' across gaps · Fine '+totals[0]+'/'+n+
+      ' · Broad '+totals[1]+'/'+n+'. '+notes[m];
+  }
+  measure.onchange = light.onchange = cover.onchange = draw;
   draw();
 }

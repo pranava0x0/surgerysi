@@ -125,6 +125,9 @@ with sync_playwright() as runtime:
         panel('ct-deposit', '86,241')
         panel('ct-paper', '2,400')
         panel('ct-adult', '14,500')
+        assert '0.4798' in page.inner_text('.ap-heart')
+        assert page.locator(".ap-heart svg").bounding_box()["height"] >= 60
+        assert page.is_visible('.ap-heart a[href="#models/annular"]')
         panel('ct-thorax', '269,806')
         assert 'Pulmonary-AV' in page.inner_text('#ct-thorax')
         panel('ct-robot', 'Five teaching videos')
@@ -137,6 +140,8 @@ with sync_playwright() as runtime:
         assert all(s in anatomy for s in ('CC BY 4.0', '110', '111', '101', '102', 'privacy'))
         assert page.is_visible('#ur-anatomy a[href="https://zenodo.org/records/10800787#rights"]')
         panel('ur-prolapse', '0.40')
+        assert '97.4%' in page.inner_text('.ur-side')
+        assert page.is_visible('.ur-side a[data-study="annular-points"]')
         assert 'two patients' in page.inner_text('#ur-prolapse')
         page.locator('#ur-prolapse summary').first.press('Space')
         assert '11 of 15' in page.inner_text('#ur-prolapse')
