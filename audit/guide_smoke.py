@@ -65,17 +65,36 @@ with sync_playwright() as runtime:
         assert page.locator('#matrix .model').count()==41
         for index,label in enumerate(('S2M2-S','whole network','0.645','occlusion')):
             page.select_option('#stage-pick',str(index))
-            assert page.locator('#path-rows section').count()==10
+            assert page.locator('#path-rows section').count()==11
             assert label in page.inner_text('#path-rows'), (width, label)
             fits()
         for slug,token in [('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
-                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19'),('appearance','72.6')]:
+                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19'),('appearance','72.6'),('radius','330 of 448')]:
             page.locator(f'#path-rows dt a[href="#models/{slug}"]').press('Enter')
             page.wait_for_selector('#path-back')
             assert page.locator('#path-title:focus').count()==1
             assert page.locator('#path-rows dt').count()==4
             assert token in page.inner_text('#path-rows').lower()
-            if slug=='appearance':
+            if slug=='radius':
+                assert page.is_visible('#radius a[data-study="phantom-radius"]')
+                assert '73.7%' in page.inner_text('#ra-result')
+                for dist,bias,n,shutter,exit_calls,correct in [
+                        ('far','aligned',0,0,0,63), ('far','biased',0,0,0,41),
+                        ('near','biased',3840,334,470,19), ('near','aligned',3840,330,467,46)]:
+                    page.select_option('#ra-distance',dist)
+                    page.select_option('#ra-bias',bias)
+                    assert f'at {n} of 3840' in page.inner_text('#ra-output')
+                    assert ('1668 of 2769' if bias=='biased' else '2496 of 2769') in page.inner_text('#ra-output')
+                    hybrid = page.locator('#ra-output section>div>div:first-child').all_inner_texts()
+                    assert f'{shutter}/448' in hybrid[0] and f'{exit_calls}/623' in hybrid[1]
+                    assert f'{correct}/64' in hybrid[-1]
+                    assert ('Above limit' in hybrid[0]) == (dist=='near')
+                    assert page.get_attribute('#ra-copy','x') == ('139' if dist=='near' else '39')
+                    assert ('-44' in page.get_attribute('#ra-center','transform')) == (bias=='biased')
+                    fits()
+                page.locator('#ra-distance').press('f')
+                assert page.input_value('#ra-distance')=='far'
+            elif slug=='appearance':
                 assert page.is_visible('#appearance a[data-study="phantom-appearance"]')
                 assert '2 of 128' in page.inner_text('#ap-finding')
                 for texture in ('stable','change'):

@@ -180,5 +180,18 @@ for rules in appearance.values():
         calls,n,total = values['visible']
         values['visible'][2] = round(total/calls,2) if calls else None
         assert all(values[k][1]>0 for k in ('visible','hidden','out','prompt'))
-data = dict(appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
+# PE6. Recompute counts directly from the per-layout summaries.
+radius = {}
+study = json.loads((ROOT/'reports/phantom-radius-receipt.json').read_text())
+for factor,geometry in study['geometry'].items():
+    group = radius[factor] = dict(inside=geometry['inside'],total=geometry['total'],
+                                   target=geometry['target_inside'],visible=geometry['visible'])
+    for rule in ('hybrid','local','guarded'):
+        totals = [sum(c) for c in zip(*(row[factor][rule] for row in study['layouts']))]
+        n,c,_,e,_,d,h,f,_,x,g,_,a,_,wrong,right,prompt = totals
+        assert n+h+x==3840 and a==1280 and c>0
+        group[rule] = dict(visible=[c,n],error=round(e/c,2),decoy=[d,c],
+                           hidden=[f,h],out=[g,x],open=[wrong,a],prompt=[prompt,64])
+assert len(radius)==4
+data = dict(radius=radius, appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
 (ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
