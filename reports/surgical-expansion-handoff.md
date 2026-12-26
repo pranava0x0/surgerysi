@@ -1,6 +1,8 @@
 # AI Surgery · Mac Mini handoff to Dot and Air
 
-**Current checkpoint · 2026-12-26 06:03 UTC · local review only**
+This handoff records earlier checkpoints. The eight Mini paths became tracked in `3d9e1e2`. All untracked-file instructions, baseline comparisons and the old Air manifest digest below are historical. For the combined candidate use the [current validation workflow](../README.md#validation-and-maintenance) and [join review](surgical-expansion-join-review.md).
+
+**Historical checkpoint · 2026-12-26 06:03 UTC · local review only**
 
 The session title, canonical AISurgery root and `research/dec26-expansion` agree. Dot's fast-forward to `920313645e0da55fe2113e1e4dde3b03f3c7845c` is present. Local status was one ahead of the locally recorded upstream. No fetch or remote PR inspection. All five prior Mini files were present before this continuation. Three additions bring this review to **eight untracked files**. The Air’s tracked tree remains intact.
 
@@ -44,13 +46,12 @@ Five new, untracked files in the existing canonical checkout. Normal `git diff` 
 | [Tests](../research/test_surgical_expansion_controls.py) | Seven offline tests including nulls, deliberately mismatched keys and exhaustive small allocations |
 | This handoff | Scope, commands and open checks for Dot and Air |
 
-## Reproduce the current checkpoint without modifying shared files
+## Offline Mini controls
 
 Run from the repository root with Python 3.9 or newer.
 
 ~~~sh
 git status --short --branch
-git diff --exit-code 9203136 --
 python3 -B research/surgical_expansion_controls.py
 python3 -B research/surgical_expansion_join_gate.py
 python3 -B -m unittest discover -s research -p 'test_surgical_expansion*.py' -v
@@ -77,7 +78,9 @@ for path in Path('research').glob('*surgical_expansion*.py'):
 PY
 ~~~
 
-For review, the following prints the complete unstaged additions. Git returns 1 for a difference.
+### Historical only · untracked review before 3d9e1e2
+
+The following printed the eight additions before tracking. Git returns 1 for a difference.
 
 ~~~sh
 for item in reports/cardiac-gyn-evidence-expansion.md reports/next-experiment-roadmap.md reports/surgical-expansion-{handoff,join-review}.md research/{,test_}surgical_expansion_{controls,join_gate}.py
@@ -86,7 +89,7 @@ do
 done
 ~~~
 
-### Verify the Air's inventory and site payload offline
+### Historical only · pinned Air inventory and payload at 9203136
 
 ~~~sh
 python3 -B - <<'PY'

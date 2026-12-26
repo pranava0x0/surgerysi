@@ -119,6 +119,7 @@
 <div class="subnav studies-nav" role="navigation" aria-label="Experiment results">
 <a href="#experiments">Video questions</a><a href="#experiments/heart">Heart surgery</a><a href="#experiments/gyn">Gynecology</a><a href="#experiments/motion">Motion</a><a href="#experiments/robot">Robot failures</a><a href="#experiments/checks">Test design</a>
 </div>
+<a class="link" href="screening.html">Could a second check catch a problem sooner? <svg><use href="#arrow"/></svg></a>
 <div id="bench">
 <div class="view-head"><h2 id="result-title"></h2><select id="result-pick" aria-label="Comparison"></select></div>
 <div id="result-body" aria-live="polite"></div>
@@ -127,6 +128,13 @@
 <div id="checks" hidden>
 
 <p class="lead">Before running the models, we checked where the right answers appeared and which recordings turned up in more than one dataset.</p>
+<p>A prediction can be paired with the wrong recording even when the totals look right. Our Mac Mini review checked published counts and tested examples with deliberately swapped labels. We couldn’t verify individual recordings.</p>
+<div class="refs" id="mini-reports"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/cardiac-gyn-evidence-expansion.md">Heart and gynecology evidence</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/surgical-expansion-join-review.md">How we checked the joins</a></div>
+<script>
+if (location.protocol==='file:') {
+  for (const link of document.querySelectorAll('#mini-reports a')) link.href='../reports/'+link.pathname.split('/').pop();
+}
+</script>
 <article class="split">
 <div><div class="eyebrow">01 &nbsp; Surgical video</div><h2>Pick A every time.</h2>
 <p>That gets 185 of 205 questions right in the expert-reviewed SurgAtlas files. You don’t even have to read the question.</p>

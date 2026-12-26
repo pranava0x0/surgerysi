@@ -1,0 +1,49 @@
+release,specialty,subset,model,input,questions,sources,a_choices,original,rotated,lower,upper,source_macro,same_answer,all_correct,gain,gain_lower,gain_upper
+disjoint,heart,scene,Always A,rule,78,32,,0.935897,0.250000,0.250000,0.250000,0.250000,,,,,
+disjoint,heart,scene,Longest,rule,78,32,,0.532051,0.532051,0.401312,0.662651,0.477679,,,,,
+disjoint,heart,scene,gpt-6.3-astra,question,78,32,77,0.948718,0.926282,0.873596,0.969783,0.917318,0.910256,0.884615,0.060897,0.018936,0.110390
+disjoint,heart,scene,gpt-6.3-astra,choices,78,32,74,0.846154,0.865385,0.786765,0.931554,0.849609,0.807692,0.756410,,,
+disjoint,heart,all,Always A,rule,156,39,,0.833333,0.250000,0.250000,0.250000,0.250000,,,,,
+disjoint,heart,all,Longest,rule,156,39,,0.643162,0.643162,0.571429,0.721806,0.626089,,,,,
+disjoint,heart,all,gpt-6.3-astra,question,156,39,151,0.955128,0.940705,0.905844,0.970593,0.942633,0.910256,0.897436,0.036859,0.014203,0.062925
+disjoint,heart,all,gpt-6.3-astra,choices,156,39,146,0.891026,0.903846,0.855519,0.944942,0.893229,0.852564,0.820513,,,
+disjoint,heart,scene_unique_longest_correct,Always A,rule,41,21,,0.951220,0.250000,0.250000,0.250000,0.250000,,,,,
+disjoint,heart,scene_unique_longest_correct,Longest,rule,41,21,,1.000000,1.000000,1.000000,1.000000,1.000000,,,,,
+disjoint,heart,scene_unique_longest_correct,gpt-6.3-astra,question,41,21,42,0.975610,0.963415,0.905405,1.000000,0.970238,0.975610,0.951220,0.024390,0.000000,0.073171
+disjoint,heart,scene_unique_longest_correct,gpt-6.3-astra,choices,41,21,42,0.951220,0.939024,0.855556,1.000000,0.958333,0.975610,0.926829,,,
+disjoint,heart,scene_shorter_correct,Always A,rule,36,23,,0.916667,0.250000,0.250000,0.250000,0.250000,,,,,
+disjoint,heart,scene_shorter_correct,Longest,rule,36,23,,0.000000,0.000000,0.000000,0.000000,0.000000,,,,,
+disjoint,heart,scene_shorter_correct,gpt-6.3-astra,question,36,23,34,0.916667,0.881944,0.784716,0.957143,0.875000,0.833333,0.805556,0.097222,0.014706,0.185719
+disjoint,heart,scene_shorter_correct,gpt-6.3-astra,choices,36,23,32,0.750000,0.784722,0.641667,0.898649,0.780797,0.638889,0.583333,,,
+disjoint,gyn,scene,Always A,rule,33,10,,0.969697,0.250000,0.250000,0.250000,0.250000,,,,,
+disjoint,gyn,scene,Longest,rule,33,10,,0.712121,0.712121,0.600000,0.833333,0.672500,,,,,
+disjoint,gyn,scene,gpt-6.3-astra,question,33,10,33,0.939394,0.939394,0.851523,1.000000,0.881250,0.939394,0.909091,0.045455,-0.009615,0.096165
+disjoint,gyn,scene,gpt-6.3-astra,choices,33,10,32,0.909091,0.893939,0.824324,0.960000,0.868333,0.848485,0.848485,,,
+disjoint,gyn,all,Always A,rule,48,12,,0.937500,0.250000,0.250000,0.250000,0.250000,,,,,
+disjoint,gyn,all,Longest,rule,48,12,,0.760417,0.760417,0.681030,0.864865,0.825000,,,,,
+disjoint,gyn,all,gpt-6.3-astra,question,48,12,48,0.958333,0.958333,0.920000,1.000000,0.974653,0.958333,0.937500,0.031250,-0.006944,0.074074
+disjoint,gyn,all,gpt-6.3-astra,choices,48,12,47,0.937500,0.927083,0.895826,0.970588,0.951042,0.895833,0.895833,,,
+disjoint,gyn,scene_unique_longest_correct,Always A,rule,23,9,,1.000000,0.250000,0.250000,0.250000,0.250000,,,,,
+disjoint,gyn,scene_unique_longest_correct,Longest,rule,23,9,,1.000000,1.000000,1.000000,1.000000,1.000000,,,,,
+disjoint,gyn,scene_unique_longest_correct,gpt-6.3-astra,question,23,9,23,1.000000,0.989130,0.970000,1.000000,0.993056,0.956522,0.956522,0.000000,0.000000,0.000000
+disjoint,gyn,scene_unique_longest_correct,gpt-6.3-astra,choices,23,9,24,1.000000,0.989130,0.970000,1.000000,0.993056,0.956522,0.956522,,,
+disjoint,gyn,scene_shorter_correct,Always A,rule,9,7,,0.888889,0.250000,0.250000,0.250000,0.250000,,,,,
+disjoint,gyn,scene_shorter_correct,Longest,rule,9,7,,0.000000,0.000000,0.000000,0.000000,0.000000,,,,,
+disjoint,gyn,scene_shorter_correct,gpt-6.3-astra,question,9,7,9,0.777778,0.805556,0.531250,1.000000,0.803571,0.888889,0.777778,0.166667,-0.031250,0.375000
+disjoint,gyn,scene_shorter_correct,gpt-6.3-astra,choices,9,7,7,0.666667,0.638889,0.444444,0.833333,0.660714,0.555556,0.555556,,,
+expert,heart,scene,Always A,rule,14,14,,1.000000,0.250000,0.250000,0.250000,0.250000,,,,,
+expert,heart,scene,Longest,rule,14,14,,0.535714,0.535714,0.285714,0.785714,0.535714,,,,,
+expert,heart,scene,gpt-6.3-astra,question,14,14,14,0.928571,0.910714,0.750000,1.000000,0.910714,0.928571,0.857143,0.196429,0.035714,0.410714
+expert,heart,scene,gpt-6.3-astra,choices,14,14,14,0.714286,0.714286,0.500000,0.928571,0.714286,0.857143,0.642857,,,
+expert,heart,all,Always A,rule,25,21,,0.960000,0.250000,0.250000,0.250000,0.250000,,,,,
+expert,heart,all,Longest,rule,25,21,,0.670000,0.670000,0.509259,0.843750,0.704365,,,,,
+expert,heart,all,gpt-6.3-astra,question,25,21,24,0.920000,0.910000,0.791667,1.000000,0.916667,0.920000,0.880000,0.130000,0.034091,0.250000
+expert,heart,all,gpt-6.3-astra,choices,25,21,24,0.800000,0.780000,0.596154,0.937500,0.793651,0.840000,0.680000,,,
+expert,gyn,scene,Always A,rule,1,1,,1.000000,0.250000,,,0.250000,,,,,
+expert,gyn,scene,Longest,rule,1,1,,1.000000,1.000000,,,1.000000,,,,,
+expert,gyn,scene,gpt-6.3-astra,question,1,1,1,1.000000,1.000000,,,1.000000,1.000000,1.000000,0.000000,,
+expert,gyn,scene,gpt-6.3-astra,choices,1,1,1,1.000000,1.000000,,,1.000000,1.000000,1.000000,,,
+expert,gyn,all,Always A,rule,3,3,,1.000000,0.250000,0.250000,0.250000,0.250000,,,,,
+expert,gyn,all,Longest,rule,3,3,,1.000000,1.000000,1.000000,1.000000,1.000000,,,,,
+expert,gyn,all,gpt-6.3-astra,question,3,3,3,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,0.000000,0.000000,0.000000
+expert,gyn,all,gpt-6.3-astra,choices,3,3,3,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,,,

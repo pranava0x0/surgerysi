@@ -1,10 +1,10 @@
 # Package validation
 
-Checked: 2026-12-26T04:52:19.101498+00:00
+Latest source access (UTC) 2026-12-26 · 210 tracked paths
 
 Result: PASS for documentary integrity checks. This is not clinical validation, a systematic-review quality score or independent scientific replication.
 
-Sources: 201 records / 198 distinct original URLs. Local Markdown links checked: 271. Sensitive-pattern flags: 0.
+Sources: 201 records / 198 distinct original URLs. Local Markdown links checked: 401. Sensitive-pattern flags: 0.
 
 | Table | Rows |
 |---|---:|
@@ -41,8 +41,8 @@ Sources: 201 records / 198 distinct original URLs. Local Markdown links checked:
 
 Checks include CSV/JSONL parsing, source identifiers, selected foreign keys, bibliographic-index freshness, local Markdown links, URL syntax and limited secret/privacy patterns. The [critical-claim table](claim_checks.csv) is a separate interpretive audit. [Coverage limits](coverage.md) explain access and evidence limitations.
 
-Original-URL reader probes: 102. Text returned by a probe is not treated as substantive claim verification. The [probe log](url_checks.jsonl) preserves failures and challenges; authorized mirror readings are in the source ledger.
+Original-URL reader probes: 102. Text returned by a probe is not treated as substantive claim verification. The [probe log](url_checks.jsonl) preserves failures and challenges. Authorized mirror readings are in the source ledger.
 
 Frozen first-pass files verified against snapshot hashes: 29. Historical snapshot links are not validated as current project links.
 
-The [SHA-256 manifest](sha256-manifest.json) covers exact local derived bytes, excluding the manifest itself. It does not authenticate uncaptured remote originals. No clinical data, model/controller implementation, external publication, commit or push is part of these checks.
+The [SHA-256 manifest](sha256-manifest.json) covers the working bytes of every Git-tracked path except the manifest itself. Run `python3 -B audit/validate.py --check-index` after staging to compare all bytes with the index. It does not authenticate uncaptured remote originals. No clinical data, model/controller implementation, external publication, commit or push is part of these checks.

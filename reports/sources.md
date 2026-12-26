@@ -4,9 +4,9 @@ Generated from the canonical [core ledger](../data/sources.jsonl) and [ecosystem
 
 ## S001
 
-[Seed social post](https://x.com/VeridienAI/status/2136269723289751916) — Veridien. Date: undated/unverified.
+[Veridien simulated hysterectomy announcement](https://x.com/VeridienAI/status/2136269723289751916) — Veridien. Date: 2026-12-25.
 
-Evidence: `developer_social`. Reading: `none`. Access: `inaccessible`. Locator: Post.
+Evidence: `developer_social`. Reading: `post_text_and_author_followup`. Access: `read`. Locator: Original post text and author follow-up 2136269735167963250. UTC date.
 
 ## S002
 
@@ -825,7 +825,7 @@ Evidence: `trial_registry`. Reading: `selected_fields`. Access: `read`. Locator:
 
 [SurVis-Hys Japanese device labeling](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01) — PMDA device labeling. Date: 2024-09.
 
-Evidence: `device_label`. Reading: `Japanese_selected_sections`. Access: `read`. Locator: First edition, page 1, intended purpose and approval number.
+Evidence: `device_label`. Reading: `Japanese_selected_sections`. Access: `read`. Locator: First edition, p. 1 purpose and approval, display delay §2 and pp. 3–4 reader tables.
 
 ## S137
 

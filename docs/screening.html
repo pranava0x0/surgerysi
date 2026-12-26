@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What could a second check catch? · surgerysi</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="screening.css">
+<script defer src="screening-data.js"></script>
+<script defer src="screening.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar"><a href="index.html" class="brand"><img src="assets/mark.svg" width="36" height="36" alt="">surgery<span>si</span></a><a class="link" href="index.html#experiments">All experiments</a></div></header>
+<main class="wrap" id="main">
+<div class="eyebrow">Independent evaluation</div>
+<h1>What could a second<br>check <em>catch?</em></h1>
+<p class="lead">In one hysterectomy, the surgeon questioned whether an instrument was sealing tissue properly. The team heard tones indicating the cycle had finished. The instrument reported a fault about ten minutes after the first concern. What evidence could have helped at the first sign of trouble?</p>
+<div class="jump"><a href="#robots">Robot reports</a><a href="#tissue">Tissue</a><a href="#bypass">Heart bypass</a><a href="#questions">Model scores</a><a href="#alarms">Error messages</a><a href="#simulation">Original post</a></div>
+<section id="robots">
+<div><div class="eyebrow">01 &nbsp; Commercial robots</div>
+<h2>Did the machine give a warning?</h2>
+<p>We searched reports sent to the US Food and Drug Administration in 2025. We found 788 malfunction reports with specific wording about a da Vinci hysterectomy and 17 about heart surgery. Twelve hysterectomy reports carried the code “Failure to Seal.”</p>
+<p>Five of those twelve descriptions said staff saw no errors or that no related errors were reported or found. Six left the timing unclear. In one, staff suspected trouble before the instrument signaled a fault.</p>
+<h3>What did the follow-up find?</h3>
+<p>Three of the five negative accounts had generator errors elsewhere in the filing. Two may describe the same operation. Another instrument had a broken wire. The records don’t tell us whether the team could have seen these findings sooner.</p>
+<p class="small">A report can cover a suspected issue. Several reports can describe the same operation. We don’t know the total number of operations, so these counts can’t tell us how often a robot fails.</p>
+<div class="refs"><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=23468573">First concern</a><a data-file="robot-screen.md">FDA analysis</a><a data-file="robot-cases.md">Seven cases</a></div></div>
+<div>
+<figure>
+<figcaption>12 reports about sealing problems</figcaption>
+<div id="seal-dots" class="dots" aria-hidden="true"></div>
+<ul class="legend"><li><i></i>1 later fault</li><li><i class="second"></i>5 negative statements</li><li><i class="miss"></i>6 unclear</li></ul>
+<p>A search for “fault” or “error” matched six reports. Five used those words to describe an absence of errors.</p>
+</figure>
+<h3>What would we test?</h3>
+<p>A tone can tell us that a cycle finished. Did the seal hold? Replay the seconds before the request on a practice rig. Compare the camera view, the device log and both together. Hide all later information. A separate measurement has to establish whether the seal held.</p>
+<p>For a report of arm drift, compare where the arm was told to move with where it actually went. A moving camera can make a stationary tool appear to move.</p>
+<div class="refs"><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=21679195">Heart surgery drift report</a></div>
+</div>
+</section>
+<section id="tissue">
+<div><div class="eyebrow">02 &nbsp; Gynecology</div>
+<h2>Which lesions did the detector miss?</h2>
+<p>Endometriosis can appear in different colors during surgery. We recomputed the counts in a published study of a detector trained to mark affected areas. It matched 44 of 49 black examples and 10 of 54 red or white examples.</p>
+<p>These are marked appearances in selected images from seven test operations. One lesion can appear many times. A box drawn by an expert also differs from a tissue sample examined under a microscope.</p>
+<p>For a fair test, show a surgeon previously unseen recordings with and without help. Count extra distinct lesions found and false prompts per check. Include healthy-looking areas and poor views. Record when the system can’t tell.</p>
+<div class="refs"><a href="https://encov.ip.uca.fr/publications/pubfiles/2025_Netter_etal_JMIG_endometriosis.pdf">Study · Figure 2</a><a data-file="tissue-gyn.md">Recalculation</a></div>
+</div><div>
+<figure>
+<label for="lesion">Appearance</label><select id="lesion"></select>
+<div aria-live="polite" id="lesion-result"></div>
+</figure>
+<h3>What already exists?</h3>
+<p>Japan’s SurVis-Hys lets surgeons switch on outlines of the ureter and bladder during hysterectomy. The ureter carries urine from the kidney to the bladder. The label and paper report matching gains in recognition. We count them once because the evidence likely overlaps. We can’t confirm the same cases, clips or software version. The reader test didn’t measure injury prevention.</p>
+<div class="refs"><a href="https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01">Japanese device label</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13105684/">Reader study</a></div>
+</div></section>
+<section id="bypass">
+<div><div class="eyebrow">03 &nbsp; Heart surgery</div>
+<h2>When should a second test run?</h2>
+<p>A bypass graft gives blood another route around a blockage. A flow probe measures blood moving through the graft. A separate camera can show how a fluorescent dye fills it.</p>
+<p>In one study, 12 of 139 checked grafts had a major narrowing or blockage by the study’s reference assessment. The probe flagged three. Dye imaging found those three and seven others. Both missed two.</p>
+<p>If a computer requested the second test only when the probe flagged trouble, the seven extra findings would disappear. This matters when designing an on-demand system.</p>
+<div class="refs"><a href="https://www.sciencedirect.com/science/article/pii/S0022522306010579">Study · Tables 3–4</a><a data-file="tissue-heart.md">Paired analysis</a></div></div>
+<div><figure>
+<label for="trigger">When to review the dye image</label>
+<select id="trigger"><option value="positive">Only after a flow warning</option><option value="negative">Only after a normal flow result</option><option value="all">For every graft</option><option value="none">Never</option></select>
+<div aria-live="polite" id="graft-result"></div>
+</figure>
+<h3>Is the heart muscle getting blood?</h3>
+<p>That needs a different test. A graft can be open while the tissue it supplies shows little change in blood flow. A tissue study needs measurements from the same region of muscle.</p>
+<p class="small">This replay combines published counts. Only 46 of 106 enrolled patients had the reference imaging. The calculation assumes either positive result triggers a flag. It cannot measure patient benefit or support a clinical testing rule.</p>
+</div></section>
+<section id="questions">
+<div><div class="eyebrow">04 &nbsp; Independent model runs</div>
+<h2>Could they answer with the camera off?</h2>
+<p>We used multiple-choice questions from SurgAtlas to measure how much the wording gives away. Each correct answer occupied each of four positions once. None of the models saw images.</p>
+<p>Then we hid the question too. For example, a model might choose a specific instrument over three implausible alternatives. A high score here tells us little about recognizing damaged tissue.</p>
+<p>Of the 232 questions, 204 were generated automatically. The other 28 had expert review. Just three of those were about gynecology. That’s too few to rank the models.</p>
+<div class="refs"><a data-file="models.md">Test methods</a><a data-file="model-scores.csv">Model scores</a></div>
+</div>
+<div><figure>
+<label for="specialty">Question set</label>
+<select id="specialty">
+<optgroup label="Questions about visible scenes"><option value="heart">Heart · 78 scene questions</option><option value="gyn">Gynecology · 33 scene questions</option></optgroup>
+<optgroup label="All generated questions, including scenes"><option value="all-heart">Heart · 156 generated</option><option value="all-gyn">Gynecology · 48 generated</option></optgroup>
+<optgroup label="Expert-reviewed questions"><option value="expert-heart">Heart · 25 expert-reviewed</option><option value="expert-gyn">Gynecology · 3 expert-reviewed</option></optgroup>
+</select>
+<div id="model-result" aria-live="polite"></div>
+</figure><p class="small" id="method"></p></div>
+</section>
+<section id="alarms">
+<div><div class="eyebrow">05 &nbsp; A different question</div>
+<h2>Did the report mention an error?</h2>
+<p>We asked whether each description documented an error message or log entry, explicitly denied errors or left the question open. If a report says “the arm drifted,” we don’t know whether an error appeared.</p>
+<p>On 22 later FDA descriptions that fit the question, a keyword rule with negation got 22 right in one pass. Gemma got 21 right in all three answer orders and Nemotron got 13.</p>
+<p>Two AI reviewers used a broader definition. They counted a failed self-test as positive even though the description named no message or log entry. The 22-report sensitivity analysis leaves that item out. The broader reference keeps all 23 original labels.</p>
+<p class="small">The earlier quiz used 29 summaries we wrote and labeled. We later shortened the public examples. The scores belong to the original wording. Neither test measures how early a fault could be detected.</p>
+<div class="refs"><a data-file="later.md">Later reports</a><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=25142310">FDA self-test report</a><a data-file="alarm-vignettes.csv">Shortened examples and labels</a><a data-file="models.md">Methods</a></div>
+</div><div><figure><label for="reports">Correct reports by reference</label>
+<select id="reports"><option value="later">22 · As asked (sensitivity)</option><option value="broader">23 · Broader reference</option><option value="alarms">29 · Original summaries</option></select>
+<div id="alarm-result" aria-live="polite"></div><p class="small" id="report-note"></p></figure></div>
+</section>
+<section id="simulation">
+<div><div class="eyebrow">06 &nbsp; The original post</div>
+<h2>What did the hysterectomy simulation show?</h2></div>
+<div><p>In Veridien’s simulated hysterectomy, GPT-6.3 Astra and Claude Opus 5.6 both removed the uterus. Both cut vessels that had been sealed on only one side. Neither simulated run showed a leak. Both missed the intended cut line. In the Opus run an arm hit the camera housing outside the camera’s view.</p>
+<p>Astra passed 8 of 14 checks and Opus passed 7. Each got one attempt. Even the scripted reference run exceeded a physical limit in the simulator. We couldn’t tell how much the simulator itself contributed to the failures.</p>
+<div class="refs"><a href="https://x.com/VeridienAI/status/2136269723289751916">Original post</a><a href="https://veridienlabs.com/benchmarks/#hysterectomy">Scorecard</a></div></div></section>
+<a class="next" href="index.html#experiments">Back to experiments</a>
+</main>
+</body>
+</html>

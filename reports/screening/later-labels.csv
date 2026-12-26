@@ -1,0 +1,24 @@
+key,label,reason
+24070708,unknown,Incomplete sealing with no error indication described
+24253810,positive,Recoverable arm fault reported and error 32097 logged
+24269863,unknown,Image orientation issue with no error indication described
+24694205,positive,Arm 4 encountered error 32098
+24709889,positive,Error 23008 confirmed after the procedure
+24917973,positive,E 200 error occurred and recurred after restart
+24932729,positive,Right controller error 23062 verified in logs
+24942627,positive,Logs showed communication and high impedance errors
+24946228,unknown,Broken cautery hook with no error indication described
+25142310,positive,Instrument explicitly failed its self-test
+25221262,unknown,Reduced sealing effectiveness with no error indication described
+25226061,positive,Recoverable arm error 32100 recurred during draping
+25554989,positive,Startup error 319 confirmed in endoscope controller logs
+25587469,unknown,Instrument spring broke with no error indication described
+25630838,unknown,Sealing and articulation issues with no error indication described
+25662505,positive,Error 86 recurred despite restart
+25894235,unknown,Instrument stopped closing fully with no error indication described
+50062336,positive,Startup error 31016 and cart connection messages displayed
+50064833,positive,Energy unit emitted M-36 and intermittent M-31 errors
+50167162,unknown,Broken clip with no error indication described
+50483155,unknown,Smoke and ineffective cautery with no error indication described
+50681592,negative,Follow-up explicitly says the system generated no error message
+50687706,negative,Follow-up explicitly says the system generated no error message

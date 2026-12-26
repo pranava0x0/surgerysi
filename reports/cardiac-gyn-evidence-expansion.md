@@ -87,16 +87,16 @@ Four grouped phases plus background were defined with gynecologic input. A nonme
 
 Patient separation reported, no facility holdout. Sixteen readers from eight facilities reviewed the same selected half-second clips unaided then aided the following day. Ureter 150 present and 150 absent, bladder 120 and 120. Sensitivities rose from 43.5% to 58.1% and 54.2% to 70.0%, respectively. These are reader results under balanced clip sampling. First-view benefit, predictive values under natural sampling and injury reduction are unresolved. Neither an individual response file nor reuse rights were verified.
 
-**XR1.** [PMDA-hosted SurVis-Hys labeling](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01), Japanese, first edition 2024-09, approval 30600BZX00166000. Read intended purpose p. 1, capture conditions and limits pp. 2–3, clinical results pp. 3–4. Recognition assistance for ureter and bladder during laparoscopic or robot-assisted total hysterectomy. Standalone identification is outside the stated purpose. White light, blur, glare, motion and insufficiently evaluated equipment/case combinations give measurable strata. The separate standalone detector test on p. 4 uses a different endpoint from the reader comparison.
+**XR1.** [PMDA-hosted SurVis-Hys labeling](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01), Japanese, first edition 2024-09, approval 30600BZX00166000. Read intended purpose p. 1, capture conditions and limits pp. 2–3, clinical results pp. 3–4. Recognition assistance for ureter and bladder during laparoscopic or robot-assisted total hysterectomy. Standalone identification is outside the stated purpose. White light, blur, glare, motion and insufficiently evaluated equipment/case combinations give measurable strata. Mean display delays across the listed configurations span 159–214 ms (display delay §2). The separate standalone detector test on p. 4 uses a different endpoint from the reader comparison.
 
-**Possible shared evidence.** The [PMDA all-reader sensitivity tables](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01) and [Takenaka reader results](https://pmc.ncbi.nlm.nih.gov/articles/PMC13105684/) match for both targets. Each describes 16 readers (eight specialists and eight nonspecialists).
+**Probable overlap in reader evidence.** The [PMDA all-reader sensitivity tables](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01) and [Takenaka reader results](https://pmc.ncbi.nlm.nih.gov/articles/PMC13105684/) match for both targets. Each describes 16 readers (eight specialists and eight nonspecialists).
 
 | Organ | Present / absent clips in each account | Sensitivity unaided → aided in each | Label locator |
 |---|---:|---:|---|
 | Ureter | 150 / 150 | 43.5% → 58.1% | Clinical results §1, p. 3 |
 | Bladder | 120 / 120 | 54.2% → 70.0% | Clinical results §1, p. 4 |
 
-XG6 declares Jmees collaborative funding. Flag S136 and S140 alongside SG015 for linkage review. Cohort, reader and clip identities, weights and commercial version remain unconfirmed. Count no independent replication or pooled sample. D031/S112 phase-study overlap is still unknown. The outcome protocol in [the baseline clinical roadmap](clinical-roadmap.md) remains separate. No new registry status asserted.
+XG6 declares Jmees collaborative funding. Count the matching results once, as recorded in [SG015](../data/source_relations.csv) for S136 and S140. Cohort, reader and clip identities, weights and commercial version remain unconfirmed. Count no independent replication or pooled sample. D031/S112 phase-study overlap is still unknown. The outcome protocol in [the baseline clinical roadmap](clinical-roadmap.md) remains separate. No new registry status asserted.
 
 ## Institutions, money and market decisions
 

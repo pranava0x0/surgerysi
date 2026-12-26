@@ -1,0 +1,81 @@
+group,unit,label,n
+heart,reports,search,123
+heart,reports,malfunction,20
+heart,reports,strict,17
+heart,wording,pre,2
+heart,wording,during,15
+heart,wording,after,0
+heart,wording,unmatched,3
+heart,problem,Difficult to Open or Close,1
+heart,problem,Material Fragmentation,3
+heart,problem,Material Integrity Problem,1
+heart,problem,Mechanical Problem,1
+heart,problem,No Device Output,1
+heart,problem,"Noise, Audible",1
+heart,problem,Unintended System Motion,6
+heart,problem,Visual Prompts will not Clear,3
+gyn,reports,search,1081
+gyn,reports,malfunction,859
+gyn,reports,strict,788
+gyn,wording,pre,29
+gyn,wording,during,748
+gyn,wording,after,11
+gyn,wording,unmatched,71
+gyn,problem,Arcing,22
+gyn,problem,Audible Prompt/Feedback Problem,2
+gyn,problem,Break,45
+gyn,problem,Computer Software Problem,1
+gyn,problem,Connection Problem,2
+gyn,problem,Continuous Firing,5
+gyn,problem,Detachment of Device or Device Component,24
+gyn,problem,Device Dislodged or Dislocated,13
+gyn,problem,Difficult or Delayed Activation,1
+gyn,problem,Difficult to Open or Close,43
+gyn,problem,Difficult to Remove,22
+gyn,problem,Display or Visual Feedback Problem,3
+gyn,problem,Energy Output Problem,51
+gyn,problem,Entrapment of Device,17
+gyn,problem,Erratic or Intermittent Display,1
+gyn,problem,Failure to Calibrate,1
+gyn,problem,Failure to Cut,2
+gyn,problem,Failure to Deliver Energy,10
+gyn,problem,Failure to Fire,1
+gyn,problem,Failure to Power Up,1
+gyn,problem,Failure to Seal,12
+gyn,problem,Failure to Sense,3
+gyn,problem,Gas/Air Leak,2
+gyn,problem,Grounding Malfunction,9
+gyn,problem,Human-Device Interface Problem,3
+gyn,problem,Image Orientation Incorrect,34
+gyn,problem,Insufficient Device Problem Information,1
+gyn,problem,Intermittent Energy Output,1
+gyn,problem,Material Fragmentation,42
+gyn,problem,Material Frayed,8
+gyn,problem,Material Integrity Problem,4
+gyn,problem,Material Separation,3
+gyn,problem,"Material Split, Cut or Torn",70
+gyn,problem,Material Twisted/Bent,6
+gyn,problem,No Apparent Adverse Event,9
+gyn,problem,No Device Output,21
+gyn,problem,No Display/Image,10
+gyn,problem,Optical Problem,1
+gyn,problem,Output Problem,97
+gyn,problem,Physical Resistance/Sticking,7
+gyn,problem,Pitted,1
+gyn,problem,Poor Quality Image,1
+gyn,problem,Positioning Problem,7
+gyn,problem,Power Problem,4
+gyn,problem,Pressure Problem,1
+gyn,problem,Scratched Material,2
+gyn,problem,Smoking,1
+gyn,problem,Thermal Decomposition of Device,14
+gyn,problem,Unexpected Shutdown,2
+gyn,problem,Unintended Movement,53
+gyn,problem,Unintended System Motion,58
+gyn,problem,Vibration,1
+gyn,problem,Visual Prompts will not Clear,92
+gyn,manual seal review,earlier symptom,1
+gyn,manual seal review,negative error statement,5
+gyn,manual seal review,unknown,6
+gyn,error or fault keyword,all,6
+gyn,error or fault keyword,negative,5
