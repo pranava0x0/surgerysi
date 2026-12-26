@@ -10,13 +10,13 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
 <script defer src="index-data.js?v=9"></script>
-<script defer src="atlas-data.js?v=10"></script>
-<script defer src="atlas.js?v=9"></script>
+<script defer src="atlas-data.js?v=11"></script>
+<script defer src="atlas.js?v=10"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=10">
+<link rel="stylesheet" href="specialties.css?v=11">
 <script defer src="specialties.js"></script>
 </head>
 <body>
@@ -250,10 +250,16 @@
 <div class="ur-sequence"><div><b>A → A</b>Two events, one opening</div><div><b>A → B</b>Two events, both openings</div></div>
 <p>After vaginal hysterectomy and apical suspension, Barba’s team compared 925 cases across two periods. An opening can move without a clear jet. The study counted postoperative injuries, so it cannot label individual events.</p>
 <p>In a separate pelvic reconstruction trial, Zhao’s team measured how often clinicians correctly identified jets on both sides. Rates were 97.4% and 90.8% among 117 and 119 completers (p = 0.051). Neither study evaluated AI.</p>
-<p><b>Proposed test · unrun.</b> Rotate a simulated view between events. Does a tracker confuse a repeated source with a second one? Score side errors and abstentions separately. Visible flow alone cannot establish patency.</p>
+<div class="be-inset">
+<div class="sp-kicker">BE1 · Optical simulation · 360 clips</div>
+<h3>What if the view turns in the dark?</h3>
+<p>Two identical ports change places while hidden. In 24 clips with a pulse from each, a tracker assigned both sources correctly five times. In four of those five, the second call also fired at the same instant in a matched clip with no pulses. In the fifth clip, the second pulse was dim.</p>
+<p>A more cautious rule withheld every answer after that gap. These are simulated signals. They cannot establish patency or diagnose injury.</p>
+<a class="path-link" href="#models/bilateral">Compare four rules through a hidden turn →</a>
+</div>
 <p class="sp-rights">Trial data by request. The adjacent 91-patient hysterectomy deposit describes timing data. No verified video with independent side and time labels.</p>
 <div class="refs" data-refs="S173 S174 S175"></div>
-<a class="path-link" data-study="annular-points">Read the bilateral event study proposal</a>
+<a class="path-link" data-study="bilateral-events">Study results and matched controls</a>
 </section>
 <details><summary>When a nerve does not light up, is it absent?</summary>
 <p>In a separate retrospective series, one surgeon’s team reported superior hypogastric nerve fluorescence in 11 of 15 robotic sacrocolpopexies. The other four cases show why a missing signal alone cannot prove absence. Record the camera mode and allow an uncertain label.</p>
@@ -304,6 +310,39 @@
 <p id="path-intro">Pretraining gives a model a starting point. Task training can change just the output layer or the whole network. A separate post-training step would need its own evidence. To check calibration, compare stated confidence with observed correctness.</p>
 <div class="path-controls"><a class="path-index" href="#models/catalog">Browse all 42 models ↓</a><label>Compare studies by <select id="stage-pick"><option value="0">Pretraining</option><option value="1">Task training</option><option value="2" selected>Validation</option><option value="3">Return and abstention</option></select></label>
 <a href="#models" id="path-back" hidden>← Compare all tasks</a></div>
+<section id="bilateral" hidden aria-labelledby="be-title">
+<div class="eyebrow">BE1 · Urogynecology research · Simulated signals</div>
+<h3 id="be-title">Can you keep the two sources straight?</h3>
+<p>Count assumes two pulses mean two sources. Screen trusts their starting positions. Track follows the ports over time. If two assignments tie, it skips that frame and tries again from the last clear match. Guard stops assigning identities permanently after a tie or more than three consecutive missing frames.</p>
+<div class="be-controls">
+<label>What happened<select id="be-truth">
+<option value="both">Two sources · AB or BA</option>
+<option value="repeat">One source · AA or BB</option>
+<option value="motion">Motion without pulses</option>
+</select></label>
+<label>View<select id="be-view">
+<option value="gap">Hidden turn + mask</option>
+<option value="continuous">Visible turn + mask</option>
+<option value="obscured">All masked conditions</option>
+<option value="turn">Visible turn · no mask</option>
+<option value="clear">Clear · no large turn</option>
+<option value="all">All views</option>
+</select></label>
+</div>
+<p>Masking weakens or hides the start of the second pulse when present. Half the masked layouts also hide the turn. Each row counts decisions across the same clips.</p>
+<div id="be-display">
+<table aria-describedby="be-reading">
+<caption id="be-caption"></caption>
+<thead><tr><th scope="col">Rule</th><th scope="col">Both</th><th scope="col">Repeat</th><th scope="col">Abstain</th></tr></thead>
+<tbody id="be-rows"></tbody>
+</table>
+<p id="be-reading" role="status" aria-atomic="true"></p>
+</div>
+<p><b>Why a right answer can mislead.</b> In the hidden-turn subset, Track assigned both events correctly on 5/24 two-source clips. Four second calls also fired at the same tick on matched clips with no pulses. The fifth came during weak transmission. Guard abstained on all 24.</p>
+<p><b>What the pooled score hides.</b> Guard made 3/144 false bilateral calls on repeated-source clips and Track made 13/144. Both identified 48/48 clear two-source clips. Only Guard met both targets of at most 5% pooled false calls and at least 80% clear recall.</p>
+<p>On obscured repeated-source clips, Guard made 3/48 false bilateral calls. It abstained on 26 clips, so the rate among answered clips was 3/22. The shared detector also fired 41 false triggers across 36/72 motion-only clips. Guard called two of those clips bilateral.</p>
+<div class="refs"><a data-study="bilateral-events">Errors, delays and uncertainty</a><a data-study="bilateral-events-plan">BE1 protocol</a><a href="#urogynecology">Urogynecology guide</a></div>
+</section>
 <section id="annular" hidden aria-labelledby="ap-title">
 <div class="eyebrow">AP1 · Synthetic ring · Two pixel filters</div>
 <h3 id="ap-title">How close is too close?</h3>
