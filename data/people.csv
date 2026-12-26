@@ -1,0 +1,69 @@
+person_id,name,organization_ids,public_role_at_source_date,why_relevant,role_date,source_ids
+P001,Anne Osdoit,I006,CEO; also Sofinnova MD Start partner,Company and investor interface,2023-05-17,E001
+P002,Brice Gayet,I006,Founder; laparoscopic surgeon,Clinical origin of collaborative robotics,2019 founding per 2023 source,E001
+P003,Fred Moll,I006;I015,Moon board chair; ForSight participating investor,Cross-company surgical-robotics finance,2023;2025,E001;E013
+P004,Nadine Hachach-Haram,I019,Founder/CEO; NHS surgeon,Clinician-led connected operating-room platform,2022-06-14,E005;E027
+P005,Antoine Papiernik,I006,Sofinnova chair; Moon board appointment,Venture governance,2023-05-17,E001
+P006,Mohamed (Sid) Siddeek,I025;I006,NVentures head; Moon board observer,Platform-company investment link,2023-05-17,E001
+P007,Massimiliano Colella,I004,CMR CEO,Commercial alliance leadership,2026-10-12,E002
+P008,Andy Pierce,I005;I004,Stryker group president; CMR board role announced,Incumbent–challenger strategic relationship,2026-10-12,E002
+P009,Mark Toland,I007,CEO,Microsurgery commercialization,2026-10-08,E003
+P010,Dvir Cohen,I008,Co-founder/CEO in historical releases,Gynecologic robotics and company rename,2021;2022,E011;E034
+P011,John Murphy,I009,President/CEO in financing release,Miniaturized robotics commercialization,2023-09-19,E007
+P012,Greg Roche,I010,CEO,Outpatient robotics business,2025-11-18,E014
+P013,Chas McKhann,I010,Executive chairman appointment,Commercial governance,2025-11-18,E014
+P014,Sudhir Srivastava,I012,Chairman/CEO,India–US surgical robotics program,2026-10-13,E008
+P015,Vipul Patel,I041,Global Robotics Institute medical director; study PI,Human-operated remote robotics trial,2026-10-28,E020
+P016,Joseph Nathan,I015,Co-founder; president; chief medical officer,Ophthalmic robotics development,2025-06-24,E013
+P017,Tamir Wolf,I016,CEO/co-founder,Video analytics commercialization,2022-07-22,E006
+P018,John Tushar,I018,President/CEO,Procedural data assets,2026-12-14,E009
+P019,Teodor Grantcharov,I020,Founder identified by investor,Operative safety analytics,2023-05-09,E029
+P020,Axel Krieger,I027,Research coauthor and scientific leadership,Preclinical autonomy and open datasets,2025;2026,S006;S087
+P021,Ji Woong (Brian) Kim,I027;I028,Research coauthor,Imitation-learning studies and datasets,2025;2026,S006;S087
+P022,Jeffrey Jopling,I027,Surgery coauthor; clinical expertise credited,Clinical–engineering study design,2026-01-16,S087
+P023,Thomas G. Weiser,I047;I028,SAVE program director; Stanford surgeon,"Surgical access, training and measurement funding",undated program page,E024
+P024,David Ouyang,I038;I028,Cardiac AI trial coauthor,Prospective cardiac imaging workflow evidence,2023-04-05,S032
+P025,Nicolas Padoy,I029,Surgical video research coauthor,Representation models and benchmark provenance,2025;2026,S008;S025
+P026,Pietro Mascagni,I029;I062,Clinical surgical data-science coauthor,Clinician-led video evaluation,2025;2026,S008;S025
+P027,Qi Dou,I032,Research coauthor,Gynecologic video datasets and surgical representation,2022;2023,S026;S028
+P028,Yunhui Liu,I032,Research coauthor,Robotics and video dataset collaboration,2022,S026
+P029,Tak-Hong Cheung,I033;I032,Clinical coauthor,AutoLaparo gynecologic data provenance,2022,S026
+P030,Xiaomeng Li,I034,Research coauthor,Cardiac workflow recognition study,2025-07-21,S033
+P031,Klaus Schoeffmann,I035,Dataset research coauthor,Gynecologic annotation resources,2020;2022,S027;S086
+P032,Jörg Keckstein,I035,Clinical dataset collaborator,Endometriosis annotation context,2020;2022,S027;S086
+P033,Christopher Mantyh,I036,Professor of surgery; chief quality officer,Provider-side analytics implementation,2025-02-02,E031
+P034,Erik Wilson,I039;I040,Clinical lead; FORTE investigator,OTTAVA clinical and provider partnership,2026-11-19,S100
+P035,Erica Stockwell,I041,Gynecologic surgeon and clinical presenter,Anovo gynecologic clinical collaboration,2022-07-05,E034
+P036,Sebastien Ourselin,I044,Center director at historical announcement,Interventional engineering funding,2018-01-02,E026
+P037,Ileana Hancu,I049,AIR program manager,Public medical-robotics research funding,2026-08-06,S091
+P038,Nassir Navab,I061,Research coauthor,Surgical perception collaborations,2025;2026,S008;S025
+P039,Hunaid Vohra,I064,Cardiac registry study coauthor,Clinical relevance of risk-model validation,2023,S039
+P040,Gianni Angelini,I064,Cardiac registry study coauthor,Cardiac outcomes research,2023,S039
+P041,Chris Holmes,I065;I066,Registry-modeling study coauthor,Statistical evaluation and calibration,2023,S039
+P042,Minghuang Chen,I067,Planning-study coauthor,Gynecologic human-study evidence,2023-12-08,S041
+P043,Wenpei Bai,I067,Planning-study coauthor,Gynecologic clinical collaboration,2023-12-08,S041
+P044,Pascal Hansen,I027;I069,Dataset coauthor,Multimodal data validation,2026-01-16,S087
+P045,Ricardo E. Estape,I079,Gynecologic surgeon; clinical presenter,Early gynecologic robotics use,2022-07-05,E034
+P046,Cynthia Meaux,I081,Market CEO in manufacturer-hosted statement,Outpatient provider perspective,undated,E037
+P047,Josh Makower,I006,Participating investor,Medtech capital connection,2023-05-17,E001
+P048,Louie Cannon,I007,BioStar founder; round-lead investor representative,Microsurgery financing,2026-10-08,E003
+P049,Tom Shehab,I009,Arboretum managing partner; board appointment,Venture governance,2023-09-19,E007
+P050,Amy Kobe,I009,InVivium general partner; board observer,Venture governance,2023-09-19,E007
+P051,Yann Fleureau,I006,Named participating investor,Disclosed financing connection,2023-05-17,E001
+P052,Siddarth Satish,I006,Named participating investor,Disclosed financing connection,2023-05-17,E001
+P053,Sacha Loiseau,I006,Named participating investor,Disclosed financing connection,2023-05-17,E001
+P054,Richard Leparmentier,I006,Named participating investor,Disclosed financing connection,2023-05-17,E001
+P055,Neil Hunt,I016,Named participating investor,Disclosed financing connection,2022-07-22,E006
+P056,Ariel Cohen,I016,Named participating investor,Disclosed financing connection,2022-07-22,E006
+P057,Alexey Rapoport,I015,Surgeon named in first-human company report,Ophthalmic robotic-assistance evidence,2026-04-07,E038
+P058,Robert Edward T. Ang,I149,Principal investigator; Asian Eye Institute,Clinical evaluation of JASPER,2026-04-07,E038
+P059,Heather Gervais,I021,CEO; appointment August 2024,Training-company leadership,2026-12-25 profile,E039
+P060,Justin Barad,I021,Co-founder; chief strategy officer,Clinician-led simulation training,2026-12-25 profile,E039
+P061,Xinjian Yan,I150,Clinical study coauthor,Cardiac workflow dataset provenance,2025-07-21,S033
+P062,Heinrich Husslein,I156,GynSurg clinical research coauthor,Gynecologic video annotation and provenance,2025-06-12,S107;S108
+P063,Sahar Nasirihaghighi,I035,GynSurg first author,Multitask gynecologic video dataset,2025-06-12,S107
+P064,Negin Ghamsarian,I152,GynSurg research coauthor,Surgical computer vision,2025-06-12,S107
+P065,Raphael Sznitman,I152,GynSurg research coauthor,Surgical computer vision,2025-06-12,S107
+P066,Susann Beier,I153,ASOCA creator and repository rights owner,Coronary imaging annotation and governed access,2024-10-02,S116
+P067,Ramtin Gharleghi,I153,ASOCA dataset creator,Coronary CT dataset research,2024-10-02,S116
+P068,Tobias K Fuchs,I155,Cardiac risk systematic-review author,Comparative evidence synthesis,2026-06-17,S113

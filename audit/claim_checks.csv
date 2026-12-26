@@ -1,0 +1,55 @@
+check_id,claim_or_interpretation,source_ids,verdict,scope_or_correction
+C001,Original seed post verified,S001,not_verified,Original content inaccessible; no reconstructed quotation
+C002,Simulation proves safe completion,S003,rejected,Developer explicitly distinguishes endpoint and safety failures
+C003,Seed model ranking is statistically established,S003,rejected,Single run per model and fidelity limitations
+C004,Platform existence verifies benchmark integration,S004,rejected,Specific third-party integration remains unverified
+C005,SRT-H demonstrates autonomous human surgery,S006;S007,rejected,Ex vivo study; preprint and journal are same evidence
+C006,All foundation-model training data are open,S022;S028,rejected,Restricted/private components recorded
+C007,SurgVISTA correction changes reported performance,S023,resolved_notice_scope,Notice adds omitted author; no performance change stated; no independent efficacy validation
+C008,Different dataset name means independent cases,S062;S086,rejected,Documented overlap and derivative relations
+C009,GLENDA overview counts describe every release,S027,corrected,Original overview separated from v1.5 contents
+C010,Code license automatically licenses data,S083,rejected,Separate dataset permission unverified
+C011,Prospectively collected registry means prospective intervention,S039,rejected,Retrospective modeling analysis
+C012,ML invariably improves cardiac prediction meaningfully,S038;S039,rejected,Modest gains and calibration limitations
+C013,Echo trial establishes cardiac surgical benefit,S032,rejected,Interpretation-workflow endpoint
+C014,Small planning trial establishes broad gynecologic efficacy,S041,rejected,Small scope and endpoint-importance uncertainty
+C015,LACC is an AI trial,S080,rejected,Approach comparison in cervical cancer; primary indexed reading only
+C016,Hugo initial US label includes gynecology,S014;S015,rejected,Verified initial adult urologic scope
+C017,Hugo has one unambiguous decision date,S014;S015,unresolved_discrepancy,Database and corrected administrative cover differ
+C018,Maestro assistance means autonomous tissue manipulation,S079,rejected,Positioning/tracking scope
+C019,OTTAVA decision implies gyn or cardiac clearance,S099,rejected,Specified general upper-abdominal scope
+C020,Current PCCP permits arbitrary adaptation,S009,rejected,Bounded specified modifications and validation framework
+C021,Original human-factors issue date is current PDF date,S064,corrected,Current August 2026 PDF separately dated
+C022,Autonomy discussion paper is final guidance,S044,rejected,Explicit discussion status
+C023,RASD draft is implementation-ready final guidance,S101;S102,rejected,Draft status retained
+C024,EU AI Act current deadline settled in this review,S048;S097,superseded_by_C031,First-pass discrepancy preserved; PhaseB consolidated Article113 resolves scoped dates via S105
+C025,Standards metadata establishes conformance,S050;S051;S052;S096,rejected,Normative text and device assessment not performed
+C026,ARPA-H announced milestones are achieved clinical results,S091,rejected,Conditional future research milestones
+C027,Commercial announcement proves completed installation,S100,rejected,Future wording retained
+C028,ImitateCholec episodes are independent clinical operations,S087,rejected,Segmented ex vivo demonstrations and capture limits
+C029,No bounded clinical robotic functions exist,E015,rejected,Product-specific clinical bounded function documented
+C030,Commercial gynecology platform equals autonomous AI,E012;E018;E035,rejected,Surgeon-controlled indicated assistance
+C031,EU original/FAQ discrepancy remains unresolved,S104;S105,superseded,Scoped amended Article113 inspected; original2024 remains historical
+C032,TMVP57videos are57patients,S106,provisional_primary_index,Manuscript Section3.1 states correspondence; directPDF challenged
+C033,TMVP code license licenses data,S083;S106,rejected,Explicit dataset terms remain unverified
+C034,GynSurg components can be summed into unique cases,S107;S108,not_supported,Component identity mapping unavailable
+C035,GynSurg license is unambiguous,S107;S108,rejected,Paper BY-NC-ND vs landing BY-NC paragraph namingENID
+C036,Reference-centroid prompted SAM is fully automatic,S107,rejected,Evaluation uses annotation-derived information
+C037,ASOCA files are unrestricted because metadata are public,S116,rejected,Registration and ownerpermission plusEndUserLicence
+C038,EchoCLIP repository has permissive open-source rights,S119,rejected,Academic/nonprofit purpose and no onwardtransfer
+C039,Japanese764minus200 defines externaltest564,S112,not_supported,Full caseflow not verified
+C040,Cardiac review sample sizes can be pooled,S113,not_supported,Heterogeneous endpoints and unknown cohort overlap
+C041,Multicenter detection demonstrates coaching benefit,S110,not_supported,Cross-sectional skill association not causal improvement
+C042,Veridien originalpost recovered inPhaseB,S001;S003,not_verified,Repeated directaccess failed; no reconstruction
+C043,Zero overlap means all releases independent,S062,rejected,Zero applies to exact published pair and splitconvention
+C044,Ovarian multicenter retrospective study establishes prospective utility,S111,not_supported,Site-held-out diagnostic classification is narrower endpoint
+C045,CAMUS organizer geography establishes multicenter patient data,S059;S120,rejected,Original dataset page identifies single St Etienne source; broader coauthor geography differs
+C046,Registered prospective ROTEM study is completed human validation,S121,rejected,Dated official index reports withdrawn and actual enrollment0
+C047,Estimated10000 registry enrollment is an observed cohort,S123,rejected,Registry labels enrollment estimated; no posted results inspected
+C048,Ovarian registry is the OMLC-RS study,S111;S122,not_established,No registration-publication linkage verified
+C049,Hugo general-surgery announcement lacks FDA match,E041;E042,resolved,K261444 decision November13 2026; label does not add gynecology
+C050,Dexter RAVEN evidence is a gynecology cohort,E048,rejected,Ventral-hernia cohort; carried-forward label differs from cohort
+C051,MIRA zero related serious events means zero adverse events,E047,rejected,Nonserious clinically relevant events reported
+C052,Hominis100percent completion establishes absence of healing problems,E049,rejected,Delayed healing in7of30 reported
+C053,Cardiac IS5000 evidence is a prospective AI-specific trial,E050,rejected,Retrospective historical Premier cohorts plus literature/bridging
+C054,ExpandURO enrolled and treated totals are interchangeable,E043;E044,rejected,144enrolled versus137treated

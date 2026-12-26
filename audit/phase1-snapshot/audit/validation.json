@@ -1,0 +1,49 @@
+{
+  "checked_utc": "2026-12-25T21:19:00.749922+00:00",
+  "scope": "Document integrity, references, limited secret/privacy heuristics; not clinical validation or scientific replication",
+  "source_records": 143,
+  "distinct_original_urls": 143,
+  "source_access_status_counts": {
+    "redirect_rendered_summary": 1,
+    "read": 120,
+    "original_redirected": 1,
+    "indexed_primary": 5,
+    "inaccessible": 1,
+    "read_then_recheck_failed": 1,
+    "open_failed_index_read": 4,
+    "summary_only": 1,
+    "empty_shell_index_read": 1,
+    "abstract_mirror_read": 2,
+    "mirror_read": 3,
+    "challenge_page": 1,
+    "partial_metadata_only": 1,
+    "read_then_recheck_challenged": 1
+  },
+  "matrix_rows": {
+    "dataset_relations": 4,
+    "datasets": 26,
+    "ecosystem_edges": 207,
+    "funding": 25,
+    "institutions": 150,
+    "models": 25,
+    "people": 61,
+    "regulation": 38,
+    "sources": 143
+  },
+  "distinct_cited_sources_in_markdown": 131,
+  "critical_claim_checks": 30,
+  "local_markdown_links_checked": 91,
+  "url_probes": 102,
+  "url_probe_results": {
+    "reader_inaccessible": 14,
+    "text_returned_unassessed": 82,
+    "rendered_summary_unassessed": 2,
+    "empty_shell_manual_review": 1,
+    "challenge_detected": 2,
+    "challenge_manual_review": 1
+  },
+  "sensitive_pattern_flags": [],
+  "errors": [],
+  "warnings": [],
+  "passed": true
+}
