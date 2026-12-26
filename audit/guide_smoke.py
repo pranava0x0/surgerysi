@@ -65,16 +65,36 @@ with sync_playwright() as runtime:
         assert page.locator('#matrix .model').count()==42
         for index,label in enumerate(('S2M2-S','whole network','0.645','occlusion')):
             page.select_option('#stage-pick',str(index))
-            assert page.locator('#path-rows section').count()==14
+            assert page.locator('#path-rows section').count()==15
             assert label in page.inner_text('#path-rows'), (width, label)
             fits()
-        for slug,token in [('bilateral','3/144'),('annular','0.4798'),('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
+        for slug,token in [('pulse','81/120'),('bilateral','3/144'),('annular','0.4798'),('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
                            ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19'),('appearance','72.6'),('radius','330 of 448'),('margin','60.6%')]:
             page.locator(f'#path-rows dt a[href="#models/{slug}"]').press('Enter')
             page.wait_for_selector('#path-back')
             assert page.locator('#path-title:focus').count()==1
             assert page.locator('#path-rows dt').count()==4
             assert token in page.inner_text('#path-rows').lower()
+            if slug=='pulse':
+                assert page.is_visible('#pulse a[data-study="pulse-evidence"]')
+                for field,negative,clear,weak in [
+                    ('all',[119,65,23],[7,47,81],[0,5,1]),
+                    ('band',[40,34,0],[4,5,30],[0,0,0]),
+                    ('stripes',[40,12,9],[0,28,31],[0,5,1]),
+                    ('spot',[39,19,14],[3,14,20],[0,0,0])]:
+                    page.select_option('#pulse-field',field)
+                    n = 120 if field=='all' else 40
+                    for arm,expected in [('clear',clear),('weak',weak),('zero',None)]:
+                        page.select_option('#pulse-arm',arm)
+                        values = page.locator('.pulse-line b').all_text_contents()
+                        assert values[::2]==[f'{x}/{n}' for x in negative]
+                        if expected is None:
+                            assert 'pixel-identical' in page.inner_text('#pulse-note')
+                            if field=='all':
+                                assert values[1::2]==['7/120','6/120','3/120']
+                        else:
+                            assert values[1::2]==[f'{x}/{n}' for x in expected]
+                        fits()
             if slug=='bilateral':
                 assert page.is_visible('#bilateral a[data-study="bilateral-events"]')
                 assert all(token in page.inner_text('#bilateral') for token in
