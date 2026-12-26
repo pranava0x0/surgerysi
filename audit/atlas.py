@@ -154,5 +154,31 @@ for n,arm,period,state,rule,obs,calls,_,error,_ in experiment['cells']:
 assert set(phantom)=={68,528}
 for rules in phantom.values():
     assert len(rules)==7 and all(set(r)=={'open','hidden','out'} for r in rules.values())
-data = dict(phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
+# PE5. Aggregate only numerical outcomes. Recompute pooled rates from counts.
+study = json.loads((ROOT/'reports/phantom-appearance-receipt.json').read_text())
+appearance = {}
+for variant,rule,group,n,calls,outside,error,hit,decoy,missing,affected in study['cells']:
+    for key in (variant,'all'):
+        values = appearance.setdefault(key,{}).setdefault(rule,dict(
+            decoy=0, visible=[0,0,0.], hidden=[0,0], out=[0,0], prompt=[0,0]))
+        if group in ('hidden','out'):
+            values[group][0] += calls
+            values[group][1] += n
+        else:
+            values['visible'][0] += calls
+            values['visible'][1] += n
+            values['visible'][2] += error
+            values['decoy'] += decoy
+for variant,rule,calls,delay,hit,prompt,correct,correct_delay in study['returns']:
+    for key in (variant,'all'):
+        appearance[key][rule]['prompt'][0] += prompt
+        appearance[key][rule]['prompt'][1] += 64
+assert len(appearance)==5
+for rules in appearance.values():
+    assert len(rules)==6
+    for values in rules.values():
+        calls,n,total = values['visible']
+        values['visible'][2] = round(total/calls,2) if calls else None
+        assert all(values[k][1]>0 for k in ('visible','hidden','out','prompt'))
+data = dict(appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
 (ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
