@@ -861,7 +861,7 @@ Evidence: `original_research`. Reading: `indexed_publisher_text_and_prior_XC3`. 
 
 [Congenital cardiac masks · restricted deposit v1](https://zenodo.org/records/23164700) — Stenmark et al.. Date: 2026-10-05.
 
-Evidence: `dataset_record`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Description and Files.
+Evidence: `dataset_record`. Reading: `direct_record_metadata`. Access: `read_direct`. Locator: Description and Files.
 
 ## S143
 
@@ -873,7 +873,8 @@ Evidence: `original_research`. Reading: `prior_publisher_reading_XC4`. Access: `
 
 [LungSurg · thoracoscopic lobectomy](https://onlinelibrary.wiley.com/doi/10.1002/mco2.70613) — LungSurg investigators. Date: 2026.
 
-Evidence: `original_research`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Study cohort, Figure 6, data availability.
+Evidence: `original_research`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Study cohort, Figure 6, methods, ethics and data availability.
+Alternate reading: [authorized/author mirror](https://pmc.ncbi.nlm.nih.gov/articles/PMC12820416/).
 
 ## S145
 
@@ -946,6 +947,25 @@ Evidence: `dataset_repository`. Reading: `local_pinned_metadata`. Access: `index
 [PFUS1 · pelvic floor ultrasound deposit v1](https://zenodo.org/records/10800787#rights) — Solís-Martín et al.. Date: 2024-06-10.
 
 Evidence: `dataset_record`. Reading: `direct_record_metadata`. Access: `read_direct`. Locator: Zenodo v1, Description, Rights and Technical metadata. Record modified 2025-12-01..
+
+## S157
+
+[Pulmonary-AV · thoracoscopic vessel masks](https://github.com/AHW7L/Pulmonary-AV-Dataset-V1) — Pulmonary-AV maintainers. Date: undated/unverified.
+
+Evidence: `dataset_repository`. Reading: `direct_repository_readme`. Access: `read_direct`. Locator: Access, frame metadata, experimental splits, limitations and license.
+
+## S158
+
+[Mesh revision after sacrocolpopexy · narrated case video](https://link.springer.com/article/10.1007/s00192-023-05494-5) — Mohr et al.. Date: 2023-03-10.
+
+Evidence: `education`. Reading: `direct_selected_publisher_text`. Access: `read_direct`. Locator: Methods, consent, supplementary information and rights.
+
+## S159
+
+[Anatomy and phase recognition in robotic esophagectomy](https://link.springer.com/article/10.1007/s00464-026-12985-1) — UMC Utrecht RAMIE investigators. Date: 2026.
+
+Evidence: `original_research`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Methods, datasets 1 and 2, data availability.
+Alternate reading: [authorized/author mirror](https://pmc.ncbi.nlm.nih.gov/articles/PMC13582270/).
 
 ## E001
 

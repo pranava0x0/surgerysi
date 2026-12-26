@@ -9,14 +9,14 @@
 <link rel="preload" as="font" href="assets/newsreader.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
-<script defer src="index-data.js?v=5"></script>
+<script defer src="index-data.js?v=6"></script>
 <script defer src="atlas-data.js?v=2"></script>
 <script defer src="atlas.js"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=7"></script>
-<link rel="stylesheet" href="specialties.css">
+<script defer src="guide.js?v=8"></script>
+<link rel="stylesheet" href="specialties.css?v=2">
 <script defer src="specialties.js"></script>
 </head>
 <body>
@@ -123,14 +123,14 @@
 <button aria-pressed="true" aria-controls="ct-congenital"><span>01</span> Congenital heart</button>
 <button aria-pressed="false" aria-controls="ct-adult"><span>02</span> Adult heart</button>
 <button aria-pressed="false" aria-controls="ct-thorax"><span>03</span> Thoracic VATS</button>
-<button aria-pressed="false" aria-controls="ct-robot"><span>04</span> Robotic lobectomy</button>
+<button aria-pressed="false" aria-controls="ct-robot"><span>04</span> Robotic thoracic</button>
 </div></div>
 <div aria-live="polite">
 <article id="ct-congenital"><div class="sp-kicker">Anatomy tracking · D035 / D036</div>
 <h2>When the outline returns</h2>
 <p>Overhead cameras record the aorta, right atrium and right ventricle. The study compared a YOLO detector with a SAM 2 tracker. An engineer extended masks across frames and corrected them with clinical input.</p>
 <p><b>Evidence limit.</b> Two people should independently label when a structure disappears, when it becomes visible again and whether it is the same structure. A corrected model outline can carry the tracker’s own errors.</p>
-<p class="sp-rights">Restricted deposit · Noncommercial research by request. No case map to the paper.</p>
+<p class="sp-rights">Restricted deposit · The record says random IDs replace surgery dates. Full privacy checks and a case map to the paper remain unverified. Noncommercial research by request.</p>
 <div class="refs" data-refs="S141 S142"></div></article>
 <article id="ct-adult" hidden><div class="sp-kicker">Workflow and teams · D006</div>
 <h2>Valve, bypass and aorta</h2>
@@ -143,17 +143,51 @@
 <article id="ct-thorax" hidden><div class="sp-kicker">Video-assisted thoracoscopic surgery · D037 / D038</div>
 <h2>Lobes and segments</h2>
 <p><b>LungSurg.</b> A lobectomy study used 222 videos from eight centers for segmentation and phase classification. Labels include the pulmonary artery, pulmonary vein and bronchus. Check whether the same branch can be followed through a gap.</p>
-<p class="sp-rights">Full videos require a data use agreement. The authors describe a partial validation release. Its reuse terms remain unverified.</p>
+<p class="sp-rights">The authors describe de-identified study videos, 165 for training and 57 for validation. They restrict sensitive raw recordings under a data use agreement. Terms for a partial validation release remain unverified.</p>
 <div class="refs" data-refs="S144"></div>
 <p><b>LungRes80.</b> The segmentectomy collection lists 269,806 phase-labeled frames across 80 procedures. The split is 50 training, 15 validation and 15 test videos. Phase timing alone cannot identify an individual branch.</p>
 <p class="sp-rights">Academic application · CC BY-NC-ND 4.0 stated. The repository restricts redistribution and publication of derivatives.</p>
-<div class="refs" data-refs="S145"></div></article>
+<div class="refs" data-refs="S145"></div>
+<p><b>Pulmonary-AV · D043.</b> A sampled frame can show an artery. Which branch is it when the camera returns? The repository describes visible vessel masks and a split by video. Patient separation applies where linkage exists. The five image archives are storage units.</p>
+<p class="sp-rights">Private deposit according to the repository · License pending. No continuous branch labels verified.</p>
+<div class="refs" data-refs="S157"></div></article>
 <article id="ct-robot" hidden><div class="sp-kicker">Robotic workflow · Education</div>
 <h2>Five teaching videos</h2>
 <p>A uniportal robotic lobectomy atlas covers each lung lobe. Its five selected examples illustrate a procedure. They provide no verified test split or continuous visibility labels for this study.</p>
 <p><b>Proposed test.</b> Group camera views by operation. Compare phase boundaries and time to find the same visible landmark across robotic and conventional thoracoscopic recordings. Analyze each approach separately.</p>
 <p class="sp-rights">Teaching material · No benchmark reuse permission established</p>
-<div class="refs" data-refs="S146"></div></article>
+<div class="refs" data-refs="S146"></div>
+<h3>What changes when frames are handpicked?</h3>
+<p>In robotic esophagectomy, a Utrecht team sampled 1,504 frames from 53 videos. They chose a quarter of the sample manually to include rarer structures. That helps study those structures, but the sample cannot show how often they naturally leave the view.</p>
+<p class="sp-rights">D045 · Nonpublic. A separate phase study split 38 videos by patient. We cannot verify which cases the two tasks share.</p>
+<div class="refs" data-refs="S159"></div></article>
+</div></div>
+<div class="sp-test lr2"><div><div class="eyebrow">Synthetic study · LR2</div>
+<h2>What if it never returns?</h2>
+<p>One point disappears for good. Move a second point across its path and see how often the tracker mistakes something else for the missing target.</p>
+<p>The first rule looks near the starting position. The second corrects for camera motion. The third also requires a nearby point in the previous observation.</p>
+<div class="sp-switch" role="group" aria-label="Path of the competing point">
+<button aria-pressed="false" aria-controls="lr-far">Stays away</button>
+<button aria-pressed="true" aria-controls="lr-cross">Crosses</button>
+</div></div>
+<div><h3>Trials with a false sighting</h3>
+<p>Each bar counts trials with at least one false sighting in 16 observations. All three rules see the same 32 held-out point layouts and eight motion settings.</p>
+<div aria-live="polite" aria-atomic="true">
+<div id="lr-cross">
+<div class="sp-kicker">Crossing point · 256 trials</div>
+<div class="lr-bar"><span>Fixed position</span><b>256 / 256</b><i aria-hidden="true" style="--calls:256"></i></div>
+<div class="lr-bar"><span>Camera stabilized</span><b>148 / 256</b><i aria-hidden="true" style="--calls:148"></i></div>
+<div class="lr-bar"><span>Two ticks</span><b>104 / 256</b><i aria-hidden="true" style="--calls:104"></i></div>
+<p>Even a wrong point can look convincing twice in a row.</p></div>
+<div id="lr-far" hidden>
+<div class="sp-kicker">Distant point · 256 trials</div>
+<div class="lr-bar"><span>Fixed position</span><b>256 / 256</b><i aria-hidden="true" style="--calls:256"></i></div>
+<div class="lr-bar"><span>Camera stabilized</span><b>72 / 256</b><i aria-hidden="true" style="--calls:72"></i></div>
+<div class="lr-bar"><span>Two ticks</span><b>0 / 256</b><i aria-hidden="true" style="--calls:0"></i></div>
+<p>Random background points remain. At its separately calibrated cutoff, the two-tick rule made no false calls in these 256 trials.</p></div></div>
+<p><b>And when the target returns?</b> In separate trials with a crossing point, a clean recovery required silence during the gap and a correct first call within three visible ticks. The two-tick rule managed 304 of 512, compared with 302 for camera stabilization alone. The difference was inconclusive.</p>
+<p class="sp-rights">Simulated coordinates only · We fixed cutoffs using 24 other geometries. All three rules missed our goals of identifying the target on at least 70% of visible ticks and raising false alarms in at most 10% of no-return trials.</p>
+<div class="refs"><a data-study="landmark-calibration">See the test and actual coverage</a></div>
 </div></div>
 <div class="sp-test"><div><div class="eyebrow">Synthetic experiment · MF1</div><h2>Which markers vanish?</h2></div>
 <div><p>In a simulation, losing two neighboring references increased the outer ring’s error relative to the inner ring by 7.24 pixels. Losing two opposite references changed the gap by just 0.004 pixels.</p>
@@ -191,6 +225,13 @@
 <p>A conference abstract used 20 robotic videos. Researchers selected frames with visible autonomic nerves and reported mean Dice of 0.40. Dice measures mask overlap. It tells us nothing about how often software invents an outline during absence.</p>
 <p class="sp-rights">D040 · Abstract only · Case separation and video rights unverified</p>
 <div class="refs" data-refs="S151"></div></div></div>
+<div class="ur-entry">
+<div class="ur-stat"><span>1</span> teaching video</div>
+<div><h3>Where does one case end?</h3>
+<p>Mohr and colleagues combined footage from two patients in a narrated video about mesh revision after sacrocolpopexy. A cut to a different operation could look like a landmark disappearing and returning.</p>
+<p>Mark every edit and separate the operations first. If follow-up ends at a cut, the return time is unknown. Keep that case separate from a target that stayed hidden for the whole observation period.</p>
+<p class="sp-rights">D044 · The article reports publication consent and carries CC BY 4.0. We could not verify movie reuse, de-identification or time labels for a benchmark.</p>
+<div class="refs" data-refs="S158"></div></div></div>
 <details><summary>Which prolapse procedures are missing?</summary>
 <p>Separate uterine-preserving hysteropexy, vaginal apical suspension and anterior or posterior repairs from sacrocolpopexy. Obliterative repairs such as colpocleisis form another category. Each needs its own visibility definitions and case labels. No eligible footage was verified here.</p>
 <div class="refs" data-refs="S148"></div></details>
@@ -215,8 +256,8 @@
 </div>
 <div class="sp-test"><div><div class="eyebrow">Proxy evidence · Hysterectomy</div><h2>What can transfer?</h2></div>
 <div><p>AutoLaparo’s 21 hysterectomy videos motivate a camera-motion test. The paper and website disagree on split counts. We need verified timing, operation groups and academic access before testing.</p>
-<p>The synthetic marker study tests missing references. Neither source measures outcomes in prolapse or continence surgery.</p>
-<div class="refs" data-refs="S026 S153"></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a data-study="motion-factorial">Synthetic experiment</a></div></div></div>
+<p>A separate synthetic test shows why visible frames alone can mislead. Even with a two-tick check, a tracker made a false call in 104 of 512 trials where a point never returned. These were simulated points, with no surgical footage.</p>
+<div class="refs" data-refs="S026 S153"></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a data-study="landmark-calibration">False sightings in simulation</a><a data-study="motion-factorial">Missing references</a></div></div></div>
 <p class="small">In 2023 the specialty changed its name from Female Pelvic Medicine and Reconstructive Surgery (FPMRS) to URPS.</p><div class="refs" data-refs="S147"></div>
 <a class="next" href="#cardiothoracic">Explore cardiothoracic surgery <svg><use href="#arrow"/></svg></a>
 </div></section>

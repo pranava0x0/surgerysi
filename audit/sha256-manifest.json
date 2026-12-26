@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13646,
-      "sha256": "b572d0f443c7da012d0abf97593b232de86f7e8da66db9cbb1f902aa8de85537"
+      "bytes": 14048,
+      "sha256": "7d7514e42aecc65ded1733fb37713bb2775c9abaebb2c40893da4766e46ce722"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -289,8 +289,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 6821,
-      "sha256": "4eb1578455a4d0bb3fe40492469e8ae2d170b24a69cb9d6403ed74a7a4c84a8d"
+      "bytes": 7967,
+      "sha256": "626c8aea70433d6faba62fc675fd8fdb138b141aaeebd7f333a791eaaef8d866"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -310,12 +310,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2303,
-      "sha256": "a0e47a87f7cc8d6fdacbb6e69e8803c6ff07efe1421070fef3023a7e38a42c0e"
+      "sha256": "2bfb8422261868e7c178c1fcd9d65277fcdc8ca401afa7b826ac9f38cab31777"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "064b81d84963ac602656505063b06297074cfd67db8aaab39fc378886005fe16"
+      "sha256": "776d05c1d27f4cea8730b192257f7dbc7a235945367de339835e979bdb88b8e6"
     },
     {
       "path": "data/README.md",
@@ -354,8 +354,8 @@
     },
     {
       "path": "data/datasets.csv",
-      "bytes": 15314,
-      "sha256": "0a1d524a9db25b95b66f393664f617843777741665e407b39eaaf1f414329a26"
+      "bytes": 16533,
+      "sha256": "f777619a808cf0663c685b60c172ed9026477639167c1fc29b9fa5a99ac74092"
     },
     {
       "path": "data/ecosystem_edges.csv",
@@ -364,8 +364,8 @@
     },
     {
       "path": "data/ecosystem_graph.json",
-      "bytes": 252432,
-      "sha256": "dbc48aa49e6123f0781ce4c560f5530280a607084298c2ba8d6f4c50fcfb46a2"
+      "bytes": 253147,
+      "sha256": "ffd14c43de2249721cee8a54283727985bf95e761cdb45db9080fd55a76f988e"
     },
     {
       "path": "data/ecosystem_sources.jsonl",
@@ -454,13 +454,13 @@
     },
     {
       "path": "data/sources.csv",
-      "bytes": 53831,
-      "sha256": "a02311fa85c36cc90600f59e4ffeceed8c43b72f34f3632d94f53ee159477afe"
+      "bytes": 54755,
+      "sha256": "fcf395a1af8273bb5bb84689900085b61f61b4a4d664f045cfcfb1577762df63"
     },
     {
       "path": "data/sources.jsonl",
-      "bytes": 121286,
-      "sha256": "97609dd6e02bd2c74ac75df730db5ebb6ce3f44297bc9cb8117ee0613f0a74e3"
+      "bytes": 124287,
+      "sha256": "ca69be56c77de60e7e1209cce2428411179f6e2afd173cdf95e45254e63e2fd8"
     },
     {
       "path": "data/split_tradeoff.csv",
@@ -549,18 +549,18 @@
     },
     {
       "path": "docs/guide.js",
-      "bytes": 17375,
-      "sha256": "993f23bae88e40d817e9ef74a0c2797ac540d8f06b1cb5d8a33fb009dcd6a1ce"
+      "bytes": 17475,
+      "sha256": "2db47beedb775b47b287936918d68039ff642cbd2133b84fd7d416ca7d0e0d2e"
     },
     {
       "path": "docs/index-data.js",
-      "bytes": 58263,
-      "sha256": "0b27b9cc8a10b178142e6cb98beb627d22ad595a035190000466e32e34b181c0"
+      "bytes": 58799,
+      "sha256": "2f6ec76aecd88d85650cb5ff7b20e4c11a2a89baab61a43fe24b5df2ffaa13d0"
     },
     {
       "path": "docs/index.html",
-      "bytes": 40704,
-      "sha256": "c9451ca0e2f74ab1c431291bd2a87366ce609abaf2741e8bca4455854f28de77"
+      "bytes": 45421,
+      "sha256": "395b0397da35c07ccbf3c809ec0d565f74f709f2368cda6361f3d09f2ac1d22b"
     },
     {
       "path": "docs/results-data.js",
@@ -599,8 +599,8 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 5858,
-      "sha256": "3aa3ef8fa5f50b73be8430ae25a62e60dc4e15b44af29bce8e3021aa2bcd4ff6"
+      "bytes": 6492,
+      "sha256": "b58d691ffc4bb007e51fbf6e0013534dc8207768ca695b0c1e0f83b55ee5e45f"
     },
     {
       "path": "docs/specialties.js",
@@ -659,8 +659,8 @@
     },
     {
       "path": "reports/ecosystem-map.html",
-      "bytes": 219773,
-      "sha256": "bcdf5320dafd6250510c672ece50da10f234ae598b3b884958adca8993bb0665"
+      "bytes": 220386,
+      "sha256": "d64db4509dbf5b2804e497ccbee568709a574401f001891f3f0416fe7af162ac"
     },
     {
       "path": "reports/ecosystem-map.md",
@@ -691,6 +691,26 @@
       "path": "reports/gynecology.md",
       "bytes": 21905,
       "sha256": "235b160df43f489cfea4d751a46fd951d5034c306ca05b1b00d65eb8e61001ae"
+    },
+    {
+      "path": "reports/landmark-calibration-cells.csv",
+      "bytes": 15548,
+      "sha256": "a91061488acd712d84d3a9d7ac4b27e4b3299187abc931d909b55b86e02c4c34"
+    },
+    {
+      "path": "reports/landmark-calibration-lock.json",
+      "bytes": 396,
+      "sha256": "f8857f5b27e5a5bf9af4cda5220f2ee129b0164fa72872bc4ed05150360c5987"
+    },
+    {
+      "path": "reports/landmark-calibration-plan.md",
+      "bytes": 4794,
+      "sha256": "3525c9a11d60ba45e97e2d7ff9f953f0912730ff219836aed8f8b1172c1b5ca6"
+    },
+    {
+      "path": "reports/landmark-calibration.md",
+      "bytes": 9408,
+      "sha256": "ec1b81bd6d24ec522271588d78622528ce5cdfd6a8babd4f8fda497057bfca98"
     },
     {
       "path": "reports/landmark-return.md",
@@ -954,8 +974,8 @@
     },
     {
       "path": "reports/sources.md",
-      "bytes": 67075,
-      "sha256": "d1119c39f1a6a47b4146a96f36697c6f65f5de1a4370c93f8e978af853b49f3b"
+      "bytes": 68271,
+      "sha256": "804377eca69ca306f0015377666016a5b35948d39c23b36eb98715933ed8083b"
     },
     {
       "path": "reports/specialty-cohorts.md",
@@ -964,8 +984,8 @@
     },
     {
       "path": "reports/specialty-video-design.md",
-      "bytes": 11949,
-      "sha256": "bf7481552e9fe0d4c35250f10828488a92e23c2d86811be2e2e5211c2b2125c7"
+      "bytes": 16599,
+      "sha256": "24a3aa0b568e6114211cfc056178c5230a9b292f8186173724694013a6bae7d2"
     },
     {
       "path": "reports/split-experiment.md",
@@ -1031,6 +1051,11 @@
       "path": "research/gyn_refresh.py",
       "bytes": 4361,
       "sha256": "1f83548b3ff989ac80ac0066599f8febaff81b36a0b8be622edd547ae8391785"
+    },
+    {
+      "path": "research/landmark_calibration.py",
+      "bytes": 8287,
+      "sha256": "a058bf151a8a8e5e2ef03e9e7e3ebba1ef866b5789e0a5c101430709a154fa59"
     },
     {
       "path": "research/landmark_return.py",
@@ -1116,6 +1141,11 @@
       "path": "research/surgical_expansion_join_gate.py",
       "bytes": 11550,
       "sha256": "81852ac0e612cc3f2535643a8175666c92714ef528400a94fc7265dd59bcea3d"
+    },
+    {
+      "path": "research/test_landmark_calibration.py",
+      "bytes": 6306,
+      "sha256": "dcb826ff5798ebd13e27a54136dd4f574bfb53b1dedd88864492258ce12f6bdf"
     },
     {
       "path": "research/test_landmark_return.py",

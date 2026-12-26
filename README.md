@@ -4,7 +4,7 @@ GitHub repository: [pranava0x0/surgerysi](https://github.com/pranava0x0/surgerys
 
 Public-source surgical AI research, with cardiac and gynecologic deep dives and an organizational/funding map. Snapshot: **2026-12-26 UTC**. This is a broad narrative evidence review, not a systematic review, clinical guide or robot implementation.
 
-The package contains **217 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
+The package contains **220 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
 
 ## Specialty views
 
@@ -39,6 +39,8 @@ Each report links the data source, aggregate scores and rerun instructions. None
 [What one missing marker changes](reports/motion-subset.md) compares two ways to measure motion across 48 synthetic presentations. A deterministic reader found opposite effects of recentering in contracting and moving fields, even though the direction scores stayed the same.
 
 [Which markers disappear?](reports/motion-factorial.md) Holding the starting geometry fixed, losing two neighboring reference markers shifted the estimated center much more than losing two opposite markers. The synthetic follow-up checks one-to-one matching, identity errors and motion answers separately.
+
+[Does waiting for another observation help?](reports/landmark-calibration.md) tests three synthetic readers with cutoffs set on separate geometries. Waiting reduced false sightings but gave no clear gain in clean recovery. The [video eligibility review](reports/specialty-video-design.md#surgical-video-eligibility) explains why sampled vessel masks and edited case videos cannot verify return times.
 
 [What counts as a return?](reports/landmark-return.md) compares two synthetic point readers at matched visible coverage. Faster recovery can coexist with false sightings in every no-return episode.
 
