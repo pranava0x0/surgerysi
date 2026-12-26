@@ -1,14 +1,16 @@
 # Package validation
 
-Checked: 2026-12-26T04:25:41.863185+00:00
+Checked: 2026-12-26T04:52:19.101498+00:00
 
 Result: PASS for documentary integrity checks. This is not clinical validation, a systematic-review quality score or independent scientific replication.
 
-Sources: 201 records / 198 distinct original URLs. Local Markdown links checked: 210. Sensitive-pattern flags: 0.
+Sources: 201 records / 198 distinct original URLs. Local Markdown links checked: 271. Sensitive-pattern flags: 0.
 
 | Table | Rows |
 |---|---:|
 | annotation_audit | 17 |
+| cardiac_eval | 70 |
+| cardiac_shift | 44 |
 | choice_audit | 6 |
 | clinical_device_studies | 9 |
 | dataset_relations | 29 |
@@ -16,7 +18,10 @@ Sources: 201 records / 198 distinct original URLs. Local Markdown links checked:
 | ecosystem_edges | 232 |
 | funding | 32 |
 | guide_deals | 4 |
+| gyn_eval | 55 |
+| gyn_refresh | 99 |
 | institutions | 159 |
+| language_eval | 96 |
 | models | 36 |
 | overlap_stress | 72 |
 | peg_audit | 44 |
@@ -24,11 +29,15 @@ Sources: 201 records / 198 distinct original URLs. Local Markdown links checked:
 | registry_scan | 107 |
 | regulation | 42 |
 | research_registries | 4 |
+| robot_eval | 20 |
 | simulation_runs | 10 |
 | source_relations | 15 |
 | sources | 201 |
 | split_tradeoff | 5 |
 | study_comparison | 15 |
+| vision_check | 16 |
+| vision_eval | 110 |
+| vision_format | 4 |
 
 Checks include CSV/JSONL parsing, source identifiers, selected foreign keys, bibliographic-index freshness, local Markdown links, URL syntax and limited secret/privacy patterns. The [critical-claim table](claim_checks.csv) is a separate interpretive audit. [Coverage limits](coverage.md) explain access and evidence limitations.
 

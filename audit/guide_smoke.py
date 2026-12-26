@@ -75,6 +75,27 @@ with sync_playwright() as runtime:
             assert page.locator('#money details[open] a').count()
             fits()
         nav('experiments')
+        assert '73 of 78' in page.inner_text('#bench')
+        page.select_option('#result-pick','gyn')
+        assert '32 of 33' in page.inner_text('#bench')
+        assert '40.2%' in page.inner_text('#bench')
+        for section,condition,expected in [('heart','readmission_30d','0.475'),('heart','shift','249.6'),('gyn','refresh','22.2%'),('gyn','phase','Specimen Removal'),('gyn','matched_frames_held_out','99.7%'),('motion','full','0 / 80'),('robot','5-2','0 of 13')]:
+            page.click('.studies-nav a[href="#experiments/'+section+'"]')
+            page.wait_for_selector('.studies-nav a[href="#experiments/'+section+'"][aria-current]')
+            page.select_option('#result-pick',condition)
+            assert expected in page.inner_text('#bench'),(width,section)
+            if condition=='full':
+                page.click('#try-format')
+                assert 'Changed color' in page.inner_text('#bench')
+            if condition=='shift':
+                page.select_option('#detail-pick','recorded_female')
+                assert '38.1' in page.inner_text('#bench')
+            if condition=='refresh':
+                page.select_option('#detail-pick','15')
+                assert '62.6%' in page.inner_text('#bench')
+            fits()
+        page.click('.studies-nav a[href="#experiments/checks"]')
+        page.wait_for_selector('#checks')
         assert '90.2%' in page.inner_text('#choice-bars')
         page.click('#rotate button:last-child')
         assert '25%' in page.inner_text('#choice-bars')

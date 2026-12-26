@@ -10,12 +10,24 @@ The package contains **201 source records, 159 organizations, 75 people, 32 fina
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
 
+## Independent model evaluations
+
+| Study | Main comparison | Follow-up |
+|---|---|---|
+| [Bypass surgery](reports/cardiac-eval.md) | Age, logistic regression and boosted trees on 1,158 later operations | [Replay monthly updates](reports/cardiac-shift.md) |
+| [Hysterectomy](reports/gyn-eval.md) | Predict the phase of seven unseen operations using only elapsed time | [Confirm the last known phase](reports/gyn-refresh.md) |
+| [Surgical questions](reports/language-eval.md) | Two Qwen sizes, with and without the question, across four answer orders | [Specialty selection](reports/specialty-cohorts.md) |
+| [Motion](reports/vision-eval.md) | Two SmolVLM sizes on frames from synthetic clips | [Paired controls](reports/paired-controls.md) |
+| [Robot practice](reports/robot-eval.md) | Predict failures from early motion in 400 tabletop attempts | [Split audit](reports/peg-audit.md) |
+
+Each report links the data source, aggregate scores and rerun instructions. None of these tests establish clinical performance. The models received no patient images or surgical footage.
+
 ## Experiments and field guide
 
 [Connections](https://pranava0x0.github.io/surgerysi/#organizations) · [36 models and tools](https://pranava0x0.github.io/surgerysi/#models) · [Funding](https://pranava0x0.github.io/surgerysi/#funding) · [Experiments](https://pranava0x0.github.io/surgerysi/#experiments)
 
 - [Research agenda](reports/research-agenda.md) and [counterchecks](reports/counterchecks.md). A fixed answer letter solves 185 of 205 expert multiple-choice questions as stored. Test whether a model follows the image when the wording stays the same.
-- [Paired motion controls](reports/paired-controls.md). Generate 40 pairs, hide the key and score 1,600 trials. Only synthetic controls have run.
+- [Paired motion controls](reports/paired-controls.md). Generate 40 pairs, hide the key and score 1,600 trials.
 - [Robotics audit](reports/peg-audit.md). The standard test skips all 194 separately labeled failures across 11 Óbuda collections. Include successful retries alongside failures when testing an alarm.
 - [Training label pilot](reports/pilot.md). Recover 20 training slots from five videos by changing validation membership while preserving the test lists.
 - [Investment update](reports/robotics-investment.md) and [additional chart entries](data/guide_deals.csv). The updated report covers later disclosures including the Stryker alliance closing. The original ledgers above preserve each announcement as of its source date. Follow-up reports link additional primary materials directly.
@@ -77,4 +89,4 @@ Run `python3 research/verify.py` for offline Phase C checks. Optional `python3 a
 
 From this canonical directory, `python3 audit/build_index.py` refreshes the source index and plain citation links; `python3 audit/build_ecosystem.py` refreshes the local graph/viewer; `python3 audit/validate.py` checks schemas, references, links and limited sensitive-content patterns, then refreshes integrity outputs. No network access or packages are required by these maintenance scripts. `audit/refine_sources.py` and the Phase B addition/integration scripts preserve one-time editing history; they are not routine refresh commands and should not be rerun as a batch.
 
-No patient records, model weights, surgical controller or clinical system were obtained or built. The research phases used no outreach, accounts or paid APIs and performed no posting, commits or pushes. The subsequent repository setup is recorded separately in the [progress and research chronology](PROGRESS.md).
+The initial reviews used public documents. Later evaluations used public teaching records, annotations, nonclinical motion traces and local model weights. The repository contains aggregate outputs. See the [research chronology](PROGRESS.md).

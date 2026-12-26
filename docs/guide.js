@@ -174,9 +174,10 @@ function route(){
   const id=location.hash.slice(1);
   const [view,key]=id.split('/');
   const atlas=['organizations','directory','models','funding'].includes(view);
-  const target=atlas?$('#organizations'):id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
+  const target=view==='experiments'?$('#experiments'):atlas?$('#organizations'):id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
   all('.page').forEach(page=>page.hidden=page!==target);
   if(atlas) showAtlas(view,key);
+  if(view==='experiments') showResults(key);
   all('nav a').forEach(a=>a.hash==='#'+target.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   document.title=target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
   const basics=id==='basics'||id==='experiment';

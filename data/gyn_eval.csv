@@ -1,0 +1,56 @@
+evaluation,model,metric,phase,estimate,lower,upper,cases,frames
+held_out_cases,Majority phase,case_macro_accuracy,,0.250067,0.207144,0.289631,7,28060
+held_out_cases,Majority phase,frame_accuracy,,0.251247,,,7,28060
+held_out_cases,Majority phase,phase_recall,Preparation,0.000000,,,7,2050
+held_out_cases,Majority phase,phase_recall,Dividing Ligament and Peritoneum,1.000000,,,7,7050
+held_out_cases,Majority phase,phase_recall,Dividing Uterine Vessels and Ligament,0.000000,,,7,5703
+held_out_cases,Majority phase,phase_recall,Transecting the Vagina,0.000000,,,7,3192
+held_out_cases,Majority phase,phase_recall,Specimen Removal,0.000000,,,4,263
+held_out_cases,Majority phase,phase_recall,Suturing,0.000000,,,7,6693
+held_out_cases,Majority phase,phase_recall,Washing,0.000000,,,7,3109
+held_out_cases,Majority phase,balanced_accuracy,,0.142857,,,7,28060
+phase_boundary_60s,Majority phase,case_macro_accuracy,,0.226213,0.194772,0.256890,7,6136
+away_from_boundary,Majority phase,case_macro_accuracy,,0.253273,0.193647,0.308218,7,21924
+matched_frames_held_out,Majority phase,case_macro_accuracy,,0.243235,0.199895,0.283585,7,5575
+held_out_cases,Elapsed clock logistic regression,case_macro_accuracy,,0.459065,0.341409,0.539147,7,28060
+held_out_cases,Elapsed clock logistic regression,frame_accuracy,,0.453029,,,7,28060
+held_out_cases,Elapsed clock logistic regression,phase_recall,Preparation,0.195122,,,7,2050
+held_out_cases,Elapsed clock logistic regression,phase_recall,Dividing Ligament and Peritoneum,0.894752,,,7,7050
+held_out_cases,Elapsed clock logistic regression,phase_recall,Dividing Uterine Vessels and Ligament,0.479397,,,7,5703
+held_out_cases,Elapsed clock logistic regression,phase_recall,Transecting the Vagina,0.012218,,,7,3192
+held_out_cases,Elapsed clock logistic regression,phase_recall,Specimen Removal,0.000000,,,4,263
+held_out_cases,Elapsed clock logistic regression,phase_recall,Suturing,0.416106,,,7,6693
+held_out_cases,Elapsed clock logistic regression,phase_recall,Washing,0.143454,,,7,3109
+held_out_cases,Elapsed clock logistic regression,balanced_accuracy,,0.305864,,,7,28060
+phase_boundary_60s,Elapsed clock logistic regression,case_macro_accuracy,,0.321587,0.257261,0.376909,7,6136
+away_from_boundary,Elapsed clock logistic regression,case_macro_accuracy,,0.496675,0.352416,0.601577,7,21924
+matched_frames_held_out,Elapsed clock logistic regression,case_macro_accuracy,,0.451727,0.334020,0.534730,7,5575
+held_out_cases,Elapsed clock gradient boosting,case_macro_accuracy,,0.476449,0.402105,0.534650,7,28060
+held_out_cases,Elapsed clock gradient boosting,frame_accuracy,,0.474804,,,7,28060
+held_out_cases,Elapsed clock gradient boosting,phase_recall,Preparation,0.157073,,,7,2050
+held_out_cases,Elapsed clock gradient boosting,phase_recall,Dividing Ligament and Peritoneum,0.924255,,,7,7050
+held_out_cases,Elapsed clock gradient boosting,phase_recall,Dividing Uterine Vessels and Ligament,0.356479,,,7,5703
+held_out_cases,Elapsed clock gradient boosting,phase_recall,Transecting the Vagina,0.254073,,,7,3192
+held_out_cases,Elapsed clock gradient boosting,phase_recall,Specimen Removal,0.000000,,,4,263
+held_out_cases,Elapsed clock gradient boosting,phase_recall,Suturing,0.485283,,,7,6693
+held_out_cases,Elapsed clock gradient boosting,phase_recall,Washing,0.126407,,,7,3109
+held_out_cases,Elapsed clock gradient boosting,balanced_accuracy,,0.329082,,,7,28060
+phase_boundary_60s,Elapsed clock gradient boosting,case_macro_accuracy,,0.335178,0.259165,0.401217,7,6136
+away_from_boundary,Elapsed clock gradient boosting,case_macro_accuracy,,0.512396,0.419858,0.589470,7,21924
+matched_frames_held_out,Elapsed clock gradient boosting,case_macro_accuracy,,0.469996,0.394592,0.528438,7,5575
+hindsight,Final-length fraction logistic regression,case_macro_accuracy,,0.519719,0.478522,0.557023,7,28060
+hindsight,Final-length fraction logistic regression,frame_accuracy,,0.523699,,,7,28060
+hindsight,Final-length fraction logistic regression,phase_recall,Preparation,0.259024,,,7,2050
+hindsight,Final-length fraction logistic regression,phase_recall,Dividing Ligament and Peritoneum,0.995177,,,7,7050
+hindsight,Final-length fraction logistic regression,phase_recall,Dividing Uterine Vessels and Ligament,0.163773,,,7,5703
+hindsight,Final-length fraction logistic regression,phase_recall,Transecting the Vagina,0.000000,,,7,3192
+hindsight,Final-length fraction logistic regression,phase_recall,Specimen Removal,0.000000,,,4,263
+hindsight,Final-length fraction logistic regression,phase_recall,Suturing,0.731062,,,7,6693
+hindsight,Final-length fraction logistic regression,phase_recall,Washing,0.424895,,,7,3109
+hindsight,Final-length fraction logistic regression,balanced_accuracy,,0.367705,,,7,28060
+invalid_same_case,Nearest labeled frame,case_macro_accuracy,,0.997456,0.996286,0.998410,7,5575
+clock_scaled_80pct,Elapsed clock logistic regression,case_macro_accuracy,,0.453424,0.357353,0.563243,7,28060
+clock_scaled_80pct,Elapsed clock gradient boosting,case_macro_accuracy,,0.388157,0.320181,0.450317,7,28060
+clock_scaled_120pct,Elapsed clock logistic regression,case_macro_accuracy,,0.440768,0.339527,0.515066,7,28060
+clock_scaled_120pct,Elapsed clock gradient boosting,case_macro_accuracy,,0.384930,0.306273,0.457180,7,28060
+held_out_cases,Elapsed clock logistic regression,gain_vs_majority,,0.208998,0.121251,0.275196,7,28060

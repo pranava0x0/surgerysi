@@ -1,0 +1,5 @@
+model,response,correct,clips,both,pairs,changed
+SmolVLM-256M,letter,12,80,0,40,9
+SmolVLM-256M,word,19,80,0,40,2
+SmolVLM-500M,letter,19,80,0,40,0
+SmolVLM-500M,word,23,80,0,40,0

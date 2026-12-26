@@ -1,0 +1,100 @@
+interval_min,model,metric,slice,estimate,lower,upper,cases,seconds
+5,Clock only,case_macro_accuracy,all,0.476279,0.401786,0.534642,7,27962
+5,Clock only,case_macro_accuracy,first_minute_after_change,0.285524,0.230618,0.335813,7,3191
+5,Clock only,case_macro_accuracy,phase_differs_from_confirmation,0.344578,0.257219,0.421758,7,7052
+5,Clock only,phase_recall,Preparation,0.154412,,,7,2040
+5,Clock only,phase_recall,Dividing Ligament and Peritoneum,0.924139,,,7,7026
+5,Clock only,phase_recall,Dividing Uterine Vessels and Ligament,0.356615,,,7,5684
+5,Clock only,phase_recall,Transecting the Vagina,0.253614,,,7,3182
+5,Clock only,phase_recall,Specimen Removal,0.000000,,,4,263
+5,Clock only,phase_recall,Suturing,0.485457,,,7,6670
+5,Clock only,phase_recall,Washing,0.126574,,,7,3097
+5,Keep last confirmation,case_macro_accuracy,all,0.744736,0.704568,0.784336,7,27962
+5,Keep last confirmation,case_macro_accuracy,first_minute_after_change,0.174906,0.118561,0.233295,7,3191
+5,Keep last confirmation,case_macro_accuracy,phase_differs_from_confirmation,0.000000,0.000000,0.000000,7,7052
+5,Keep last confirmation,phase_recall,Preparation,1.000000,,,7,2040
+5,Keep last confirmation,phase_recall,Dividing Ligament and Peritoneum,0.792200,,,7,7026
+5,Keep last confirmation,phase_recall,Dividing Uterine Vessels and Ligament,0.716749,,,7,5684
+5,Keep last confirmation,phase_recall,Transecting the Vagina,0.661534,,,7,3182
+5,Keep last confirmation,phase_recall,Specimen Removal,0.000000,,,4,263
+5,Keep last confirmation,phase_recall,Suturing,0.855172,,,7,6670
+5,Keep last confirmation,phase_recall,Washing,0.458831,,,7,3097
+5,Clock and last confirmation,case_macro_accuracy,all,0.763227,0.732984,0.792678,7,27962
+5,Clock and last confirmation,case_macro_accuracy,first_minute_after_change,0.271175,0.177707,0.359908,7,3191
+5,Clock and last confirmation,case_macro_accuracy,phase_differs_from_confirmation,0.222253,0.177523,0.270216,7,7052
+5,Clock and last confirmation,phase_recall,Preparation,0.676471,,,7,2040
+5,Clock and last confirmation,phase_recall,Dividing Ligament and Peritoneum,0.902220,,,7,7026
+5,Clock and last confirmation,phase_recall,Dividing Uterine Vessels and Ligament,0.714286,,,7,5684
+5,Clock and last confirmation,phase_recall,Transecting the Vagina,0.690446,,,7,3182
+5,Clock and last confirmation,phase_recall,Specimen Removal,0.000000,,,4,263
+5,Clock and last confirmation,phase_recall,Suturing,0.925637,,,7,6670
+5,Clock and last confirmation,phase_recall,Washing,0.401033,,,7,3097
+5,Clock and last confirmation,gain_vs_keep_last,all,0.018490,-0.023000,0.057943,7,27962
+5,Clock and last confirmation,gain_vs_keep_last,first_minute_after_change,0.096269,0.044637,0.153901,7,3191
+5,Clock and last confirmation,gain_vs_keep_last,phase_differs_from_confirmation,0.222253,0.177523,0.270216,7,7052
+10,Clock only,case_macro_accuracy,all,0.476428,0.402094,0.534689,7,28009
+10,Clock only,case_macro_accuracy,first_minute_after_change,0.285620,0.230797,0.335873,7,3198
+10,Clock only,case_macro_accuracy,phase_differs_from_confirmation,0.459901,0.374178,0.544552,7,12172
+10,Clock only,phase_recall,Preparation,0.154261,,,7,2042
+10,Clock only,phase_recall,Dividing Ligament and Peritoneum,0.924137,,,7,7039
+10,Clock only,phase_recall,Dividing Uterine Vessels and Ligament,0.357043,,,7,5694
+10,Clock only,phase_recall,Transecting the Vagina,0.253610,,,7,3186
+10,Clock only,phase_recall,Specimen Removal,0.000000,,,4,263
+10,Clock only,phase_recall,Suturing,0.485633,,,7,6682
+10,Clock only,phase_recall,Washing,0.126329,,,7,3103
+10,Keep last confirmation,case_macro_accuracy,all,0.566403,0.504355,0.627871,7,28009
+10,Keep last confirmation,case_macro_accuracy,first_minute_after_change,0.074153,0.028769,0.121405,7,3198
+10,Keep last confirmation,case_macro_accuracy,phase_differs_from_confirmation,0.000000,0.000000,0.000000,7,12172
+10,Keep last confirmation,phase_recall,Preparation,1.000000,,,7,2042
+10,Keep last confirmation,phase_recall,Dividing Ligament and Peritoneum,0.535019,,,7,7039
+10,Keep last confirmation,phase_recall,Dividing Uterine Vessels and Ligament,0.480155,,,7,5694
+10,Keep last confirmation,phase_recall,Transecting the Vagina,0.473635,,,7,3186
+10,Keep last confirmation,phase_recall,Specimen Removal,0.000000,,,4,263
+10,Keep last confirmation,phase_recall,Suturing,0.765639,,,7,6682
+10,Keep last confirmation,phase_recall,Washing,0.215920,,,7,3103
+10,Clock and last confirmation,case_macro_accuracy,all,0.652664,0.596652,0.704261,7,28009
+10,Clock and last confirmation,case_macro_accuracy,first_minute_after_change,0.259458,0.196110,0.331201,7,3198
+10,Clock and last confirmation,case_macro_accuracy,phase_differs_from_confirmation,0.410806,0.304567,0.504038,7,12172
+10,Clock and last confirmation,phase_recall,Preparation,0.352106,,,7,2042
+10,Clock and last confirmation,phase_recall,Dividing Ligament and Peritoneum,0.888621,,,7,7039
+10,Clock and last confirmation,phase_recall,Dividing Uterine Vessels and Ligament,0.519670,,,7,5694
+10,Clock and last confirmation,phase_recall,Transecting the Vagina,0.764281,,,7,3186
+10,Clock and last confirmation,phase_recall,Specimen Removal,0.079848,,,4,263
+10,Clock and last confirmation,phase_recall,Suturing,0.779258,,,7,6682
+10,Clock and last confirmation,phase_recall,Washing,0.228166,,,7,3103
+10,Clock and last confirmation,gain_vs_keep_last,all,0.086262,-0.018669,0.175201,7,28009
+10,Clock and last confirmation,gain_vs_keep_last,first_minute_after_change,0.185305,0.128491,0.255209,7,3198
+10,Clock and last confirmation,gain_vs_keep_last,phase_differs_from_confirmation,0.410806,0.304567,0.504038,7,12172
+15,Clock only,case_macro_accuracy,all,0.476312,0.401859,0.534609,7,28025
+15,Clock only,case_macro_accuracy,first_minute_after_change,0.285912,0.230799,0.336280,7,3199
+15,Clock only,case_macro_accuracy,phase_differs_from_confirmation,0.512762,0.404900,0.593793,7,15329
+15,Clock only,phase_recall,Preparation,0.154185,,,7,2043
+15,Clock only,phase_recall,Dividing Ligament and Peritoneum,0.924159,,,7,7041
+15,Clock only,phase_recall,Dividing Uterine Vessels and Ligament,0.356667,,,7,5700
+15,Clock only,phase_recall,Transecting the Vagina,0.254471,,,7,3187
+15,Clock only,phase_recall,Specimen Removal,0.000000,,,4,263
+15,Clock only,phase_recall,Suturing,0.485266,,,7,6685
+15,Clock only,phase_recall,Washing,0.126529,,,7,3106
+15,Keep last confirmation,case_macro_accuracy,all,0.443338,0.361711,0.541045,7,28025
+15,Keep last confirmation,case_macro_accuracy,first_minute_after_change,0.079678,0.019634,0.157891,7,3199
+15,Keep last confirmation,case_macro_accuracy,phase_differs_from_confirmation,0.000000,0.000000,0.000000,7,15329
+15,Keep last confirmation,phase_recall,Preparation,1.000000,,,7,2043
+15,Keep last confirmation,phase_recall,Dividing Ligament and Peritoneum,0.426644,,,7,7041
+15,Keep last confirmation,phase_recall,Dividing Uterine Vessels and Ligament,0.175439,,,7,5700
+15,Keep last confirmation,phase_recall,Transecting the Vagina,0.593034,,,7,3187
+15,Keep last confirmation,phase_recall,Specimen Removal,0.000000,,,4,263
+15,Keep last confirmation,phase_recall,Suturing,0.675991,,,7,6685
+15,Keep last confirmation,phase_recall,Washing,0.077270,,,7,3106
+15,Clock and last confirmation,case_macro_accuracy,all,0.626304,0.551592,0.701635,7,28025
+15,Clock and last confirmation,case_macro_accuracy,first_minute_after_change,0.311478,0.218629,0.412254,7,3199
+15,Clock and last confirmation,case_macro_accuracy,phase_differs_from_confirmation,0.502354,0.423686,0.593370,7,15329
+15,Clock and last confirmation,phase_recall,Preparation,0.421439,,,7,2043
+15,Clock and last confirmation,phase_recall,Dividing Ligament and Peritoneum,0.948871,,,7,7041
+15,Clock and last confirmation,phase_recall,Dividing Uterine Vessels and Ligament,0.324561,,,7,5700
+15,Clock and last confirmation,phase_recall,Transecting the Vagina,0.621588,,,7,3187
+15,Clock and last confirmation,phase_recall,Specimen Removal,0.068441,,,4,263
+15,Clock and last confirmation,phase_recall,Suturing,0.787734,,,7,6685
+15,Clock and last confirmation,phase_recall,Washing,0.290084,,,7,3106
+15,Clock and last confirmation,gain_vs_keep_last,all,0.182966,0.095138,0.273234,7,28025
+15,Clock and last confirmation,gain_vs_keep_last,first_minute_after_change,0.231800,0.140568,0.323186,7,3199
+15,Clock and last confirmation,gain_vs_keep_last,phase_differs_from_confirmation,0.502354,0.423686,0.593370,7,15329

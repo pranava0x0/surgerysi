@@ -75,3 +75,9 @@ Final review checks citation/source consistency, source-artifact overlap, curren
 Cloned private surgerysi main at 499bff7 into the empty AISurgery directory. Verified 86 original manifest entries and 29 frozen files. Used the committed chronology and handoff. No remote session transcript was available locally.
 
 [Frontier](reports/frontier.md) adds the expanded simulation appraisal, registry recovery, Japanese device evidence, clinical reader-design critique, additional cardiac work and individual AIR awards. [Metadata experiment](reports/split-experiment.md) reproduces the publisher matrix and tests five additional folds. [Study plan](reports/clinical-roadmap.md) includes a synthetic allocation generator. Preserved existing edge IDs, fixed mobile overflow, added offline and Chromium checks. All new work is research on public sources, aggregate metadata or synthetic assignments. No patient media, model training, clinical use or outreach.
+
+## 2026-12-26 UTC · Independent model runs
+
+Trained logistic and boosted models on [bypass teaching records](reports/cardiac-eval.md), [hysterectomy phase annotations](reports/gyn-eval.md) and [robot practice motion](reports/robot-eval.md). Replayed [monthly risk updates](reports/cardiac-shift.md) and [periodic phase confirmations](reports/gyn-refresh.md). The originally considered Méderi CSV returned HTTP 403. The bypass study used qicharts2 instead.
+
+Ran Qwen2.5 Instruct 0.5B and 1.5B on [232 surgical questions](reports/language-eval.md) and SmolVLM Instruct 256M and 500M on [synthetic motion](reports/vision-eval.md). These four local models used four-bit MLX weights. The language models saw text only. The image models saw contact sheets or text controls. The [interactive guide](docs/index.html#experiments) compares the results. The repository contains code and aggregates. No surgical video was downloaded or assessed in these runs.

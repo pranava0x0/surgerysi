@@ -1,0 +1,17 @@
+model,color,response,correct,total
+SmolVLM-256M,blue,word,1,1
+SmolVLM-256M,blue,letter,1,4
+SmolVLM-256M,red,word,1,1
+SmolVLM-256M,red,letter,1,4
+SmolVLM-256M,green,word,1,1
+SmolVLM-256M,green,letter,1,4
+SmolVLM-256M,yellow,word,1,1
+SmolVLM-256M,yellow,letter,1,4
+SmolVLM-500M,blue,word,1,1
+SmolVLM-500M,blue,letter,1,4
+SmolVLM-500M,red,word,1,1
+SmolVLM-500M,red,letter,1,4
+SmolVLM-500M,green,word,1,1
+SmolVLM-500M,green,letter,1,4
+SmolVLM-500M,yellow,word,1,1
+SmolVLM-500M,yellow,letter,1,4
