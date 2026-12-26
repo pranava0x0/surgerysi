@@ -1016,6 +1016,18 @@ Evidence: `dataset_record`. Reading: `direct_record_directory_and_nine_members`.
 
 Evidence: `preprint`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Sections II and III.
 
+## S168
+
+[STIR Challenge 2024 data v1.0.0](https://zenodo.org/records/14803158) — Schmidt and Karaoglu. Date: 2025-02-04.
+
+Evidence: `dataset_record`. Reading: `direct_record_directory_and_six_members`. Access: `read_direct`. Locator: Description, Terms, Files and Rights.
+
+## S169
+
+[Point Tracking in Surgery · STIRC2024 v1](https://arxiv.org/html/2503.24306v1) — Schmidt et al.. Date: 2025-03-31.
+
+Evidence: `preprint`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Sections I-A, II and III-A.
+
 ## E001
 
 [Moon Surgical financing and board](https://sofinnovapartners.com/news/moon-surgical-appoints-fred-moll-md-as-board-chair-and-raises-additional-usd55-4-million-in-new-funding-with-leading-investors-sofinnova-partners-and-nvidia) — Sofinnova Partners; Moon Surgical. Date: 2023-05-17.

@@ -203,6 +203,11 @@ const pathways = {
     'A contrastive objective separates matching and competing templates. The tracker searches over several keyframes after losing the patch.',
     'On SurgT the tracker beat CoTracker3 on box overlap (0.721 vs 0.715), yet had larger center error (1.09% vs 0.64% of the frame diagonal). Long gaps were mainly synthetic.',
     'The similarity cutoff of 0.7 is a decision rule. To measure reliability, count alarms during absence and wrong identities on the first accepted return.'],
+  drift:['Short shifts or one long shift?','PE2 · Porcine video · Two sessions',['S168','S169'],
+    'We used two left-camera clips from the 2024 STIR challenge. This separate release shares the earlier study’s data family. No training or animal-level independence claim.',
+    'Starting at the pooled mask center, add global shifts every five frames and include the last frame. Compare with one direct shift and with holding still.',
+    'On the single test clip, short shifts missed by 81.32 px, one shift by 371.50 px and holding still by 241.69 px. Reordering interior samples raised the error to 915.69 px.',
+    'A sharp peak can still give the wrong shift. Neither visibility nor recovery of a particular landmark can be scored here. These clips provide no heart or pelvic surgery validation.'],
   endpoint:['Porcine endpoints','PE1 · Real camera, nonhuman · No learned model',['S166','S167'],
     'No pretraining. We used three short white-light clips from separate porcine sessions. Infrared masks mark the beginning and end only.',
     'No fitting. Start at the center of all marked pixels. Compare staying there with shifting by the global movement estimated from the first and last images.',
@@ -210,6 +215,8 @@ const pathways = {
     'We never matched individual points. A center can stay fixed while points trade places. The labels cannot score visibility between endpoints, wrong identities or time to return.']
 };
 function showPathway(key){
+  $('#drift').hidden = key!=='drift';
+  if(key==='drift') showDrift();
   const selected = Object.hasOwn(pathways,key);
   const pick = $('#stage-pick');
   $('#path-title').textContent = selected ? pathways[key][0] : 'What did the model learn?';
@@ -229,4 +236,41 @@ function showPathway(key){
   }
   pick.onchange = display;
   display();
+}
+
+function showDrift(){
+  const clip = $('#drift-clip');
+  const slider = $('#drift-frame');
+  const labels = ['Hold still','One shift','Short shifts','Order control'];
+  function draw(){
+    const {samples,gap,errors} = atlasData.drift[clip.value];
+    const max = Math.max(...gap);
+    const scale = max<=20 ? 20 : 600;
+    const last = samples.length-1;
+    const x = i=>6+588*i/last;
+    $('#drift-scale').textContent = 'Scale 0–'+scale+' px';
+    $('#drift polyline').setAttribute('points',gap.map((g,i)=>x(i)+','+(130-124*g/scale)).join(' '));
+    function select(){
+      const i = Number(slider.value);
+      const text = 'Frame '+samples[i]+' · '+gap[i].toFixed(2)+' px apart';
+      $('#drift-gap').textContent = text;
+      slider.setAttribute('aria-valuetext',text);
+      for(const attr of ['x1','x2']) $('#drift line').setAttribute(attr,x(i));
+    }
+    slider.max = last;
+    slider.value = last;
+    slider.oninput = select;
+    $('#drift-peak').onclick = ()=>{
+      slider.value = gap.indexOf(max);
+      select();
+      slider.focus({preventScroll:true});
+    };
+    select();
+    $('#drift-errors').innerHTML = errors.map((e,i)=>
+      '<div><span>'+labels[i]+'</span><i aria-hidden="true" style="width:'+100*e/Math.max(...errors)+
+      '%"></i><strong>'+e.toFixed(2)+' px</strong></div>').join('');
+  }
+  clip.value = '04';
+  clip.onchange = draw;
+  draw();
 }

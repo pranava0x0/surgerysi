@@ -1,4 +1,5 @@
 """Build the public charts from the dated ledgers and reviewed plain-language captions."""
+import math
 import csv
 import json
 from pathlib import Path
@@ -122,5 +123,17 @@ assert choices['pooled']['A']==185 and robots['test']==[150,37,0] and robots['ou
 assert [sum(col) for col in zip(*slots)]==[175,89,109]
 deals = read('guide_deals')
 assert all(d['source'].startswith('https://') and int(d['usd'])>0 for d in deals)
-data = dict(deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
+# Only derived separation and endpoint scores reach the guide.
+receipt = json.loads((ROOT/'reports/porcine-drift-receipt.json').read_text())
+drift = {}
+for name,row in receipt['estimates'].items():
+    session = name.split('/')[1]
+    vectors = row['vectors']
+    gap = [round(math.dist(a,b),2) for a,b in zip(vectors['direct'],vectors['chain'])]
+    assert len(gap)==len(row['samples']) and session not in drift
+    errors = receipt['scores'][name]['px_pct']
+    drift[session] = dict(samples=row['samples'], gap=gap,
+                          errors=[round(errors[k][0],2) for k in ('fixed','direct','chain','swapped')])
+assert set(drift)=={'03','04'}
+data = dict(drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
 (ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')

@@ -48,9 +48,9 @@ with sync_playwright() as runtime:
             page.select_option('#rule',rule)
             assert page.locator('#dots .on').count()==num
         nav('organizations')
-        page.fill('#organizations input','Jmees')
+        page.fill('#organizations input[type=search]','Jmees')
         assert page.locator('#organizations .row').count()==1
-        page.fill('#organizations input','')
+        page.fill('#organizations input[type=search]','')
         page.select_option('#directory select','Companies')
         assert '33 companies' in page.inner_text('#organizations [role=status]').replace('organizations','companies')
         page.click('#organizations .more')
@@ -65,11 +65,11 @@ with sync_playwright() as runtime:
         assert page.locator('#matrix .model').count()==41
         for index,label in enumerate(('S2M2-S','whole network','0.645','occlusion')):
             page.select_option('#stage-pick',str(index))
-            assert page.locator('#path-rows section').count()==7
+            assert page.locator('#path-rows section').count()==8
             assert label in page.inner_text('#path-rows'), (width, label)
             fits()
         for slug,token in [('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
-                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41')]:
+                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32')]:
             page.locator(f'#path-rows a[href="#models/{slug}"]').press('Enter')
             page.wait_for_selector('#path-back')
             assert page.locator('#path-title:focus').count()==1
@@ -77,7 +77,22 @@ with sync_playwright() as runtime:
             assert token in page.inner_text('#path-rows').lower()
             assert page.locator('#path-rows a[href^="https://"]').count()
             fits()
+            if slug=='drift':
+                assert '915.69 px' in page.inner_text('#drift-errors')
+                assert 'Frame 362 · 435.39' in page.inner_text('#drift-gap')
+                page.locator('#drift-peak').press('Enter')
+                assert page.locator('#drift-frame:focus').count()==1
+                assert 'Frame 300 · 582.68' in page.inner_text('#drift-gap')
+                page.keyboard.press('Home')
+                assert 'Frame 0 · 0.00' in page.inner_text('#drift-gap')
+                page.select_option('#drift-clip','03')
+                assert '12.42 px' in page.inner_text('#drift-errors')
+                assert 'Frame 67 · 8.00' in page.inner_text('#drift-gap')
+                page.locator('#drift-frame').press('ArrowLeft')
+                assert 'Frame 65' in page.get_attribute('#drift-frame','aria-valuetext')
+                fits()
             page.click('#path-back')
+            page.wait_for_selector('#drift',state='hidden')
             page.wait_for_selector('#stage-pick')
         page.click('.path-index')
         page.wait_for_selector('#model-index:focus')
