@@ -26,7 +26,9 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [PE7 competing matches](reports/phantom-margin.md) tests whether a runner-up score and motion consistency help a tracker abstain. Both rules reduced mix-ups but withheld correct answers and missed more returns. [Compare the paired decisions](docs/index.html#models/margin).
 
-[AP1 annular points](reports/annular-points.md) compares two deterministic filters on 960 simulated pairs and 960 matched singletons. [Explore spacing and glare](https://pranava0x0.github.io/surgerysi/#models/annular). A separate urogynecology proposal asks whether two visible events came from different sides.
+[AP1 annular points](reports/annular-points.md) compares two deterministic filters on 960 simulated pairs and 960 matched singletons. [Explore spacing and glare](https://pranava0x0.github.io/surgerysi/#models/annular).
+
+[BE1 bilateral events](reports/bilateral-events.md) tests four rules on 360 simulated clips. A long gap hides a rotation. A pulse can get credit despite being completely masked. [Compare decisions and abstention](https://pranava0x0.github.io/surgerysi/#models/bilateral).
 
 ## Illustrated guide
 

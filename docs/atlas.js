@@ -173,6 +173,11 @@ function pairedDemo(){
 // Read down a column across tasks, or open one study to inspect its full evidence chain.
 const stages = ['Pretraining','Task training','Validation','Return and abstention'];
 const pathways = {
+  bilateral:['Two events, one source?','BE1 · Simulated signals · No learned model',['S173','S174','S175'],
+    'No pretraining. Zhao measured clinician detection of bilateral jets. Barba studied postoperative outcomes. Neither study supplied these simulated signals.',
+    'A shared intensity threshold came from 12 development layouts. Only the initial port mapping and pixels reached the four rules.',
+    'Guard made 3/144 false bilateral calls on repeated-source clips. All three came from the obscured subset, giving 3/48 overall there and 3/22 among answered clips. Clear two-source recall was 48/48.',
+    'When the turn was hidden, Guard abstained every time. Track could get credit for a highlight even when the simulated pulse was invisible.'],
   annular:['Mitral suture points','Sharan et al. · M042 · AdaptOR',['S170','S171','S172'],
     'Sharan’s team tested separate operative and simulator configurations. These scores cannot isolate a benefit from pretraining.',
     'A U-Net learned one heatmap for all suture points. Wider target peaks made close points harder to separate. AdaptOR counts left and right frames separately and removes their pairing links.',
@@ -241,6 +246,8 @@ const pathways = {
     'We never matched individual points. A center can stay fixed while points trade places. The labels cannot score visibility between endpoints, wrong identities or time to return.']
 };
 function showPathway(key){
+  $('#bilateral').hidden = key!=='bilateral';
+  if(key==='bilateral') showBilateral();
   $('#annular').hidden = key!=='annular';
   if(key==='annular') showAnnular();
   $('#margin').hidden = key!=='margin';
@@ -488,4 +495,29 @@ function showAnnular(){
   }
   measure.onchange = light.onchange = cover.onchange = draw;
   draw();
+}
+
+function showBilateral(){
+  const truth = $('#be-truth'), view = $('#be-view');
+  const reading = {
+    both:'Both is the correct clip decision. Count cannot say which port fired first.',
+    repeat:'Both is a false bilateral call. Repeat identifies a single source.',
+    motion:'Both and Repeat are false calls. Abstain can include a lone false trigger.'
+  };
+  function display(){
+    const rows = ['count','screen','track','guard'].map(rule=>
+      atlasData.bilateral[[view.value,truth.value,rule].join('/')]);
+    const caption = rows[0].clips+' clips per rule · '+truth.selectedOptions[0].text+' · '+view.selectedOptions[0].text;
+    $('#be-caption').textContent = caption;
+    const names = ['Count','Screen','Track','Guard'];
+    $('#be-rows').innerHTML = rows.map((row,i)=>{
+      const cells = ['both','repeat','abstain'].map(k=>
+        '<td style="--rate:'+100*row[k]/row.clips+'%">'+row[k]+'</td>');
+      return '<tr><th scope="row">'+names[i]+'</th>'+cells.join('')+'</tr>';
+    }).join('');
+    $('#be-reading').textContent = reading[truth.value]+' Track abstained on '+rows[2].abstain+
+      '/'+rows[2].clips+' clips and Guard on '+rows[3].abstain+'/'+rows[3].clips+'.';
+  }
+  view.onchange = truth.onchange = display;
+  display();
 }
