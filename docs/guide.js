@@ -6,6 +6,7 @@ const arrow = '<svg><use href="#arrow"/></svg>';
 const {sources,orgs,experiment} = guideData;
 const shortTitles = {
   S160:'SurgMotion v5', S161:'Mellert · Table 1', S162:'Inglezou · Table 1', S163:'Jun fluorescence study',
+  S168:'STIR 2024 data', S169:'STIR 2024 paper',
   S164:'DICOM E.3.1', S165:'IMDRF principles', S166:'STIR release', S167:'Challenge paper',
   S157:'Pulmonary-AV repository', S158:'Mohr study and rights', S159:'Utrecht esophagectomy study',
   S141:'Tracking paper', S142:'Zenodo record', S134:'Article record', S106:'Mitral study', S083:'SurgFormer code',

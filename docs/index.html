@@ -9,14 +9,14 @@
 <link rel="preload" as="font" href="assets/newsreader.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
-<script defer src="index-data.js?v=7"></script>
-<script defer src="atlas-data.js?v=3"></script>
-<script defer src="atlas.js?v=2"></script>
+<script defer src="index-data.js?v=8"></script>
+<script defer src="atlas-data.js?v=4"></script>
+<script defer src="atlas.js?v=3"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=9"></script>
-<link rel="stylesheet" href="specialties.css?v=3">
+<script defer src="guide.js?v=10"></script>
+<link rel="stylesheet" href="specialties.css?v=4">
 <script defer src="specialties.js"></script>
 </head>
 <body>
@@ -187,7 +187,7 @@
 <p>Random background points remain. At its separately calibrated cutoff, the two-tick rule made no false calls in these 256 trials.</p></div></div>
 <p><b>And when the target returns?</b> In separate trials with a crossing point, a clean recovery required silence during the gap and a correct first call within three visible ticks. The two-tick rule managed 304 of 512, compared with 302 for camera stabilization alone. The difference was inconclusive.</p>
 <p class="sp-rights">Simulated coordinates only · We fixed cutoffs using 24 other geometries. All three rules missed our goals of identifying the target on at least 70% of visible ticks and raising false alarms in at most 10% of no-return trials.</p>
-<div class="refs"><a data-study="landmark-calibration">See the test and actual coverage</a><a href="#models/tissue">Compare a tissue tracker</a><a href="#models/endpoint">Real camera · Porcine endpoints</a></div>
+<div class="refs"><a data-study="landmark-calibration">See the test and actual coverage</a><a href="#models/tissue">Compare a tissue tracker</a><a href="#models/endpoint">Real camera · Porcine endpoints</a><a href="#models/drift">Inspect motion across frames · Porcine</a></div>
 </div></div>
 <div class="sp-test"><div><div class="eyebrow">Synthetic experiment · MF1</div><h2>Which markers vanish?</h2></div>
 <div><p>In a simulation, losing two neighboring references increased the outer ring’s error relative to the inner ring by 7.24 pixels. Losing two opposite references changed the gap by just 0.004 pixels.</p>
@@ -261,7 +261,7 @@
 <div class="sp-test"><div><div class="eyebrow">Proxy evidence · Hysterectomy</div><h2>What can transfer?</h2></div>
 <div><p>AutoLaparo’s 21 hysterectomy videos motivate a camera-motion test. The paper and website disagree on split counts. We need verified timing, operation groups and academic access before testing.</p>
 <p>A separate synthetic test shows why visible frames alone can mislead. Even with a two-tick check, a tracker made a false call in 104 of 512 trials where a point never returned. These were simulated points, with no surgical footage.</p>
-<div class="refs" data-refs="S026 S153"></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a href="#models/proxy">Check hysterectomy pretraining</a><a data-study="landmark-calibration">False sightings in simulation</a><a data-study="motion-factorial">Missing references</a></div></div></div>
+<div class="refs" data-refs="S026 S153"></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a href="#models/proxy">Check hysterectomy pretraining</a><a data-study="landmark-calibration">False sightings in simulation</a><a data-study="motion-factorial">Missing references</a><a href="#models/drift">Motion control · Porcine only</a></div></div></div>
 <p class="small">In 2023 the specialty changed its name from Female Pelvic Medicine and Reconstructive Surgery (FPMRS) to URPS.</p><div class="refs" data-refs="S147"></div>
 <a class="next" href="#cardiothoracic">Explore cardiothoracic surgery <svg><use href="#arrow"/></svg></a>
 </div></section>
@@ -281,6 +281,28 @@
 <p id="path-intro">Pretraining gives a model a starting point. Task training can change just the output layer or the whole network. A separate post-training step would need its own evidence. To check calibration, compare stated confidence with observed correctness.</p>
 <div class="path-controls"><a class="path-index" href="#models/catalog">Browse all 41 models ↓</a><label>Compare studies by <select id="stage-pick"><option value="0">Pretraining</option><option value="1">Task training</option><option value="2" selected>Validation</option><option value="3">Return and abstention</option></select></label>
 <a href="#models" id="path-back" hidden>← Compare all tasks</a></div>
+<section id="drift" aria-labelledby="drift-title" hidden>
+<div class="drift-top">
+<div><div class="eyebrow">PE2 · Porcine endoscopy · Real camera</div>
+<h3 id="drift-title">How far apart are the estimates?</h3></div>
+<label>Clip <select id="drift-clip"><option value="04">04 · Test</option><option value="03">03 · Development</option></select></label>
+</div>
+<p>One estimate compares each frame with the first. The other adds up short shifts along the way. We can check the final estimates against a separate infrared mask. Each clip comes from one porcine session.</p>
+<div class="drift-panel">
+<div class="drift-top"><label for="drift-frame">Sampled frame</label><output id="drift-gap" for="drift-frame"></output></div>
+<svg viewBox="0 0 600 132" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 130H600M0 68H600M0 6H600"></path>
+<polyline></polyline><line y1="0" y2="132"></line>
+</svg>
+<input type="range" id="drift-frame" min="0" value="0" aria-describedby="drift-limit">
+<div class="drift-top"><span id="drift-scale"></span><button type="button" id="drift-peak">Largest gap</button></div>
+</div>
+<p id="drift-limit">The gap measures disagreement in pixels. It cannot tell us which estimate is closer during the clip.</p>
+<h3>Distance from the final mask center</h3>
+<div id="drift-errors" aria-live="polite"></div>
+<p>The order control swaps pairs of interior frames while keeping the endpoints fixed. All four rules gave an answer on both clips. Bar lengths rescale for each clip.</p>
+<div class="refs"><a data-study="porcine-drift">Protocol, scores and limits</a><a href="#models/endpoint">Earlier STIR experiment</a></div>
+</section>
 <div id="path-rows" aria-live="polite"></div>
 <p class="small">A study result gives no device clearance. IMDRF calls for representative cases, independent tests and suitable references. For DICOM’s Clean Pixel Data option, covering identifying text with an overlay leaves the underlying pixels intact.</p>
 <div class="refs" data-refs="S164 S165"></div><div class="refs"><a data-study="specialty-training">Training and validation notes</a><a data-study="porcine-endpoint">Porcine endpoint report</a></div>
