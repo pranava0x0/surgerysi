@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12413,
-      "sha256": "4523697613c051cc1f513909f5f60403f16c4997c984255d3edfab9462bdd474"
+      "bytes": 12690,
+      "sha256": "b6518c3c0203095855e50c2604a4c1643fded567e848039ec75077a4d5394473"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -305,12 +305,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2245,
-      "sha256": "5cb59840d450f7cf3817297ae73b6129d165f4408e3547cc6a3daaaaaaa7d70f"
+      "sha256": "d537cb115d8b9bbdb5e9a6ff4ae009f9adfd29a99d3059e57c75e3caaf691f79"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "3c02b3622d481354841a38b13cc454dbee563f051a80d25b3cf10734ca0ecf8d"
+      "sha256": "6eaa3e640072a8804e56e769b3baad50eae86aff644d6ac9835b7015b9d30d1e"
     },
     {
       "path": "data/README.md",
@@ -688,6 +688,16 @@
       "sha256": "b8604754dd5e22f3d2b890abe2eab9a7cfca34a6d50af434956b90c589f10299"
     },
     {
+      "path": "reports/motion-subset-plan.md",
+      "bytes": 4126,
+      "sha256": "1f0e9e614ac25cb52352712a439473305e94b7b5ce4d243ae5285b2320d01a31"
+    },
+    {
+      "path": "reports/motion-subset.md",
+      "bytes": 14615,
+      "sha256": "da7470c0b9dff6e15e2dd47248aa4657d654be63c79c8eefd34de758841c2460"
+    },
+    {
       "path": "reports/next-experiment-roadmap.md",
       "bytes": 15290,
       "sha256": "03225522c8f2a013f803bf1fa4b0c9dace7ed685e00c803a11a008cb17c68b4c"
@@ -988,6 +998,16 @@
       "sha256": "cbd9bf1b7abcb7232615e37732e3b4ac389b0eaeab32dba4c6347f4fec0db7b5"
     },
     {
+      "path": "research/motion_pixel_reader.py",
+      "bytes": 3386,
+      "sha256": "8ccb0e4b65c6ed20182faa477dc1498d867c9ddaae3e38be459040e863e36e48"
+    },
+    {
+      "path": "research/motion_subset.py",
+      "bytes": 8225,
+      "sha256": "6cfd026eaa8bd7b1bf154465cb998966ca35b0405b69536747bc3e97ba0687ea"
+    },
+    {
       "path": "research/overlap.py",
       "bytes": 5944,
       "sha256": "d927f2aa3ff916d2c14878fa243de0550899f07ac4e879b56525e4d039e5f572"
@@ -1036,6 +1056,11 @@
       "path": "research/surgical_expansion_join_gate.py",
       "bytes": 11550,
       "sha256": "81852ac0e612cc3f2535643a8175666c92714ef528400a94fc7265dd59bcea3d"
+    },
+    {
+      "path": "research/test_motion_subset.py",
+      "bytes": 8792,
+      "sha256": "1f7ed118bbea5e12a994229a947ef2c1c92650e8bce7a389b3eea96e4046a47e"
     },
     {
       "path": "research/test_surgical_expansion_controls.py",
