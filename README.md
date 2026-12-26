@@ -30,6 +30,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [BE1 bilateral events](reports/bilateral-events.md) tests four rules on 360 simulated clips. A long gap hides a rotation. A pulse can get credit despite being completely masked. [Compare decisions and abstention](https://pranava0x0.github.io/surgerysi/#models/bilateral).
 
+[BE2 pulse evidence](reports/pulse-evidence.md) tests whether subtracting local background light reduces false triggers. [Compare the three detectors](https://pranava0x0.github.io/surgerysi/#models/pulse) on matched simulated clips. All missed the combined targets.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)

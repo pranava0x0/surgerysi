@@ -230,5 +230,12 @@ for key, row in study['groups'].items():
     assert sum(counts.values()) == row['clips']
     bilateral[key] = dict(clips=row['clips'], **counts)
 assert len(bilateral) == 72
-data = dict(bilateral=bilateral, annular=annular, margin=margin, radius=radius, appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
+study = json.loads((ROOT/'reports/pulse-evidence-receipt.json').read_text())
+pulse = {}
+for key, row in study['cells'].items():
+    assert row['clips'] == (120 if key.startswith('all/') else 40)
+    assert row['answered'] + row['empty'] == row['clips']
+    pulse[key] = {k: row.get(k, 0) for k in ('clips','answered','raw','strict','incidental')}
+assert len(pulse) == 48
+data = dict(pulse=pulse, bilateral=bilateral, annular=annular, margin=margin, radius=radius, appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
 (ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
