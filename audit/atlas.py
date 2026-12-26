@@ -55,7 +55,8 @@ SurgMotion|Video|Recordings|Tests a fixed video encoder with trained attention p
 Mitral stereo vision|Video|Recordings|Combines leaflet outlines, instrument classes and stereo geometry.|Average overlap rose while posterior leaflet overlap fell.|
 CL-VE tracker|Video|Recordings|Uses camera motion and tissue appearance to find a region again.|Long occlusions were mainly simulated.|
 LungSurg|Video|Recordings|Outlines structures and classifies lobectomy phases.|Bidirectional phase processing needs a separate past-only test.|
-Sacrocolpopexy phases|Video|Recordings|Compares sequence models on prolapse reconstruction videos.|Fourteen successful operations from one surgeon cannot demonstrate generalization.|"""
+Sacrocolpopexy phases|Video|Recordings|Compares sequence models on prolapse reconstruction videos.|Fourteen successful operations from one surgeon cannot demonstrate generalization.|
+Mitral suture points|Video|Recordings|Locates suture marks with a shared heatmap in operative and simulator images.|Two nearby points can blend into one. The study shares the AdaptOR split.|"""
 
 relations = """first_human_study_investigator_site|First human study
 cardiac_video_study_coauthorship|Heart video study
@@ -96,7 +97,7 @@ for n, (row, caption) in enumerate(zip(read('models'), CAPTIONS.splitlines()), 1
     assert all(set(refs).intersection(orgs[i]['source_ids'].split(';')) for i in ids)
     models[row['model_id']] = dict(name=name, task=task, kind=kind, goal=goal, limit=limit,
                                    groups=ids, refs=refs, title=row['model_or_family'])
-assert list(models)==[f'M{i:03}' for i in range(1,42)]
+assert list(models)==[f'M{i:03}' for i in range(1,43)]
 funds = {}
 for r in read('funding'):
     funds[r['funding_id']] = dict(org=r['recipient_id'], date=r['announcement_date'],
@@ -218,5 +219,9 @@ for condition in ['primary',*study['geometry']]:
                 r[3:] for r in study['paired'] if r[0] in members and r[1:3]==[rule,event]))]
                 for event in ('visible','correct','substitute','hidden','out','prompt')}
 assert len(margin)==9
-data = dict(margin=margin, radius=radius, appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
+study = json.loads((ROOT/'reports/annular-points-receipt.json').read_text())
+annular = [{k: row[k] for k in ('gap','light','cover','reader','kind','images','exact','abstain','merge','split')
+            if k in row} for row in study['cells']]
+assert len(annular) == 96 and all(row['images'] == 40 for row in annular)
+data = dict(annular=annular, margin=margin, radius=radius, appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
 (ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
