@@ -14,6 +14,8 @@ with sync_playwright() as runtime:
         page.on('response',lambda r: errors.append(r.url) if r.status>=400 else None)
         page.goto(url)
         page.evaluate("document.fonts.ready")
+        assert page.title()=='surgerysi'
+        assert page.locator('.brand').all_text_contents()==['surgerysi','surgerysi']
         def fits():
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(width,page.url)
         def nav(link):

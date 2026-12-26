@@ -1,4 +1,4 @@
-# SurgerySI public guide
+# surgerysi public guide
 
 [Site](https://pranava0x0.github.io/surgerysi-guide/) · [Public repository](https://github.com/pranava0x0/surgerysi-guide) · [Local entry point](../docs/index.html)
 

@@ -175,7 +175,7 @@ function route(){
   const target=id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
   all('.page').forEach(page=>page.hidden=page!==target);
   all('nav a').forEach(a=>a.hash==='#'+target.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  document.title='SurgerySI — '+(target.id==='overview'?'Surgical AI, explained':$('nav [aria-current]').textContent);
+  document.title=target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
   const basics=id==='basics'||id==='experiment';
   const section=basics?$('#'+id):$('#main');
   if(location.hash)section.focus({preventScroll:true});
