@@ -1,10 +1,13 @@
 """Local guide specialty routes, controls, keyboard, contrast and source targets."""
+import csv
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1]
 url = (root / 'docs/index.html').as_uri()
+with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
+    cells = list(csv.DictReader(f))
 # Computed solid backgrounds and foregrounds. Inspect artwork and focus separately.
 check = """() => {
  const lum = c => {
@@ -105,13 +108,27 @@ with sync_playwright() as runtime:
             assert page.is_hidden('#nav')
 
         navigate('cardiothoracic')
-        lr = page.inner_text('#cardiothoracic .sp-test')
+        lr = page.inner_text('#cardiothoracic .sp-test:not(.lr2)')
         assert all(s in lr for s in ('75%', 'cutoff', 'visibility labels', 'all 16'))
+        for crossing, name in enumerate(('lr-far', 'lr-cross')):
+            panel(name, '256 / 256')
+            bars = page.locator('#'+name+' .lr-bar')
+            for i, method in enumerate(('fixed', 'stabilized', 'two_tick')):
+                group = [r for r in cells if r['reader'] == method and r['cross'] == str(crossing)
+                         and r['absent_ticks'] == '16']
+                alarms = sum(int(r['alarm']) for r in group)
+                assert sum(int(r['episodes']) for r in group) == 256
+                assert bars.nth(i).locator('b').inner_text() == f'{alarms} / 256'
+                fill = bars.nth(i).locator('i').evaluate("""e =>
+                    parseFloat(getComputedStyle(e,'::after').width)/e.getBoundingClientRect().width""")
+                assert abs(fill - alarms/256) < .001
         panel('ct-deposit', '86,241')
         panel('ct-paper', '2,400')
         panel('ct-adult', '14,500')
         panel('ct-thorax', '269,806')
+        assert 'Pulmonary-AV' in page.inner_text('#ct-thorax')
         panel('ct-robot', 'Five teaching videos')
+        assert '1,504 frames' in page.inner_text('#ct-robot')
         panel('ct-congenital', 'right ventricle')
         navigate('urogynecology')
         panel('ur-continence', 'Midurethral')
@@ -120,6 +137,7 @@ with sync_playwright() as runtime:
         assert all(s in anatomy for s in ('CC BY 4.0', '110', '111', '101', '102', 'privacy'))
         assert page.is_visible('#ur-anatomy a[href="https://zenodo.org/records/10800787#rights"]')
         panel('ur-prolapse', '0.40')
+        assert 'two patients' in page.inner_text('#ur-prolapse')
         page.locator('#ur-prolapse summary').press('Space')
         assert page.get_by_text('Separate uterine-preserving', exact=False).is_visible()
         check_view()

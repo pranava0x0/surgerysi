@@ -6949,8 +6949,8 @@
     "S142": {
       "title": "Congenital cardiac masks · restricted deposit v1",
       "url": "https://zenodo.org/records/23164700",
-      "access": "indexed_or_prior_reading",
-      "scope": "indexed_primary_text"
+      "access": "read_direct",
+      "scope": "direct_record_metadata"
     },
     "S143": {
       "title": "Bypass team collaboration video study",
@@ -7035,6 +7035,24 @@
       "url": "https://zenodo.org/records/10800787#rights",
       "access": "read_direct",
       "scope": "direct_record_metadata"
+    },
+    "S157": {
+      "title": "Pulmonary-AV · thoracoscopic vessel masks",
+      "url": "https://github.com/AHW7L/Pulmonary-AV-Dataset-V1",
+      "access": "read_direct",
+      "scope": "direct_repository_readme"
+    },
+    "S158": {
+      "title": "Mesh revision after sacrocolpopexy · narrated case video",
+      "url": "https://link.springer.com/article/10.1007/s00192-023-05494-5",
+      "access": "read_direct",
+      "scope": "direct_selected_publisher_text"
+    },
+    "S159": {
+      "title": "Anatomy and phase recognition in robotic esophagectomy",
+      "url": "https://link.springer.com/article/10.1007/s00464-026-12985-1",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_primary_text"
     },
     "E001": {
       "title": "Moon Surgical financing and board",

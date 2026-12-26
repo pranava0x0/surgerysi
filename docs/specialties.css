@@ -95,3 +95,12 @@
   .ur-map{grid-template-columns:1fr}
   .ur-map div{padding:15px}
 }
+.lr2 .sp-switch{margin:20px 0}
+.lr2 button{border:1px solid var(--accent);color:var(--accent);border-radius:24px}
+.lr2 button[aria-pressed=true]{color:white;background:var(--accent)}
+.lr2 [aria-live]{margin:24px 0;padding:clamp(14px,3vw,30px);background:var(--wash)}
+.lr2 [aria-live] p{margin:20px 0 0}
+.lr-bar{display:grid;grid-template-columns:1fr auto;gap:6px;margin-top:20px;font-size:clamp(14px,1.5vw,17px)}
+.lr-bar b{font-variant-numeric:tabular-nums}
+.lr-bar i{grid-column:1/-1;height:12px;background:#c4d4ec}
+.lr-bar i:after{content:"";display:block;height:100%;width:calc(100% * var(--calls) / 256);background:var(--accent)}
