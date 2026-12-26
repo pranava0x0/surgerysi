@@ -1,10 +1,10 @@
 {
   "latest_source_access_utc": "2026-12-26",
-  "tracked_paths": 250,
+  "tracked_paths": 256,
   "scope": "Document integrity, references, limited secret/privacy heuristics; not clinical validation or scientific replication",
-  "source_records": 228,
+  "source_records": 230,
   "frozen_snapshot_files_verified": 29,
-  "distinct_original_urls": 225,
+  "distinct_original_urls": 227,
   "source_access_status_counts": {
     "redirect_rendered_summary": 1,
     "read": 161,
@@ -29,7 +29,7 @@
     "read_github_api": 1,
     "original_inaccessible_mirror_read": 1,
     "indexed_or_prior_reading": 12,
-    "read_direct": 15
+    "read_direct": 17
   },
   "matrix_rows": {
     "annotation_audit": 19,
@@ -37,8 +37,8 @@
     "cardiac_shift": 44,
     "choice_audit": 6,
     "clinical_device_studies": 9,
-    "dataset_relations": 30,
-    "datasets": 49,
+    "dataset_relations": 31,
+    "datasets": 50,
     "ecosystem_edges": 232,
     "funding": 32,
     "guide_deals": 4,
@@ -55,8 +55,8 @@
     "research_registries": 4,
     "robot_eval": 20,
     "simulation_runs": 10,
-    "source_relations": 21,
-    "sources": 228,
+    "source_relations": 23,
+    "sources": 230,
     "split_tradeoff": 5,
     "study_comparison": 15,
     "vision_check": 16,
@@ -66,7 +66,7 @@
   "phase2_access_records": 21,
   "distinct_cited_sources_in_markdown": 188,
   "critical_claim_checks": 59,
-  "local_markdown_links_checked": 477,
+  "local_markdown_links_checked": 487,
   "url_probes": 102,
   "url_probe_results": {
     "reader_inaccessible": 14,

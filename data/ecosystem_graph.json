@@ -7102,6 +7102,18 @@
       "access": "read_direct",
       "scope": "selected_primary_text"
     },
+    "S168": {
+      "title": "STIR Challenge 2024 data v1.0.0",
+      "url": "https://zenodo.org/records/14803158",
+      "access": "read_direct",
+      "scope": "direct_record_directory_and_six_members"
+    },
+    "S169": {
+      "title": "Point Tracking in Surgery · STIRC2024 v1",
+      "url": "https://arxiv.org/html/2503.24306v1",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
+    },
     "E001": {
       "title": "Moon Surgical financing and board",
       "url": "https://sofinnovapartners.com/news/moon-surgical-appoints-fred-moll-md-as-board-chair-and-raises-additional-usd55-4-million-in-new-funding-with-leading-investors-sofinnova-partners-and-nvidia",
