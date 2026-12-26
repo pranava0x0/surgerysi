@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16060,
-      "sha256": "fa81ca827d38e7ac7be988f55985ade95f9aff1239ccffb92e3b4bae93f7a343"
+      "bytes": 16335,
+      "sha256": "3175e73b9d306e4f165c5fc3a9336043186d3c9698477ebfcca3b24abda25b1a"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -24,8 +24,8 @@
     },
     {
       "path": "audit/atlas.py",
-      "bytes": 14581,
-      "sha256": "2de0531713d424b632dd6d18fd8ad5da4af6dd3bb47098143082449c67967936"
+      "bytes": 16106,
+      "sha256": "6a870bb7d01722ece0ced1857e6bfd3619e1248f8c3c1d17f5c6ceca7b0ff457"
     },
     {
       "path": "audit/build_ecosystem.py",
@@ -89,8 +89,8 @@
     },
     {
       "path": "audit/guide_smoke.py",
-      "bytes": 14712,
-      "sha256": "aeeec7d6d2615eac124e58b4a595b3f08f564076ca189b7be955429f22d2e5c4"
+      "bytes": 15974,
+      "sha256": "bbc423f411df07cf049ccf1d66a558615b4d8c3d52154818a0cc8bf0c3bf2e4c"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -116,6 +116,11 @@
       "path": "audit/phantom_duration_smoke.py",
       "bytes": 8306,
       "sha256": "985de78c1ea4e280ea1165490ef196160ed8030f29a474e0357ad79c996b3ba0"
+    },
+    {
+      "path": "audit/phantom_margin_smoke.py",
+      "bytes": 8081,
+      "sha256": "64700901bc782092cc961137ede8150deebe7605a4dc702c0e3690ab7155ce53"
     },
     {
       "path": "audit/phantom_radius_smoke.py",
@@ -340,12 +345,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2304,
-      "sha256": "7a2074de86aaf4821c15e4b208f1e8d8e9d117ac607a0f69f029dccb3d39356a"
+      "sha256": "a2695e38b07952feffca55b54b57dabf3f824f690bf4cde5a08c76e48ded1694"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "5880a97a45134af739006ca3356b4f66594213038f6f1a90a9704e907a3cc309"
+      "sha256": "25ad4069b4250a2e8f8bbd4c22acdf5a2a3e1760f05cf8da9b23773f911a62a7"
     },
     {
       "path": "data/README.md",
@@ -564,8 +569,8 @@
     },
     {
       "path": "docs/atlas-data.js",
-      "bytes": 32717,
-      "sha256": "135441d987dd7fa35307b7024f51b600d4d076cf70afbffa910d76542be3b852"
+      "bytes": 40848,
+      "sha256": "c252c57bbddb39d1bf4a518d682b45a47591d3a8b35399bb3b29ba384ba3e2c4"
     },
     {
       "path": "docs/atlas.css",
@@ -574,8 +579,8 @@
     },
     {
       "path": "docs/atlas.js",
-      "bytes": 29258,
-      "sha256": "dbeb858479be223952a965c8c4aab669f2fdbeeec30b555e339b68f3a9d1d125"
+      "bytes": 32365,
+      "sha256": "73fecd8181bfe0900ef3ef77f846707ca7321a9c01e6e9e8d71c4da39ba5be9f"
     },
     {
       "path": "docs/guide.js",
@@ -589,8 +594,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 57372,
-      "sha256": "d75ad59d09401c91a39402a489c272de52d2a1e1979757dfdbb121d201751e3b"
+      "bytes": 59894,
+      "sha256": "b236f260db3adcf5b91f2e4fb213a36a5b4f6013ee494db356c2287a2ad622bf"
     },
     {
       "path": "docs/results-data.js",
@@ -629,8 +634,8 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 14583,
-      "sha256": "3b9e1e3de8465654c565024051eb2ed76ce044c5caf43f6a88803d6e47bccb7b"
+      "bytes": 15509,
+      "sha256": "12ebf377ccdf5fb4479e8fad3df53d84c9e749f1eb13f34eb31fbfd361041cf5"
     },
     {
       "path": "docs/specialties.js",
@@ -831,6 +836,21 @@
       "path": "reports/phantom-duration.md",
       "bytes": 7978,
       "sha256": "bf4c378e1bfd45343dca9cc5c5f4007f17aa1d3aa866426ee9c9531c78f56897"
+    },
+    {
+      "path": "reports/phantom-margin-plan.md",
+      "bytes": 6387,
+      "sha256": "7ff4934fe23f55c7522ec8f3cee4f83f6309863171fed4bc6afc5af3c35fc5c9"
+    },
+    {
+      "path": "reports/phantom-margin-receipt.json",
+      "bytes": 51160,
+      "sha256": "8c6574145310e97c3e8a3b1414170dd4b75a8989be8ce74dc5d83fdca65fa61d"
+    },
+    {
+      "path": "reports/phantom-margin.md",
+      "bytes": 18437,
+      "sha256": "70702a84c3095a7af351def79eb944951a46dd8962a20bdf046bb1e4b2459f73"
     },
     {
       "path": "reports/phantom-radius-plan.md",
@@ -1236,6 +1256,11 @@
       "path": "research/phantom_duration.py",
       "bytes": 13503,
       "sha256": "880170851ef82f0ee6edbd69f6eca43eec3b3f34a81716626ed915d70c582d5c"
+    },
+    {
+      "path": "research/phantom_margin.py",
+      "bytes": 13212,
+      "sha256": "a83b84b9e2ac81fdb2aef97bdcdffb50ec8d1dd3da2580fd58d56a05fede8d9f"
     },
     {
       "path": "research/phantom_radius.py",

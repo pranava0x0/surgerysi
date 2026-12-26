@@ -1,10 +1,10 @@
 # Package validation
 
-Latest source access (UTC) 2026-12-26 · 276 tracked paths
+Latest source access (UTC) 2026-12-26 · 281 tracked paths
 
 Result: PASS for documentary integrity checks. This is not clinical validation, a systematic-review quality score or independent scientific replication.
 
-Sources: 230 records / 227 distinct original URLs. Local Markdown links checked: 533. Sensitive-pattern flags: 0.
+Sources: 230 records / 227 distinct original URLs. Local Markdown links checked: 545. Sensitive-pattern flags: 0.
 
 | Table | Rows |
 |---|---:|
