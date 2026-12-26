@@ -112,7 +112,7 @@ function showAtlas(view,key){
     $('#'+part).hidden=part==='connections'?view!=='organizations':part==='directory'?!['organizations','directory'].includes(view):part!==view;
   }
   if(view==='organizations')network(ids.includes(key)?key:'I028');
-  if(view==='models'){$('#task').onchange=matrix;matrix()}
+  if(view==='models'){showPathway(key);$('#task').onchange=matrix;matrix()}
   if(view==='funding'){$('#capital').onchange=()=>money();money(key)}
 }
 
@@ -168,4 +168,65 @@ function pairedDemo(){
   slider.oninput=draw;
   $('#pair-order').onchange=draw;
   draw();
+}
+
+// Read down a column across tasks, or open one study to inspect its full evidence chain.
+const stages = ['Pretraining','Task training','Validation','Return and abstention'];
+const pathways = {
+  valve:['Mitral valve','Stereo endoscopy · M038',['S161'],
+    'Mellert and colleagues started from S2M2-S, a pretrained stereo network.',
+    'Experts outlined tools and valve leaflets. A larger model supplied depth-related disparity labels. The team trained the segmentation head first, then updated the whole network.',
+    'Adding tool classification raised average Dice from 0.792 to 0.805 but lowered posterior leaflet Dice from 0.688 to 0.645. Only three patients were in the test set.',
+    'Stereo estimates of occlusion compare two views at one time. They cannot verify which leaflet returns after a gap.'],
+  heart:['Congenital heart','Overhead video · M036',['S141','S142'],
+    'The team adapted SAM 2, an existing segmentation model. The linked deposit has no verified map to the paper’s training cases.',
+    'An engineer propagated masks and corrected them with clinical input. The detector learned from selected masks. Shared reference errors can affect both systems.',
+    'Six test clips came from just three operations. Report outcomes by case and separate runs with manual resets.',
+    'Obtain independent visibility and identity labels. A detector confidence cutoff alone cannot tell us how often a confident return is wrong.'],
+  lung:['Thoracic VATS','Lobectomy · M040',['S144'],
+    'LungSurg learned to reconstruct surgical images with up to 75% hidden at random.',
+    'For outlines, Mask R-CNN used a ResNet-50 encoder held fixed for 20 epochs, then updated throughout. A separate phase network combined MobileNetV3 with a bidirectional LSTM.',
+    'Across three external centers, pulmonary artery average precision at an overlap threshold of 0.5 was 0.607 on the left and 0.615 on the right.',
+    'An artery label does not identify a particular branch. Test phase predictions with future observations withheld before claiming live performance.'],
+  pelvis:['Prolapse repair','URPS · Sacrocolpopexy · M041',['S150','S163'],
+    'Zhang and colleagues started with a video network trained on gallbladder operations. Its new task was recognizing phases of sacrocolpopexy.',
+    'They fine-tuned the 3D convolutional network and compared sequence models including LSTMs and Transformers.',
+    'Seven folds used 14 complete successful cases from one surgeon. Frame accuracy can favor a different model than event order. Report omissions and fragmented phases.',
+    'A separate 15-patient fluorescence study concerns visibility. Neither phase timing nor fluorescence alone identifies the same nerve after an obstruction.'],
+  proxy:['Hysterectomy','Camera proxy · SurgMotion v5 preprint · M037',['S160','S026'],
+    'SurgMotion learned from 3,658 hours across 50 sources. It predicted hidden features, weighted motion, matched relationships across space and time and discouraged uniform features.',
+    'The backbone stayed fixed. Researchers trained 16 attention probes with different settings and reported the best result. This adapts a readout without updating the encoder.',
+    'AutoLaparo phase accuracy was 86.37% and F1 was 78.73%. The pretraining table lists 25 videos. The project lists 21. Resolve case overlap and how the best head was chosen.',
+    'Hysterectomy phase labels cannot establish recovery of a pelvic landmark in prolapse or continence surgery.'],
+  tissue:['Tissue tracking','SurgT and simulation · M039',['S162'],
+    'The tracker combines optical flow and camera localization with a self-supervised encoder that learns to match tissue patches.',
+    'A contrastive objective separates matching and competing templates. The tracker searches over several keyframes after losing the patch.',
+    'On SurgT the tracker beat CoTracker3 on box overlap (0.721 vs 0.715), yet had larger center error (1.09% vs 0.64% of the frame diagonal). Long gaps were mainly synthetic.',
+    'The similarity cutoff of 0.7 is a decision rule. To measure reliability, count alarms during absence and wrong identities on the first accepted return.'],
+  endpoint:['Porcine endpoints','PE1 · Real camera, nonhuman · No learned model',['S166','S167'],
+    'No pretraining. We used three short white-light clips from separate porcine sessions. Infrared masks mark the beginning and end only.',
+    'No fitting. Start at the center of all marked pixels. Compare staying there with shifting by the global movement estimated from the first and last images.',
+    'On two test clips the shift reduced center error from 31.63 to 16.41 pixels in one and tied at 5.92 pixels in the other. One additional clip was reserved for development.',
+    'We never matched individual points. A center can stay fixed while points trade places. The labels cannot score visibility between endpoints, wrong identities or time to return.']
+};
+function showPathway(key){
+  const selected = Object.hasOwn(pathways,key);
+  const pick = $('#stage-pick');
+  $('#path-title').textContent = selected ? pathways[key][0] : 'What did the model learn?';
+  $('#path-intro').hidden = selected;
+  pick.parentElement.hidden = selected;
+  $('#path-back').hidden = !selected;
+  function display(){
+    const i = Number(pick.value);
+    const items = selected ? [[key,pathways[key]]] : Object.entries(pathways);
+    $('#path-rows').innerHTML = items.map(([slug,[task,kind,links,...body]])=>{
+      const title = selected ? esc(task) : '<a href="#models/'+slug+'">'+esc(task)+' ↗</a>';
+      const content = selected ? stages.map((label,k)=>'<dt>'+label+'</dt><dd>'+esc(body[k])+'</dd>').join('')
+        : '<dt>'+title+'</dt><dd>'+esc(body[i])+'</dd>';
+      return '<section><div><span>'+esc(kind)+'</span></div><dl>'+content+
+        '</dl><div class="refs">'+refs(links)+'</div></section>';
+    }).join('');
+  }
+  pick.onchange = display;
+  display();
 }

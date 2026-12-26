@@ -62,9 +62,30 @@ with sync_playwright() as runtime:
         page.keyboard.press('Escape')
         page.click('.subnav [href="#models"]')
         page.wait_for_selector('#matrix .model')
-        assert page.locator('#matrix .model').count()==36
+        assert page.locator('#matrix .model').count()==41
+        for index,label in enumerate(('S2M2-S','whole network','0.645','occlusion')):
+            page.select_option('#stage-pick',str(index))
+            assert page.locator('#path-rows section').count()==7
+            assert label in page.inner_text('#path-rows'), (width, label)
+            fits()
+        for slug,token in [('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
+                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41')]:
+            page.locator(f'#path-rows a[href="#models/{slug}"]').press('Enter')
+            page.wait_for_selector('#path-back')
+            assert page.locator('#path-title:focus').count()==1
+            assert page.locator('#path-rows dt').count()==4
+            assert token in page.inner_text('#path-rows').lower()
+            assert page.locator('#path-rows a[href^="https://"]').count()
+            fits()
+            page.click('#path-back')
+            page.wait_for_selector('#stage-pick')
+        page.click('.path-index')
+        page.wait_for_selector('#model-index:focus')
+        page.click('#matrix [data-model="M038"]')
+        assert 'leaflet' in page.inner_text('dialog')
+        page.keyboard.press('Escape')
         page.select_option('#task','Robotics')
-        assert 0<page.locator('#matrix .model').count()<36
+        assert 0<page.locator('#matrix .model').count()<41
         fits()
         page.click('.subnav [href="#funding"]')
         page.wait_for_selector('#money summary')

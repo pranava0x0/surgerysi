@@ -138,7 +138,10 @@ with sync_playwright() as runtime:
         assert page.is_visible('#ur-anatomy a[href="https://zenodo.org/records/10800787#rights"]')
         panel('ur-prolapse', '0.40')
         assert 'two patients' in page.inner_text('#ur-prolapse')
-        page.locator('#ur-prolapse summary').press('Space')
+        page.locator('#ur-prolapse summary').first.press('Space')
+        assert '11 of 15' in page.inner_text('#ur-prolapse')
+        check_view()
+        page.locator('#ur-prolapse summary').last.press('Space')
         assert page.get_by_text('Separate uterine-preserving', exact=False).is_visible()
         check_view()
         for href in page.locator('.specialty a').evaluate_all('links=>links.map(a=>a.href)'):

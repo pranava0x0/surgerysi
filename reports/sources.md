@@ -873,7 +873,7 @@ Evidence: `original_research`. Reading: `prior_publisher_reading_XC4`. Access: `
 
 [LungSurg · thoracoscopic lobectomy](https://onlinelibrary.wiley.com/doi/10.1002/mco2.70613) — LungSurg investigators. Date: 2026.
 
-Evidence: `original_research`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Study cohort, Figure 6, methods, ethics and data availability.
+Evidence: `original_research`. Reading: `selected_publisher_text_and_indexed_methods`. Access: `read_direct`. Locator: Methods 5.4–5.7, Table 1, study cohort, ethics and data availability.
 Alternate reading: [authorized/author mirror](https://pmc.ncbi.nlm.nih.gov/articles/PMC12820416/).
 
 ## S145
@@ -911,6 +911,7 @@ Evidence: `terminology`. Reading: `indexed_primary_text`. Access: `indexed_or_pr
 [Sacrocolpopexy phase segmentation](https://link.springer.com/article/10.1007/s11548-021-02544-5) — Zhang et al.. Date: 2022.
 
 Evidence: `original_research`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Methods, event evaluation and discussion.
+Alternate reading: [authorized/author mirror](https://pmc.ncbi.nlm.nih.gov/articles/PMC8873061/).
 
 ## S151
 
@@ -966,6 +967,54 @@ Evidence: `education`. Reading: `direct_selected_publisher_text`. Access: `read_
 
 Evidence: `original_research`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Methods, datasets 1 and 2, data availability.
 Alternate reading: [authorized/author mirror](https://pmc.ncbi.nlm.nih.gov/articles/PMC13582270/).
+
+## S160
+
+[SurgMotion v5](https://arxiv.org/html/2602.05638v5) — Wu et al.. Date: 2026-09-22.
+
+Evidence: `preprint`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Table 1, methodology, attentive probing and workflow results.
+
+## S161
+
+[Multi-task stereo vision in mitral surgery](https://papers.miccai.org/miccai-2026-sat/paper/COLAS_008.pdf) — Mellert et al.. Date: 2026.
+
+Evidence: `conference_paper`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Sections 2–3 and Table 1a, page 11.
+
+## S162
+
+[Tissue tracking under long-horizon occlusions](https://link.springer.com/content/pdf/10.1007/s11548-026-03585-4.pdf) — Inglezou et al.. Date: 2026-03-06.
+
+Evidence: `original_research`. Reading: `selected_pdf_and_indexed_publisher_table`. Access: `read_direct`. Locator: Methods, datasets, results and Table 1.
+
+## S163
+
+[Fluorescent navigation during robotic sacrocolpopexy](https://www.mdpi.com/2075-4426/14/8/827) — Jun et al.. Date: 2024-08-04.
+
+Evidence: `original_research`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Abstract, methods, §3.2.2 and discussion.
+
+## S164
+
+[DICOM PS3.15 Clean Pixel Data Option](https://dicom.nema.org/medical/dicom/current/output/chtml/part15/sect_E.3.html) — DICOM / NEMA. Date: 2026e.
+
+Evidence: `standard_public_specification`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Annex E.3.1 and notes.
+
+## S165
+
+[Good machine learning practice for medical device development](https://www.imdrf.org/sites/default/files/2025-02/IMDRF_AIML%20WG_GMLP_N88%20Final.pdf) — IMDRF AIML WG. Date: 2025-01-27.
+
+Evidence: `regulatory_guidance`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: N88 FINAL, principles 3–5 and 8, pages 7–8.
+
+## S166
+
+[STIR Challenge 2025 data v1.0.0](https://zenodo.org/records/20191078) — Schmidt and Karaoglu. Date: 2026-05-15.
+
+Evidence: `dataset_record`. Reading: `direct_record_directory_and_nine_members`. Access: `read_direct`. Locator: Description, Terms, Files and Rights.
+
+## S167
+
+[Point Tracking in Surgery · STIRC2025 v1](https://arxiv.org/html/2607.12939v1) — Schmidt et al.. Date: 2026-07-14.
+
+Evidence: `preprint`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Sections II and III.
 
 ## E001
 
