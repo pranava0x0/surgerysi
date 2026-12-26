@@ -4,18 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>surgerysi</title>
-<meta name="description" content="How AI reads surgical videos, estimates risk and controls robots. An illustrated guide to the studies, who funded the work and how to test a model.">
+<meta name="description" content="How AI reads surgical videos, with dedicated cardiothoracic surgery and urogynecology views. An illustrated guide to the studies, who funded the work and how to test a model.">
 <link rel="icon" href="assets/mark.svg">
 <link rel="preload" as="font" href="assets/newsreader.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
-<script defer src="index-data.js?v=3"></script>
-<script defer src="atlas-data.js"></script>
+<script defer src="index-data.js?v=5"></script>
+<script defer src="atlas-data.js?v=2"></script>
 <script defer src="atlas.js"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=5"></script>
+<script defer src="guide.js?v=7"></script>
+<link rel="stylesheet" href="specialties.css">
+<script defer src="specialties.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -28,7 +30,7 @@
 <header><div class="wrap bar">
 <a class="brand" href="#overview"><img src="assets/mark.svg" width="36" height="36" alt="">surgery<span>si</span></a>
 <nav id="nav" aria-label="Main">
-<a href="#overview" aria-current="page">Overview</a><a href="#research">Research</a><a href="#organizations">Field guide</a><a href="#experiments">Experiments</a><a href="#build">Build a model</a><a href="#sources">Sources</a>
+<a href="#overview" aria-current="page">Overview</a><a href="#research">Research</a><a href="#cardiothoracic">Cardiothoracic</a><a href="#urogynecology">Urogynecology</a><a href="#organizations">Field guide</a><a href="#experiments">Experiments</a><a href="#build">Build a model</a><a href="#sources">Sources</a>
 </nav>
 <button class="glossary" data-glossary><svg><use href="#book"/></svg>Glossary</button>
 <button id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
@@ -93,6 +95,131 @@
 <a class="next" href="#experiments">Compare our model results</a>
 <a class="next" href="#organizations">See who funds the research <svg><use href="#arrow"/></svg></a>
 </section>
+<section id="cardiothoracic" class="page specialty ct" hidden>
+<div class="wrap">
+<div class="ct-intro">
+<div><div class="eyebrow">Cardiothoracic surgery</div>
+<h1>Heart <em>&amp; lung</em></h1>
+<p class="lead">Can a tracker find the same structure after it disappears? Start with the operations behind the frames.</p>
+<p class="sp-status">Real studies · No footage cleared for our benchmark</p></div>
+<div class="ct-panel">
+<div class="sp-kicker">Congenital heart · Two records</div>
+<div class="sp-switch" role="group" aria-label="Compare cardiac records">
+<button aria-pressed="true" aria-controls="ct-paper">Paper holdout</button>
+<button aria-pressed="false" aria-controls="ct-deposit">Data deposit</button></div>
+<div aria-live="polite" aria-atomic="true">
+<div id="ct-paper">
+<dl class="ct-counts"><div><dt>Cases</dt><dd>3</dd></div><div><dt>Clips</dt><dd>6</dd></div><div><dt>Frames</dt><dd>2,400</dd></div></dl>
+<p>These are the tracking test cases. The full paper reports 72 clips and 27,461 frames. Multiple views of one heart still count as one operation.</p>
+<div class="refs" data-refs="S141 S134"></div></div>
+<div id="ct-deposit" hidden>
+<dl class="ct-counts"><div><dt>Surgeries</dt><dd>37</dd></div><div><dt>Clips</dt><dd>194</dd></div><div><dt>Frames</dt><dd>86,241</dd></div></dl>
+<p>The restricted archive also lists 19,294 detector images. We cannot match its cases to the paper. Keep the two records separate.</p>
+<div class="refs" data-refs="S142"></div></div>
+</div></div></div>
+<div class="ct-study">
+<div><div class="eyebrow">Procedure index</div>
+<div class="sp-switch ct-rail" role="group" aria-label="Choose cardiothoracic evidence">
+<button aria-pressed="true" aria-controls="ct-congenital"><span>01</span> Congenital heart</button>
+<button aria-pressed="false" aria-controls="ct-adult"><span>02</span> Adult heart</button>
+<button aria-pressed="false" aria-controls="ct-thorax"><span>03</span> Thoracic VATS</button>
+<button aria-pressed="false" aria-controls="ct-robot"><span>04</span> Robotic lobectomy</button>
+</div></div>
+<div aria-live="polite">
+<article id="ct-congenital"><div class="sp-kicker">Anatomy tracking · D035 / D036</div>
+<h2>When the outline returns</h2>
+<p>Overhead cameras record the aorta, right atrium and right ventricle. The study compared a YOLO detector with a SAM 2 tracker. An engineer extended masks across frames and corrected them with clinical input.</p>
+<p><b>Evidence limit.</b> Two people should independently label when a structure disappears, when it becomes visible again and whether it is the same structure. A corrected model outline can carry the tracker’s own errors.</p>
+<p class="sp-rights">Restricted deposit · Noncommercial research by request. No case map to the paper.</p>
+<div class="refs" data-refs="S141 S142"></div></article>
+<article id="ct-adult" hidden><div class="sp-kicker">Workflow and teams · D006</div>
+<h2>Valve, bypass and aorta</h2>
+<p><b>Mitral repair.</b> SurgFormer uses 57 thoracoscopic procedures for phase and instrument recognition and anticipation. The 30 training and 27 validation videos share a novice operator. The authors report 12 additional videos from three different surgeons. Hospital separation remains unknown.</p>
+<div class="refs" data-refs="S106 S083"></div>
+<p><b>Coronary artery bypass grafting (CABG).</b> A three-hospital study rated teamwork in 14,500 segments from 1,000 source videos. The methods and results give conflicting durations. These ratings cannot label a vessel’s return.</p>
+<p><b>Aortic surgery.</b> An aorta mask in a congenital clip cannot establish performance in adult aortic operations. A separate cohort with time-linked landmarks is needed.</p>
+<p class="sp-rights">Mitral video terms unverified · Bypass data confidential · Adult aortic benchmark open question</p>
+<div class="refs" data-refs="S143 S141"></div></article>
+<article id="ct-thorax" hidden><div class="sp-kicker">Video-assisted thoracoscopic surgery · D037 / D038</div>
+<h2>Lobes and segments</h2>
+<p><b>LungSurg.</b> A lobectomy study used 222 videos from eight centers for segmentation and phase classification. Labels include the pulmonary artery, pulmonary vein and bronchus. Check whether the same branch can be followed through a gap.</p>
+<p class="sp-rights">Full videos require a data use agreement. The authors describe a partial validation release. Its reuse terms remain unverified.</p>
+<div class="refs" data-refs="S144"></div>
+<p><b>LungRes80.</b> The segmentectomy collection lists 269,806 phase-labeled frames across 80 procedures. The split is 50 training, 15 validation and 15 test videos. Phase timing alone cannot identify an individual branch.</p>
+<p class="sp-rights">Academic application · CC BY-NC-ND 4.0 stated. The repository restricts redistribution and publication of derivatives.</p>
+<div class="refs" data-refs="S145"></div></article>
+<article id="ct-robot" hidden><div class="sp-kicker">Robotic workflow · Education</div>
+<h2>Five teaching videos</h2>
+<p>A uniportal robotic lobectomy atlas covers each lung lobe. Its five selected examples illustrate a procedure. They provide no verified test split or continuous visibility labels for this study.</p>
+<p><b>Proposed test.</b> Group camera views by operation. Compare phase boundaries and time to find the same visible landmark across robotic and conventional thoracoscopic recordings. Analyze each approach separately.</p>
+<p class="sp-rights">Teaching material · No benchmark reuse permission established</p>
+<div class="refs" data-refs="S146"></div></article>
+</div></div>
+<div class="sp-test"><div><div class="eyebrow">Synthetic experiment · MF1</div><h2>Which markers vanish?</h2></div>
+<div><p>In a simulation, losing two neighboring references increased the outer ring’s error relative to the inner ring by 7.24 pixels. Losing two opposite references changed the gap by just 0.004 pixels.</p>
+<p>In the second simulation (LR1), we used visibility labels from the same trials to set each reader’s cutoff after the fact. Both readers made a call on 75% of visible ticks by design. This comparison tests what happens at equal coverage. It cannot predict how a preset cutoff would perform.</p>
+<p>With camera and local motion, camera correction raised recoveries within three visible ticks from 4 to 10 out of 16. The corrected reader also reported a target in all 16 trials where none returned.</p>
+<div class="refs"><a data-study="motion-factorial">Marker loss</a><a data-study="landmark-return">Return and false sightings</a><a data-study="specialty-video-design">Video benchmark plan</a></div></div></div>
+<a href="#urogynecology" class="next">Explore urogynecology <svg><use href="#arrow"/></svg></a>
+</div></section>
+
+<section id="urogynecology" class="page specialty ur" hidden>
+<div class="ur-top"><div class="wrap">
+<div class="eyebrow">Urogynecology and Reconstructive Pelvic Surgery · URPS</div>
+<h1>Pelvic <em>support</em></h1>
+<p class="lead">A video can tell us when a phase begins. Can it tell us when a landmark is hidden? Explore the evidence for prolapse, continence and pelvic floor anatomy.</p>
+<div class="sp-switch ur-switch" role="group" aria-label="Pelvic research area">
+<button aria-controls="ur-prolapse" aria-pressed="true">Prolapse</button>
+<button aria-controls="ur-continence" aria-pressed="false">Continence</button>
+<button aria-controls="ur-anatomy" aria-pressed="false">Anatomy</button>
+</div></div></div>
+<div class="wrap">
+<div class="ur-body" aria-live="polite">
+<article id="ur-prolapse">
+<div class="ur-heading"><div><div class="sp-kicker">Operative research · Sacrocolpopexy</div>
+<h2>Two studies, different questions</h2></div>
+<p>The studies below use different surgical approaches and labels. Neither provides cleared footage for our benchmark.</p></div>
+<div class="ur-entry">
+<div class="ur-stat"><span>14</span> complete videos</div>
+<div><h3>Can software mark phases?</h3>
+<p>In a laparoscopic prolapse reconstruction study, researchers compared sequence models across seven folds. The same surgeon performed all 14 successful cases. Frame scores and event order can favor different models.</p>
+<p class="sp-rights">D039 · Published study · No verified reusable corpus or identity labels</p>
+<div class="refs" data-refs="S150"></div></div></div>
+<div class="ur-entry">
+<div class="ur-stat"><span>100</span> selected frames</div>
+<div><h3>Can software outline visible nerves?</h3>
+<p>A conference abstract used 20 robotic videos. Researchers selected frames with visible autonomic nerves and reported mean Dice of 0.40. Dice measures mask overlap. It tells us nothing about how often software invents an outline during absence.</p>
+<p class="sp-rights">D040 · Abstract only · Case separation and video rights unverified</p>
+<div class="refs" data-refs="S151"></div></div></div>
+<details><summary>Which prolapse procedures are missing?</summary>
+<p>Separate uterine-preserving hysteropexy, vaginal apical suspension and anterior or posterior repairs from sacrocolpopexy. Obliterative repairs such as colpocleisis form another category. Each needs its own visibility definitions and case labels. No eligible footage was verified here.</p>
+<div class="refs" data-refs="S148"></div></details>
+</article>
+<article id="ur-continence" hidden>
+<div class="ur-heading"><div><div class="sp-kicker">Procedure-specific evidence gap</div><h2>Continence surgery</h2></div>
+<p>Midurethral sling procedures for stress urinary incontinence need their own view and timing labels. A prolapse workflow score cannot answer that question.</p></div>
+<div class="ur-entry"><div class="ur-stat">Proposed task</div><div><h3>Which view is on screen?</h3>
+<p>Distinguish operative and cystoscopic views, then test whether a reader can identify a previously visible landmark after a camera change. A different view can make the original target impossible to see.</p>
+<p class="sp-rights">Terminology only · No verified cohort, paired view labels or reuse grant in this review</p>
+<div class="refs" data-refs="S149"></div></div></div>
+<div class="ur-entry"><div class="ur-stat">Reference check</div><div><h3>Keep an unknown identity unknown</h3>
+<p>Two reviewers independently record visible, absent or uncertain. Keep disagreements for adjudication. Measure false visibility while absent and examine cases where the target never returns separately.</p></div></div></article>
+<article id="ur-anatomy" hidden>
+<div class="ur-heading"><div><div class="sp-kicker">Nonoperative proxy · D041</div><h2>Pelvic floor anatomy</h2></div>
+<p>PFUS1 uses dynamic transperineal ultrasound. The eight labels below come from a midsagittal view. They do not establish which structures are visible in an operation.</p></div>
+<dl class="ur-map"><div><dt>Urinary tract</dt><dd>Bladder · Urethra</dd></div><div><dt>Reproductive tract</dt><dd>Uterus · Vagina</dd></div><div><dt>Posterior structures</dt><dd>Rectum · Anus</dd></div><div><dt>Support and reference</dt><dd>Levator ani · Pubis</dd></div></dl>
+<p><b>Proposed comparison.</b> Compare segmentation at rest and during motion within the same examination. Group every frame from one participant before splitting.</p>
+<p><b>How many participants?</b> The paper reports 111 patients in the abstract, 101 in the description and 102 folders. Zenodo lists 110 patients and 110 folders. We have not reconciled these counts.</p>
+<p class="sp-rights">PFUS1 v1 · Zenodo lists CC BY 4.0 for the ultrasound dataset. We still need to verify privacy safeguards and whether the proposed benchmark use is permitted. No images were reviewed.</p>
+<div class="refs" data-refs="S152 S156"></div></article>
+</div>
+<div class="sp-test"><div><div class="eyebrow">Proxy evidence · Hysterectomy</div><h2>What can transfer?</h2></div>
+<div><p>AutoLaparo’s 21 hysterectomy videos motivate a camera-motion test. The paper and website disagree on split counts. We need verified timing, operation groups and academic access before testing.</p>
+<p>The synthetic marker study tests missing references. Neither source measures outcomes in prolapse or continence surgery.</p>
+<div class="refs" data-refs="S026 S153"></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a data-study="motion-factorial">Synthetic experiment</a></div></div></div>
+<p class="small">In 2023 the specialty changed its name from Female Pelvic Medicine and Reconstructive Surgery (FPMRS) to URPS.</p><div class="refs" data-refs="S147"></div>
+<a class="next" href="#cardiothoracic">Explore cardiothoracic surgery <svg><use href="#arrow"/></svg></a>
+</div></section>
 <section id="organizations" class="page wrap inner" hidden>
 <div class="eyebrow">Field guide</div><h1>Who builds <em>what?</em></h1>
 <div class="subnav" aria-label="Field guide views"><a href="#organizations">Connections</a><a href="#models">Models &amp; tools</a><a href="#funding">Investments</a><a href="#directory">Directory</a></div>

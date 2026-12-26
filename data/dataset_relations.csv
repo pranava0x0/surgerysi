@@ -28,3 +28,4 @@ DR026,D009,test,D008,train,shared_source_videos,0,videos,Published summary split
 DR027,D009,test,D008,val,shared_source_videos,0,videos,Published summary split definition; zero means documented zero for this pair only,S062
 DR028,D009,test,D008,test,shared_source_videos,0,videos,Published summary split definition; zero means documented zero for this pair only,S062
 DR029,D007,unspecified,D026,Strasbourg,parent_source_component,,videos,Cholec80 extends/replaces Strasbourg M2CAI; no exact workflow count asserted,S062
+DR030,D035,study,D036,deposit,linked_release_unknown_overlap,,operations,No crosswalk. Retain both reported denominators.,S141;S142
