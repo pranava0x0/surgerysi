@@ -9,14 +9,14 @@
 <link rel="preload" as="font" href="assets/newsreader.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
-<script defer src="index-data.js?v=8"></script>
-<script defer src="atlas-data.js?v=9"></script>
-<script defer src="atlas.js?v=8"></script>
+<script defer src="index-data.js?v=9"></script>
+<script defer src="atlas-data.js?v=10"></script>
+<script defer src="atlas.js?v=9"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=10"></script>
-<link rel="stylesheet" href="specialties.css?v=9">
+<script defer src="guide.js?v=11"></script>
+<link rel="stylesheet" href="specialties.css?v=10">
 <script defer src="specialties.js"></script>
 </head>
 <body>
@@ -136,9 +136,21 @@
 <h2>Valve, bypass and aorta</h2>
 <p><b>Mitral repair.</b> SurgFormer uses 57 thoracoscopic procedures for phase and instrument recognition and anticipation. The 30 training and 27 validation videos share a novice operator. The authors report 12 additional videos from three different surgeons. Hospital separation remains unknown.</p>
 <p><a class="path-link" href="#models/valve">Why better average overlap hid a drop for one leaflet</a></p><div class="refs" data-refs="S106 S083"></div>
+<section class="ap-heart" aria-labelledby="ap-question">
+<div class="sp-kicker">Mitral annuloplasty · Point detection</div>
+<svg viewBox="0 0 180 98" aria-hidden="true" fill="none">
+<path d="M5 79 Q90 5 175 79" stroke="#99b5d8" stroke-width="10"/>
+<g stroke="#154e9d" stroke-width="1.5" stroke-dasharray="4 3"><circle cx="75" cy="43" r="36"/><circle cx="105" cy="43" r="36"/></g>
+<g fill="#154e9d"><circle cx="75" cy="43" r="5"/><circle cx="105" cy="43" r="5"/></g>
+<path d="M86 39l8 8m-8 0 8-8" stroke="#812753" stroke-width="3"/></svg>
+<h3 id="ap-question">One peak, two possible matches</h3>
+<p>At a five-pixel gap, a peak between two suture marks can fall inside both six-pixel circles. It can earn credit for only one.</p>
+<p>Sharan’s team reported point F1 of <b>0.4798</b> across four operations and <b>0.7734</b> across ten simulator sessions in cross-validation. AdaptOR shares these cases. Access requires a signed agreement and approval.</p>
+<a class="path-link" href="#models/annular">Compare two filters on simulated marks →</a>
+<div class="refs" data-refs="S170 S171 S172"></div></section>
 <p><b>Coronary artery bypass grafting (CABG).</b> A three-hospital study rated teamwork in 14,500 segments from 1,000 source videos. The methods and results give conflicting durations. These ratings cannot label a vessel’s return.</p>
 <p><b>Aortic surgery.</b> An aorta mask in a congenital clip cannot establish performance in adult aortic operations. A separate cohort with time-linked landmarks is needed.</p>
-<p class="sp-rights">Mitral video terms unverified · Bypass data confidential · Adult aortic benchmark open question</p>
+<p class="sp-rights">SurgFormer video terms unverified · Bypass data confidential · Adult aortic benchmark open question</p>
 <div class="refs" data-refs="S143 S141"></div></article>
 <article id="ct-thorax" hidden><div class="sp-kicker">Video-assisted thoracoscopic surgery · D037 / D038</div>
 <h2>Lobes and segments</h2>
@@ -232,6 +244,17 @@
 <p>Mark every edit and separate the operations first. If follow-up ends at a cut, the return time is unknown. Keep that case separate from a target that stayed hidden for the whole observation period.</p>
 <p class="sp-rights">D044 · The article reports publication consent and carries CC BY 4.0. We could not verify movie reuse, de-identification or time labels for a benchmark.</p>
 <div class="refs" data-refs="S158"></div></div></div>
+<section class="ur-side" aria-labelledby="ur-side-title">
+<div class="sp-kicker">Vaginal prolapse surgery · Cystoscopy</div>
+<h3 id="ur-side-title">Two jets can come from one side</h3>
+<div class="ur-sequence"><div><b>A → A</b>Two events, one opening</div><div><b>A → B</b>Two events, both openings</div></div>
+<p>After vaginal hysterectomy and apical suspension, Barba’s team compared 925 cases across two periods. An opening can move without a clear jet. The study counted postoperative injuries, so it cannot label individual events.</p>
+<p>In a separate pelvic reconstruction trial, Zhao’s team measured how often clinicians correctly identified jets on both sides. Rates were 97.4% and 90.8% among 117 and 119 completers (p = 0.051). Neither study evaluated AI.</p>
+<p><b>Proposed test · unrun.</b> Rotate a simulated view between events. Does a tracker confuse a repeated source with a second one? Score side errors and abstentions separately. Visible flow alone cannot establish patency.</p>
+<p class="sp-rights">Trial data by request. The adjacent 91-patient hysterectomy deposit describes timing data. No verified video with independent side and time labels.</p>
+<div class="refs" data-refs="S173 S174 S175"></div>
+<a class="path-link" data-study="annular-points">Read the bilateral event study proposal</a>
+</section>
 <details><summary>When a nerve does not light up, is it absent?</summary>
 <p>In a separate retrospective series, one surgeon’s team reported superior hypogastric nerve fluorescence in 11 of 15 robotic sacrocolpopexies. The other four cases show why a missing signal alone cannot prove absence. Record the camera mode and allow an uncertain label.</p>
 <p>The paper gives two counts for the middle sacral artery. Results and Discussion report 12 of 15. The abstract pairs 13 of 15 with 80%. We keep both readings unresolved. These are observations of visibility, with no AI accuracy test.</p>
@@ -279,8 +302,26 @@
 <div class="eyebrow">Study methods · Research evidence</div>
 <h2 id="path-title" tabindex="-1">What did the model learn?</h2>
 <p id="path-intro">Pretraining gives a model a starting point. Task training can change just the output layer or the whole network. A separate post-training step would need its own evidence. To check calibration, compare stated confidence with observed correctness.</p>
-<div class="path-controls"><a class="path-index" href="#models/catalog">Browse all 41 models ↓</a><label>Compare studies by <select id="stage-pick"><option value="0">Pretraining</option><option value="1">Task training</option><option value="2" selected>Validation</option><option value="3">Return and abstention</option></select></label>
+<div class="path-controls"><a class="path-index" href="#models/catalog">Browse all 42 models ↓</a><label>Compare studies by <select id="stage-pick"><option value="0">Pretraining</option><option value="1">Task training</option><option value="2" selected>Validation</option><option value="3">Return and abstention</option></select></label>
 <a href="#models" id="path-back" hidden>← Compare all tasks</a></div>
+<section id="annular" hidden aria-labelledby="ap-title">
+<div class="eyebrow">AP1 · Synthetic ring · Two pixel filters</div>
+<h3 id="ap-title">How close is too close?</h3>
+<p>Both filters look for green peaks. Each peak can match one mark less than six pixels away. Exact recovery requires every mark and no extra calls. The paired control removes one mark from the same scene.</p>
+<div class="ap-controls">
+<label>Measure<select id="ap-measure">
+<option value="exact">Exact pair</option><option value="merge">One shared peak</option>
+<option value="abstain">No call on pair</option><option value="single">Exact singleton</option><option value="split">False split</option>
+</select></label>
+<label>Lighting<select id="ap-light"><option value="">All lighting</option><option value="even">Even</option><option value="dim">Dim</option><option value="glare">Glare</option></select></label>
+<label>Edge cover<select id="ap-cover"><option value="">Both settings</option><option value="open">Open</option><option value="partial">Partial</option></select></label>
+</div>
+<div id="ap-chart" role="group" aria-label="Held-out image counts by gap and smoothing scale"></div>
+<p id="ap-note" role="status" aria-atomic="true"></p>
+<p><b>Across all settings</b> at 5 and 9 px, fine smoothing recovered 220/480 pairs and broad smoothing recovered 117/480. The advantage came entirely from 5 px. Neither filter reached 80% at both gaps.</p>
+<p>Each cutoff used 16 separate development layouts. The same 40 test layouts recur across settings. The paper below evaluates a learned detector with a different metric.</p>
+<div class="refs"><a data-study="annular-points">All failures and uncertainty</a><a data-study="annular-points-plan">AP1 protocol</a><a href="#cardiothoracic">Cardiothoracic guide</a></div>
+</section>
 <section id="drift" aria-labelledby="drift-title" hidden>
 <div class="drift-top">
 <div><div class="eyebrow">PE2 + PE3 · Porcine endoscopy · Real camera</div>

@@ -52,7 +52,7 @@ with sync_playwright() as runtime:
         assert page.locator('#organizations .row').count()==1
         page.fill('#organizations input[type=search]','')
         page.select_option('#directory select','Companies')
-        assert '33 companies' in page.inner_text('#organizations [role=status]').replace('organizations','companies')
+        assert '33 companies' in page.inner_text('#directory [role=status]').replace('organizations','companies')
         page.click('#organizations .more')
         assert page.locator('#organizations .row').count()==24
         page.select_option('#org-pick','I027')
@@ -62,19 +62,37 @@ with sync_playwright() as runtime:
         page.keyboard.press('Escape')
         page.click('.subnav [href="#models"]')
         page.wait_for_selector('#matrix .model')
-        assert page.locator('#matrix .model').count()==41
+        assert page.locator('#matrix .model').count()==42
         for index,label in enumerate(('S2M2-S','whole network','0.645','occlusion')):
             page.select_option('#stage-pick',str(index))
-            assert page.locator('#path-rows section').count()==12
+            assert page.locator('#path-rows section').count()==13
             assert label in page.inner_text('#path-rows'), (width, label)
             fits()
-        for slug,token in [('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
+        for slug,token in [('annular','0.4798'),('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
                            ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19'),('appearance','72.6'),('radius','330 of 448'),('margin','60.6%')]:
             page.locator(f'#path-rows dt a[href="#models/{slug}"]').press('Enter')
             page.wait_for_selector('#path-back')
             assert page.locator('#path-title:focus').count()==1
             assert page.locator('#path-rows dt').count()==4
             assert token in page.inner_text('#path-rows').lower()
+            if slug=='annular':
+                assert page.is_visible('#annular a[data-study="annular-points"]')
+                assert '111/240' in page.inner_text('#ap-chart')
+                assert '475/960' in page.inner_text('#ap-note')
+                assert page.locator('#ap-chart .ap-gap').count()==4
+                for m,fine,broad in [('merge',62,193),('abstain',102,90),('single',635,648),('split',34,18)]:
+                    page.select_option('#ap-measure',m)
+                    assert f'Fine {fine}/960 · Broad {broad}/960' in page.inner_text('#ap-note')
+                    fits()
+                page.select_option('#ap-measure','exact')
+                for l,fine,broad in [('even',289,228),('dim',143,106),('glare',43,49)]:
+                    page.select_option('#ap-light',l)
+                    assert f'Fine {fine}/320 · Broad {broad}/320' in page.inner_text('#ap-note')
+                    for cover in ('partial','open'):
+                        page.select_option('#ap-cover',cover)
+                        assert all(s.endswith('/40') for s in page.locator('.ap-bar b').all_text_contents())
+                        fits()
+                    page.select_option('#ap-cover','')
             if slug=='margin':
                 assert page.is_visible('#margin a[data-study="phantom-margin"]')
                 assert '1409/5536' in page.inner_text('#mg-output')
@@ -195,7 +213,7 @@ with sync_playwright() as runtime:
         assert 'leaflet' in page.inner_text('dialog')
         page.keyboard.press('Escape')
         page.select_option('#task','Robotics')
-        assert 0<page.locator('#matrix .model').count()<41
+        assert 0<page.locator('#matrix .model').count()<42
         fits()
         page.click('.subnav [href="#funding"]')
         page.wait_for_selector('#money summary')

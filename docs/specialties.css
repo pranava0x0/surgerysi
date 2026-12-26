@@ -249,3 +249,37 @@
  .mg-row>div{grid-area:2/1/3/-1}
  .mg-row small{min-width:0;margin-left:4px}
 }
+
+/* AP1 paired fields and the separate proposed outlet-identity task. */
+.ap-heart,.ur-side{margin:28px 0;background:var(--wash);padding:clamp(16px,3vw,32px);border-left:4px solid var(--accent)}
+.ap-heart svg{height:auto;stroke:none;float:right;width:32%;margin:10px 0 10px 18px}
+.ap-heart h3,.ur-side h3,#annular h3{font:500 clamp(26px,3vw,38px)/1.1 var(--serif);margin:14px 0}
+.ap-heart .refs,.ur-side .refs{margin:16px 0}
+.ur-side .path-link{color:var(--accent)}
+.ur-side .sp-rights{background:var(--paper)}
+.ur-sequence{display:flex;gap:16px;flex-wrap:wrap;margin:24px 0}
+.ur-sequence div{flex:1 1 210px;border-top:1px solid var(--accent);font-size:16px}
+.ur-sequence b{display:block;color:var(--accent);font:500 34px/1.5 var(--serif)}
+#annular{max-width:940px;margin:38px auto 52px;font-variant-numeric:tabular-nums}
+#annular p{font-size:17px;line-height:1.55}
+.ap-controls{display:flex;flex-wrap:wrap;gap:12px 20px;margin:22px 0}
+.ap-controls label{display:grid;gap:6px;font-weight:600;font-size:15px;min-width:0}
+.ap-controls select{color:#102c4c;background-color:white;font-size:16px;min-width:0;max-width:100%;padding:10px 32px 10px 10px}
+#ap-chart{background:#102c4c;color:white;padding:8px clamp(12px,3vw,30px);border-radius:6px 28px 6px 6px}
+.ap-gap{display:grid;grid-template-columns:14% 1fr;align-items:center;padding:14px 0}
+.ap-gap+.ap-gap{border-top:1px solid #668098}
+.ap-gap strong{font:500 26px var(--serif)}
+.ap-bar{display:grid;grid-template-columns:52px 1fr 76px;align-items:center;gap:10px;font-size:16px}
+.ap-bar+.ap-bar{margin-top:5px}
+.ap-bar b{text-align:right}
+.ap-bar i{background:#375473;height:10px}
+.ap-bar i:before{content:"";display:block;width:var(--rate);height:100%;background:#8ce8db}
+.ap-bar+.ap-bar i:before{background:#ffcd8b}
+#ap-note{padding:14px 18px;background:#e7effb;margin:12px 0}
+@media(max-width:580px){
+ .ap-heart svg{float:none;display:block;width:150px;margin:10px auto}
+ .ap-gap{display:block}
+ .ap-gap strong{font-size:22px;display:block;margin-bottom:6px}
+ .ap-controls label{flex:1 1 175px}
+ .ap-bar{font-size:15px;gap:5px;grid-template-columns:46px 1fr 66px}
+}

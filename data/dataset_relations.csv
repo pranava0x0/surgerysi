@@ -32,3 +32,4 @@ DR030,D035,study,D036,deposit,linked_release_unknown_overlap,,operations,No cros
 DR031,D050,PE2,D048,PE1,shared_acquisition_family,,animals,No crosswalk. Six selected 2024 members differ in bytes from all nine PE1 members. Session number 03 recurs.,S166;S167;S168;S169
 DR032,D050,PE3,D050,PE2,distinct_session,,animals,Session 11 differs from 03 and 04. No matching selected member hashes. Animal linkage unknown.,S168;S169
 DR033,D050,PE3,D048,PE1,shared_acquisition_family,,animals,No matching selected member hashes or session numbers. No animal crosswalk.,S166;S167;S168;S169
+DR034,D051,training,D053,testing,patient_disjoint,0,patients,Organizer states five test patients differ from four training patients. Stereo correspondence deleted.,S171
