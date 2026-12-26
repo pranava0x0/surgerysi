@@ -225,3 +225,5 @@ dialog h2{font-size:35px}
 }
 @media(max-width:390px){.actions{gap:12px;font-size:13px}.actions .primary{padding:12px 10px}.caption{font-size:10px}.intro p{font-size:16px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+#studies{margin-top:32px}

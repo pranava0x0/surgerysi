@@ -2,13 +2,13 @@
 
 GitHub repository: [pranava0x0/surgerysi](https://github.com/pranava0x0/surgerysi). The local project remains AISurgery.
 
-Public-source surgical AI research, with cardiac and gynecologic deep dives and an organizational/funding map. Snapshot: **2026-12-26 UTC**. All deliverables live in `/Users/pranava/Projects/AISurgery`. This is a broad narrative evidence review, not a systematic review, clinical guide or robot implementation.
+Public-source surgical AI research, with cardiac and gynecologic deep dives and an organizational/funding map. Snapshot: **2026-12-26 UTC**. This is a broad narrative evidence review, not a systematic review, clinical guide or robot implementation.
 
 The package contains **201 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
 
 ## Illustrated guide
 
-[Live beginner’s guide](https://pranava0x0.github.io/surgerysi-guide/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
+[Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
 
 ## Phase C · start here
 
