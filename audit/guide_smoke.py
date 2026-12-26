@@ -78,6 +78,21 @@ with sync_playwright() as runtime:
             assert page.locator('#path-rows a[href^="https://"]').count()
             fits()
             if slug=='drift':
+                assert page.input_value('#drift-clip')=='11'
+                assert 'Frame 527 · 256.78' in page.inner_text('#drift-gap')
+                for value in ('72.82','132.65','175.74','83.70','236.84'):
+                    assert value+' px' in page.inner_text('#drift-errors')
+                assert '0/1' in page.inner_text('#drift-guard')
+                assert page.is_visible('#drift-outside')
+                page.locator('#drift-breach').press('Enter')
+                assert 'Frame 15 · 46.65' in page.inner_text('#drift-gap')
+                page.locator('#drift-peak').press('Enter')
+                assert 'Frame 445 · 408.31' in page.inner_text('#drift-gap')
+                page.locator('.drift-pair [data-clip="04"]').press('Enter')
+                assert page.input_value('#drift-clip')=='04'
+                assert not page.is_visible('#drift-breach')
+                assert not page.is_visible('#drift-guard')
+                assert not page.is_visible('#drift-outside')
                 assert '915.69 px' in page.inner_text('#drift-errors')
                 assert 'Frame 362 · 435.39' in page.inner_text('#drift-gap')
                 page.locator('#drift-peak').press('Enter')
@@ -87,6 +102,8 @@ with sync_playwright() as runtime:
                 assert 'Frame 0 · 0.00' in page.inner_text('#drift-gap')
                 page.select_option('#drift-clip','03')
                 assert '12.42 px' in page.inner_text('#drift-errors')
+                assert not page.locator('.drift-pair [aria-pressed=true]').count()
+                assert '10 frames' not in page.inner_text('#drift-errors')
                 assert 'Frame 67 · 8.00' in page.inner_text('#drift-gap')
                 page.locator('#drift-frame').press('ArrowLeft')
                 assert 'Frame 65' in page.get_attribute('#drift-frame','aria-valuetext')
