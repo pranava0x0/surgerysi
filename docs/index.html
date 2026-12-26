@@ -12,7 +12,10 @@
 <script defer src="index-data.js?v=3"></script>
 <script defer src="atlas-data.js"></script>
 <script defer src="atlas.js"></script>
-<script defer src="guide.js?v=3"></script>
+<link rel="stylesheet" href="results.css">
+<script defer src="results-data.js"></script>
+<script defer src="results.js"></script>
+<script defer src="guide.js?v=5"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -62,13 +65,14 @@
 <details><summary>In a lab</summary><p>Researchers can film a robot working on a practice model. How often does it drop an object? How often does a person have to take over?</p></details>
 <details><summary>In a hospital</summary><p>A recording can show when a warning appeared. To find out whether the warning prevented injuries, researchers need to compare patient outcomes with and without it.</p></details>
 </div></div></div>
-<div class="wrap highlights"><a href="#funding">Robotics investments <svg><use href="#arrow"/></svg></a><a href="#models">Compare models <svg><use href="#arrow"/></svg></a><a href="#experiments">Our experiments <svg><use href="#arrow"/></svg></a></div>
+<div class="wrap highlights"><a href="#funding">Robotics investments <svg><use href="#arrow"/></svg></a><a href="#models">Compare models <svg><use href="#arrow"/></svg></a><a href="#experiments">Our model results <svg><use href="#arrow"/></svg></a></div>
 <div class="wrap section split"><div><div class="eyebrow">Quick check</div><h2>Who moves the instruments?</h2></div>
 <div><p>A robot copies the surgeon’s hand movements at a control panel. Is AI performing the operation?</p>
 <div class="options quiz"><button>Yes</button><button>No</button></div><p id="feedback" role="status"></p></div></div>
 </section>
 <section id="research" class="page wrap inner" hidden>
 <div class="eyebrow">Research</div><h1>What the studies <em>show.</em></h1>
+<div class="suggest">Our tests <a href="#experiments/heart">Bypass outcomes</a><a href="#experiments/gyn">Hysterectomy phases</a><a href="#experiments/robot">Robot failures</a></div>
 <div class="options" id="studies"><button data-study="organs">Gynecology</button><button data-study="cardiac">Heart surgery</button><button data-study="robots">Robots</button><button data-study="simulation">Simulation</button></div>
 <article class="study" id="study" aria-live="polite"></article>
 <div id="experiment" tabindex="-1" class="section split"><div><div class="eyebrow">Our experiment</div><h2>How many test videos repeat?</h2>
@@ -86,7 +90,7 @@
 <details><summary>Do video instructions cut down on calls?</summary><p>Cedars-Sinai is testing instructions delivered by AI-generated videos for people having a heart valve repaired. Researchers plan to count unplanned calls, messages and visits after surgery.</p><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://clinicaltrials.gov/study/NCT07036926">Heart valve study</a></div></details>
 <details><summary>Do highlights prevent injuries?</summary><p>A Japanese team plans to compare serious urinary tract injuries in operations with AI highlights against injuries in earlier operations. The team aimed to enroll 2,600 people. The registry gave neither a final count nor results.</p><div class="refs" data-refs="S135 S136"></div></details>
 </div></div>
-<a class="next" href="#experiments">See our experiments</a>
+<a class="next" href="#experiments">Compare our model results</a>
 <a class="next" href="#organizations">See who funds the research <svg><use href="#arrow"/></svg></a>
 </section>
 <section id="organizations" class="page wrap inner" hidden>
@@ -111,8 +115,18 @@
 <div class="directory" data-collection="orgs"></div></div>
 </section>
 <section id="experiments" class="page wrap inner" hidden>
-<div class="eyebrow">Experiments</div><h1>What gives the <em>answer away?</em></h1>
-<p class="lead">We checked answer keys, recording numbers and test lists. We never needed to watch an operation or train a model.</p>
+<div class="eyebrow">Independent experiments</div><h1>What did the <em>model see?</em></h1>
+<div class="subnav studies-nav" role="navigation" aria-label="Experiment results">
+<a href="#experiments">Video questions</a><a href="#experiments/heart">Heart surgery</a><a href="#experiments/gyn">Gynecology</a><a href="#experiments/motion">Motion</a><a href="#experiments/robot">Robot failures</a><a href="#experiments/checks">Test design</a>
+</div>
+<div id="bench">
+<div class="view-head"><h2 id="result-title"></h2><select id="result-pick" aria-label="Comparison"></select></div>
+<div id="result-body" aria-live="polite"></div>
+<div id="result-extra"></div>
+</div>
+<div id="checks" hidden>
+
+<p class="lead">Before running the models, we checked where the right answers appeared and which recordings turned up in more than one dataset.</p>
 <article class="split">
 <div><div class="eyebrow">01 &nbsp; Surgical video</div><h2>Pick A every time.</h2>
 <p>That gets 185 of 205 questions right in the expert-reviewed SurgAtlas files. You don’t even have to read the question.</p>
@@ -141,8 +155,8 @@
 <div><div class="eyebrow">04 &nbsp; Motion</div><h2>Which shape moved first?</h2>
 <p>These two clips contain exactly the same pictures in a different order. A model has to get both answers right to score a point.</p>
 <p>We generated 40 pairs and tested each with four arrangements of the answer choices. A rule that tracks the first color to move got both clips right in all 160 trials with frames in order. With the frames shuffled it solved none, even though it still got half the individual clips right.</p>
-<p>This example uses shapes. We haven’t tested a video model yet.</p>
-<div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-controls.md">Run the test</a></div></div>
+<p>We also gave two image models a sheet showing the frames in order.</p>
+<div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-controls.md">Run the test</a><a href="#experiments/motion">See the model scores</a></div></div>
 <div class="testbox"><label for="pair-order">Frame order</label><select id="pair-order"><option value="full">Original</option><option value="shuffled">Same shuffle for both clips</option></select>
 <div id="pair-panels"></div><label for="pair-frame">Frame <output id="pair-position" for="pair-frame"></output></label>
 <input id="pair-frame" type="range" min="0" max="16" value="4"><p id="pair-note" aria-live="polite"></p></div>
@@ -155,6 +169,7 @@
 <details><summary>When should an overlay disappear?</summary><p>Draw two nearly identical branches on a computer. Hide a section and ask software to place an outline on the right branch. When two locations look equally plausible, does hiding the outline cut mistakes? Count how often the software also hides a correct outline.</p><div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/robotics-investment.md">Image guidance projects and proposed tests</a></div></details>
 <details><summary>Does highlighting beat a second look?</summary><p>With a hospital partner and study approval, give readers the same time to review a clip again, with or without a highlight. Count both corrections and right answers that turn into mistakes. If the second look alone explains the gain, the highlight adds little.</p></details>
 </div></div>
+</div>
 </section>
 <section id="build" class="page wrap inner" hidden>
 <div class="eyebrow">Build a model</div><h1>How does AI <em>spot scissors?</em></h1>

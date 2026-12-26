@@ -1,7 +1,12 @@
 {
   "scope": "Exact local derived-file bytes; excludes this manifest; no original source captures",
-  "generated_utc": "2026-12-26T04:25:41.884234+00:00",
+  "generated_utc": "2026-12-26T04:52:19.124913+00:00",
   "files": [
+    {
+      "path": ".DS_Store",
+      "bytes": 6148,
+      "sha256": "b43be43639fde0224290563639420421451dc58653ed82983fe913b4a39b52a7"
+    },
     {
       "path": ".gitignore",
       "bytes": 59,
@@ -9,13 +14,13 @@
     },
     {
       "path": "PROGRESS.md",
-      "bytes": 10070,
-      "sha256": "bb0d5c8f9c6b14992b497cd3e71c160d593cac792e1cf8d8060e1bbbe8c2dd68"
+      "bytes": 11021,
+      "sha256": "adcc3d92298a4d3e9cbad1ce167f3ec34cc4b8e3ec8fcf5f19ae77b199f05b1c"
     },
     {
       "path": "README.md",
-      "bytes": 9543,
-      "sha256": "ccfc0d7c70bf665b3c96f4eacc4a0d52926cafc11a3feb6e6b9d130b52162e74"
+      "bytes": 10512,
+      "sha256": "3a06051b5df58da2e8ab0a907d61cea8f6b9bcab9be928a1cb51f1b285d145c8"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -79,8 +84,8 @@
     },
     {
       "path": "audit/guide.md",
-      "bytes": 5160,
-      "sha256": "016a89d6cbaf0ab4bde1281dbce4228bc2ee1252ab75bb88d2f9d31560d4edda"
+      "bytes": 5722,
+      "sha256": "33c2c55e19eb2caf41656a888e8e3e80aca6924cfd0693912df8588e21e7d0b2"
     },
     {
       "path": "audit/guide_index.py",
@@ -89,8 +94,8 @@
     },
     {
       "path": "audit/guide_smoke.py",
-      "bytes": 5179,
-      "sha256": "89d47da22b9b986156b94ab2095f47fcc2d869a266efe364279959b87ea5f93c"
+      "bytes": 6543,
+      "sha256": "adac7c2a4c78331c851b3b63b84b7086db44aba4bbf5ad8b10e42dc0f00ef5ba"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -273,6 +278,11 @@
       "sha256": "8a1dfe890ded2dc5b3c5e526bafd3687387beb18e8bf3692577e75d3fb641846"
     },
     {
+      "path": "audit/results.py",
+      "bytes": 5059,
+      "sha256": "e86ab610780a36b50da8f83d9eade99db57ec90c647600f7bfa5924d38dab7e9"
+    },
+    {
       "path": "audit/source-corrections.jsonl",
       "bytes": 48935,
       "sha256": "20cfb2be4cb22e96e3ec3d1e5b61055cdeba61fbef80e15cd0e1c3a0eb9f6957"
@@ -294,13 +304,13 @@
     },
     {
       "path": "audit/validation.json",
-      "bytes": 2042,
-      "sha256": "9cd3ee4756beb137d7fa09c2f4224e6782e18985822a6f2628c91cd5e4688a80"
+      "bytes": 2253,
+      "sha256": "a219580333d6e12ba46ba352878d343f7836d16d96c967778b1713f5d3f3b440"
     },
     {
       "path": "audit/validation.md",
-      "bytes": 1809,
-      "sha256": "de195d1eb52ca49cdd3b26d46395fa29a5139fa533fa74665a71b4cab12c5807"
+      "bytes": 2002,
+      "sha256": "1e4399eed4775af374fa353e12684d08e4c1fcb34e3436680d1cc3870589a14d"
     },
     {
       "path": "data/README.md",
@@ -311,6 +321,16 @@
       "path": "data/annotation_audit.csv",
       "bytes": 6256,
       "sha256": "6f1849a87797f3f2925b41d41c699276359ddb8a04d9365c0c46118021d2feb2"
+    },
+    {
+      "path": "data/cardiac_eval.csv",
+      "bytes": 10592,
+      "sha256": "65f3ba37905ebfa409347950a0326a82185246fe7c3b43ff3291ecc16d15ca41"
+    },
+    {
+      "path": "data/cardiac_shift.csv",
+      "bytes": 5520,
+      "sha256": "cfdb7015afa02f896b4fe436c4bd3fef73c98fead8ce79caab57d97c978858dc"
     },
     {
       "path": "data/choice_audit.csv",
@@ -358,9 +378,24 @@
       "sha256": "f98b54fe349e9f5977d84642ea91968df4176149d17eca7c9c6039c98919cd6d"
     },
     {
+      "path": "data/gyn_eval.csv",
+      "bytes": 5342,
+      "sha256": "28c47f553728ca69df88863a9f86cb8b1e5c445fa7b10c7ba29ecea427c3917b"
+    },
+    {
+      "path": "data/gyn_refresh.csv",
+      "bytes": 8339,
+      "sha256": "276aa7a9e31c0055bbc856f924086e8129e66a3b4ed53983ee9cfb3c79d42027"
+    },
+    {
       "path": "data/institutions.csv",
       "bytes": 33157,
       "sha256": "446ddcbf7a703530af24421009d87f3184e81c1ea2d0820aba0cc38885c2743c"
+    },
+    {
+      "path": "data/language_eval.csv",
+      "bytes": 11648,
+      "sha256": "e424290eb36e007d6f5bcdce0670762fdd947197ef68c84c975eee146e32af84"
     },
     {
       "path": "data/models.csv",
@@ -398,6 +433,11 @@
       "sha256": "9ab2f78f9ad7432ad593452bca7be998c248fdae45ba764cee434820d7964f93"
     },
     {
+      "path": "data/robot_eval.csv",
+      "bytes": 1932,
+      "sha256": "26be8f2466deff970278c464efcb41302819c1444b97c933790de5438e362ae5"
+    },
+    {
       "path": "data/simulation_runs.csv",
       "bytes": 1113,
       "sha256": "c1ec534ba76bd22732c749d93f85b644820a82a27e1292cd6af60048490f999b"
@@ -426,6 +466,21 @@
       "path": "data/study_comparison.csv",
       "bytes": 5184,
       "sha256": "24626190e03494eb06fc43053866b0fb0bd9f6ffbf211ddb1d6d7f6c033dcda8"
+    },
+    {
+      "path": "data/vision_check.csv",
+      "bytes": 491,
+      "sha256": "bc205e4871504baa302793a803fbb0abcb7f5e12b41082574a675fcb7dd6d7a2"
+    },
+    {
+      "path": "data/vision_eval.csv",
+      "bytes": 5461,
+      "sha256": "8dbfee1165e983e45fbd11fa3cf63dfd6ca9c3ca4d865455db148fba2708dcb6"
+    },
+    {
+      "path": "data/vision_format.csv",
+      "bytes": 176,
+      "sha256": "c19d901d4246416c77da9ddb2e7a509bc56c6e7c9eabbfaefc71156b3976ab6e"
     },
     {
       "path": "docs/.nojekyll",
@@ -489,8 +544,8 @@
     },
     {
       "path": "docs/guide.js",
-      "bytes": 16681,
-      "sha256": "004e1ac215ce568b671ad36b6cee9df502b81dba17fbed922040f4f93b7ed17d"
+      "bytes": 16765,
+      "sha256": "1ed82cff2cb845e6bbab8d327c2a927ae31664bbf62aa4bddf0ed32d2a625e26"
     },
     {
       "path": "docs/index-data.js",
@@ -499,8 +554,23 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 23053,
-      "sha256": "d9d86944b719da6c05cb0b47779b71e60e83707517abb9647a30580ed6625e22"
+      "bytes": 24054,
+      "sha256": "bbf4a82a30a435a3a6be0cb29c9239b8e6a8b6452e80515edf679379652699b9"
+    },
+    {
+      "path": "docs/results-data.js",
+      "bytes": 19077,
+      "sha256": "23a3e780bb9135a969c336cdd8115683dfa1ae51a4b3997f090192d0f6f73f0b"
+    },
+    {
+      "path": "docs/results.css",
+      "bytes": 3139,
+      "sha256": "f41c80063d80a3e55f7cfbe87482f1e76334c186a7a2f359538abef8dd1aa3eb"
+    },
+    {
+      "path": "docs/results.js",
+      "bytes": 23048,
+      "sha256": "f1ca6f54d8f12149479aa05370a543a360c5a101e96ae58160cbcd6b2b731183"
     },
     {
       "path": "docs/style.css",
@@ -511,6 +581,16 @@
       "path": "originals/README.md",
       "bytes": 509,
       "sha256": "8d827b14463a956d57023508a1f9a90408f7fde973e16710e50cf3eacebce184"
+    },
+    {
+      "path": "reports/cardiac-eval.md",
+      "bytes": 7117,
+      "sha256": "5cebce6a0b2539dd823598187befc4862f31501f4275156da0fede26f2fdc992"
+    },
+    {
+      "path": "reports/cardiac-shift.md",
+      "bytes": 4386,
+      "sha256": "23f2f6579f0ad8f10410fa3f952ce55b00124066df12236635e41a331a5a990b"
     },
     {
       "path": "reports/cardiac.md",
@@ -553,6 +633,16 @@
       "sha256": "f4d49019d23427ad5b3f0f260ea584fa851a5e22a8a87d72b8a8596884d92936"
     },
     {
+      "path": "reports/gyn-eval.md",
+      "bytes": 6867,
+      "sha256": "139a6327b442f469a80ff215d15ce70651a6835eedb5ac53a55b4bbaa3dc1964"
+    },
+    {
+      "path": "reports/gyn-refresh.md",
+      "bytes": 5052,
+      "sha256": "7baf863447d1a4ae5f6cfb37ffdf5db0430455c598c45e4945dff4e29770405c"
+    },
+    {
       "path": "reports/gynecology.md",
       "bytes": 21905,
       "sha256": "235b160df43f489cfea4d751a46fd951d5034c306ca05b1b00d65eb8e61001ae"
@@ -561,6 +651,11 @@
       "path": "reports/landscape.md",
       "bytes": 23059,
       "sha256": "9f54601f87e8521b6699d5c6da7b15e2ba40f628453025aa136e3c2fbe838736"
+    },
+    {
+      "path": "reports/language-eval.md",
+      "bytes": 6148,
+      "sha256": "b8604754dd5e22f3d2b890abe2eab9a7cfca34a6d50af434956b90c589f10299"
     },
     {
       "path": "reports/open-questions-and-plan.md",
@@ -599,8 +694,13 @@
     },
     {
       "path": "reports/research-agenda.md",
-      "bytes": 14059,
-      "sha256": "ee7f2c4273787dbec695f1988b558043e874e4063cb3f0b4b05dc0e140c771ad"
+      "bytes": 14204,
+      "sha256": "eb328d822308da5b882598f3bffae609b86f2ce0127c922f226dea82b570c07a"
+    },
+    {
+      "path": "reports/robot-eval.md",
+      "bytes": 5011,
+      "sha256": "e00ffe3b4305eff6d1e1d4e65e5477d4b0d4af847c9d3f4c4ebf31b63cb0308e"
     },
     {
       "path": "reports/robotics-investment.md",
@@ -613,14 +713,54 @@
       "sha256": "5d683f57918d0edd58aaae53ebee0b97bd3d919efad8b70df4c62bf7232332cb"
     },
     {
+      "path": "reports/specialty-cohorts.md",
+      "bytes": 8569,
+      "sha256": "07ecff8e7487be51d911d271acd6f5b2b609cf261ae0c7df37962ee870719353"
+    },
+    {
       "path": "reports/split-experiment.md",
       "bytes": 5539,
       "sha256": "174812913467165523cb7faf876dac0264cb6237e0f4325cad3e699ef112ec6a"
     },
     {
+      "path": "reports/vision-eval.md",
+      "bytes": 6181,
+      "sha256": "c848770abf0b133e4dec139acee8eda8e87c5e4c6d66cc5758e4e1c6646f7288"
+    },
+    {
+      "path": "research/cardiac_eval.py",
+      "bytes": 8411,
+      "sha256": "a49ca1ee5aa52c9a8c3b6624518b45d105cd7379bfaaa086455a3ec4b2b2882b"
+    },
+    {
+      "path": "research/cardiac_shift.py",
+      "bytes": 5312,
+      "sha256": "30b7b408e9239d43d025281d01ec46bf1e9782215da5c4533024de8aff6dcc3e"
+    },
+    {
       "path": "research/choice_audit.py",
       "bytes": 4924,
       "sha256": "120a458557e1cd0dbadca076214efd95bf1e6eb0544cb0579079b94fabd234d3"
+    },
+    {
+      "path": "research/gyn_eval.py",
+      "bytes": 9028,
+      "sha256": "34f9915363023f3a9ebc3f41799fd4d2fa637de5b6fda0e741e8c8889d9df698"
+    },
+    {
+      "path": "research/gyn_refresh.py",
+      "bytes": 4361,
+      "sha256": "1f83548b3ff989ac80ac0066599f8febaff81b36a0b8be622edd547ae8391785"
+    },
+    {
+      "path": "research/language_eval.py",
+      "bytes": 3220,
+      "sha256": "c8f0ed4c616b9fb1b4db150a5868e5f30f72d50a23fdf0dc640ea83f871c3e48"
+    },
+    {
+      "path": "research/language_scores.py",
+      "bytes": 4775,
+      "sha256": "cbd9bf1b7abcb7232615e37732e3b4ac389b0eaeab32dba4c6347f4fec0db7b5"
     },
     {
       "path": "research/overlap.py",
@@ -648,6 +788,16 @@
       "sha256": "4330291f228efd1318dd6ad07edd7b12b4385794caedad2e01bd185899c7756d"
     },
     {
+      "path": "research/robot_eval.py",
+      "bytes": 9248,
+      "sha256": "47616663fa6d369f0ceef55a5504c2bb014e3516db043e780339665e960f855a"
+    },
+    {
+      "path": "research/specialty_items.py",
+      "bytes": 6975,
+      "sha256": "14fe7d45fb78d39c906edd0b6296d7bf8cdad1829d023b3acc257090ad909063"
+    },
+    {
       "path": "research/split_tradeoff.py",
       "bytes": 6201,
       "sha256": "181ee07d4b5511650e42bac2e9843120d3ccea5c3be74098e0395804a920e1f1"
@@ -656,6 +806,21 @@
       "path": "research/verify.py",
       "bytes": 3489,
       "sha256": "a0836b9026410585d562bf9e09e71438fa0d955c05572b03e9b2ccf29e5dd88c"
+    },
+    {
+      "path": "research/vision_check.py",
+      "bytes": 2075,
+      "sha256": "85b9fcbc44edd82dbb5cc88ca4bbf4bd92ff7c9e46196926929dcd4a6ff211fa"
+    },
+    {
+      "path": "research/vision_eval.py",
+      "bytes": 5133,
+      "sha256": "7c846aea956ab5da8bf32c4b9d0ea4e9b7d4ac41a3b5dbd2abb792f615415ccf"
+    },
+    {
+      "path": "research/vision_format.py",
+      "bytes": 3567,
+      "sha256": "3df00bf3a1a4f21c93811d8e82ed841b33f61f3458c0d596b1993a682d5afb7a"
     }
   ]
 }

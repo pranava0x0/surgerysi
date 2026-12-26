@@ -4,7 +4,7 @@
 
 **First project to build** · A small test suite that measures how much the video actually helps. Then apply the same idea to robot recordings. Does the movement reveal an impending failure, or does the file name give away the result? Both can be investigated before working with a hospital.
 
-These are exploratory calculations and proposed experiments as of December 26, 2026. We examined public annotations and file metadata. No models trained, no video downloaded, no patient records used.
+This initial plan used public annotations and file metadata. We subsequently ran [surgical questions without video](language-eval.md), [paired motion tests](vision-eval.md) and [failure prediction on practice recordings](robot-eval.md). The [bypass](cardiac-eval.md) and [hysterectomy](gyn-eval.md) studies test what simpler inputs can predict.
 
 ## What the answer key reveals
 
