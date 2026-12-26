@@ -414,11 +414,11 @@
       "project_or_product": "SRT-H; EchoNet; AIR; SAVE participants",
       "evidence_stage": "mixed_research_stages",
       "evidence_date": "2026-08-06",
-      "funding_reference": "F019",
-      "people_reference": "P023;P024",
+      "funding_reference": "F019;F031",
+      "people_reference": "P023;P024;P074",
       "open_question": "Keep distinct projects and evidence units separate.",
-      "source_ids": "S006;S032;S091;E024",
-      "snapshot_date": "2026-12-25"
+      "source_ids": "S006;S032;S091;E024;E059",
+      "snapshot_date": "2026-12-26"
     },
     {
       "institution_id": "I029",
@@ -819,26 +819,26 @@
       "project_or_product": "AIR",
       "evidence_stage": "funded_research",
       "evidence_date": "2026-08-06",
-      "funding_reference": "F019",
-      "people_reference": "",
+      "funding_reference": "F019;F029",
+      "people_reference": "P072",
       "open_question": "Milestones remain future research commitments.",
-      "source_ids": "S091",
-      "snapshot_date": "2026-12-25"
+      "source_ids": "S091;E057",
+      "snapshot_date": "2026-12-26"
     },
     {
       "institution_id": "I056",
       "name": "University of California Berkeley",
       "organization_type": "university",
       "geography": "US",
-      "role_and_specialty": "AIR microbot performer",
+      "role_and_specialty": "FLEX-AIR endonasal robotics research",
       "project_or_product": "AIR",
       "evidence_stage": "funded_research",
       "evidence_date": "2026-08-06",
-      "funding_reference": "F019",
-      "people_reference": "",
+      "funding_reference": "F019;F032",
+      "people_reference": "P075",
       "open_question": "No clinical benefit inferred.",
-      "source_ids": "S091",
-      "snapshot_date": "2026-12-25"
+      "source_ids": "S091;E060",
+      "snapshot_date": "2026-12-26"
     },
     {
       "institution_id": "I057",
@@ -849,11 +849,11 @@
       "project_or_product": "AIR",
       "evidence_stage": "funded_research",
       "evidence_date": "2026-08-06",
-      "funding_reference": "F019",
-      "people_reference": "",
+      "funding_reference": "F019;F030",
+      "people_reference": "P073",
       "open_question": "Planned public release is not confirmed availability.",
-      "source_ids": "S091",
-      "snapshot_date": "2026-12-25"
+      "source_ids": "S091;E058",
+      "snapshot_date": "2026-12-26"
     },
     {
       "institution_id": "I058",
@@ -864,11 +864,11 @@
       "project_or_product": "AIR",
       "evidence_stage": "funded_research",
       "evidence_date": "2026-08-06",
-      "funding_reference": "F019",
-      "people_reference": "",
+      "funding_reference": "F019;F026",
+      "people_reference": "P069",
       "open_question": "Program award does not authorize autonomous clinical use.",
-      "source_ids": "S091",
-      "snapshot_date": "2026-12-25"
+      "source_ids": "S091;E054",
+      "snapshot_date": "2026-12-26"
     },
     {
       "institution_id": "I059",
@@ -879,11 +879,11 @@
       "project_or_product": "AIR",
       "evidence_stage": "funded_research",
       "evidence_date": "2026-08-06",
-      "funding_reference": "F019",
-      "people_reference": "",
+      "funding_reference": "F019;F027",
+      "people_reference": "P070",
       "open_question": "Separate experimental system from marketed imaging.",
-      "source_ids": "S091",
-      "snapshot_date": "2026-12-25"
+      "source_ids": "S091;E055",
+      "snapshot_date": "2026-12-26"
     },
     {
       "institution_id": "I060",
@@ -894,11 +894,11 @@
       "project_or_product": "AIR",
       "evidence_stage": "funded_research",
       "evidence_date": "2026-08-06",
-      "funding_reference": "F019",
-      "people_reference": "",
-      "open_question": "No per-performer award amount established.",
-      "source_ids": "S091",
-      "snapshot_date": "2026-12-25"
+      "funding_reference": "F019;F028",
+      "people_reference": "P071",
+      "open_question": "Milestones and disbursement unknown.",
+      "source_ids": "S091;E056",
+      "snapshot_date": "2026-12-26"
     },
     {
       "institution_id": "I061",
@@ -2324,6 +2324,66 @@
       "open_question": "Dataset permission and annotation reliability unresolved.",
       "source_ids": "S107;S108",
       "snapshot_date": "2026-12-25"
+    },
+    {
+      "institution_id": "I157",
+      "name": "Jmees",
+      "organization_type": "company",
+      "geography": "Japan",
+      "role_and_specialty": "SurVis-Hys developer and registry co-sponsor",
+      "project_or_product": "SurVis-Hys / UMIN000060173",
+      "evidence_stage": "registered_study",
+      "evidence_date": "2026-12-07",
+      "funding_reference": "",
+      "people_reference": "",
+      "open_question": "Clinical outcomes unpublished in record.",
+      "source_ids": "S135;E052;S136",
+      "snapshot_date": "2026-12-26"
+    },
+    {
+      "institution_id": "I158",
+      "name": "National Cancer Center Hospital East",
+      "organization_type": "healthcare",
+      "geography": "Japan",
+      "role_and_specialty": "Co-development and study sponsor institution",
+      "project_or_product": "SurVis-Hys / UMIN000060173",
+      "evidence_stage": "registered_study",
+      "evidence_date": "2026-12-07",
+      "funding_reference": "",
+      "people_reference": "",
+      "open_question": "Clinical outcomes unpublished in record.",
+      "source_ids": "E052;S135",
+      "snapshot_date": "2026-12-26"
+    },
+    {
+      "institution_id": "I159",
+      "name": "Showa Medical University",
+      "organization_type": "university",
+      "geography": "Japan",
+      "role_and_specialty": "Hysterectomy AI study sponsor institution",
+      "project_or_product": "SurVis-Hys / UMIN000060173",
+      "evidence_stage": "registered_study",
+      "evidence_date": "2026-12-07",
+      "funding_reference": "",
+      "people_reference": "",
+      "open_question": "Clinical outcomes unpublished in record.",
+      "source_ids": "S135",
+      "snapshot_date": "2026-12-26"
+    },
+    {
+      "institution_id": "I160",
+      "name": "Japan Agency for Medical Research and Development",
+      "organization_type": "public_research_funder",
+      "geography": "Japan",
+      "role_and_specialty": "AMED study funding source",
+      "project_or_product": "SurVis-Hys / UMIN000060173",
+      "evidence_stage": "registered_study",
+      "evidence_date": "2026-12-07",
+      "funding_reference": "",
+      "people_reference": "",
+      "open_question": "Clinical outcomes unpublished in record.",
+      "source_ids": "S135",
+      "snapshot_date": "2026-12-26"
     }
   ],
   "people": [
@@ -2938,6 +2998,69 @@
       "why_relevant": "Comparative evidence synthesis",
       "role_date": "2026-06-17",
       "source_ids": "S113"
+    },
+    {
+      "person_id": "P069",
+      "name": "Kerstin Mueller",
+      "organization_ids": "I058",
+      "public_role_at_source_date": "AIR principal investigator on ARIES",
+      "why_relevant": "Award directory lists Siemens Healthineers Endovascular Robotics",
+      "role_date": "2026-08-04",
+      "source_ids": "E054"
+    },
+    {
+      "person_id": "P070",
+      "name": "Alexandru Patriciu",
+      "organization_ids": "I059",
+      "public_role_at_source_date": "AIR principal investigator on A-RISE",
+      "why_relevant": "Award directory lists Philips North America",
+      "role_date": "2026-07-14",
+      "source_ids": "E055"
+    },
+    {
+      "person_id": "P071",
+      "name": "Yoonho Kim",
+      "organization_ids": "I060",
+      "public_role_at_source_date": "AIR principal investigator on Magnetic soft-continuum robots",
+      "why_relevant": "Award directory lists Magnendo",
+      "role_date": "2026-07-24",
+      "source_ids": "E056"
+    },
+    {
+      "person_id": "P072",
+      "name": "Tania Morimoto",
+      "organization_ids": "I055",
+      "public_role_at_source_date": "AIR principal investigator on Soft growing robot",
+      "why_relevant": "Award directory lists UC San Diego",
+      "role_date": "2026-07-08",
+      "source_ids": "E057"
+    },
+    {
+      "person_id": "P073",
+      "name": "Rachel Clipp",
+      "organization_ids": "I057",
+      "public_role_at_source_date": "AIR principal investigator on TAIR testbed",
+      "why_relevant": "Award directory lists Kitware",
+      "role_date": "2026-06-30",
+      "source_ids": "E058"
+    },
+    {
+      "person_id": "P074",
+      "name": "Renee Zhao",
+      "organization_ids": "I028",
+      "public_role_at_source_date": "AIR principal investigator on M3bot",
+      "why_relevant": "Award directory lists Stanford",
+      "role_date": "2026-06-30",
+      "source_ids": "E059"
+    },
+    {
+      "person_id": "P075",
+      "name": "Ronald Fearing",
+      "organization_ids": "I056",
+      "public_role_at_source_date": "AIR principal investigator on FLEX-AIR",
+      "why_relevant": "Award directory lists UC Berkeley",
+      "role_date": "2026-06-30",
+      "source_ids": "E060"
     }
   ],
   "funding": [
@@ -3223,7 +3346,7 @@
       "funder_names": "ARPA-H",
       "transaction_status": "conditional_on_milestones",
       "overlap_parent_funding_id": "",
-      "scope_notes": "AIR five-year program; no per-team allocations or disbursements verified.",
+      "scope_notes": "Program commitment. Seven individual award ceilings total USD 183.5m versus USD 175.3m program announcement. Unreconciled, never add parent and components.",
       "source_ids": "S091"
     },
     {
@@ -3315,6 +3438,111 @@
       "overlap_parent_funding_id": "",
       "scope_notes": "DAIOR22-FAI1-0001; IHU10-IAHU-02; ENACT23-IACL-0004 per repository.",
       "source_ids": "S025"
+    },
+    {
+      "funding_id": "F026",
+      "recipient_id": "I058",
+      "announcement_date": "",
+      "event_type": "program_award_ceiling",
+      "amount": "31100000",
+      "currency": "USD",
+      "amount_qualifier": "up_to",
+      "reported_alternate_amount": "",
+      "funder_names": "ARPA-H",
+      "transaction_status": "award_directory",
+      "overlap_parent_funding_id": "F019",
+      "scope_notes": "ARIES / Siemens Healthineers Endovascular Robotics. Start 2026-08-04. Ceiling, payments unverified.",
+      "source_ids": "E054"
+    },
+    {
+      "funding_id": "F027",
+      "recipient_id": "I059",
+      "announcement_date": "",
+      "event_type": "program_award_ceiling",
+      "amount": "33700000",
+      "currency": "USD",
+      "amount_qualifier": "up_to",
+      "reported_alternate_amount": "",
+      "funder_names": "ARPA-H",
+      "transaction_status": "award_directory",
+      "overlap_parent_funding_id": "F019",
+      "scope_notes": "A-RISE / Philips North America. Start 2026-07-14. Ceiling, payments unverified.",
+      "source_ids": "E055"
+    },
+    {
+      "funding_id": "F028",
+      "recipient_id": "I060",
+      "announcement_date": "",
+      "event_type": "program_award_ceiling",
+      "amount": "32000000",
+      "currency": "USD",
+      "amount_qualifier": "up_to",
+      "reported_alternate_amount": "",
+      "funder_names": "ARPA-H",
+      "transaction_status": "award_directory",
+      "overlap_parent_funding_id": "F019",
+      "scope_notes": "Magnetic soft-continuum robots / Magnendo. Start 2026-07-24. Ceiling, payments unverified.",
+      "source_ids": "E056"
+    },
+    {
+      "funding_id": "F029",
+      "recipient_id": "I055",
+      "announcement_date": "",
+      "event_type": "program_award_ceiling",
+      "amount": "22900000",
+      "currency": "USD",
+      "amount_qualifier": "up_to",
+      "reported_alternate_amount": "",
+      "funder_names": "ARPA-H",
+      "transaction_status": "award_directory",
+      "overlap_parent_funding_id": "F019",
+      "scope_notes": "Soft growing robot / UC San Diego. Start 2026-07-08. Ceiling, payments unverified.",
+      "source_ids": "E057"
+    },
+    {
+      "funding_id": "F030",
+      "recipient_id": "I057",
+      "announcement_date": "",
+      "event_type": "program_award_ceiling",
+      "amount": "17500000",
+      "currency": "USD",
+      "amount_qualifier": "up_to",
+      "reported_alternate_amount": "",
+      "funder_names": "ARPA-H",
+      "transaction_status": "award_directory",
+      "overlap_parent_funding_id": "F019",
+      "scope_notes": "TAIR testbed / Kitware. Start 2026-06-30. Ceiling, payments unverified.",
+      "source_ids": "E058"
+    },
+    {
+      "funding_id": "F031",
+      "recipient_id": "I028",
+      "announcement_date": "",
+      "event_type": "program_award_ceiling",
+      "amount": "27000000",
+      "currency": "USD",
+      "amount_qualifier": "up_to",
+      "reported_alternate_amount": "",
+      "funder_names": "ARPA-H",
+      "transaction_status": "award_directory",
+      "overlap_parent_funding_id": "F019",
+      "scope_notes": "M3bot / Stanford. Start 2026-06-30. Ceiling, payments unverified.",
+      "source_ids": "E059"
+    },
+    {
+      "funding_id": "F032",
+      "recipient_id": "I056",
+      "announcement_date": "2026-08-25",
+      "event_type": "program_award_ceiling",
+      "amount": "19300000",
+      "currency": "USD",
+      "amount_qualifier": "up_to",
+      "reported_alternate_amount": "",
+      "funder_names": "ARPA-H",
+      "transaction_status": "award_directory",
+      "overlap_parent_funding_id": "F019",
+      "scope_notes": "FLEX-AIR start 2026-06-30. Scale per recipient E061. Directory entry lacks multiplier.",
+      "source_ids": "E060;E061"
     }
   ],
   "edges": [
@@ -5671,6 +5899,204 @@
       "funding_id": "",
       "description": "Cardiac risk systematic-review author",
       "source_ids": "S113"
+    },
+    {
+      "edge_id": "R215",
+      "source_entity_id": "I049",
+      "target_entity_id": "I058",
+      "relation": "individual_award_ceiling",
+      "date": "",
+      "status": "award_directory",
+      "funding_id": "F026",
+      "description": "",
+      "source_ids": "E054"
+    },
+    {
+      "edge_id": "R216",
+      "source_entity_id": "I049",
+      "target_entity_id": "I059",
+      "relation": "individual_award_ceiling",
+      "date": "",
+      "status": "award_directory",
+      "funding_id": "F027",
+      "description": "",
+      "source_ids": "E055"
+    },
+    {
+      "edge_id": "R217",
+      "source_entity_id": "I049",
+      "target_entity_id": "I060",
+      "relation": "individual_award_ceiling",
+      "date": "",
+      "status": "award_directory",
+      "funding_id": "F028",
+      "description": "",
+      "source_ids": "E056"
+    },
+    {
+      "edge_id": "R218",
+      "source_entity_id": "I049",
+      "target_entity_id": "I055",
+      "relation": "individual_award_ceiling",
+      "date": "",
+      "status": "award_directory",
+      "funding_id": "F029",
+      "description": "",
+      "source_ids": "E057"
+    },
+    {
+      "edge_id": "R219",
+      "source_entity_id": "I049",
+      "target_entity_id": "I057",
+      "relation": "individual_award_ceiling",
+      "date": "",
+      "status": "award_directory",
+      "funding_id": "F030",
+      "description": "",
+      "source_ids": "E058"
+    },
+    {
+      "edge_id": "R220",
+      "source_entity_id": "I049",
+      "target_entity_id": "I028",
+      "relation": "individual_award_ceiling",
+      "date": "",
+      "status": "award_directory",
+      "funding_id": "F031",
+      "description": "",
+      "source_ids": "E059"
+    },
+    {
+      "edge_id": "R221",
+      "source_entity_id": "I049",
+      "target_entity_id": "I056",
+      "relation": "individual_award_ceiling",
+      "date": "2026-08-25",
+      "status": "award_directory",
+      "funding_id": "F032",
+      "description": "",
+      "source_ids": "E060;E061"
+    },
+    {
+      "edge_id": "R222",
+      "source_entity_id": "P069",
+      "target_entity_id": "I058",
+      "relation": "public_professional_involvement",
+      "date": "2026-08-04",
+      "status": "role_at_source_date",
+      "funding_id": "",
+      "description": "AIR principal investigator on ARIES",
+      "source_ids": "E054"
+    },
+    {
+      "edge_id": "R223",
+      "source_entity_id": "P070",
+      "target_entity_id": "I059",
+      "relation": "public_professional_involvement",
+      "date": "2026-07-14",
+      "status": "role_at_source_date",
+      "funding_id": "",
+      "description": "AIR principal investigator on A-RISE",
+      "source_ids": "E055"
+    },
+    {
+      "edge_id": "R224",
+      "source_entity_id": "P071",
+      "target_entity_id": "I060",
+      "relation": "public_professional_involvement",
+      "date": "2026-07-24",
+      "status": "role_at_source_date",
+      "funding_id": "",
+      "description": "AIR principal investigator on Magnetic soft-continuum robots",
+      "source_ids": "E056"
+    },
+    {
+      "edge_id": "R225",
+      "source_entity_id": "P072",
+      "target_entity_id": "I055",
+      "relation": "public_professional_involvement",
+      "date": "2026-07-08",
+      "status": "role_at_source_date",
+      "funding_id": "",
+      "description": "AIR principal investigator on Soft growing robot",
+      "source_ids": "E057"
+    },
+    {
+      "edge_id": "R226",
+      "source_entity_id": "P073",
+      "target_entity_id": "I057",
+      "relation": "public_professional_involvement",
+      "date": "2026-06-30",
+      "status": "role_at_source_date",
+      "funding_id": "",
+      "description": "AIR principal investigator on TAIR testbed",
+      "source_ids": "E058"
+    },
+    {
+      "edge_id": "R227",
+      "source_entity_id": "P074",
+      "target_entity_id": "I028",
+      "relation": "public_professional_involvement",
+      "date": "2026-06-30",
+      "status": "role_at_source_date",
+      "funding_id": "",
+      "description": "AIR principal investigator on M3bot",
+      "source_ids": "E059"
+    },
+    {
+      "edge_id": "R228",
+      "source_entity_id": "P075",
+      "target_entity_id": "I056",
+      "relation": "public_professional_involvement",
+      "date": "2026-06-30",
+      "status": "role_at_source_date",
+      "funding_id": "",
+      "description": "AIR principal investigator on FLEX-AIR",
+      "source_ids": "E060"
+    },
+    {
+      "edge_id": "R229",
+      "source_entity_id": "I157",
+      "target_entity_id": "I158",
+      "relation": "joint_development",
+      "date": "",
+      "status": "manufacturer_report",
+      "funding_id": "",
+      "description": "SurVis-Hys development",
+      "source_ids": "E052"
+    },
+    {
+      "edge_id": "R230",
+      "source_entity_id": "I159",
+      "target_entity_id": "I158",
+      "relation": "study_sponsor_institutions",
+      "date": "2026-12-07",
+      "status": "registry",
+      "funding_id": "",
+      "description": "UMIN000060173",
+      "source_ids": "S135"
+    },
+    {
+      "edge_id": "R231",
+      "source_entity_id": "I157",
+      "target_entity_id": "I159",
+      "relation": "study_cosponsor",
+      "date": "2026-12-07",
+      "status": "registry",
+      "funding_id": "",
+      "description": "UMIN000060173",
+      "source_ids": "S135"
+    },
+    {
+      "edge_id": "R232",
+      "source_entity_id": "I160",
+      "target_entity_id": "I159",
+      "relation": "study_funding_source",
+      "date": "2026-12-07",
+      "status": "registry",
+      "funding_id": "",
+      "description": "UMIN000060173 study funding. Allocation unknown.",
+      "source_ids": "S135"
     }
   ],
   "sources": {
@@ -5689,8 +6115,8 @@
     "S003": {
       "title": "Frontier-model surgical benchmarks",
       "url": "https://veridienlabs.com/benchmarks/",
-      "access": "read_then_recheck_failed",
-      "scope": "selected_sections"
+      "access": "read_direct_http_after_reader_failure",
+      "scope": "scorecards_and_grading_notes"
     },
     "S004": {
       "title": "Isaac for Healthcare",
@@ -6343,8 +6769,8 @@
     "S112": {
       "title": "Deep learning-based recognition model for surgical phases of minimally invasive hysterectomy: A multicentre retrospective study",
       "url": "https://www.medrxiv.org/content/10.64898/2026.05.13.26353100v1.full",
-      "access": "inaccessible_direct",
-      "scope": "primary_index_selected_sections"
+      "access": "read_direct_http",
+      "scope": "selected_full_text"
     },
     "S113": {
       "title": "Comparison Between Artificial Intelligence-Based Models and Traditional Risk Scores for Predicting Risks in Adult Cardiothoracic Surgery: A Systematic Review",
@@ -6373,8 +6799,8 @@
     "S117": {
       "title": "GynSurg repository metadata and split-generator directory",
       "url": "https://github.com/Sahar-Nasiri/GynSurg/tree/main/Semantic_Segmentation_Dataset",
-      "access": "read_directory_code_inaccessible",
-      "scope": "metadata_only"
+      "access": "read_github_api",
+      "scope": "three_segmentation_generators"
     },
     "S118": {
       "title": "Vision-language foundation model for echocardiogram interpretation",
@@ -6397,20 +6823,122 @@
     "S121": {
       "title": "Assessment of Artificial Intelligence Algorithms for ROTEM",
       "url": "https://clinicaltrials.gov/study/NCT07043556",
-      "access": "direct_shell_or_challenge_api_failed",
-      "scope": "primary_index_selected_sections"
+      "access": "read_api_v2",
+      "scope": "selected_registry_fields"
     },
     "S122": {
       "title": "Research and Application of Ultrasonic Intelligent Diagnosis System for Ovarian Mass",
       "url": "https://clinicaltrials.gov/study/NCT06528236",
-      "access": "direct_shell_or_challenge_api_failed",
-      "scope": "primary_index_selected_sections"
+      "access": "read_api_v2",
+      "scope": "selected_registry_fields"
     },
     "S123": {
-      "title": "AURORA: AI-based responder and risk assessment in cardiac surgery",
+      "title": "Artificial Intelligence for Ulinastatin Responder Outcome & Risk Assessment in CPB",
       "url": "https://clinicaltrials.gov/study/NCT07583290",
-      "access": "direct_shell_or_challenge_api_failed",
-      "scope": "primary_index_selected_sections"
+      "access": "read_api_v2",
+      "scope": "selected_registry_fields"
+    },
+    "S124": {
+      "title": "CAMMA overlap resources, pinned",
+      "url": "https://github.com/CAMMA-public/camma_dataset_overlaps/tree/8347b9f4cb02ebe739747903e6eada272ee9d25e/resources",
+      "access": "read",
+      "scope": "four_json_tables"
+    },
+    "S125": {
+      "title": "CholecT50 PyTorch split loader",
+      "url": "https://github.com/CAMMA-public/cholect50/blob/354020eb217086a07be4b225d803c7fea7760b7a/dataloader_pth.py",
+      "access": "read",
+      "scope": "selected_code"
+    },
+    "S126": {
+      "title": "SharpSurg",
+      "url": "https://arxiv.org/abs/2612.09684v1",
+      "access": "read",
+      "scope": "abstract"
+    },
+    "S127": {
+      "title": "Counterfactual action faithfulness in surgical world models",
+      "url": "https://arxiv.org/abs/2612.25474v1",
+      "access": "read",
+      "scope": "abstract"
+    },
+    "S128": {
+      "title": "SurgCheck",
+      "url": "https://arxiv.org/abs/2605.01911v2",
+      "access": "read",
+      "scope": "abstract"
+    },
+    "S129": {
+      "title": "Surg-R1 and SurgBench",
+      "url": "https://arxiv.org/abs/2603.12430v1",
+      "access": "read",
+      "scope": "abstract"
+    },
+    "S130": {
+      "title": "SurgAtlas",
+      "url": "https://arxiv.org/abs/2606.25905v2",
+      "access": "read",
+      "scope": "abstract"
+    },
+    "S131": {
+      "title": "FoMo-FD failure detection",
+      "url": "https://arxiv.org/abs/2607.27511v2",
+      "access": "read",
+      "scope": "abstract"
+    },
+    "S132": {
+      "title": "Clinically deployed AI in minimally invasive and robot-assisted surgery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159751/",
+      "access": "read",
+      "scope": "abstract"
+    },
+    "S133": {
+      "title": "CAMERA cardiac skill assessment protocol",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887455/",
+      "access": "read",
+      "scope": "abstract_via_europe_pmc_xml"
+    },
+    "S134": {
+      "title": "Segmentation of cardiac anatomy in open-heart surgery",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13442487/",
+      "access": "read",
+      "scope": "abstract_via_europe_pmc_xml"
+    },
+    "S135": {
+      "title": "Japanese multicenter hysterectomy study UMIN000060173",
+      "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000068776",
+      "access": "read",
+      "scope": "selected_fields"
+    },
+    "S136": {
+      "title": "SurVis-Hys Japanese device labeling",
+      "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01",
+      "access": "read",
+      "scope": "Japanese_selected_sections"
+    },
+    "S137": {
+      "title": "SurVis-Pel Japanese device labeling",
+      "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30700BZX00342000_A_01_01",
+      "access": "read",
+      "scope": "Japanese_selected_sections"
+    },
+    "S138": {
+      "title": "Human subject research decision charts",
+      "url": "https://www.hhs.gov/ohrp/regulations-and-policy/decision-charts-2018/index.html",
+      "access": "read",
+      "scope": "selected_sections"
+    },
+    "S139": {
+      "title": "ClinicalTrials.gov broad surgical AI metadata screen",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%28%22artificial+intelligence%22+OR+%22deep+learning%22+OR+%22computer+vision%22%29+AND+%28%22laparoscopic%22+OR+%22robotic+surgery%22+OR+%22cardiac+surgery%22+OR+hysterectomy%29",
+      "access": "read",
+      "scope": "structured_fields"
+    },
+    "S140": {
+      "title": "Hysterectomy organ recognition reader study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13105684/",
+      "access": "read",
+      "scope": "selected_full_text"
     },
     "E001": {
       "title": "Moon Surgical financing and board",
@@ -6677,16 +7205,16 @@
       "scope": "indexed_abstract_and_metadata"
     },
     "E045": {
-      "title": "Expand URO ClinicalTrials.gov record access checkpoint",
+      "title": "Medtronic Hugo™ Robotic Assisted Surgery (RAS) System in Urologic Surgery (Expand URO)",
       "url": "https://clinicaltrials.gov/study/NCT05696444",
-      "access": "shell_only_api_unavailable",
-      "scope": "shell_only"
+      "access": "read_api_v2",
+      "scope": "selected_registry_fields"
     },
     "E046": {
-      "title": "Product Surveillance Registry ClinicalTrials.gov access checkpoint",
+      "title": "Product Surveillance Registry",
       "url": "https://clinicaltrials.gov/study/NCT01524276",
-      "access": "shell_only_api_unavailable",
-      "scope": "shell_only"
+      "access": "read_api_v2",
+      "scope": "selected_registry_fields"
     },
     "E047": {
       "title": "MIRA K260817 clinical evidence second-pass appraisal",
@@ -6717,6 +7245,66 @@
       "url": "https://bjui-journals.onlinelibrary.wiley.com/doi/10.1111/bju.70314",
       "access": "indexed_primary",
       "scope": "indexed_metadata"
+    },
+    "E052": {
+      "title": "SurVis-Hys product claims",
+      "url": "https://www.jmees-inc.com/en/products/survis-hys/",
+      "access": "read",
+      "scope": "selected_sections"
+    },
+    "E053": {
+      "title": "Touch Surgery Performance Insights",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/specialties/touch-surgery/performance-insights.html",
+      "access": "read",
+      "scope": "selected_sections"
+    },
+    "E054": {
+      "title": "AIR award ARIES",
+      "url": "https://arpa-h.gov/explore-funding/awards/4652",
+      "access": "read",
+      "scope": "award_fields"
+    },
+    "E055": {
+      "title": "AIR award A-RISE",
+      "url": "https://arpa-h.gov/explore-funding/awards/4653",
+      "access": "read",
+      "scope": "award_fields"
+    },
+    "E056": {
+      "title": "AIR award Magnetic soft-continuum robots",
+      "url": "https://arpa-h.gov/explore-funding/awards/4654",
+      "access": "read",
+      "scope": "award_fields"
+    },
+    "E057": {
+      "title": "AIR award Soft growing robot",
+      "url": "https://arpa-h.gov/explore-funding/awards/4655",
+      "access": "read",
+      "scope": "award_fields"
+    },
+    "E058": {
+      "title": "AIR award TAIR testbed",
+      "url": "https://arpa-h.gov/explore-funding/awards/4656",
+      "access": "read",
+      "scope": "award_fields"
+    },
+    "E059": {
+      "title": "AIR award M3bot",
+      "url": "https://arpa-h.gov/explore-funding/awards/4657",
+      "access": "read",
+      "scope": "award_fields"
+    },
+    "E060": {
+      "title": "AIR award FLEX-AIR",
+      "url": "https://arpa-h.gov/explore-funding/awards/4658",
+      "access": "read",
+      "scope": "award_fields"
+    },
+    "E061": {
+      "title": "Berkeley FLEX-AIR award",
+      "url": "https://engineering.berkeley.edu/news/2026/08/berkeley-researchers-receive-arpa-h-award/",
+      "access": "read",
+      "scope": "selected_sections"
     }
   }
 }

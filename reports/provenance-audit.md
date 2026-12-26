@@ -2,6 +2,8 @@
 
 Updated 25 December 2026. This audit examines published metadata, not patient files, images or videos. The [dataset relations](../data/dataset_relations.csv), [source relations](../data/source_relations.csv), [annotation audit](../data/annotation_audit.csv) and [study comparisons](../data/study_comparison.csv) answer different questions. The frozen [first-pass index](../audit/phase1-snapshot/snapshot-index.json) preserves the initial four-row audit.
 
+See the [split stress test](split-experiment.md) for an independent recalculation and the cost of preserving every test split.
+
 ## Completed checks
 
 The dataset relation table contains 29 records: the full 27-pair CAMMA split matrix, the GLENDA–ENID derivative relation and the Cholec80–M2CAI source-component relation. Zero counts were retained. The CAMMA matrix has three dataset-pair groups, each with all nine train/validation/test combinations. Its split definitions must be retained when interpreting the counts; a later release may differ. [S062](https://github.com/CAMMA-public/camma_dataset_overlaps) [S086](https://ftp.itec.aau.at/datasets/ENID/index.html)
@@ -25,7 +27,7 @@ The source table identifies repeated artifacts from the same study. A journal pa
 |---|---|---|
 | Is the independent unit identified? | TMVP provides patient/video correspondence in indexed methods; several other resources primarily count clips, images or episodes | Preserve all units separately; do not infer patients from frames [S106](https://openreview.net/pdf/ac145a17582c8b255095a2f143d9d915279757c1.pdf) |
 | Are labels reproducible across observers? | ASOCA specifies three-expert majority voting; several resources describe expert annotation or consensus | Seek quantitative agreement and disagreement handling; consensus alone is insufficient [S116](https://reshare.ukdataservice.ac.uk/855916/) |
-| Does a public repository verify the split? | GynSurg exposes split-generator filenames, but their bodies were inaccessible | Record grouping as unverified; do not infer from filenames [S117](https://github.com/Sahar-Nasiri/GynSurg/tree/main/Semantic_Segmentation_Dataset) |
+| Does a public repository verify the split? | Three segmentation generators shuffle directories before splitting | Actual assignments and cross-task identity unresolved [S117](https://github.com/Sahar-Nasiri/GynSurg/tree/main/Semantic_Segmentation_Dataset) |
 | Does evaluation receive extra information? | GynSurg includes reference-mask centroid prompts | Compare prompt-assisted and automatic settings separately [S107](https://arxiv.org/html/2506.11356v1) |
 | Does multi-institutional collection establish an external test? | The Japanese preprint reports institutional separation; the instrument study reports a third-center test | Verify held-out-site membership, full sample flow and whether tuning used the external set [S112](https://www.medrxiv.org/content/10.64898/2026.05.13.26353100v1.full) [S110](https://pubmed.ncbi.nlm.nih.gov/40503769/) |
 | Is a public resource freely reusable? | GynSurg has inconsistent license text; ASOCA files require permission; EchoCLIP has a restricted academic license | Audit data, weights, code and derivative rights independently [S108](https://ftp.itec.aau.at/datasets/GynSurge/) [S116](https://reshare.ukdataservice.ac.uk/855916/) [S119](https://github.com/echonet/echo_CLIP/blob/main/LICENSE) |

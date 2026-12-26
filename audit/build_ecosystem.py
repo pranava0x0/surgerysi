@@ -32,6 +32,11 @@ aliases={'NVentures':'I025','Stryker':'I005','Mayo Clinic':'I037','NIH':'I050','
 normalized={'Sofinnova MD Start':'Sofinnova Partners','British Patient Capital / Future Fund Breakthrough':'British Patient Capital','EQT Life Sciences / LSP Health Economics Fund 2':'EQT Life Sciences'}
 individuals={'Yann Fleureau','Siddarth Satish','Sacha Loiseau','Richard Leparmentier','Neil Hunt','Ariel Cohen'}
 ignored={'existing investors','inside investors','undisclosed strategic investor','Round syndicate in F004','lender allocation unverified'}
+# Retain published identifiers when new grants are inserted before older relationships.
+def identity(r):
+    return tuple(r[k] for k in ('source_entity_id','target_entity_id','relation','funding_id'))
+prior={identity(r):r['edge_id'] for r in read('ecosystem_edges.csv')}
+next_id=max(int(i[1:]) for i in prior.values())+1
 edges=[]
 def edge(a,b,relation,date,status,src,fund='',description=''):
     if a==b:return
@@ -57,6 +62,8 @@ for f in funds:
         aliases[name]=sid
         relation='funding_relationship'
         if f['event_type']=='participant_contribution' or f['overlap_parent_funding_id']:relation='component_of_round'
+        if f['event_type']=='program_award_ceiling':
+            relation='individual_award_ceiling'
         if f['transaction_status']=='subject_to_closing_conditions':relation='conditional_investment'
         description=''
         if f['funding_id']=='F004':
@@ -104,7 +111,18 @@ for sid in ['I025','I027','I028','I004','I006','I009','I032','I071','I072','I073
 for p in people:
     for oid in p['organization_ids'].split(';'):
         edge(p['person_id'],oid,'public_professional_involvement',p['role_date'],'role_at_source_date',p['source_ids'],description=p['public_role_at_source_date'])
-for e in edges:e.pop('_key')
+edge('I157','I158','joint_development','','manufacturer_report','E052',description='SurVis-Hys development')
+edge('I159','I158','study_sponsor_institutions','2026-12-07','registry','S135',description='UMIN000060173')
+edge('I157','I159','study_cosponsor','2026-12-07','registry','S135',description='UMIN000060173')
+edge('I160','I159','study_funding_source','2026-12-07','registry','S135',description='UMIN000060173 study funding. Allocation unknown.')
+for e in edges:
+    e.pop('_key')
+    k=identity(e)
+    if k not in prior:
+        prior[k]=f'R{next_id:03d}'
+        next_id+=1
+    e['edge_id']=prior[k]
+edges.sort(key=lambda r:int(r['edge_id'][1:]))
 write('institutions.csv',orgs);write('people.csv',people);write('ecosystem_edges.csv',edges)
 
 sources={}

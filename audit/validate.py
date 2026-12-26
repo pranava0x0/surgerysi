@@ -45,8 +45,12 @@ for p in sorted((ROOT/'data').glob('*.csv')):
         if len(keys)!=len(set(keys)): errors.append(f'{p.name}: duplicate row keys')
 
 def keys(table, field): return {r[field] for r in tables.get(table,[])}
-if tables.get('sources') and {r['id'] for r in tables['sources']} != known:
+if not tables.get('sources') or {r['id'] for r in tables['sources']} != known:
     errors.append('sources.csv index is stale relative to canonical ledgers; run build_index.py')
+ledger={s['id']:s for s in sources}
+for r in tables.get('sources',[]):
+    if any(value!=str(ledger.get(r['id'],{}).get(field) or '') for field,value in r.items()):
+        errors.append('Stale source metadata: '+r['id'])
 institutions=keys('institutions','institution_id')
 people=keys('people','person_id')
 funding=keys('funding','funding_id')

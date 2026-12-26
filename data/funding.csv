@@ -17,10 +17,17 @@ F015,I047,,program_envelope,50000000,USD,program_size,,Wellcome Leap,program_bud
 F016,I048,,per_project_grant_call_ceiling,75000,USD,up_to_per_project,,Intuitive Foundation,open_program_2026_2028,,Recipient not yet selected in this record; no award inferred.,E025
 F017,I044,2018-01-02,joint_research_center_award,13000000,GBP,more_than,,Wellcome;EPSRC,received_per_university,,Historical total; funder contributions not separated.,E026
 F018,I020,2023-05-04,series_A,15000000,USD,announced,,U.S. Venture Partners;Santé Ventures,announced,,Historical SST; present website identifies Aimbient.,E032
-F019,I049,2026-08-06,multi_performer_program_commitment,175300000,USD,up_to,,ARPA-H,conditional_on_milestones,,AIR five-year program; no per-team allocations or disbursements verified.,S091
+F019,I049,2026-08-06,multi_performer_program_commitment,175300000,USD,up_to,,ARPA-H,conditional_on_milestones,,"Program commitment. Seven individual award ceilings total USD 183.5m versus USD 175.3m program announcement. Unreconciled, never add parent and components.",S091
 F020,I010,2026-01-13,strategic_venture_investment,,,undisclosed,,Johnson & Johnson Innovation – JJDC,announced,,Do not infer amount from preceding Series G.,E033
 F021,I007,2026-10-09,co_investment_component,17000000,EUR,announced_component,,Angelini Ventures;European Investment Bank,included_in_parent_round,F003,Source recalls September announcement; no FX conversion or double counting.,E028
 F022,I027,2025-07-09,acknowledged_research_grant,,,amount_not_verified,,NIH,acknowledged,,"R56 EB033807; paper acknowledgement, not award-finance audit.",S006
 F023,I027,2026-01-16,acknowledged_research_contract,,,amount_not_verified,,ARPA-H,acknowledged,,75N91023C00048; do not assume part of AIR.,S087
 F024,I027,2026-01-16,acknowledged_research_grants,,,amount_not_verified,,NSF,acknowledged,,FRR2144348; DGE2139757. Separate grants; no combined amount.,S087
 F025,I029,,acknowledged_research_grants,,,amount_not_verified,,ANR,acknowledged,,DAIOR22-FAI1-0001; IHU10-IAHU-02; ENACT23-IACL-0004 per repository.,S025
+F026,I058,,program_award_ceiling,31100000,USD,up_to,,ARPA-H,award_directory,F019,"ARIES / Siemens Healthineers Endovascular Robotics. Start 2026-08-04. Ceiling, payments unverified.",E054
+F027,I059,,program_award_ceiling,33700000,USD,up_to,,ARPA-H,award_directory,F019,"A-RISE / Philips North America. Start 2026-07-14. Ceiling, payments unverified.",E055
+F028,I060,,program_award_ceiling,32000000,USD,up_to,,ARPA-H,award_directory,F019,"Magnetic soft-continuum robots / Magnendo. Start 2026-07-24. Ceiling, payments unverified.",E056
+F029,I055,,program_award_ceiling,22900000,USD,up_to,,ARPA-H,award_directory,F019,"Soft growing robot / UC San Diego. Start 2026-07-08. Ceiling, payments unverified.",E057
+F030,I057,,program_award_ceiling,17500000,USD,up_to,,ARPA-H,award_directory,F019,"TAIR testbed / Kitware. Start 2026-06-30. Ceiling, payments unverified.",E058
+F031,I028,,program_award_ceiling,27000000,USD,up_to,,ARPA-H,award_directory,F019,"M3bot / Stanford. Start 2026-06-30. Ceiling, payments unverified.",E059
+F032,I056,2026-08-25,program_award_ceiling,19300000,USD,up_to,,ARPA-H,award_directory,F019,FLEX-AIR start 2026-06-30. Scale per recipient E061. Directory entry lacks multiplier.,E060;E061

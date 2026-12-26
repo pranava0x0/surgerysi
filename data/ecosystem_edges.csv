@@ -213,3 +213,21 @@ R211,P065,I152,public_professional_involvement,2025-06-12,role_at_source_date,,G
 R212,P066,I153,public_professional_involvement,2024-10-02,role_at_source_date,,ASOCA creator and repository rights owner,S116
 R213,P067,I153,public_professional_involvement,2024-10-02,role_at_source_date,,ASOCA dataset creator,S116
 R214,P068,I155,public_professional_involvement,2026-06-17,role_at_source_date,,Cardiac risk systematic-review author,S113
+R215,I049,I058,individual_award_ceiling,,award_directory,F026,,E054
+R216,I049,I059,individual_award_ceiling,,award_directory,F027,,E055
+R217,I049,I060,individual_award_ceiling,,award_directory,F028,,E056
+R218,I049,I055,individual_award_ceiling,,award_directory,F029,,E057
+R219,I049,I057,individual_award_ceiling,,award_directory,F030,,E058
+R220,I049,I028,individual_award_ceiling,,award_directory,F031,,E059
+R221,I049,I056,individual_award_ceiling,2026-08-25,award_directory,F032,,E060;E061
+R222,P069,I058,public_professional_involvement,2026-08-04,role_at_source_date,,AIR principal investigator on ARIES,E054
+R223,P070,I059,public_professional_involvement,2026-07-14,role_at_source_date,,AIR principal investigator on A-RISE,E055
+R224,P071,I060,public_professional_involvement,2026-07-24,role_at_source_date,,AIR principal investigator on Magnetic soft-continuum robots,E056
+R225,P072,I055,public_professional_involvement,2026-07-08,role_at_source_date,,AIR principal investigator on Soft growing robot,E057
+R226,P073,I057,public_professional_involvement,2026-06-30,role_at_source_date,,AIR principal investigator on TAIR testbed,E058
+R227,P074,I028,public_professional_involvement,2026-06-30,role_at_source_date,,AIR principal investigator on M3bot,E059
+R228,P075,I056,public_professional_involvement,2026-06-30,role_at_source_date,,AIR principal investigator on FLEX-AIR,E060
+R229,I157,I158,joint_development,,manufacturer_report,,SurVis-Hys development,E052
+R230,I159,I158,study_sponsor_institutions,2026-12-07,registry,,UMIN000060173,S135
+R231,I157,I159,study_cosponsor,2026-12-07,registry,,UMIN000060173,S135
+R232,I160,I159,study_funding_source,2026-12-07,registry,,UMIN000060173 study funding. Allocation unknown.,S135

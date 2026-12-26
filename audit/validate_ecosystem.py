@@ -33,6 +33,12 @@ stub="class Element {constructor(){this.value='';this.textContent='';} setAttrib
 subprocess.run(['node'],input=stub+script+"\nfor(const id of nodes.keys())select(id); console.log('All '+nodes.size+' entity views rendered under a DOM stub.');",text=True,check=True,cwd=ROOT)
 graph=json.loads((ROOT/'data/ecosystem_graph.json').read_text())
 assert graph['organizations']==org and graph['people']==people and graph['funding']==funds and graph['edges']==edges
+assert graph['sources']=={sid:dict(title=s['title'],url=s['original_url'],access=s['access_status'],scope=s['reading_scope']) for sid,s in sources.items()}
+summary=(ROOT/'audit/ecosystem-validation.md').read_text()
+for count,label in [(len(org),'organizations'),(len(people),'people'),(len(funds),'financing/grant records'),
+                    (len(edges),'edges'),(len(org)+len(people),'entity selections'),
+                    (sum(k.startswith('E') for k in sources),'E-prefixed sources')]:
+    assert f'{count} {label}' in summary,'Stale ecosystem validation narrative: '+label
 for fn in ['ecosystem.md','ecosystem-map.md']:
     text=(ROOT/'reports'/fn).read_text()
     for sid in re.findall(r'\[([SE]\d{3})\]',text):assert sid in sources,(fn,sid)
