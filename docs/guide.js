@@ -5,6 +5,8 @@ const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;'
 const arrow = '<svg><use href="#arrow"/></svg>';
 const {sources,orgs,experiment} = guideData;
 const shortTitles = {
+  S170:'Sharan · Tables 1–3', S171:'AdaptOR labels', S172:'Access terms',
+  S173:'Barba cohort', S174:'Zhao trial', S175:'Galhotra timing data',
   S160:'SurgMotion v5', S161:'Mellert · Table 1', S162:'Inglezou · Table 1', S163:'Jun fluorescence study',
   S168:'STIR 2024 data', S169:'STIR 2024 paper',
   S164:'DICOM E.3.1', S165:'IMDRF principles', S166:'STIR release', S167:'Challenge paper',

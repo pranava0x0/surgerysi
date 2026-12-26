@@ -1028,6 +1028,43 @@ Evidence: `dataset_record`. Reading: `direct_record_directory_and_six_members`. 
 
 Evidence: `preprint`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Sections I-A, II and III-A.
 
+## S170
+
+[Point detection through multi-instance deep heatmap regression for sutures in endoscopy](https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/) — Sharan et al.. Date: 2021-11-08.
+
+Evidence: `peer_reviewed`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Methods, Experiments and Tables 1–3.
+
+## S171
+
+[AdaptOR 2021 · Dataset info](https://adaptor2021.github.io/datasetinfo/) — AdaptOR organizers. Date: undated/unverified.
+
+Evidence: `challenge_documentation`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: License, training and testing domains, labeling.
+
+## S172
+
+[AdaptOR 2021 · Registration](https://adaptor2021.github.io/registration/) — AdaptOR organizers. Date: undated/unverified.
+
+Evidence: `challenge_documentation`. Reading: `selected_primary_text`. Access: `read_direct`. Locator: Registration steps 1–4.
+
+## S173
+
+[Impact of Mannitol Bladder Distension in the Intraoperative Detection of Ureteral Kinking During Pelvic Floor Surgery](https://link.springer.com/article/10.1007/s00192-024-05745-z) — Barba et al.. Date: 2024-02-23.
+
+Evidence: `peer_reviewed`. Reading: `publisher_indexed_text_and_pubmed_abstract`. Access: `indexed_publisher_and_pubmed`. Locator: Methods, Results, Discussion and PMID 38393333.
+Alternate reading: [authorized/author mirror](https://pubmed.ncbi.nlm.nih.gov/38393333/).
+
+## S174
+
+[Comparing vitamin B2 versus 5% dextrose in water for optimal ureteric jet visualisation at the time of pelvic reconstructive surgery](https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.17363) — Zhao et al.. Date: 2022-12-12.
+
+Evidence: `peer_reviewed`. Reading: `publisher_abstract_and_data_statement`. Access: `read_direct`. Locator: BJOG 2023 abstract, main outcomes, results and data availability.
+
+## S175
+
+[Patient Positioning and Ureteral Efflux During Post-Hysterectomy Intraoperative Cystoscopy · v1](https://data.mendeley.com/datasets/pssg5tf4ws/1) — Sheena Galhotra. Date: 2022-09-02.
+
+Evidence: `dataset`. Reading: `public_metadata`. Access: `read_direct`. Locator: Description and licence, DOI 10.17632/pssg5tf4ws.1.
+
 ## E001
 
 [Moon Surgical financing and board](https://sofinnovapartners.com/news/moon-surgical-appoints-fred-moll-md-as-board-chair-and-raises-additional-usd55-4-million-in-new-funding-with-leading-investors-sofinnova-partners-and-nvidia) — Sofinnova Partners; Moon Surgical. Date: 2023-05-17.

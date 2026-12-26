@@ -4,7 +4,7 @@ GitHub repository: [pranava0x0/surgerysi](https://github.com/pranava0x0/surgerys
 
 Public-source surgical AI research, with cardiac and gynecologic deep dives and an organizational/funding map. Snapshot: **2026-12-26 UTC**. This is a broad narrative evidence review, not a systematic review, clinical guide or robot implementation.
 
-The package contains **230 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
+The package contains **236 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
 
 ## Specialty views
 
@@ -25,6 +25,8 @@ The package contains **230 source records, 159 organizations, 75 people, 32 fina
 [PE6 search radius stress test](reports/phantom-radius.md) brings a look-alike inside PE5’s search radius and independently shifts the background. Only the far, aligned hybrid condition passed every criterion. [Change distance and background motion](docs/index.html#models/radius).
 
 [PE7 competing matches](reports/phantom-margin.md) tests whether a runner-up score and motion consistency help a tracker abstain. Both rules reduced mix-ups but withheld correct answers and missed more returns. [Compare the paired decisions](docs/index.html#models/margin).
+
+[AP1 annular points](reports/annular-points.md) compares two deterministic filters on 960 simulated pairs and 960 matched singletons. [Explore spacing and glare](https://pranava0x0.github.io/surgerysi/#models/annular). A separate urogynecology proposal asks whether two visible events came from different sides.
 
 ## Illustrated guide
 
@@ -64,7 +66,7 @@ The [cardiac and gynecologic evidence supplement](reports/cardiac-gyn-evidence-e
 
 ## Experiments and field guide
 
-[Connections](https://pranava0x0.github.io/surgerysi/#organizations) · [41 models and tools](https://pranava0x0.github.io/surgerysi/#models) · [Funding](https://pranava0x0.github.io/surgerysi/#funding) · [Experiments](https://pranava0x0.github.io/surgerysi/#experiments)
+[Connections](https://pranava0x0.github.io/surgerysi/#organizations) · [42 models and tools](https://pranava0x0.github.io/surgerysi/#models) · [Funding](https://pranava0x0.github.io/surgerysi/#funding) · [Experiments](https://pranava0x0.github.io/surgerysi/#experiments)
 
 - [Research agenda](reports/research-agenda.md) and [counterchecks](reports/counterchecks.md). A fixed answer letter solves 185 of 205 expert multiple-choice questions as stored. Test whether a model follows the image when the wording stays the same.
 - [Paired motion controls](reports/paired-controls.md). Generate 40 pairs, hide the key and score 1,600 trials.
@@ -99,15 +101,15 @@ The [cardiac and gynecologic evidence supplement](reports/cardiac-gyn-evidence-e
 | [Core source ledger](data/sources.jsonl) | S-prefixed original URLs, dates, authors, locators, support and uncertainty |
 | [Ecosystem source ledger](data/ecosystem_sources.jsonl) | E-prefixed financing, corporate, institutional and device sources |
 | [Readable source index](reports/sources.md) / [CSV index](data/sources.csv) | Bibliographic links, reading scope and access status |
-| [Models](data/models.csv) | 41 version/task/method/evidence comparisons |
-| [Datasets](data/datasets.csv) | 50 resources/corpora, counts and units, access, permission and validity limits |
+| [Models](data/models.csv) | 42 version/task/method/evidence comparisons |
+| [Datasets](data/datasets.csv) | 56 resources/corpora, counts and units, access, permission and validity limits |
 | [Regulatory and standards tracker](data/regulation.csv) | 42 decisions, legal/guidance documents, standards and format references |
 | [Organizations](data/institutions.csv) / [people](data/people.csv) | Dated roles, clinical/research credits, projects and uncertainties |
 | [Financing](data/funding.csv) / [relationships](data/ecosystem_edges.csv) | Distinct event types, nonadditive amounts and source-backed connections |
 | [Complete graph JSON](data/ecosystem_graph.json) | Reusable organizational network and source metadata |
-| [Dataset relations](data/dataset_relations.csv) | 33 overlap, ancestry and component records, including the full 27-pair CAMMA split matrix |
+| [Dataset relations](data/dataset_relations.csv) | 34 overlap, ancestry and component records, including the full 27-pair CAMMA split matrix |
 | [Annotation audit](data/annotation_audit.csv) / [study comparisons](data/study_comparison.csv) | 19 metadata audits and 15 study/design comparisons |
-| [Source relations](data/source_relations.csv) | 21 same-study/artifact or unresolved cohort relationships |
+| [Source relations](data/source_relations.csv) | 24 same-study/artifact or unresolved cohort relationships |
 | [Device study crosswalk](data/clinical_device_studies.csv) / [selected research registries](data/research_registries.csv) | Nine device evidence units and four selected research-registry records |
 | [Data dictionary](data/README.md) | Keys, missing values, dates, evidence stages and join conventions |
 

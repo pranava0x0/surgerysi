@@ -7114,6 +7114,42 @@
       "access": "read_direct",
       "scope": "selected_primary_text"
     },
+    "S170": {
+      "title": "Point detection through multi-instance deep heatmap regression for sutures in endoscopy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
+    },
+    "S171": {
+      "title": "AdaptOR 2021 · Dataset info",
+      "url": "https://adaptor2021.github.io/datasetinfo/",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
+    },
+    "S172": {
+      "title": "AdaptOR 2021 · Registration",
+      "url": "https://adaptor2021.github.io/registration/",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
+    },
+    "S173": {
+      "title": "Impact of Mannitol Bladder Distension in the Intraoperative Detection of Ureteral Kinking During Pelvic Floor Surgery",
+      "url": "https://link.springer.com/article/10.1007/s00192-024-05745-z",
+      "access": "indexed_publisher_and_pubmed",
+      "scope": "publisher_indexed_text_and_pubmed_abstract"
+    },
+    "S174": {
+      "title": "Comparing vitamin B2 versus 5% dextrose in water for optimal ureteric jet visualisation at the time of pelvic reconstructive surgery",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.17363",
+      "access": "read_direct",
+      "scope": "publisher_abstract_and_data_statement"
+    },
+    "S175": {
+      "title": "Patient Positioning and Ureteral Efflux During Post-Hysterectomy Intraoperative Cystoscopy · v1",
+      "url": "https://data.mendeley.com/datasets/pssg5tf4ws/1",
+      "access": "read_direct",
+      "scope": "public_metadata"
+    },
     "E001": {
       "title": "Moon Surgical financing and board",
       "url": "https://sofinnovapartners.com/news/moon-surgical-appoints-fred-moll-md-as-board-chair-and-raises-additional-usd55-4-million-in-new-funding-with-leading-investors-sofinnova-partners-and-nvidia",
