@@ -1,6 +1,6 @@
 {
   "scope": "Exact local derived-file bytes; excludes this manifest; no original source captures",
-  "generated_utc": "2026-12-26T02:54:44.425622+00:00",
+  "generated_utc": "2026-12-26T03:56:03.318696+00:00",
   "files": [
     {
       "path": ".gitignore",
@@ -75,7 +75,7 @@
     {
       "path": "audit/guide.md",
       "bytes": 4622,
-      "sha256": "5e85e391900aec68c8f1479341594afea078b24e4ee2e9b2d5b7de4daf9e6576"
+      "sha256": "5c4943a7e5156f0c1760c03bedd68a14b77dba9ac50feb58f92fc6d26b899761"
     },
     {
       "path": "audit/guide_index.py",
@@ -84,8 +84,8 @@
     },
     {
       "path": "audit/guide_smoke.py",
-      "bytes": 3291,
-      "sha256": "d2bce666d1c704e47e5160754ce74f1470bf93de0971010b0e90b192c515eddf"
+      "bytes": 3417,
+      "sha256": "b1d37d2cf321408f4ff76f7ebc8e04d50b75229f613f151e6c7b41a2285e9748"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -290,12 +290,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 1951,
-      "sha256": "e641586454f249427c6198c1cbf8cc00ccb5481955631ec34da245c21ca9187e"
+      "sha256": "28d4bba976e84fa154991162eb150f7d816116b026a26b1e72e3cdad31b7ac4e"
     },
     {
       "path": "audit/validation.md",
       "bytes": 1726,
-      "sha256": "ef74f9a237250be3ed28c82c480094dea027c5b9ee6d324c1c8e8d99a3f7a978"
+      "sha256": "016484f56894d069667c79b5565bad8cda7ec847b959aae26bd2ef514f4afa02"
     },
     {
       "path": "data/README.md",
@@ -449,8 +449,8 @@
     },
     {
       "path": "docs/guide.js",
-      "bytes": 16362,
-      "sha256": "a5d0e9b5eab93b3bba2e78b3c3db1e732e4334ee99449a0b30abd160f624314c"
+      "bytes": 16346,
+      "sha256": "98797ee7a6a314b6dd2de4a7f0d3aa093c97a23d36c43fb13a05b351c6c8a99d"
     },
     {
       "path": "docs/index-data.js",
@@ -459,8 +459,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 14119,
-      "sha256": "cefdd7609cf3da05f2d0b560e7b547716f2584e7a844c71354eaa5a43a87e5d3"
+      "bytes": 14096,
+      "sha256": "dbd7473f5262f2c85542de5be6db91d56339dd13b27365ba5163a2ff7920911d"
     },
     {
       "path": "docs/style.css",
