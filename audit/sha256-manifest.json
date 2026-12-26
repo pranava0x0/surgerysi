@@ -1,6 +1,6 @@
 {
   "scope": "Exact local derived-file bytes; excludes this manifest; no original source captures",
-  "generated_utc": "2026-12-26T03:56:03.318696+00:00",
+  "generated_utc": "2026-12-26T03:58:08.138802+00:00",
   "files": [
     {
       "path": ".gitignore",
@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8234,
-      "sha256": "c4df851032f5e10295310e4acabcc8138ad7a06cb51cc0e58e50dd4c058ccfde"
+      "bytes": 8166,
+      "sha256": "6a93c87dd88cbe948669e20717dbe30394d9f90271a3f0d40644a0b2cae368ae"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -74,8 +74,8 @@
     },
     {
       "path": "audit/guide.md",
-      "bytes": 4622,
-      "sha256": "5c4943a7e5156f0c1760c03bedd68a14b77dba9ac50feb58f92fc6d26b899761"
+      "bytes": 4326,
+      "sha256": "e5276f48e5a5b3bf9d521f16842365828779c3742b3ada739ff3f08bf242ba93"
     },
     {
       "path": "audit/guide_index.py",
@@ -290,12 +290,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 1951,
-      "sha256": "28d4bba976e84fa154991162eb150f7d816116b026a26b1e72e3cdad31b7ac4e"
+      "sha256": "32eb441e780620aff8f714feb7cfd2d9a59b884efe4e2d943bf68c0b543d6cdd"
     },
     {
       "path": "audit/validation.md",
       "bytes": 1726,
-      "sha256": "016484f56894d069667c79b5565bad8cda7ec847b959aae26bd2ef514f4afa02"
+      "sha256": "964d9e7e49c3d642cc81dd25f4cebdb6f4fc5394bcb018b97f7f893b84cb7c8d"
     },
     {
       "path": "data/README.md",
@@ -459,13 +459,13 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 14096,
-      "sha256": "dbd7473f5262f2c85542de5be6db91d56339dd13b27365ba5163a2ff7920911d"
+      "bytes": 13693,
+      "sha256": "0980521798c602c5b109f51b11b43b48b1424a202e4b520f2c0c78bcd54e4db5"
     },
     {
       "path": "docs/style.css",
-      "bytes": 13514,
-      "sha256": "7149ac44febeffe73a79faa8fa02fa43d60be589f99285e9fc454e2d76364bf6"
+      "bytes": 13541,
+      "sha256": "1e846d2f8c886d0e263d0e1120512c14b2694ac97396d325817a6f80a1d284f9"
     },
     {
       "path": "originals/README.md",
