@@ -22,6 +22,8 @@ The package contains **230 source records, 159 organizations, 75 people, 32 fina
 
 [PE5 local appearance](reports/phantom-appearance.md) tests a frozen template against a look-alike. Limiting the search eliminated false presence in the simulated layouts but often left a changed target unanswered after return. [Explore the paired conditions](docs/index.html#models/appearance).
 
+[PE6 search radius stress test](reports/phantom-radius.md) brings a look-alike inside PE5’s search radius and independently shifts the background. Only the far, aligned hybrid condition passed every criterion. [Change distance and background motion](docs/index.html#models/radius).
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
