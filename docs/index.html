@@ -10,13 +10,13 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
 <script defer src="index-data.js?v=9"></script>
-<script defer src="atlas-data.js?v=11"></script>
-<script defer src="atlas.js?v=10"></script>
+<script defer src="atlas-data.js?v=12"></script>
+<script defer src="atlas.js?v=11"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=11">
+<link rel="stylesheet" href="specialties.css?v=12">
 <script defer src="specialties.js"></script>
 </head>
 <body>
@@ -257,6 +257,12 @@
 <p>A more cautious rule withheld every answer after that gap. These are simulated signals. They cannot establish patency or diagnose injury.</p>
 <a class="path-link" href="#models/bilateral">Compare four rules through a hidden turn →</a>
 </div>
+<div class="pe-link">
+<div class="sp-kicker">BE2 · Follow-up simulation</div>
+<h3>Would the detector fire without the pulse?</h3>
+<p>We removed the pulse and kept the same moving light and noise. A detector that compares each port with its surroundings stayed quiet on all 40 clips with a broad band of light. A moving spot still fooled it in 14 of 40 clips.</p>
+<a class="path-link" href="#models/pulse">Switch backgrounds and check the misses →</a>
+</div>
 <p class="sp-rights">Trial data by request. The adjacent 91-patient hysterectomy deposit describes timing data. No verified video with independent side and time labels.</p>
 <div class="refs" data-refs="S173 S174 S175"></div>
 <a class="path-link" data-study="bilateral-events">Study results and matched controls</a>
@@ -310,6 +316,26 @@
 <p id="path-intro">Pretraining gives a model a starting point. Task training can change just the output layer or the whole network. A separate post-training step would need its own evidence. To check calibration, compare stated confidence with observed correctness.</p>
 <div class="path-controls"><a class="path-index" href="#models/catalog">Browse all 42 models ↓</a><label>Compare studies by <select id="stage-pick"><option value="0">Pretraining</option><option value="1">Task training</option><option value="2" selected>Validation</option><option value="3">Return and abstention</option></select></label>
 <a href="#models" id="path-back" hidden>← Compare all tasks</a></div>
+<section id="pulse" hidden aria-labelledby="pulse-title">
+<div class="eyebrow">BE2 · Optical simulation · One event per positive clip</div>
+<h3 id="pulse-title">A pulse or a moving reflection?</h3>
+<p>Count looks for bright pixels. Recut raises its threshold. Contrast subtracts the brightness around each port from the brightness at its center. Each rule sees only pixels.</p>
+<div class="be-controls">
+<label>Moving background<select id="pulse-field">
+<option value="all">All backgrounds</option><option value="band">Broad light band</option>
+<option value="stripes">Traveling stripes</option><option value="spot">Look-alike spot</option>
+</select></label>
+<label>Pulse transmission<select id="pulse-arm">
+<option value="clear">Full · 100%</option><option value="weak">Weak · 30%</option><option value="zero">Masked · 0%</option>
+</select></label>
+</div>
+<p>Every test clip has a twin with the pulse removed. Any trigger in the twin counts as one false alarm for that clip. A strict hit needs one call at the right time and port, no extra calls, and a quiet twin during that window.</p>
+<div id="pulse-plot" role="group" aria-label="Calls by detector, with and without a pulse"></div>
+<p id="pulse-note" role="status" aria-atomic="true"></p>
+<p><b>All three missed the combined targets.</b> Across backgrounds, Contrast triggered on 23/120 motion-only clips (target ≤6) and recovered 81/120 full pulses (target ≥96). It recovered only 1/120 weak pulses.</p>
+<p>The same 40 held-out layouts recur across backgrounds. These simulated ports and light patterns cannot establish performance in real video.</p>
+<div class="refs"><a data-study="pulse-evidence">Failures and uncertainty</a><a data-study="pulse-evidence-plan">BE2 protocol</a><a href="#models/bilateral">Earlier two-source test</a></div>
+</section>
 <section id="bilateral" hidden aria-labelledby="be-title">
 <div class="eyebrow">BE1 · Urogynecology research · Simulated signals</div>
 <h3 id="be-title">Can you keep the two sources straight?</h3>

@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16828,
-      "sha256": "88749ecf5f940ba73bc2474032e02ce9393a07eacad8a48dc4cbfdf082c4db51"
+      "bytes": 17095,
+      "sha256": "eb6501d2f17974b6d140b964e104b271d116f5b03b2b2c9543dd3c4d3c702086"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -29,8 +29,8 @@
     },
     {
       "path": "audit/atlas.py",
-      "bytes": 16990,
-      "sha256": "8a49dcb44e3b2f5514cc721e6228c2cff3828bf0fcd7cc9920591ce956dd518e"
+      "bytes": 17374,
+      "sha256": "630ecd06e175b5a7675bac43e968a1d6632c70e17f8f461ee722a214e58a1cf2"
     },
     {
       "path": "audit/bilateral_events_smoke.py",
@@ -99,8 +99,8 @@
     },
     {
       "path": "audit/guide_smoke.py",
-      "bytes": 18863,
-      "sha256": "1745beb4244ac510a9f611ad00d9049bd4a42b3ad3bfbc5f275e0a902da7fb1b"
+      "bytes": 20096,
+      "sha256": "2f3501062d521082596de4efdd01fc5d4b502b8cc4bf74afc1330804dd9c2d5b"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -313,6 +313,11 @@
       "sha256": "d3717f8d686e113c06878f2c87f802fd572e7f578ccb56cca5dd626eb1ae13f6"
     },
     {
+      "path": "audit/pulse_evidence_smoke.py",
+      "bytes": 7226,
+      "sha256": "658aba842661f1db1fa097aee9a919640132360ede0ace8c2a074f4aa51eed24"
+    },
+    {
       "path": "audit/refine_sources.py",
       "bytes": 14439,
       "sha256": "8a1dfe890ded2dc5b3c5e526bafd3687387beb18e8bf3692577e75d3fb641846"
@@ -334,8 +339,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 8582,
-      "sha256": "d17de0a0f4ecba1f4a548f7e5b10682f0a040fa5d2caee4b72aa7e5f2d0a4a4d"
+      "bytes": 8706,
+      "sha256": "d65269718b58622ce69553ef6edd231fd673b46e2a751616160fbb878c200175"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -355,12 +360,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "d89d54788cbe0ff0257a07e52331032ca7c69176e7bb40760645c0b60f47d889"
+      "sha256": "bba8a30426088a5728f315f99a197c478f73979e52d327883d4472cc93943028"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "2ef29077635084623bc4674f69fccdf68d88cf59591d839ed8eae921f969e21e"
+      "sha256": "24aef909d991fab8f6e37dbb16f3abc4941d687c5d50c52fd0aa6bf9a3943743"
     },
     {
       "path": "data/README.md",
@@ -579,8 +584,8 @@
     },
     {
       "path": "docs/atlas-data.js",
-      "bytes": 57477,
-      "sha256": "c0f78d1007d5b305b3e04a41d5e7795738be45f163e0f6c94edd37f8b7731326"
+      "bytes": 61419,
+      "sha256": "dc82cb02cf120a5e3050a26c60ba7b18bafb669ef9677c24df97da54c73559d9"
     },
     {
       "path": "docs/atlas.css",
@@ -589,8 +594,8 @@
     },
     {
       "path": "docs/atlas.js",
-      "bytes": 37158,
-      "sha256": "8292b5c7ee11201fbc80e8fb2b18c6fa9caab557cfd19b150f7f4e0d54e2cf64"
+      "bytes": 39715,
+      "sha256": "8f337e8665899ad32384362b76d12ad6afdb14a8c5226f66aa61801480351186"
     },
     {
       "path": "docs/guide.js",
@@ -604,8 +609,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 67253,
-      "sha256": "64128312c2dbc1758ab6703369b59c0127fa0cc3038b95171e935d2637dc2aaa"
+      "bytes": 69532,
+      "sha256": "9e6fa296459aed84ade9bbed5486981a1187a88ca9b3369d381443ef60d74000"
     },
     {
       "path": "docs/results-data.js",
@@ -644,8 +649,8 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 19095,
-      "sha256": "b553a00c98f8a74e8ccaecec9298185ca0548124826d749cdf58ce7ab7077f03"
+      "bytes": 20357,
+      "sha256": "2320c195d0c6e23d93999151d86acd16192ffe7c9f35e70a2e0f3bcae6928bbc"
     },
     {
       "path": "docs/specialties.js",
@@ -966,6 +971,21 @@
       "path": "reports/provenance-audit.md",
       "bytes": 6653,
       "sha256": "208125b71f61f83024995ecc157792d3426ec0c80de02541c0cffed5b23b1e17"
+    },
+    {
+      "path": "reports/pulse-evidence-plan.md",
+      "bytes": 4929,
+      "sha256": "d5721817d6dad3b1b96490884ae833bc8bb3a432243d3eeddb95fdbd93359680"
+    },
+    {
+      "path": "reports/pulse-evidence-receipt.json",
+      "bytes": 117861,
+      "sha256": "b851206ccf477443fd2a07e8706f18d8462be9e620007ddb58b65e86b861ffff"
+    },
+    {
+      "path": "reports/pulse-evidence.md",
+      "bytes": 8984,
+      "sha256": "39d51e259dc64b755bd5e438043303829be9e5058026538ec37ff3a55dba3129"
     },
     {
       "path": "reports/regulation-and-assurance.md",
@@ -1341,6 +1361,11 @@
       "path": "research/porcine_replication.py",
       "bytes": 6636,
       "sha256": "05c3dedf374696002bbcf3acb7b3aeb01fb143bd61f96aa481f3563224948245"
+    },
+    {
+      "path": "research/pulse_evidence.py",
+      "bytes": 9475,
+      "sha256": "27b4ecd00b3f77837366f380bb28d07744225ea9a282e7568245cf6384ab9e58"
     },
     {
       "path": "research/reader_design.py",
