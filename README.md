@@ -18,6 +18,8 @@ The package contains **230 source records, 159 organizations, 75 people, 32 fina
 
 [Replication on session 11](reports/porcine-replication.md) reversed the first test result. Five-frame shifts missed by 175.74 px, one direct shift by 132.65 px and holding still by 72.82 px. A rule based on disagreement in the development clip abstained on the only new clip.
 
+[PE4 simulated phantom](reports/phantom-duration.md) tests whether matching by duration helps a tracker decide when to stop. It gained 11 long endpoints and lost 14 short ones. False calls affected every absence episode. [Compare all seven rules](docs/index.html#models/phantom).
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
