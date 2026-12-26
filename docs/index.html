@@ -10,13 +10,13 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
 <script defer src="index-data.js?v=8"></script>
-<script defer src="atlas-data.js?v=7"></script>
-<script defer src="atlas.js?v=6"></script>
+<script defer src="atlas-data.js?v=8"></script>
+<script defer src="atlas.js?v=7"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=10"></script>
-<link rel="stylesheet" href="specialties.css?v=7">
+<link rel="stylesheet" href="specialties.css?v=8">
 <script defer src="specialties.js"></script>
 </head>
 <body>
@@ -344,7 +344,31 @@
 <p>Each rule answered 80% of open development samples. The two global motion estimates always agreed, so a fixed tie rule decided which calls to keep. Bars show false calls. The vertical line marks the 10% ceiling. Lower is better.</p>
 <div id="ap-output" aria-live="polite" aria-atomic="true"></div>
 <p>Visible error averages only answered samples. We count a call within 8 pixels of the other patch as near the distractor. A prompt return requires the first call to be within 8 pixels of the target in the first two samples after the shutter opens. A nearby position alone cannot prove identity.</p>
-<div class="refs"><a data-study="phantom-appearance">Full results and uncertainty</a><a data-study="phantom-appearance-plan">Frozen protocol</a><a href="#models/phantom">Earlier duration study</a></div>
+<div class="refs"><a href="#models/radius">Move the look-alike closer</a><a data-study="phantom-appearance">Full results and uncertainty</a><a data-study="phantom-appearance-plan">Frozen protocol</a><a href="#models/phantom">Earlier duration study</a></div>
+</section>
+<section id="radius" hidden aria-labelledby="ra-title">
+<div class="eyebrow">PE6 · Simulated textures · 64 paired layouts</div>
+<h3 id="ra-title">What if both patches fit?</h3>
+<p>The hybrid searches within 64 pixels of the position suggested by background motion. The local rule searches the full image. The global guard stops when two motion estimates disagree too much. Bring the look-alike closer or shift only the background. The target follows the same path in all four conditions.</p>
+<p id="ra-result">With the background aligned, moving the look-alike inside the search area raised hybrid false calls behind the shutter from 0% to 73.7%. Every false call landed near the look-alike.</p>
+<div class="ra-stage">
+<div class="ra-settings">
+<label>Look-alike distance<select id="ra-distance"><option value="near">Near · 60 px</option><option value="far">Far · 160 px</option></select></label>
+<label>Extra background shift<select id="ra-bias"><option value="aligned">None</option><option value="biased">44 px left</option></select></label>
+</div>
+<div class="ra-diagram">
+<svg viewBox="0 0 300 152" aria-hidden="true">
+<path d="M10 76H290 M204 8V144" stroke="#7791a6" stroke-dasharray="3 4"/>
+<g id="ra-center"><circle cx="204" cy="76" r="64"/><path d="M199 76h10m-5 -5v10"/></g>
+<rect id="ra-copy" x="139" y="71" width="10" height="10"/>
+<circle id="ra-true" cx="232" cy="76" r="5"/>
+</svg>
+<div>■ Look-alike &nbsp; ● Target &nbsp; ◯ Search area</div>
+</div></div>
+<p class="small">The diagram shows a target 28 px right of its starting point. Shifting the search area 44 px left puts this target outside the circle. The measurements below cover the complete trajectories.</p>
+<div id="ra-output" aria-live="polite" aria-atomic="true"></div>
+<p>Each rule answered 80% of open development samples. Visible error averages only accepted calls. A call within 8 px of the look-alike counts as a possible mix-up. Prompt return means the first call landed within 8 px of the target in the first two samples after reopening.</p>
+<div class="refs"><a data-study="phantom-radius">Full results and uncertainty</a><a data-study="phantom-radius-plan">Frozen protocol</a><a href="#models/appearance">Earlier template test</a></div>
 </section>
 <div id="path-rows" aria-live="polite"></div>
 <p class="small">A study result gives no device clearance. IMDRF calls for representative cases, independent tests and suitable references. For DICOM’s Clean Pixel Data option, covering identifying text with an overlay leaves the underlying pixels intact.</p>
