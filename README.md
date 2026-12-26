@@ -4,7 +4,11 @@ GitHub repository: [pranava0x0/surgerysi](https://github.com/pranava0x0/surgerys
 
 Public-source surgical AI research, with cardiac and gynecologic deep dives and an organizational/funding map. Snapshot: **2026-12-26 UTC**. This is a broad narrative evidence review, not a systematic review, clinical guide or robot implementation.
 
-The package contains **201 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
+The package contains **217 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
+
+## Specialty views
+
+[Cardiothoracic](docs/index.html#cardiothoracic) compares congenital tracking, adult heart surgery and thoracic workflows. [Urogynecology](docs/index.html#urogynecology) separates prolapse reconstruction and continence research from nonoperative pelvic imaging. The [real-video benchmark plan](reports/specialty-video-design.md) records permissions, label gaps and release checks. No footage has been cleared for this benchmark.
 
 ## Illustrated guide
 
@@ -33,6 +37,10 @@ Each report links the data source, aggregate scores and rerun instructions. None
 [Can four frames reveal more than five?](reports/visual-evidence.md) Try the synthetic bead example in [Experiments → Test design](docs/index.html#experiments/checks). The study measures when two paths look identical under different sampling schedules. The separate blinded model test is pending.
 
 [What one missing marker changes](reports/motion-subset.md) compares two ways to measure motion across 48 synthetic presentations. A deterministic reader found opposite effects of recentering in contracting and moving fields, even though the direction scores stayed the same.
+
+[Which markers disappear?](reports/motion-factorial.md) Holding the starting geometry fixed, losing two neighboring reference markers shifted the estimated center much more than losing two opposite markers. The synthetic follow-up checks one-to-one matching, identity errors and motion answers separately.
+
+[What counts as a return?](reports/landmark-return.md) compares two synthetic point readers at matched visible coverage. Faster recovery can coexist with false sightings in every no-return episode.
 
 The [cardiac and gynecologic evidence supplement](reports/cardiac-gyn-evidence-expansion.md) compares study populations, reader results and source tables. The [join review](reports/surgical-expansion-join-review.md) tests how a prediction can be paired with the wrong reference even when totals match. Only aggregate files and synthetic examples were available to check.
 

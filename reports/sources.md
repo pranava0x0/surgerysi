@@ -851,6 +851,102 @@ Evidence: `registry_query`. Reading: `structured_fields`. Access: `read`. Locato
 
 Evidence: `reader_study`. Reading: `selected_full_text`. Access: `read`. Locator: Methods, Figure 1 caption and organ-specific results.
 
+## S141
+
+[Congenital open-heart segmentation and tracking · publisher text](https://link.springer.com/content/pdf/10.1007/s11701-026-03775-x.pdf) — Stenmark et al.. Date: 2026-08-06.
+
+Evidence: `original_research`. Reading: `indexed_publisher_text_and_prior_XC3`. Access: `indexed_or_prior_reading`. Locator: Methods, detector coverage and limitations, pp. 1–4 and 9–10.
+
+## S142
+
+[Congenital cardiac masks · restricted deposit v1](https://zenodo.org/records/23164700) — Stenmark et al.. Date: 2026-10-05.
+
+Evidence: `dataset_record`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Description and Files.
+
+## S143
+
+[Bypass team collaboration video study](https://link.springer.com/article/10.1186/s13019-026-04233-3) — Tang et al.. Date: 2026-04-24.
+
+Evidence: `original_research`. Reading: `prior_publisher_reading_XC4`. Access: `indexed_or_prior_reading`. Locator: Collection, annotation, Results and disclosures, XC4.
+
+## S144
+
+[LungSurg · thoracoscopic lobectomy](https://onlinelibrary.wiley.com/doi/10.1002/mco2.70613) — LungSurg investigators. Date: 2026.
+
+Evidence: `original_research`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Study cohort, Figure 6, data availability.
+
+## S145
+
+[LungRes80 · VATS workflow](https://github.com/RascalGdd/LungRes80) — LungRes80 authors. Date: 2026.
+
+Evidence: `dataset_repository`. Reading: `direct_repository_readme`. Access: `read_direct`. Locator: Dataset access, split, evaluation.
+
+## S146
+
+[Uniportal robotic lobectomy video atlas](https://pubmed.ncbi.nlm.nih.gov/37035651/) — Robotic lobectomy atlas authors. Date: 2023.
+
+Evidence: `education`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Abstract.
+
+## S147
+
+[Urogynecology and Reconstructive Pelvic Surgery](https://www.augs.org/about-augs/history/) — AUGS. Date: undated/unverified.
+
+Evidence: `society_history`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: 2023 entry.
+
+## S148
+
+[Surgical terminology for pelvic organ prolapse](https://www.augs.org/wp-content/uploads/2025/04/Joint_Report_on_Terminology_for_Surgical.3-1.pdf) — AUGS and IUGA. Date: 2020.
+
+Evidence: `terminology`. Reading: `direct_selected_pdf`. Access: `read_direct`. Locator: Summary and procedure definitions.
+
+## S149
+
+[Surgical terminology for stress urinary incontinence](https://www.augs.org/wp-content/uploads/2025/04/Joint_Report_on_Terminology_for_Surgical.2.pdf) — AUGS and IUGA. Date: undated/unverified.
+
+Evidence: `terminology`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Midurethral sling definition.
+
+## S150
+
+[Sacrocolpopexy phase segmentation](https://link.springer.com/article/10.1007/s11548-021-02544-5) — Zhang et al.. Date: 2022.
+
+Evidence: `original_research`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Methods, event evaluation and discussion.
+
+## S151
+
+[Autonomic nerve segmentation in robotic sacrocolpopexy](https://fvvo.eu/pdf/58770459-5a06-4076-a747-5b73e24cd7c0/issues/2025-017-001-supplement-cover.pdf?v=1768801003994#page=79) — Mastrovito et al.. Date: 2025.
+
+Evidence: `conference_abstract`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: ESGE34-0535, p. 79.
+
+## S152
+
+[PFUS1 · dynamic pelvic floor ultrasound](https://pmc.ncbi.nlm.nih.gov/articles/PMC12765247/) — PFUS1 authors. Date: 2025-12-01.
+
+Evidence: `dataset_paper`. Reading: `indexed_primary_text`. Access: `indexed_or_prior_reading`. Locator: Abstract, data description and anatomy figure caption.
+
+## S153
+
+[AutoLaparo · task definitions and splits](https://arxiv.org/pdf/2208.02049#page=5) — Wang et al.. Date: 2022.
+
+Evidence: `dataset_paper`. Reading: `indexed_text_and_prior_XG1`. Access: `indexed_or_prior_reading`. Locator: Sections 2–3 and Tables 1–2.
+
+## S154
+
+[SurgT event annotations · pinned metadata](https://github.com/BrunoSil22/SurgT-Event-Annotations/tree/556d7437c6b11c51925724525e3f0270f1de1d10) — Silva et al.. Date: 2026.
+
+Evidence: `dataset_repository`. Reading: `prior_direct_VH1_replay`. Access: `indexed_or_prior_reading`. Locator: README, LICENSE, docs/EVENTS.md and 32 JSON hashes in VH1.
+
+## S155
+
+[SurgAtlas · pinned question release](https://huggingface.co/datasets/filbel/SurgAtlas/tree/e1c06ef9005b39c8a4e1b650cc8b3bdee0cba25b) — Bellos et al.. Date: 2026.
+
+Evidence: `dataset_repository`. Reading: `local_pinned_metadata`. Access: `indexed_or_prior_reading`. Locator: Expert and video-disjoint test annotations, both partitions.
+
+## S156
+
+[PFUS1 · pelvic floor ultrasound deposit v1](https://zenodo.org/records/10800787#rights) — Solís-Martín et al.. Date: 2024-06-10.
+
+Evidence: `dataset_record`. Reading: `direct_record_metadata`. Access: `read_direct`. Locator: Zenodo v1, Description, Rights and Technical metadata. Record modified 2025-12-01..
+
 ## E001
 
 [Moon Surgical financing and board](https://sofinnovapartners.com/news/moon-surgical-appoints-fred-moll-md-as-board-chair-and-raises-additional-usd55-4-million-in-new-funding-with-leading-investors-sofinnova-partners-and-nvidia) — Sofinnova Partners; Moon Surgical. Date: 2023-05-17.
