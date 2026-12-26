@@ -129,8 +129,55 @@
 
 <p class="lead">Before running the models, we checked where the right answers appeared and which recordings turned up in more than one dataset.</p>
 <p>A prediction can be paired with the wrong recording even when the totals look right. Our Mac Mini review checked published counts and tested examples with deliberately swapped labels. We couldn’t verify individual recordings.</p>
-<div class="refs" id="mini-reports"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/cardiac-gyn-evidence-expansion.md">Heart and gynecology evidence</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/surgical-expansion-join-review.md">How we checked the joins</a></div>
+<div class="refs" id="mini-reports"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/cardiac-gyn-evidence-expansion.md">Heart and gynecology evidence</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/surgical-expansion-join-review.md">How we checked the joins</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/visual-evidence.md">Visual test and sampling results</a></div>
+<article class="split" id="beads">
+<div><div class="eyebrow">Synthetic motion · Practice</div>
+<h2>Can four frames reveal more than five?</h2>
+<p>Follow the bead marked in gold. The top row moves two places clockwise. The bottom row moves two places counterclockwise. The beads look alike, so the two paths can give you exactly the same pictures.</p>
+<p>Switch the timing and compare the rows. This example tests what a camera could capture. We haven’t scored a model on it.</p></div>
+<div><div class="options" role="group" aria-label="Sampling schedule"><button type="button" aria-controls="bead-grid" aria-pressed="true">Five regular</button><button type="button" aria-controls="bead-grid" aria-pressed="false">Four uneven</button></div>
+<div id="bead-grid" role="group" aria-label="Compare the two paths, one tick at a time" style="display:grid;gap:3px;text-align:center;font-size:14px;margin:16px 0"></div>
+<p id="bead-note" aria-live="polite" aria-atomic="true"></p></div>
+</article>
 <script>
+{
+  const grid=document.querySelector('#bead-grid');
+  const buttons=document.querySelectorAll('#beads button');
+  const comparison={
+    0:'Both rows start with the same bead circled in gold.',
+    3:'Half a place in opposite directions. The rows match.',
+    6:'One place in opposite directions. The rows match.',
+    8:'The top row has moved one and a third places clockwise and the bottom row the same distance counterclockwise. The beads no longer line up.',
+    9:'One and a half places in opposite directions. The rows match.',
+    12:'Two places in opposite directions. The rows match at the finish.'
+  };
+  function showBeads(uneven) {
+    const ticks=uneven ? [0,6,8,12] : [0,3,6,9,12];
+    buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===Number(uneven))));
+    grid.style.gridTemplateColumns='repeat('+ticks.length+',1fr)';
+    grid.replaceChildren();
+    for (const t of ticks) {
+      const column=document.createElement('div');
+      column.setAttribute('role','img');
+      column.setAttribute('aria-label','Tick '+t+'. '+comparison[t]);
+      column.textContent='t'+t;
+      for (const reverse of [false,true]) {
+        const frame=reverse && t>0 && t<12 ? 12-t : t;
+        const cell=document.createElement('div');
+        cell.style.marginTop='3px';
+        cell.style.aspectRatio='192 / 168';
+        cell.style.background='url(visual-demo.png) '+(100*frame/12)+'% 0 / 1300% 100% no-repeat';
+        column.append(cell);
+      }
+      grid.append(column);
+    }
+    document.querySelector('#bead-note').textContent=uneven ?
+      'At tick 8 the rows differ. That extra clue lets you tell the directions apart.' :
+      'Every column matches. Even a perfect observer would have to guess the direction.';
+  }
+  buttons.forEach((button,i)=>button.addEventListener('click',()=>showBeads(i===1)));
+  showBeads(false);
+}
 if (location.protocol==='file:') {
   for (const link of document.querySelectorAll('#mini-reports a')) link.href='../reports/'+link.pathname.split('/').pop();
 }
