@@ -52,7 +52,7 @@ with sync_playwright() as app:
             page.click('.studies-nav a[href="#experiments/checks"]')
             page.wait_for_selector('#mini-reports')
             refs=page.locator('#mini-reports a').evaluate_all('els=>els.map(a=>a.href)')
-            assert len(refs)==2 and all(Path(ref.removeprefix('file://')).is_file() for ref in refs)
+            assert len(refs)==3 and all(Path(ref.removeprefix('file://')).is_file() for ref in refs)
             page.click('#experiments a[href="screening.html"]')
             page.wait_for_selector('#robots')
             assert page.url==url and page.input_value('#reports')=='later'
