@@ -32,6 +32,8 @@ Each report links the data source, aggregate scores and rerun instructions. None
 
 [Can four frames reveal more than five?](reports/visual-evidence.md) Try the synthetic bead example in [Experiments → Test design](docs/index.html#experiments/checks). The study measures when two paths look identical under different sampling schedules. The separate blinded model test is pending.
 
+[What one missing marker changes](reports/motion-subset.md) compares two ways to measure motion across 48 synthetic presentations. A deterministic reader found opposite effects of recentering in contracting and moving fields, even though the direction scores stayed the same.
+
 The [cardiac and gynecologic evidence supplement](reports/cardiac-gyn-evidence-expansion.md) compares study populations, reader results and source tables. The [join review](reports/surgical-expansion-join-review.md) tests how a prediction can be paired with the wrong reference even when totals match. Only aggregate files and synthetic examples were available to check.
 
 ## Experiments and field guide
