@@ -65,17 +65,36 @@ with sync_playwright() as runtime:
         assert page.locator('#matrix .model').count()==41
         for index,label in enumerate(('S2M2-S','whole network','0.645','occlusion')):
             page.select_option('#stage-pick',str(index))
-            assert page.locator('#path-rows section').count()==11
+            assert page.locator('#path-rows section').count()==12
             assert label in page.inner_text('#path-rows'), (width, label)
             fits()
         for slug,token in [('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
-                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19'),('appearance','72.6'),('radius','330 of 448')]:
+                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19'),('appearance','72.6'),('radius','330 of 448'),('margin','60.6%')]:
             page.locator(f'#path-rows dt a[href="#models/{slug}"]').press('Enter')
             page.wait_for_selector('#path-back')
             assert page.locator('#path-title:focus').count()==1
             assert page.locator('#path-rows dt').count()==4
             assert token in page.inner_text('#path-rows').lower()
-            if slug=='radius':
+            if slug=='margin':
+                assert page.is_visible('#margin a[data-study="phantom-margin"]')
+                assert '1409/5536' in page.inner_text('#mg-output')
+                assert page.locator('#mg-output .mg-row').count()==4
+                assert '1970' in page.inner_text('.mg-paired')
+                for metric in ('visible','correct','error','hidden','out','prompt','eventual','substitute'):
+                    page.select_option('#mg-metric',metric)
+                    assert page.is_visible('.mg-paired') == (metric not in ('error','eventual'))
+                    if metric=='prompt':
+                        assert '30/128' in page.inner_text('#mg-output')
+                    fits()
+                assert page.locator('#mg-scene option').count()==9
+                for option in page.locator('#mg-scene option').all():
+                    page.select_option('#mg-scene',option.get_attribute('value'))
+                    assert page.locator('#mg-output .mg-row').count()==4
+                    assert 'undefined' not in page.inner_text('#mg-output').lower()
+                    fits()
+                page.locator('#mg-metric').press('v')
+                assert page.input_value('#mg-metric')=='visible'
+            elif slug=='radius':
                 assert page.is_visible('#radius a[data-study="phantom-radius"]')
                 assert '73.7%' in page.inner_text('#ra-result')
                 for dist,bias,n,shutter,exit_calls,correct in [
