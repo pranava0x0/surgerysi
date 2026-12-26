@@ -1,6 +1,6 @@
 {
   "scope": "Exact local derived-file bytes; excludes this manifest; no original source captures",
-  "generated_utc": "2026-12-26T03:58:08.138802+00:00",
+  "generated_utc": "2026-12-26T04:03:31.328227+00:00",
   "files": [
     {
       "path": ".gitignore",
@@ -290,12 +290,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 1951,
-      "sha256": "32eb441e780620aff8f714feb7cfd2d9a59b884efe4e2d943bf68c0b543d6cdd"
+      "sha256": "2682ce640dfe1335cbaef7b0bde09b8605199d7007fbc74132ebbfce9883cc09"
     },
     {
       "path": "audit/validation.md",
       "bytes": 1726,
-      "sha256": "964d9e7e49c3d642cc81dd25f4cebdb6f4fc5394bcb018b97f7f893b84cb7c8d"
+      "sha256": "77392577ab47f8f4e3a28ac99d1ce32a3ac609de0d8123819cda16de770f4704"
     },
     {
       "path": "data/README.md",
@@ -449,8 +449,8 @@
     },
     {
       "path": "docs/guide.js",
-      "bytes": 16346,
-      "sha256": "98797ee7a6a314b6dd2de4a7f0d3aa093c97a23d36c43fb13a05b351c6c8a99d"
+      "bytes": 16514,
+      "sha256": "0c821fe23ef4dc4b26f31d336f38d4881ae3ac256c85abf893eacab90efd4f0b"
     },
     {
       "path": "docs/index-data.js",
@@ -459,8 +459,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 13693,
-      "sha256": "0980521798c602c5b109f51b11b43b48b1424a202e4b520f2c0c78bcd54e4db5"
+      "bytes": 14046,
+      "sha256": "1c71abaa5df7d9e49983a11326b4ff9b61b3bc2653130bfd6082273082e86e74"
     },
     {
       "path": "docs/style.css",
