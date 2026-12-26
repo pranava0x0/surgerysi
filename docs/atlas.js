@@ -203,10 +203,10 @@ const pathways = {
     'A contrastive objective separates matching and competing templates. The tracker searches over several keyframes after losing the patch.',
     'On SurgT the tracker beat CoTracker3 on box overlap (0.721 vs 0.715), yet had larger center error (1.09% vs 0.64% of the frame diagonal). Long gaps were mainly synthetic.',
     'The similarity cutoff of 0.7 is a decision rule. To measure reliability, count alarms during absence and wrong identities on the first accepted return.'],
-  drift:['Short shifts or one long shift?','PE2 · Porcine video · Two sessions',['S168','S169'],
-    'We used two left-camera clips from the 2024 STIR challenge. This separate release shares the earlier study’s data family. No training or animal-level independence claim.',
+  drift:['Short shifts or one long shift?','PE2 + PE3 · Porcine video · Three sessions',['S168','S169'],
+    'We used three left-camera clips from the 2024 STIR challenge. This separate release shares the earlier study’s data family. No training or animal-level independence claim.',
     'Starting at the pooled mask center, add global shifts every five frames and include the last frame. Compare with one direct shift and with holding still.',
-    'On the single test clip, short shifts missed by 81.32 px, one shift by 371.50 px and holding still by 241.69 px. Reordering interior samples raised the error to 915.69 px.',
+    'In session 04 the five-frame chain missed by 81.32 px versus 371.50 px for one shift. In session 11 it missed by 175.74 px versus 132.65 px. The advantage failed to replicate.',
     'A sharp peak can still give the wrong shift. Neither visibility nor recovery of a particular landmark can be scored here. These clips provide no heart or pelvic surgery validation.'],
   endpoint:['Porcine endpoints','PE1 · Real camera, nonhuman · No learned model',['S166','S167'],
     'No pretraining. We used three short white-light clips from separate porcine sessions. Infrared masks mark the beginning and end only.',
@@ -241,11 +241,19 @@ function showPathway(key){
 function showDrift(){
   const clip = $('#drift-clip');
   const slider = $('#drift-frame');
-  const labels = ['Hold still','One shift','Short shifts','Order control'];
+  const buttons = document.querySelectorAll('.drift-pair button');
+  for(const button of buttons) button.onclick = ()=>{
+    clip.value = button.dataset.clip;
+    draw();
+  };
   function draw(){
-    const {samples,gap,errors} = atlasData.drift[clip.value];
+    const {samples,gap,errors,breach} = atlasData.drift[clip.value];
+    const labels = ['Hold still','One shift','Every 5 frames','Order control'];
+    if(breach!==null) labels.splice(3,0,'Every 10 frames');
+    for(const button of buttons) button.setAttribute('aria-pressed',String(clip.value===button.dataset.clip));
+    for(const id of ['#drift-breach','#drift-guard','#drift-outside']) $(id).hidden = breach===null;
     const max = Math.max(...gap);
-    const scale = max<=20 ? 20 : 600;
+    const scale = max<=20 ? 20 : Math.ceil(max/100)*100;
     const last = samples.length-1;
     const x = i=>6+588*i/last;
     $('#drift-scale').textContent = 'Scale 0–'+scale+' px';
@@ -260,17 +268,19 @@ function showDrift(){
     slider.max = last;
     slider.value = last;
     slider.oninput = select;
-    $('#drift-peak').onclick = ()=>{
-      slider.value = gap.indexOf(max);
+    function jump(i){
+      slider.value = i;
       select();
       slider.focus({preventScroll:true});
-    };
+    }
+    $('#drift-peak').onclick = ()=>jump(gap.indexOf(max));
+    $('#drift-breach').onclick = ()=>jump(samples.indexOf(breach));
     select();
     $('#drift-errors').innerHTML = errors.map((e,i)=>
       '<div><span>'+labels[i]+'</span><i aria-hidden="true" style="width:'+100*e/Math.max(...errors)+
       '%"></i><strong>'+e.toFixed(2)+' px</strong></div>').join('');
   }
-  clip.value = '04';
+  clip.value = '11';
   clip.onchange = draw;
   draw();
 }
