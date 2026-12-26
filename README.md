@@ -30,6 +30,8 @@ Each report links the data source, aggregate scores and rerun instructions. None
 
 ## Test design on the Mac Mini
 
+[Can four frames reveal more than five?](reports/visual-evidence.md) Try the synthetic bead example in [Experiments → Test design](docs/index.html#experiments/checks). The study measures when two paths look identical under different sampling schedules. The separate blinded model test is pending.
+
 The [cardiac and gynecologic evidence supplement](reports/cardiac-gyn-evidence-expansion.md) compares study populations, reader results and source tables. The [join review](reports/surgical-expansion-join-review.md) tests how a prediction can be paired with the wrong reference even when totals match. Only aggregate files and synthetic examples were available to check.
 
 ## Experiments and field guide
