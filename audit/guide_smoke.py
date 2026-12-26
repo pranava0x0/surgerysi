@@ -65,17 +65,36 @@ with sync_playwright() as runtime:
         assert page.locator('#matrix .model').count()==41
         for index,label in enumerate(('S2M2-S','whole network','0.645','occlusion')):
             page.select_option('#stage-pick',str(index))
-            assert page.locator('#path-rows section').count()==9
+            assert page.locator('#path-rows section').count()==10
             assert label in page.inner_text('#path-rows'), (width, label)
             fits()
         for slug,token in [('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
-                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19')]:
+                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19'),('appearance','72.6')]:
             page.locator(f'#path-rows dt a[href="#models/{slug}"]').press('Enter')
             page.wait_for_selector('#path-back')
             assert page.locator('#path-title:focus').count()==1
             assert page.locator('#path-rows dt').count()==4
             assert token in page.inner_text('#path-rows').lower()
-            if slug=='phantom':
+            if slug=='appearance':
+                assert page.is_visible('#appearance a[data-study="phantom-appearance"]')
+                assert '2 of 128' in page.inner_text('#ap-finding')
+                for texture in ('stable','change'):
+                    page.select_option('#ap-texture',texture)
+                    for decoy in ('plain','copy'):
+                        page.select_option('#ap-decoy',decoy)
+                        local = page.locator('#ap-output section').nth(1).inner_text()
+                        hybrid = page.locator('#ap-output section').nth(2).inner_text()
+                        assert ('448/448' if decoy=='copy' else '0/448') in local
+                        assert ('64/64' if texture=='stable' else '1/64') in hybrid
+                        assert '0/630' in hybrid
+                        fits()
+                page.locator('#ap-all').press('Space')
+                assert page.is_disabled('#ap-decoy') and page.is_disabled('#ap-texture')
+                for value in ('8022/11048','130/256','896/1792','0/2520','2627 of 9067'):
+                    assert value in page.inner_text('#ap-output')
+                page.locator('#ap-all').press('Space')
+                assert page.is_enabled('#ap-texture')
+            elif slug=='phantom':
                 assert page.is_visible('#phantom a[data-study="phantom-duration"]')
                 assert 'Visibility failed' in page.inner_text('#ph-verdict')
                 assert 'Six extra' in page.inner_text('#ph-opportunity')
