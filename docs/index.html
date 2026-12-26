@@ -10,13 +10,13 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
 <script defer src="index-data.js?v=8"></script>
-<script defer src="atlas-data.js?v=6"></script>
-<script defer src="atlas.js?v=5"></script>
+<script defer src="atlas-data.js?v=7"></script>
+<script defer src="atlas.js?v=6"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=10"></script>
-<link rel="stylesheet" href="specialties.css?v=6">
+<link rel="stylesheet" href="specialties.css?v=7">
 <script defer src="specialties.js"></script>
 </head>
 <body>
@@ -329,7 +329,22 @@
 <div id="ph-output" aria-live="polite" aria-atomic="true"></div>
 <p>Open clips have one endpoint each. The other bars count sampled instants behind a shutter or beyond the image boundary. Any reported position during absence counts as a false call.</p>
 <p id="ph-opportunity"><strong>Does checking more often matter?</strong> On the same 64 long tracks, the earlier PE3 cutoff accepted 17 endpoints with 15 checks and 11 with all 107. Six extra rejections came from checking more often. The tracker took exactly the same steps.</p>
-<div class="refs"><a data-study="phantom-duration">Results, uncertainty and controls</a><a data-study="phantom-duration-plan">Frozen protocol</a><a href="#models/drift">Earlier porcine comparison</a></div>
+<div class="refs"><a href="#models/appearance">Test a local template</a><a data-study="phantom-duration">Results, uncertainty and controls</a><a data-study="phantom-duration-plan">Frozen protocol</a><a href="#models/drift">Earlier porcine comparison</a></div>
+</section>
+<section id="appearance" hidden aria-labelledby="ap-title">
+<div class="eyebrow">PE5 · Simulated optical phantom · 64 test layouts</div>
+<h3 id="ap-title">Can the tracker spot a look-alike?</h3>
+<p>A textured square moves against a shifting background. The local rule searches the whole image for its starting pattern. The hybrid looks only near the position predicted by background motion.</p>
+<p id="ap-finding">The hybrid passed the absence test but missed the 70% prompt return target. It returned promptly in 128 of 128 stable episodes and just 2 of 128 changing episodes. Its search radius excluded the look-alike by design.</p>
+<div class="ph-controls">
+<label>Target texture<select id="ap-texture"><option value="stable">Stable</option><option value="change">Changing</option></select></label>
+<label>Other patch<select id="ap-decoy"><option value="plain">Unrelated</option><option value="copy">Look-alike</option></select></label>
+<label class="ap-toggle"><input type="checkbox" id="ap-all"> Combine all four conditions</label>
+</div>
+<p>Each rule answered 80% of open development samples. The two global motion estimates always agreed, so a fixed tie rule decided which calls to keep. Bars show false calls. The vertical line marks the 10% ceiling. Lower is better.</p>
+<div id="ap-output" aria-live="polite" aria-atomic="true"></div>
+<p>Visible error averages only answered samples. We count a call within 8 pixels of the other patch as near the distractor. A prompt return requires the first call to be within 8 pixels of the target in the first two samples after the shutter opens. A nearby position alone cannot prove identity.</p>
+<div class="refs"><a data-study="phantom-appearance">Full results and uncertainty</a><a data-study="phantom-appearance-plan">Frozen protocol</a><a href="#models/phantom">Earlier duration study</a></div>
 </section>
 <div id="path-rows" aria-live="polite"></div>
 <p class="small">A study result gives no device clearance. IMDRF calls for representative cases, independent tests and suitable references. For DICOM’s Clean Pixel Data option, covering identifying text with an overlay leaves the underlying pixels intact.</p>

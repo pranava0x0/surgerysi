@@ -20,6 +20,8 @@ The package contains **230 source records, 159 organizations, 75 people, 32 fina
 
 [PE4 simulated phantom](reports/phantom-duration.md) tests whether matching by duration helps a tracker decide when to stop. It gained 11 long endpoints and lost 14 short ones. False calls affected every absence episode. [Compare all seven rules](docs/index.html#models/phantom).
 
+[PE5 local appearance](reports/phantom-appearance.md) tests a frozen template against a look-alike. Limiting the search eliminated false presence in the simulated layouts but often left a changed target unanswered after return. [Explore the paired conditions](docs/index.html#models/appearance).
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
