@@ -203,6 +203,11 @@ const pathways = {
     'A contrastive objective separates matching and competing templates. The tracker searches over several keyframes after losing the patch.',
     'On SurgT the tracker beat CoTracker3 on box overlap (0.721 vs 0.715), yet had larger center error (1.09% vs 0.64% of the frame diagonal). Long gaps were mainly synthetic.',
     'The similarity cutoff of 0.7 is a decision rule. To measure reliability, count alarms during absence and wrong identities on the first accepted return.'],
+  appearance:['Which patch is the target?', 'PE5 · Simulated textures · No learned model',[],
+    'The reader sees the starting location and pixels. It keeps a 15 × 15 patch from the first image. The simulator separately supplies the coordinates and visibility used for scoring.',
+    'Global registration checks agreement between two motion estimates. Local matching searches the whole image for the starting texture. The hybrid searches near the direct motion estimate.',
+    'The hybrid withheld every call during absence, but answered only 72.6% of visible samples. The simulator kept the look-alike outside the search radius. A changing target rarely triggered a prompt return.',
+    'Withholding a location can reduce false calls while leaving visible targets unanswered. Check both, then ask how often the first answer after a shutter opens is close to the target.'],
   phantom:['When should tracking stop?', 'PE4 · Simulated optical phantom · No model',[],
     'A textured patch moves independently across a moving background. Simulator coordinates supply its position and visibility. The reader gets only the starting point and image intensities.',
     'Using 32 development layouts, we set a common cutoff or separate short and long cutoffs. The two rules each accepted 48 of 64 endpoints. No model weights changed.',
@@ -220,6 +225,8 @@ const pathways = {
     'We never matched individual points. A center can stay fixed while points trade places. The labels cannot score visibility between endpoints, wrong identities or time to return.']
 };
 function showPathway(key){
+  $('#appearance').hidden = key!=='appearance';
+  if(key==='appearance') showAppearance();
   $('#phantom').hidden = key!=='phantom';
   if(key==='phantom') showPhantom();
   $('#drift').hidden = key!=='drift';
@@ -238,7 +245,7 @@ function showPathway(key){
       const content = selected ? stages.map((label,k)=>'<dt>'+label+'</dt><dd>'+esc(body[k])+'</dd>').join('')
         : '<dt>'+title+'</dt><dd>'+esc(body[i])+'</dd>';
       return '<section><div><span>'+esc(kind)+'</span></div><dl>'+content+
-        '</dl><div class="refs">'+(slug==='phantom' ? '<a href="#models/drift">Earlier motion study</a>' : refs(links))+'</div></section>';
+        '</dl><div class="refs">'+(slug==='appearance' ? '<a href="#models/phantom">Duration study</a>' : slug==='phantom' ? '<a href="#models/drift">Earlier motion study</a>' : refs(links))+'</div></section>';
     }).join('');
   }
   pick.onchange = display;
@@ -313,5 +320,39 @@ function showPhantom(){
   length.value = '528';
   policy.value = 'pool';
   length.onchange = policy.onchange = draw;
+  draw();
+}
+
+function showAppearance(){
+  const texture = $('#ap-texture'), decoy = $('#ap-decoy'), allConditions = $('#ap-all');
+  const titles = {guarded:'Global agreement',local:'Local template',hybrid:'Hybrid search'};
+  function draw(){
+    const pooled = allConditions.checked;
+    texture.disabled = decoy.disabled = pooled;
+    const key = pooled ? 'all' : texture.value+'-'+decoy.value;
+    const data = atlasData.appearance[key];
+    function fraction([calls,total]){
+      return calls+'/'+total+' ('+(100*calls/total).toFixed(1)+'%)';
+    }
+    function bar(title, pair){
+      const rate = pair[0]/pair[1];
+      return '<dt>'+title+'</dt><dd>'+fraction(pair)+'<div aria-hidden="true"><i style="width:'+
+        100*rate+'%"></i></div><span>'+(rate<=.10?'Within ceiling':'Above ceiling')+'</span></dd>';
+    }
+    const label = pooled ? 'All four conditions' :
+      texture.selectedOptions[0].textContent+' target · '+decoy.selectedOptions[0].textContent+' distractor';
+    $('#ap-output').innerHTML = '<h4>'+esc(label)+'</h4>'+Object.entries(titles).map(([rule,title])=>{
+      const {visible,hidden,out,prompt,decoy} = data[rule];
+      const error = visible[2]===null ? 'Undefined' : visible[2].toFixed(2)+' px';
+      return '<section><h5>'+title+'</h5><dl>'+bar('Behind shutter',hidden)+bar('After departure',out)+
+        '<dt>Visible calls</dt><dd>'+fraction(visible)+'</dd><dt>Mean visible error</dt><dd>'+error+
+        '</dd><dt>Visible calls near distractor</dt><dd>'+decoy+' of '+visible[0]+
+        '</dd><dt>Prompt return</dt><dd>'+fraction(prompt)+'</dd></dl></section>';
+    }).join('');
+  }
+  texture.value = 'change';
+  decoy.value = 'copy';
+  allConditions.checked = false;
+  texture.onchange = decoy.onchange = allConditions.onchange = draw;
   draw();
 }
