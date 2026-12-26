@@ -49,7 +49,12 @@ SharpSurg|Robotics|Lab|A robot tried to recover when a task went wrong in three 
 SurgVerse|Robotics|Simulation|Predicts what a robot action will look like on video.|In one test the model showed success for 18 of 24 failed grasps.|
 Surg-R1|Video|Recordings|Answers questions about surgical images.|Testing on six outside datasets still leaves room for clues in the wording.|
 FoMo-FD|Robotics|Lab|Flags robot failures in simulation and on a test bench.|How often would an operator hear a false alarm over an hour?|
-Open-heart SAM 2 + YOLO|Video|Recordings|Tracks the outline of moving heart structures.|The final test used six clips from three operations.|"""
+Open-heart SAM 2 + YOLO|Video|Recordings|Tracks the outline of moving heart structures.|The final test used six clips from three operations.|
+SurgMotion|Video|Recordings|Tests a fixed video encoder with trained attention probes.|Check whether evaluation cases were seen during pretraining.|
+Mitral stereo vision|Video|Recordings|Combines leaflet outlines, instrument classes and stereo geometry.|Average overlap rose while posterior leaflet overlap fell.|
+CL-VE tracker|Video|Recordings|Uses camera motion and tissue appearance to find a region again.|Long occlusions were mainly simulated.|
+LungSurg|Video|Recordings|Outlines structures and classifies lobectomy phases.|Bidirectional phase processing needs a separate past-only test.|
+Sacrocolpopexy phases|Video|Recordings|Compares sequence models on prolapse reconstruction videos.|Fourteen successful operations from one surgeon cannot demonstrate generalization.|"""
 
 relations = """first_human_study_investigator_site|First human study
 cardiac_video_study_coauthorship|Heart video study
@@ -90,7 +95,7 @@ for n, (row, caption) in enumerate(zip(read('models'), CAPTIONS.splitlines()), 1
     assert all(set(refs).intersection(orgs[i]['source_ids'].split(';')) for i in ids)
     models[row['model_id']] = dict(name=name, task=task, kind=kind, goal=goal, limit=limit,
                                    groups=ids, refs=refs, title=row['model_or_family'])
-assert list(models)==[f'M{i:03}' for i in range(1,37)]
+assert list(models)==[f'M{i:03}' for i in range(1,42)]
 funds = {}
 for r in read('funding'):
     funds[r['funding_id']] = dict(org=r['recipient_id'], date=r['announcement_date'],

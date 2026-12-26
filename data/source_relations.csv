@@ -18,3 +18,5 @@ SG016,S134;S141;S142,same_article_and_linked_deposit,S134 and S141 refer to one 
 SG017,S026;S153,same_project,AutoLaparo website and paper tables,counts_conflict
 SG018,S130;S155,same_project,Paper and pinned annotation release,source_overlap_across_files
 SG019,S152;S156,same_project,PFUS1 article and Zenodo v1 deposit. Deposit license applies to the dataset.,counts_conflict
+SG020,S160;S026;S153,pretraining_exposure,Listed AutoLaparo counts 25 versus 21. Operation identity unverified.,counts_conflict
+SG021,S166;S167,same_project,STIRC2025 deposit and benchmark paper,same_release
