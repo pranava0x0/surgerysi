@@ -1,5 +1,5 @@
 check_id,claim_or_interpretation,source_ids,verdict,scope_or_correction
-C001,Original seed post verified,S001,not_verified,Original content inaccessible; no reconstructed quotation
+C001,Original seed post verified,S001,confirmed_text,Post text and author benchmark link verified. Simulator claims remain unreplicated.
 C002,Simulation proves safe completion,S003,rejected,Developer explicitly distinguishes endpoint and safety failures
 C003,Seed model ranking is statistically established,S003,rejected,Single run per model and fidelity limitations
 C004,Platform existence verifies benchmark integration,S004,rejected,Specific third-party integration remains unverified

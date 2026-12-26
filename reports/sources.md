@@ -4,9 +4,9 @@ Generated from the canonical [core ledger](../data/sources.jsonl) and [ecosystem
 
 ## S001
 
-[Seed social post](https://x.com/VeridienAI/status/2136269723289751916) — Veridien. Date: undated/unverified.
+[Veridien simulated hysterectomy announcement](https://x.com/VeridienAI/status/2136269723289751916) — Veridien. Date: 2026-12-25.
 
-Evidence: `developer_social`. Reading: `none`. Access: `inaccessible`. Locator: Post.
+Evidence: `developer_social`. Reading: `post_text_and_author_followup`. Access: `read`. Locator: Original post text and author follow-up 2136269735167963250. UTC date.
 
 ## S002
 
