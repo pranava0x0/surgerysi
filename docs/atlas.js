@@ -173,6 +173,11 @@ function pairedDemo(){
 // Read down a column across tasks, or open one study to inspect its full evidence chain.
 const stages = ['Pretraining','Task training','Validation','Return and abstention'];
 const pathways = {
+  pulse:['Pulse or reflection?', 'BE2 · Optical simulation · No learned model',['S173','S174'],
+    'No training. The clinical studies motivate the question of visible evidence. All test pixels came from a simulation.',
+    'One rule keeps the earlier brightness cutoff. Two rules use thresholds selected on 16 separate development layouts. The matched control is visible only to the scorer.',
+    'Local contrast reduced false calls from 119/120 to 23/120 motion-only clips. It recovered 81/120 full pulses under the strict rule. All three detectors missed the combined targets.',
+    'A silent rule avoids false alarms but can miss faint signals. Local contrast recovered only 1/120 weak pulses. Fully masked clips had identical pixels to their no-pulse controls.'],
   bilateral:['Two events, one source?','BE1 · Simulated signals · No learned model',['S173','S174','S175'],
     'No pretraining. Zhao measured clinician detection of bilateral jets. Barba studied postoperative outcomes. Neither study supplied these simulated signals.',
     'A shared intensity threshold came from 12 development layouts. Only the initial port mapping and pixels reached the four rules.',
@@ -246,6 +251,8 @@ const pathways = {
     'We never matched individual points. A center can stay fixed while points trade places. The labels cannot score visibility between endpoints, wrong identities or time to return.']
 };
 function showPathway(key){
+  $('#pulse').hidden = key!=='pulse';
+  if(key==='pulse') showPulse();
   $('#bilateral').hidden = key!=='bilateral';
   if(key==='bilateral') showBilateral();
   $('#annular').hidden = key!=='annular';
@@ -520,4 +527,35 @@ function showBilateral(){
   }
   view.onchange = truth.onchange = display;
   display();
+}
+
+function showPulse(){
+  const field = $('#pulse-field'), arm = $('#pulse-arm');
+  function draw(){
+    const masked = arm.value==='zero';
+    const plural = (n,word)=>n+' '+word+(n===1?'':word.endsWith('match')?'es':'s');
+    const rows = ['count','recut','contrast'].map(rule=>{
+      const key = field.value+'/'+rule+'/';
+      return [atlasData.pulse[key+'motion'],atlasData.pulse[key+arm.value]];
+    });
+    $('#pulse-plot').innerHTML = rows.map(([negative,test],i)=>{
+      const n = test.clips;
+      const bar = (label,value)=>'<div class="pulse-line"><span>'+label+'</span>'+
+        '<i aria-hidden="true" style="--rate:'+100*value/n+'%"></i><b>'+value+'/'+n+'</b></div>';
+      const detail = masked ? 'No recovery credit' :
+        plural(test.raw,'time and location match');
+      return '<div class="pulse-row"><h4>'+['Count','Recut','Contrast'][i]+'</h4><div>'+
+        bar('False alarms',negative.answered)+
+        (masked ? bar('Coincidences',test.incidental) : bar('Strict hits',test.strict))+
+        '<small>'+detail+' · '+plural(n-test.answered,'silent test clip')+'</small></div></div>';
+    }).join('');
+    const [noise,signal] = rows[2];
+    const note = masked ? plural(signal.incidental,'incidental match')+'. The masked and no-pulse clips are pixel-identical. Neither can show a visible pulse.' :
+      plural(signal.strict,'strict hit')+'. '+plural(signal.raw-signal.strict,'match')+
+      ' lost credit for extra calls or a trigger in the no-pulse twin.';
+    $('#pulse-note').textContent = 'Contrast · '+field.selectedOptions[0].text+' · '+noise.answered+
+      ' false alarms in '+noise.clips+' no-pulse clips and '+note;
+  }
+  field.onchange = arm.onchange = draw;
+  draw();
 }

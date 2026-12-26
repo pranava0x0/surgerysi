@@ -145,6 +145,8 @@ with sync_playwright() as runtime:
         assert 'two patients' in page.inner_text('#ur-prolapse')
         assert page.is_visible('.be-inset a[href="#models/bilateral"]')
         assert '24 clips' in page.inner_text('.be-inset')
+        assert page.is_visible('.pe-link a[href="#models/pulse"]')
+        assert '14 of 40' in page.inner_text('.pe-link')
         page.locator('#ur-prolapse summary').first.press('Space')
         assert '11 of 15' in page.inner_text('#ur-prolapse')
         check_view()
