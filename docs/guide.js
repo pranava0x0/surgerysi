@@ -5,6 +5,8 @@ const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;'
 const arrow = '<svg><use href="#arrow"/></svg>';
 const {sources,orgs,experiment} = guideData;
 const shortTitles = {
+  S160:'SurgMotion v5', S161:'Mellert · Table 1', S162:'Inglezou · Table 1', S163:'Jun fluorescence study',
+  S164:'DICOM E.3.1', S165:'IMDRF principles', S166:'STIR release', S167:'Challenge paper',
   S157:'Pulmonary-AV repository', S158:'Mohr study and rights', S159:'Utrecht esophagectomy study',
   S141:'Tracking paper', S142:'Zenodo record', S134:'Article record', S106:'Mitral study', S083:'SurgFormer code',
   S143:'Bypass study', S144:'LungSurg paper', S145:'LungRes80 access', S146:'Robotic atlas abstract',
@@ -190,9 +192,13 @@ function route(){
   all('nav a').forEach(a=>a.hash==='#'+target.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   document.title=target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
   const basics=id==='basics'||id==='experiment';
-  const section=basics?$('#'+id):$('#main');
+  const method = view==='models' && key;
+  const section=method ? $(key==='catalog'?'#model-index':'#path-title') : basics?$('#'+id):$('#main');
   if(location.hash)section.focus({preventScroll:true});
-  if(basics)section.scrollIntoView();
+  if(method){
+    document.title=section.textContent+' · surgerysi';
+    section.scrollIntoView({block:'start',behavior:'instant'});
+  }else if(basics)section.scrollIntoView();
   else window.scrollTo({top:0,behavior:'instant'});
 }
 window.onhashchange=route;

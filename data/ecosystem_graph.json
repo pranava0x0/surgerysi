@@ -6961,8 +6961,8 @@
     "S144": {
       "title": "LungSurg · thoracoscopic lobectomy",
       "url": "https://onlinelibrary.wiley.com/doi/10.1002/mco2.70613",
-      "access": "indexed_or_prior_reading",
-      "scope": "indexed_primary_text"
+      "access": "read_direct",
+      "scope": "selected_publisher_text_and_indexed_methods"
     },
     "S145": {
       "title": "LungRes80 · VATS workflow",
@@ -7053,6 +7053,54 @@
       "url": "https://link.springer.com/article/10.1007/s00464-026-12985-1",
       "access": "indexed_or_prior_reading",
       "scope": "indexed_primary_text"
+    },
+    "S160": {
+      "title": "SurgMotion v5",
+      "url": "https://arxiv.org/html/2602.05638v5",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
+    },
+    "S161": {
+      "title": "Multi-task stereo vision in mitral surgery",
+      "url": "https://papers.miccai.org/miccai-2026-sat/paper/COLAS_008.pdf",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
+    },
+    "S162": {
+      "title": "Tissue tracking under long-horizon occlusions",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11548-026-03585-4.pdf",
+      "access": "read_direct",
+      "scope": "selected_pdf_and_indexed_publisher_table"
+    },
+    "S163": {
+      "title": "Fluorescent navigation during robotic sacrocolpopexy",
+      "url": "https://www.mdpi.com/2075-4426/14/8/827",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
+    },
+    "S164": {
+      "title": "DICOM PS3.15 Clean Pixel Data Option",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part15/sect_E.3.html",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
+    },
+    "S165": {
+      "title": "Good machine learning practice for medical device development",
+      "url": "https://www.imdrf.org/sites/default/files/2025-02/IMDRF_AIML%20WG_GMLP_N88%20Final.pdf",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
+    },
+    "S166": {
+      "title": "STIR Challenge 2025 data v1.0.0",
+      "url": "https://zenodo.org/records/20191078",
+      "access": "read_direct",
+      "scope": "direct_record_directory_and_nine_members"
+    },
+    "S167": {
+      "title": "Point Tracking in Surgery · STIRC2025 v1",
+      "url": "https://arxiv.org/html/2607.12939v1",
+      "access": "read_direct",
+      "scope": "selected_primary_text"
     },
     "E001": {
       "title": "Moon Surgical financing and board",

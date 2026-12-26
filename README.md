@@ -4,11 +4,15 @@ GitHub repository: [pranava0x0/surgerysi](https://github.com/pranava0x0/surgerys
 
 Public-source surgical AI research, with cardiac and gynecologic deep dives and an organizational/funding map. Snapshot: **2026-12-26 UTC**. This is a broad narrative evidence review, not a systematic review, clinical guide or robot implementation.
 
-The package contains **220 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
+The package contains **228 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
 
 ## Specialty views
 
-[Cardiothoracic](docs/index.html#cardiothoracic) compares congenital tracking, adult heart surgery and thoracic workflows. [Urogynecology](docs/index.html#urogynecology) separates prolapse reconstruction and continence research from nonoperative pelvic imaging. The [real-video benchmark plan](reports/specialty-video-design.md) records permissions, label gaps and release checks. No footage has been cleared for this benchmark.
+[Cardiothoracic](docs/index.html#cardiothoracic) compares congenital tracking, adult heart surgery and thoracic workflows. [Urogynecology](docs/index.html#urogynecology) separates prolapse reconstruction and continence research from nonoperative pelvic imaging. The [real-video benchmark plan](reports/specialty-video-design.md) records permissions, label gaps and release checks. No human surgical footage has been cleared for this benchmark; the separate porcine endpoint diagnostic does not establish human-video eligibility.
+
+[Compare training stages and validation](docs/index.html#models) across heart, thoracic and pelvic surgery. The [method notes](reports/specialty-training.md) trace the original tables and distinguish model adaptation, confidence checks and regulatory evidence.
+
+[Porcine endpoint diagnostic](reports/porcine-endpoint.md) uses three real-camera, nonhuman clips with infrared reference masks. A global shift helped on one test clip and tied on the other. No individual tracking or clinical claim.
 
 ## Illustrated guide
 
@@ -48,7 +52,7 @@ The [cardiac and gynecologic evidence supplement](reports/cardiac-gyn-evidence-e
 
 ## Experiments and field guide
 
-[Connections](https://pranava0x0.github.io/surgerysi/#organizations) · [36 models and tools](https://pranava0x0.github.io/surgerysi/#models) · [Funding](https://pranava0x0.github.io/surgerysi/#funding) · [Experiments](https://pranava0x0.github.io/surgerysi/#experiments)
+[Connections](https://pranava0x0.github.io/surgerysi/#organizations) · [41 models and tools](https://pranava0x0.github.io/surgerysi/#models) · [Funding](https://pranava0x0.github.io/surgerysi/#funding) · [Experiments](https://pranava0x0.github.io/surgerysi/#experiments)
 
 - [Research agenda](reports/research-agenda.md) and [counterchecks](reports/counterchecks.md). A fixed answer letter solves 185 of 205 expert multiple-choice questions as stored. Test whether a model follows the image when the wording stays the same.
 - [Paired motion controls](reports/paired-controls.md). Generate 40 pairs, hide the key and score 1,600 trials.
@@ -83,15 +87,15 @@ The [cardiac and gynecologic evidence supplement](reports/cardiac-gyn-evidence-e
 | [Core source ledger](data/sources.jsonl) | S-prefixed original URLs, dates, authors, locators, support and uncertainty |
 | [Ecosystem source ledger](data/ecosystem_sources.jsonl) | E-prefixed financing, corporate, institutional and device sources |
 | [Readable source index](reports/sources.md) / [CSV index](data/sources.csv) | Bibliographic links, reading scope and access status |
-| [Models](data/models.csv) | 36 version/task/method/evidence comparisons |
-| [Datasets](data/datasets.csv) | 35 resources/corpora, counts and units, access, permission and validity limits |
+| [Models](data/models.csv) | 41 version/task/method/evidence comparisons |
+| [Datasets](data/datasets.csv) | 49 resources/corpora, counts and units, access, permission and validity limits |
 | [Regulatory and standards tracker](data/regulation.csv) | 42 decisions, legal/guidance documents, standards and format references |
 | [Organizations](data/institutions.csv) / [people](data/people.csv) | Dated roles, clinical/research credits, projects and uncertainties |
 | [Financing](data/funding.csv) / [relationships](data/ecosystem_edges.csv) | Distinct event types, nonadditive amounts and source-backed connections |
 | [Complete graph JSON](data/ecosystem_graph.json) | Reusable organizational network and source metadata |
-| [Dataset relations](data/dataset_relations.csv) | 29 published overlap/derivative/component records, including the full 27-pair CAMMA split matrix |
-| [Annotation audit](data/annotation_audit.csv) / [study comparisons](data/study_comparison.csv) | 17 metadata audits and 15 study/design comparisons |
-| [Source relations](data/source_relations.csv) | 15 same-study/artifact or unresolved cohort relationships |
+| [Dataset relations](data/dataset_relations.csv) | 30 published overlap/derivative/component records, including the full 27-pair CAMMA split matrix |
+| [Annotation audit](data/annotation_audit.csv) / [study comparisons](data/study_comparison.csv) | 19 metadata audits and 15 study/design comparisons |
+| [Source relations](data/source_relations.csv) | 21 same-study/artifact or unresolved cohort relationships |
 | [Device study crosswalk](data/clinical_device_studies.csv) / [selected research registries](data/research_registries.csv) | Nine device evidence units and four selected research-registry records |
 | [Data dictionary](data/README.md) | Keys, missing values, dates, evidence stages and join conventions |
 

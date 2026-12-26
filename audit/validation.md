@@ -1,10 +1,10 @@
 # Package validation
 
-Latest source access (UTC) 2026-12-26 · 243 tracked paths
+Latest source access (UTC) 2026-12-26 · 250 tracked paths
 
 Result: PASS for documentary integrity checks. This is not clinical validation, a systematic-review quality score or independent scientific replication.
 
-Sources: 220 records / 217 distinct original URLs. Local Markdown links checked: 463. Sensitive-pattern flags: 0.
+Sources: 228 records / 225 distinct original URLs. Local Markdown links checked: 477. Sensitive-pattern flags: 0.
 
 | Table | Rows |
 |---|---:|
@@ -14,7 +14,7 @@ Sources: 220 records / 217 distinct original URLs. Local Markdown links checked:
 | choice_audit | 6 |
 | clinical_device_studies | 9 |
 | dataset_relations | 30 |
-| datasets | 45 |
+| datasets | 49 |
 | ecosystem_edges | 232 |
 | funding | 32 |
 | guide_deals | 4 |
@@ -22,7 +22,7 @@ Sources: 220 records / 217 distinct original URLs. Local Markdown links checked:
 | gyn_refresh | 99 |
 | institutions | 159 |
 | language_eval | 96 |
-| models | 36 |
+| models | 41 |
 | overlap_stress | 72 |
 | peg_audit | 44 |
 | people | 75 |
@@ -31,8 +31,8 @@ Sources: 220 records / 217 distinct original URLs. Local Markdown links checked:
 | research_registries | 4 |
 | robot_eval | 20 |
 | simulation_runs | 10 |
-| source_relations | 19 |
-| sources | 220 |
+| source_relations | 21 |
+| sources | 228 |
 | split_tradeoff | 5 |
 | study_comparison | 15 |
 | vision_check | 16 |

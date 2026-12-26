@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14048,
-      "sha256": "7d7514e42aecc65ded1733fb37713bb2775c9abaebb2c40893da4766e46ce722"
+      "bytes": 14644,
+      "sha256": "9a62fd13e6b95e5f0764e40856f7abba526693643f94247762926759c6c555f2"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -24,8 +24,8 @@
     },
     {
       "path": "audit/atlas.py",
-      "bytes": 10000,
-      "sha256": "d22e331a386566c7697197395e610ae08b3f1ecef5084f3d97a5384264af1a14"
+      "bytes": 10777,
+      "sha256": "81108eb57c8c155ed80eb7afd47a731c965ae05e768e58811e1e60e222c2e7a3"
     },
     {
       "path": "audit/build_ecosystem.py",
@@ -89,8 +89,8 @@
     },
     {
       "path": "audit/guide_smoke.py",
-      "bytes": 7382,
-      "sha256": "8a2a7b57372c1cabdb8f6237e4abaa9f607bdc5333d4cf95b92f1fa2e637f7fc"
+      "bytes": 8594,
+      "sha256": "fb1de97e7fce20c7acfbee2ae854f4ea400e8fd30ec1fd4fbffd567889084d05"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -268,6 +268,11 @@
       "sha256": "3f17e788921bf9b16661067fc400e292010397813ce45b7f6117f99713365c28"
     },
     {
+      "path": "audit/porcine_smoke.py",
+      "bytes": 3024,
+      "sha256": "d3717f8d686e113c06878f2c87f802fd572e7f578ccb56cca5dd626eb1ae13f6"
+    },
+    {
       "path": "audit/refine_sources.py",
       "bytes": 14439,
       "sha256": "8a1dfe890ded2dc5b3c5e526bafd3687387beb18e8bf3692577e75d3fb641846"
@@ -289,8 +294,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 7967,
-      "sha256": "626c8aea70433d6faba62fc675fd8fdb138b141aaeebd7f333a791eaaef8d866"
+      "bytes": 8120,
+      "sha256": "b88c654b617ee5bce253ae4e1d2ca45fba0e4893cd0f87cedfe6be289d9b8e53"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -309,13 +314,13 @@
     },
     {
       "path": "audit/validation.json",
-      "bytes": 2303,
-      "sha256": "2bfb8422261868e7c178c1fcd9d65277fcdc8ca401afa7b826ac9f38cab31777"
+      "bytes": 2304,
+      "sha256": "b6fbb498094b36cad2fd684ee8dceffc9162be72d19ffa44f1d29b56c48a3637"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "776d05c1d27f4cea8730b192257f7dbc7a235945367de339835e979bdb88b8e6"
+      "sha256": "c1be3f5af59a8ed0c03eb29d60e7abcd3a30d7056664133d950fdaa46d34f559"
     },
     {
       "path": "data/README.md",
@@ -354,8 +359,8 @@
     },
     {
       "path": "data/datasets.csv",
-      "bytes": 16533,
-      "sha256": "f777619a808cf0663c685b60c172ed9026477639167c1fc29b9fa5a99ac74092"
+      "bytes": 17781,
+      "sha256": "45de9e935f54d9a92524a755d29a94ec34a8b428e88c4d939ba9b1dbf77507b6"
     },
     {
       "path": "data/ecosystem_edges.csv",
@@ -364,8 +369,8 @@
     },
     {
       "path": "data/ecosystem_graph.json",
-      "bytes": 253147,
-      "sha256": "ffd14c43de2249721cee8a54283727985bf95e761cdb45db9080fd55a76f988e"
+      "bytes": 254969,
+      "sha256": "22ab4e300370ca9a2d1288660e3ad1b1f52c65af11ff796e6fdd588ee41f3701"
     },
     {
       "path": "data/ecosystem_sources.jsonl",
@@ -404,8 +409,8 @@
     },
     {
       "path": "data/models.csv",
-      "bytes": 13057,
-      "sha256": "e9ed814bc8b29f404902e024476ec558ad5637a0df4d568523ef4baec960d7f7"
+      "bytes": 14703,
+      "sha256": "4a4d96fd6c57f8f120e2467f4c0e4a309b796d8d68feba49843cfac1e21e0396"
     },
     {
       "path": "data/overlap_stress.csv",
@@ -449,18 +454,18 @@
     },
     {
       "path": "data/source_relations.csv",
-      "bytes": 2573,
-      "sha256": "177676bfe62433628fa1e077d00a43acb6b4ab0612d081bfec7239b53d4df53d"
+      "bytes": 2783,
+      "sha256": "406ab425346b075e7c3c17f1ca4f25feaaf8fde5b3e98b9a307dbe8635d91af1"
     },
     {
       "path": "data/sources.csv",
-      "bytes": 54755,
-      "sha256": "fcf395a1af8273bb5bb84689900085b61f61b4a4d664f045cfcfb1577762df63"
+      "bytes": 56696,
+      "sha256": "273646a6e4e85509944620d24d66264634b36e9fd5cc90a15ef3eebb08a23b02"
     },
     {
       "path": "data/sources.jsonl",
-      "bytes": 124287,
-      "sha256": "ca69be56c77de60e7e1209cce2428411179f6e2afd173cdf95e45254e63e2fd8"
+      "bytes": 130985,
+      "sha256": "7b1c294faef665009f682ba4a2a9f6d22ed6bc4d37fdb9bd6f9565a8a2573428"
     },
     {
       "path": "data/split_tradeoff.csv",
@@ -534,8 +539,8 @@
     },
     {
       "path": "docs/atlas-data.js",
-      "bytes": 23239,
-      "sha256": "8769fc4805e69c4fcdda7e5f841f92ac1d319f2b34f4553370040de555c11302"
+      "bytes": 24608,
+      "sha256": "713568a5f7d81a40f9b17712af5557e9c29ee3fbb0b316d22348c6239266a91b"
     },
     {
       "path": "docs/atlas.css",
@@ -544,23 +549,23 @@
     },
     {
       "path": "docs/atlas.js",
-      "bytes": 12593,
-      "sha256": "63c38a41b8648fe4cd049ba5bf9db8b1becc124daff613aa90ccf2a457aee3fb"
+      "bytes": 18564,
+      "sha256": "6c933b9bd4a569e375f66ecbbe8fb206c912a4c8433134f3ecb324aa1a8ae186"
     },
     {
       "path": "docs/guide.js",
-      "bytes": 17475,
-      "sha256": "2db47beedb775b47b287936918d68039ff642cbd2133b84fd7d416ca7d0e0d2e"
+      "bytes": 17917,
+      "sha256": "c9b47c07e86bd67f7293f205b12e68305701774e81b46d485af2e5621ea2fe90"
     },
     {
       "path": "docs/index-data.js",
-      "bytes": 58799,
-      "sha256": "2f6ec76aecd88d85650cb5ff7b20e4c11a2a89baab61a43fe24b5df2ffaa13d0"
+      "bytes": 60124,
+      "sha256": "b0211f8323e7f2c7b5af74f0c0c065bf6774c90d9f2626a6374fe84e150e0566"
     },
     {
       "path": "docs/index.html",
-      "bytes": 45421,
-      "sha256": "395b0397da35c07ccbf3c809ec0d565f74f709f2368cda6361f3d09f2ac1d22b"
+      "bytes": 47985,
+      "sha256": "8f677fff7b868a6d1602e7c4314c01265d04eea492974018028de3b58274f05a"
     },
     {
       "path": "docs/results-data.js",
@@ -599,8 +604,8 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 6492,
-      "sha256": "b58d691ffc4bb007e51fbf6e0013534dc8207768ca695b0c1e0f83b55ee5e45f"
+      "bytes": 7726,
+      "sha256": "c56718bc7598b42e2d5bc8067566539a3dba699d0667a5018d491aadff791817"
     },
     {
       "path": "docs/specialties.js",
@@ -659,8 +664,8 @@
     },
     {
       "path": "reports/ecosystem-map.html",
-      "bytes": 220386,
-      "sha256": "d64db4509dbf5b2804e497ccbee568709a574401f001891f3f0416fe7af162ac"
+      "bytes": 221936,
+      "sha256": "6fcb35120b175ba5dd44531a4fbe59357865173ac886b23521072505dca1de77"
     },
     {
       "path": "reports/ecosystem-map.md",
@@ -781,6 +786,21 @@
       "path": "reports/pilot.md",
       "bytes": 5223,
       "sha256": "0866340d298bac8e9548cb48f399d964c7226cd78c245dde03acd4a4e3323ea8"
+    },
+    {
+      "path": "reports/porcine-endpoint-plan.md",
+      "bytes": 2698,
+      "sha256": "2c560c62704b8dbf092b62c866fb326681c7b5d99f3179e450ed885aa5391c91"
+    },
+    {
+      "path": "reports/porcine-endpoint-receipt.json",
+      "bytes": 1926,
+      "sha256": "c6a2051be515677b98cc1534512698a8cb868c0a6ebd48eebacc4a2792952c62"
+    },
+    {
+      "path": "reports/porcine-endpoint.md",
+      "bytes": 6040,
+      "sha256": "abb7c182cf7241acc678cce5d90e034637cb1871a01149956dafb9d302f7d23b"
     },
     {
       "path": "reports/provenance-audit.md",
@@ -974,13 +994,18 @@
     },
     {
       "path": "reports/sources.md",
-      "bytes": 68271,
-      "sha256": "804377eca69ca306f0015377666016a5b35948d39c23b36eb98715933ed8083b"
+      "bytes": 70681,
+      "sha256": "e57518c9ba69b0e4101bfbb6c8ba4928fb1b7b484ace0460fe55ebf016687dbc"
     },
     {
       "path": "reports/specialty-cohorts.md",
       "bytes": 8569,
       "sha256": "07ecff8e7487be51d911d271acd6f5b2b609cf261ae0c7df37962ee870719353"
+    },
+    {
+      "path": "reports/specialty-training.md",
+      "bytes": 7187,
+      "sha256": "807111d87095cb26ff55335bc1fd1cb6140f9cad21b1a1fd77e80494861a350c"
     },
     {
       "path": "reports/specialty-video-design.md",
@@ -1101,6 +1126,16 @@
       "path": "research/peg_audit.py",
       "bytes": 2176,
       "sha256": "8b40281b694e5b7029ffec0ee42a4f944ca9c8cd816aa2293b19f90cf13f2c45"
+    },
+    {
+      "path": "research/porcine_endpoint.py",
+      "bytes": 6205,
+      "sha256": "e306ab5d3ec2ee16a3e7c8d07bc17418c4ccc1dba5f4e3659dde54bc34082988"
+    },
+    {
+      "path": "research/porcine_frames.swift",
+      "bytes": 1378,
+      "sha256": "6b7d6cfc03379c201410e55afc826569b0e49a6e9d7a058e4117737eddb94e1f"
     },
     {
       "path": "research/reader_design.py",
