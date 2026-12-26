@@ -193,5 +193,30 @@ for factor,geometry in study['geometry'].items():
         group[rule] = dict(visible=[c,n],error=round(e/c,2),decoy=[d,c],
                            hidden=[f,h],out=[g,x],open=[wrong,a],prompt=[prompt,64])
 assert len(radius)==4
-data = dict(radius=radius, appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
+# PE7. Aggregate counts before taking rates, keeping the paired primary subset.
+study = json.loads((ROOT/'reports/phantom-margin-receipt.json').read_text())
+margin = {}
+for condition in ['primary',*study['geometry']]:
+    members = (['ambiguous-near-aligned','ambiguous-near-biased']
+               if condition=='primary' else [condition])
+    group = margin[condition] = {}
+    for rule in ('local','hybrid','margin','temporal'):
+        cells = [r for r in study['cells'] if r[0] in members and r[1]==rule]
+        def totals(*groups):
+            return [sum(c) for c in zip(*(r[3:] for r in cells if r[2] in groups))]
+        n,c,_,e,h,d,_,_ = totals('open','cover','exit')
+        b,f = totals('hidden')[:2]
+        x,g = totals('out')[:2]
+        assert n+b+x==3840*len(members)
+        returned = [r for r in study['returns'] if r[0] in members and r[1]==rule]
+        group[rule] = dict(visible=[c,n],correct=[h,n],substitute=[d,n],
+                           hidden=[f,b],out=[g,x],prompt=[sum(r[5] for r in returned),64*len(members)],
+                           eventual=[sum(r[6] for r in returned),64*len(members)],
+                           error=round(e/c,2) if c else None)
+        if rule in ('margin','temporal'):
+            group[rule]['changes'] = {event:[sum(col) for col in zip(*(
+                r[3:] for r in study['paired'] if r[0] in members and r[1:3]==[rule,event]))]
+                for event in ('visible','correct','substitute','hidden','out','prompt')}
+assert len(margin)==9
+data = dict(margin=margin, radius=radius, appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
 (ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')

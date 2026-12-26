@@ -203,6 +203,11 @@ const pathways = {
     'A contrastive objective separates matching and competing templates. The tracker searches over several keyframes after losing the patch.',
     'On SurgT the tracker beat CoTracker3 on box overlap (0.721 vs 0.715), yet had larger center error (1.09% vs 0.64% of the frame diagonal). Long gaps were mainly synthetic.',
     'The similarity cutoff of 0.7 is a decision rule. To measure reliability, count alarms during absence and wrong identities on the first accepted return.'],
+  margin:['A close second match','PE7 · Simulated optical phantom · No learned model',[],
+    'The starting template and subsequent pixels supply the evidence. Two substitutes can resemble the target or have distinct patterns. We change their distance and background motion separately.',
+    'All four cutoffs use the same 32 development layouts. The margin and temporal rules can withhold the hybrid candidate. Neither can change which position won.',
+    'With nearby look-alikes, Temporal reduced mistaken locations from 60.6% to 25.5% of visible samples. It also withheld more correct locations. Neither new rule passed the prespecified test.',
+    'A wrong match can move consistently. Check both the first call after the shutter opens and whether the tracker ever returns to the correct position.'],
   radius:['Inside the search radius','PE6 · Simulated optical phantom · No learned model',[],
     'A target and a similar patch move over a textured background. Both keep their appearance. Fractional shifts change how their edges and patterns land on the image grid.',
     'Global tracking follows image motion. Local matching checks the entire image. The hybrid searches for the original texture near the global estimate. We calibrate each cutoff on the same 32 development layouts.',
@@ -230,6 +235,8 @@ const pathways = {
     'We never matched individual points. A center can stay fixed while points trade places. The labels cannot score visibility between endpoints, wrong identities or time to return.']
 };
 function showPathway(key){
+  $('#margin').hidden = key!=='margin';
+  if(key==='margin') showMargin();
   $('#radius').hidden = key!=='radius';
   if(key==='radius') showRadius();
   $('#appearance').hidden = key!=='appearance';
@@ -251,8 +258,10 @@ function showPathway(key){
       const title = selected ? esc(task) : '<a href="#models/'+slug+'">'+esc(task)+' ↗</a>';
       const content = selected ? stages.map((label,k)=>'<dt>'+label+'</dt><dd>'+esc(body[k])+'</dd>').join('')
         : '<dt>'+title+'</dt><dd>'+esc(body[i])+'</dd>';
+      const earlier = {margin:'radius',radius:'appearance',appearance:'phantom',phantom:'drift'}[slug];
+      const source = earlier ? '<a href="#models/'+earlier+'">'+esc(pathways[earlier][0])+'</a>' : refs(links);
       return '<section><div><span>'+esc(kind)+'</span></div><dl>'+content+
-        '</dl><div class="refs">'+(slug==='radius' ? '<a href="#models/appearance">Earlier template test</a>' : slug==='appearance' ? '<a href="#models/phantom">Duration study</a>' : slug==='phantom' ? '<a href="#models/drift">Earlier motion study</a>' : refs(links))+'</div></section>';
+        '</dl><div class="refs">'+source+'</div></section>';
     }).join('');
   }
   pick.onchange = display;
@@ -396,5 +405,43 @@ function showRadius(){
   distance.value = 'near';
   bias.value = 'aligned';
   distance.onchange = bias.onchange = draw;
+  draw();
+}
+
+function showMargin(){
+  const scene = $('#mg-scene'), metric = $('#mg-metric');
+  const names = {local:'Local', hybrid:'Hybrid', margin:'Margin', temporal:'Temporal'};
+  const notes = {
+    substitute:'Calls near either substitute per visible sample. Lower is better.',
+    visible:'Share of visible samples with a reported position. A call may be wrong.',
+    correct:'Calls near the true target per visible sample. Higher is better.',
+    error:'Mean distance to the target on answered visible samples only. Bars rescale for each condition.',
+    hidden:'Any position reported while the shutter hides the target. The limit is 10%.',
+    out:'Any position reported after the target center exits the image. The limit is 10%.',
+    prompt:'The first call must be correct within two samples after reopening. The target is 70%.',
+    eventual:'Episodes with any correct call after reopening, even after an earlier mistake.'
+  };
+  function draw(){
+    const group = atlasData.margin[scene.value], key = metric.value;
+    const max = key==='error' ? Math.max(1,...Object.values(group).map(r=>r.error)) : 1;
+    const bars = Object.entries(names).map(([rule,label])=>{
+      const value = group[rule][key];
+      const size = key==='error' ? value/max : value[0]/value[1];
+      const text = key==='error' ? (value===null?'Undefined':value.toFixed(2)+' px') :
+        (size*100).toFixed(1)+'% <small>'+value.join('/')+'</small>';
+      return '<div class="mg-row"><span>'+label+'</span><div aria-hidden="true"><i style="width:'+
+        100*size+'%"></i></div><strong>'+text+'</strong></div>';
+    }).join('');
+    const paired = group.temporal.changes[key];
+    const events = {visible:'visible calls',correct:'correct calls',substitute:'mistaken locations',
+      hidden:'false calls',out:'false calls',prompt:'prompt returns'};
+    const extra = paired ? '<p class="mg-paired">Hybrid alone recorded <b>'+paired[0]+
+      '</b> '+events[key]+'. Temporal alone recorded <b>'+paired[1]+
+      '</b>. These counts exclude events shared by both rules.</p>' : '';
+    $('#mg-output').innerHTML = '<p>'+notes[key]+'</p>'+bars+extra;
+  }
+  scene.value='primary';
+  metric.value='substitute';
+  scene.onchange=metric.onchange=draw;
   draw();
 }
