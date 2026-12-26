@@ -4,16 +4,46 @@ import hashlib
 import json
 import re
 from collections import Counter
-from datetime import datetime, timezone
+import subprocess
+import sys
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 ROOT=Path(__file__).resolve().parents[1]
+# The index defines membership, while regeneration reads reviewed working bytes.
+# --check-index additionally requires those bytes (including receipts) to be staged.
+check_index='--check-index' in sys.argv[1:]
+manifest=ROOT/'audit/sha256-manifest.json'
+outputs={manifest,ROOT/'audit/validation.md',ROOT/'audit/validation.json'}
+tracked={}
+entries=subprocess.check_output(['git','ls-files','--stage','-z'],cwd=ROOT).decode().split('\0')
+for entry in entries:
+    if not entry: continue
+    meta,name=entry.split('\t',1)
+    mode,oid,stage=meta.split()
+    path=ROOT/name
+    if stage!='0' or mode not in ('100644','100755') or '.DS_Store' in path.parts:
+        raise SystemExit(f'Unexpected tracked entry: {name}')
+    if path.is_symlink() or (path not in outputs and not path.is_file()):
+        raise SystemExit(f'Missing or nonregular tracked file: {name}')
+    tracked[path]=oid
+if not outputs.issubset(tracked):
+    raise SystemExit('Validation receipts must be tracked')
+paths=sorted(tracked)
+
+def emit(path,text):
+    if check_index:
+        if path.read_bytes()!=text.encode():
+            raise SystemExit(f'Stale receipt: {path.name}')
+    else:
+        path.write_text(text)
+
 errors=[]
 warnings=[]
 tables={}
 sources=[]
-for p in sorted((ROOT/'data').glob('*.jsonl')):
+for p in paths:
+    if p.parent!=ROOT/'data' or p.suffix!='.jsonl': continue
     parsed=[]
     for n,line in enumerate(p.read_text().splitlines(),1):
         if not line.strip(): continue
@@ -29,7 +59,8 @@ for s in sources:
     u=urlsplit(s['original_url'])
     if u.scheme not in ['https','http'] or not u.netloc: errors.append(f"{s['id']}: invalid original URL")
 
-for p in sorted((ROOT/'data').glob('*.csv')):
+for p in paths:
+    if p.parent!=ROOT/'data' or p.suffix!='.csv': continue
     with p.open(newline='') as f:
         reader=csv.DictReader(f); rows=list(reader); fields=reader.fieldnames or []
     tables[p.stem]=rows
@@ -81,11 +112,11 @@ for r in tables.get('dataset_relations',[]):
 # Frozen historical files have historical relative links; validate their bytes instead.
 snapshot=ROOT/'audit/phase1-snapshot'
 snapshot_checked=0
-if (snapshot/'snapshot-index.json').exists():
+if snapshot/'snapshot-index.json' in tracked:
     frozen=json.loads((snapshot/'snapshot-index.json').read_text())
     for item in frozen['files']:
         path=snapshot/item['original_path']
-        if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest()!=item['sha256']:
+        if path not in tracked or not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest()!=item['sha256']:
             errors.append('Frozen first-pass snapshot changed: '+item['original_path'])
         snapshot_checked+=1
 for r in tables.get('annotation_audit',[]):
@@ -104,7 +135,7 @@ for a,b in [('D007','D008'),('D009','D007'),('D009','D008')]:
 
 # Existing graph relationship IDs must retain their meaning across the second pass.
 frozen_edges=snapshot/'data/ecosystem_edges.csv'
-if frozen_edges.exists():
+if frozen_edges in tracked:
     with frozen_edges.open(newline='') as f: prior_edges=list(csv.DictReader(f))
     current_edges={r['edge_id']:r for r in tables.get('ecosystem_edges',[])}
     for row in prior_edges:
@@ -125,12 +156,16 @@ for r in claim_checks:
     for sid in r['source_ids'].split(';'):
         if sid not in known: errors.append(f"{r['check_id']}: unknown claim-check source {sid}")
 
+probes=[]
+probe_file=ROOT/'audit/url_checks.jsonl'
+if probe_file in tracked: probes=[json.loads(l) for l in probe_file.read_text().splitlines() if l.strip()]
+# Check links in the generated footer, independent of any prior receipt.
+footer=['', 'Checks include CSV/JSONL parsing, source identifiers, selected foreign keys, bibliographic-index freshness, local Markdown links, URL syntax and limited secret/privacy patterns. The [critical-claim table](claim_checks.csv) is a separate interpretive audit. [Coverage limits](coverage.md) explain access and evidence limitations.', '', f"Original-URL reader probes: {len(probes)}. Text returned by a probe is not treated as substantive claim verification. The [probe log](url_checks.jsonl) preserves failures and challenges. Authorized mirror readings are in the source ledger.", '', f'Frozen first-pass files verified against snapshot hashes: {snapshot_checked}. Historical snapshot links are not validated as current project links.', '', 'The [SHA-256 manifest](sha256-manifest.json) covers the working bytes of every Git-tracked path except the manifest itself. Run `python3 -B audit/validate.py --check-index` after staging to compare all bytes with the index. It does not authenticate uncaptured remote originals. No clinical data, model/controller implementation, external publication, commit or push is part of these checks.']
 citations=set()
 local_links=0
-for p in sorted(ROOT.rglob('*.md')):
-    if '.git' in p.relative_to(ROOT).parts: continue
-    if 'phase1-snapshot' in p.parts: continue
-    text=p.read_text()
+for p in paths:
+    if p.suffix!='.md' or 'phase1-snapshot' in p.parts: continue
+    text='\n'.join(footer) if p in outputs else p.read_text()
     for sid in re.findall(r'\[([SE]\d{3})\]',text):
         citations.add(sid)
         if sid not in known: errors.append(f'{p.relative_to(ROOT)}: missing cited source {sid}')
@@ -140,8 +175,7 @@ for p in sorted(ROOT.rglob('*.md')):
         if not raw: continue
         target=(p.parent/raw).resolve()
         local_links+=1
-        generated_outputs={ROOT/'audit/validation.md',ROOT/'audit/validation.json',ROOT/'audit/sha256-manifest.json'}
-        if not target.exists() and target not in generated_outputs:
+        if target not in tracked:
             errors.append(f'{p.relative_to(ROOT)}: broken local link {href}')
 
 patterns={
@@ -151,27 +185,23 @@ patterns={
  'email_address':r'\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b'
 }
 flags=[]
-for p in sorted(ROOT.rglob('*')):
-    if '.git' in p.relative_to(ROOT).parts: continue
-    if not p.is_file() or p.suffix not in ['.md','.csv','.json','.jsonl','.html','.svg']: continue
-    if p.name in ['validation.json','sha256-manifest.json']: continue
+for p in paths:
+    if p in outputs or p.suffix not in ['.md','.csv','.json','.jsonl','.html','.svg','.py','.js','.cpp','.css']: continue
     text=p.read_text()
     for label,pattern in patterns.items():
         if re.search(pattern,text): flags.append({'file':str(p.relative_to(ROOT)),'pattern':label})
 if flags: warnings.append('Potential sensitive-content patterns require manual review; values are not printed.')
 
-probes=[]
-probe_file=ROOT/'audit/url_checks.jsonl'
-if probe_file.exists(): probes=[json.loads(l) for l in probe_file.read_text().splitlines() if l.strip()]
 result={
- 'checked_utc':datetime.now(timezone.utc).isoformat(),
+ 'latest_source_access_utc':max(s['accessed_utc'] for s in sources),
+ 'tracked_paths':len(tracked),
  'scope':'Document integrity, references, limited secret/privacy heuristics; not clinical validation or scientific replication',
  'source_records':len(sources),
  'frozen_snapshot_files_verified':snapshot_checked,
  'distinct_original_urls':len({s['original_url'] for s in sources}),
  'source_access_status_counts':dict(Counter(s['access_status'] for s in sources)),
  'matrix_rows':{k:len(v) for k,v in tables.items()},
- 'phase2_access_records':len((ROOT/'audit/phase2-access-checks.jsonl').read_text().splitlines()) if (ROOT/'audit/phase2-access-checks.jsonl').exists() else 0,
+ 'phase2_access_records':len((ROOT/'audit/phase2-access-checks.jsonl').read_text().splitlines()) if ROOT/'audit/phase2-access-checks.jsonl' in tracked else 0,
  'distinct_cited_sources_in_markdown':len(citations),
  'critical_claim_checks':len(claim_checks),
  'local_markdown_links_checked':local_links,
@@ -181,22 +211,32 @@ result={
  'errors':errors,'warnings':warnings,
  'passed':not errors and not flags
 }
-(ROOT/'audit/validation.json').write_text(json.dumps(result,indent=2)+'\n')
-summary=['# Package validation', '', f"Checked: {result['checked_utc']}", '', f"Result: {'PASS' if result['passed'] else 'REQUIRES CORRECTION'} for documentary integrity checks. This is not clinical validation, a systematic-review quality score or independent scientific replication.", '', f"Sources: {len(sources)} records / {result['distinct_original_urls']} distinct original URLs. Local Markdown links checked: {local_links}. Sensitive-pattern flags: {len(flags)}.", '', '| Table | Rows |','|---|---:|']
+emit(ROOT/'audit/validation.json',json.dumps(result,indent=2)+'\n')
+summary=['# Package validation', '', f"Latest source access (UTC) {result['latest_source_access_utc']} · {len(tracked)} tracked paths", '', f"Result: {'PASS' if result['passed'] else 'REQUIRES CORRECTION'} for documentary integrity checks. This is not clinical validation, a systematic-review quality score or independent scientific replication.", '', f"Sources: {len(sources)} records / {result['distinct_original_urls']} distinct original URLs. Local Markdown links checked: {local_links}. Sensitive-pattern flags: {len(flags)}.", '', '| Table | Rows |','|---|---:|']
 summary += [f'| {name} | {len(rows)} |' for name,rows in tables.items()]
-summary += ['', 'Checks include CSV/JSONL parsing, source identifiers, selected foreign keys, bibliographic-index freshness, local Markdown links, URL syntax and limited secret/privacy patterns. The [critical-claim table](claim_checks.csv) is a separate interpretive audit. [Coverage limits](coverage.md) explain access and evidence limitations.', '', f"Original-URL reader probes: {len(probes)}. Text returned by a probe is not treated as substantive claim verification. The [probe log](url_checks.jsonl) preserves failures and challenges; authorized mirror readings are in the source ledger.", '', f'Frozen first-pass files verified against snapshot hashes: {snapshot_checked}. Historical snapshot links are not validated as current project links.', '', 'The [SHA-256 manifest](sha256-manifest.json) covers exact local derived bytes, excluding the manifest itself. It does not authenticate uncaptured remote originals. No clinical data, model/controller implementation, external publication, commit or push is part of these checks.']
+summary += footer
 if errors: summary += ['', 'Errors:'] + [f'- {x}' for x in errors]
 if warnings: summary += ['', 'Warnings:'] + [f'- {x}' for x in warnings]
-(ROOT/'audit/validation.md').write_text('\n'.join(summary)+'\n')
-print(json.dumps(result,indent=2))
-if errors or flags: raise SystemExit(1)
+emit(ROOT/'audit/validation.md','\n'.join(summary)+'\n')
+if errors or flags:
+    print(json.dumps(result,indent=2))
+    raise SystemExit(1)
 
 files=[]
-for p in sorted(ROOT.rglob('*')):
-    if '.git' in p.relative_to(ROOT).parts: continue
-    if p.is_file() and p!=ROOT/'audit/sha256-manifest.json' and '__pycache__' not in p.parts:
-        data=p.read_bytes()
-        files.append({'path':str(p.relative_to(ROOT)),'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()})
-(ROOT/'audit/sha256-manifest.json').write_text(json.dumps({'scope':'Exact local derived-file bytes; excludes this manifest; no original source captures','generated_utc':datetime.now(timezone.utc).isoformat(),'files':files},indent=2)+'\n')
-for output in ['validation.md','validation.json','sha256-manifest.json']:
-    assert (ROOT/'audit'/output).exists(), f'Missing generated validation output: {output}'
+for p in paths:
+    if p==manifest: continue
+    data=p.read_bytes()
+    files.append({'path':str(p.relative_to(ROOT)),'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()})
+inventory={'scope':'Git-tracked project bytes excluding this manifest. No original source captures.',
+           'latest_source_access_utc':result['latest_source_access_utc'],'files':files}
+emit(manifest,json.dumps(inventory,indent=2)+'\n')
+if check_index:
+    # Use Git's own object format without filters or writing objects.
+    hashes=subprocess.check_output(['git','hash-object','--no-filters','--',
+        *(str(p.relative_to(ROOT)) for p in paths)],cwd=ROOT,text=True).splitlines()
+    mismatches=[str(p.relative_to(ROOT)) for p,h in zip(paths,hashes) if h!=tracked[p]]
+    if len(hashes)!=len(paths) or mismatches:
+        raise SystemExit('Working bytes differ from index: '+', '.join(mismatches))
+    print(f'PASS {len(files)} inventory entries and manifest match index')
+else:
+    print(json.dumps(result,indent=2))

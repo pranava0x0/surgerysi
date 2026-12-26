@@ -25,7 +25,7 @@ Ordering favors questions that can improve the reliability of many later studies
 
 | ID | Priority | Unresolved question | What would resolve it | Current disposition |
 |---|---|---|---|---|
-| Q01 | High | What exactly was in the original Veridien post? | Accessible original with timestamp and full attribution | X inaccessible; developer benchmark page separately read |
+| Q01 | High | What exactly was in the original Veridien post? | Accessible original with timestamp and full attribution | Resolved for [post text and attribution](screening/README.md) after Phase B. See Q02 for the remaining model questions. |
 | Q02 | High | Which model versions and interfaces were evaluated? | Provider identifiers/configuration with reproducible run metadata | Developer labels and harness settings recovered. Immutable provider versions unresolved [S003](https://veridienlabs.com/benchmarks/) |
 | Q03 | High | What simulator and physics versions produced the benchmark? | Public configuration, rule definitions and independent fidelity assessment | Platform attribution not independently established |
 | Q04 | High | Can completion and safety scores be independently reconstructed? | Permitted raw logs, exclusions, interventions and all runs | Rerendered demonstrations insufficient |

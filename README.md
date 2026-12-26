@@ -10,6 +10,12 @@ The package contains **201 source records, 159 organizations, 75 people, 32 fina
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
 
+## What could a second check catch?
+
+[Interactive guide](docs/screening.html) · [Research priorities](reports/screening/README.md) · [Astra, Nemotron and Gemma](reports/screening/models.md)
+
+A hysterectomy team questioned a vessel seal before an instrument fault appeared. We compared FDA descriptions with follow-up investigations, tested how models read the reports and recalculated published results for endometriosis and heart bypass.
+
 ## Independent model evaluations
 
 | Study | Main comparison | Follow-up |
@@ -21,6 +27,10 @@ The package contains **201 source records, 159 organizations, 75 people, 32 fina
 | [Robot practice](reports/robot-eval.md) | Predict failures from early motion in 400 tabletop attempts | [Split audit](reports/peg-audit.md) |
 
 Each report links the data source, aggregate scores and rerun instructions. None of these tests establish clinical performance. The models received no patient images or surgical footage.
+
+## Test design on the Mac Mini
+
+The [cardiac and gynecologic evidence supplement](reports/cardiac-gyn-evidence-expansion.md) compares study populations, reader results and source tables. The [join review](reports/surgical-expansion-join-review.md) tests how a prediction can be paired with the wrong reference even when totals match. Only aggregate files and synthetic examples were available to check.
 
 ## Experiments and field guide
 
@@ -77,16 +87,16 @@ Organization nodes include funders, providers and research institutions; they ar
 
 Outcome completion is an inadequate standalone benchmark. Perception accuracy, clinical assistance, bounded automation, preclinical autonomy and whole-operation claims require different evidence. The map distinguishes existing manufacturer/provider tools from newer research demonstrations and preserves unfavorable or inconclusive results.
 
-The seed X post remains inaccessible. The benchmark page was recovered via direct HTTP. Developer labels and some settings are known. Backend versions, complete logs and simulator integration remain unverified. Important gaps include source-case independence, private training corpora, outcome linkage, non-US regulatory coverage and unresolved current legal/decision records. Phase B resolves the EU AI Act timeline discrepancy for the specified high-risk provisions through the July 2026 consolidated text. Hugo’s general-surgery FDA decision is also matched. Dataset permissions, Veridien provenance and incomplete clinical registry histories remain explicit.
+We read the [original X post](https://x.com/VeridienAI/status/2136269723289751916) and the [developer scorecard](https://veridienlabs.com/benchmarks/#hysterectomy). Developer labels and some settings are known. Backend versions, complete logs and simulator integration remain unverified. Important gaps include source-case independence, private training corpora, outcome linkage, non-US regulatory coverage and unresolved current legal/decision records. Phase B resolves the EU AI Act timeline discrepancy for the specified high-risk provisions through the July 2026 consolidated text. Hugo’s general-surgery FDA decision is also matched. Dataset permissions, Veridien provenance and incomplete clinical registry histories remain explicit.
 
 [Coverage limits](audit/coverage.md), [critical-claim checks](audit/claim_checks.csv), [source corrections](audit/source-corrections.jsonl), [URL probes](audit/url_checks.jsonl), [Phase B access checks](audit/phase2-access-checks.jsonl) and [local-repo borrowing trail](audit/local-repo-leads.md) make those boundaries reviewable. Sources from SI Policy, Robotics Leadership and other local research were leads only; their public originals were checked where available.
 
 ## Validation and maintenance
 
-See [validation results](audit/validation.md), [machine-readable results](audit/validation.json), [ecosystem checks](audit/ecosystem-validation.md) and the [SHA-256 manifest](audit/sha256-manifest.json). These validate documentary integrity, not clinical efficacy. No original source bytes are archived; hashes cover generated local files. The 29-file [first-pass snapshot](audit/phase1-snapshot/snapshot-index.json) is also checked for unchanged bytes. [Original-material policy](originals/README.md).
+See [validation results](audit/validation.md), [machine-readable results](audit/validation.json), [ecosystem checks](audit/ecosystem-validation.md) and the [SHA-256 manifest](audit/sha256-manifest.json). These validate documentary integrity, not clinical efficacy. The manifest hashes tracked project files. It cannot verify remote originals or private responses. The 29-file [first-pass snapshot](audit/phase1-snapshot/snapshot-index.json) is also checked for unchanged bytes. [Original-material policy](originals/README.md).
 
-Run `python3 research/verify.py` for offline Phase C checks. Optional `python3 audit/map_smoke.py` uses Playwright and Chromium.
+Run `python3 -B research/verify.py` for offline Phase C checks. Run `python3 -B -m unittest discover -s research -p 'test_surgical_expansion*.py'` for the Mini controls and `python3 -B reports/screening/later.py --test` for the 22-item sensitivity and broader 23-item reference. Optional `python3 audit/map_smoke.py` uses Playwright and Chromium.
 
-From this canonical directory, `python3 audit/build_index.py` refreshes the source index and plain citation links; `python3 audit/build_ecosystem.py` refreshes the local graph/viewer; `python3 audit/validate.py` checks schemas, references, links and limited sensitive-content patterns, then refreshes integrity outputs. No network access or packages are required by these maintenance scripts. `audit/refine_sources.py` and the Phase B addition/integration scripts preserve one-time editing history; they are not routine refresh commands and should not be rerun as a batch.
+From this canonical directory, `python3 audit/build_index.py` refreshes the source index and plain citation links; `python3 audit/build_ecosystem.py` refreshes the local graph/viewer; `python3 audit/validate.py` checks schemas, references, links and limited sensitive-content patterns, then refreshes integrity outputs. The validator uses Git to select tracked paths and reads their working files. It excludes untracked files and the manifest itself from the hashes. The receipts use the latest source access date so unchanged inputs produce identical output. After staging the reviewed files and regenerated receipts, `python3 -B audit/validate.py --check-index` verifies the receipts and compares all working bytes with the index without writing. No network access or Python packages are required by these maintenance scripts. `audit/refine_sources.py` and the Phase B addition/integration scripts preserve one-time editing history; they are not routine refresh commands and should not be rerun as a batch.
 
 The initial reviews used public documents. Later evaluations used public teaching records, annotations, nonclinical motion traces and local model weights. The repository contains aggregate outputs. See the [research chronology](PROGRESS.md).

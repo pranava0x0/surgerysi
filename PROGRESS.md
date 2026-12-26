@@ -81,3 +81,15 @@ Cloned private surgerysi main at 499bff7 into the empty AISurgery directory. Ver
 Trained logistic and boosted models on [bypass teaching records](reports/cardiac-eval.md), [hysterectomy phase annotations](reports/gyn-eval.md) and [robot practice motion](reports/robot-eval.md). Replayed [monthly risk updates](reports/cardiac-shift.md) and [periodic phase confirmations](reports/gyn-refresh.md). The originally considered Méderi CSV returned HTTP 403. The bypass study used qicharts2 instead.
 
 Ran Qwen2.5 Instruct 0.5B and 1.5B on [232 surgical questions](reports/language-eval.md) and SmolVLM Instruct 256M and 500M on [synthetic motion](reports/vision-eval.md). These four local models used four-bit MLX weights. The language models saw text only. The image models saw contact sheets or text controls. The [interactive guide](docs/index.html#experiments) compares the results. The repository contains code and aggregates. No surgical video was downloaded or assessed in these runs.
+
+## 2026-12-26 · Device reports, tissue and independent model comparisons
+
+- Recovered the [original Veridien post](https://x.com/VeridienAI/status/2136269723289751916) and author reply. Updated S001 and the active indexes. Historical Phase B access records describe the earlier failed attempts.
+- Added a [second-check guide](docs/screening.html) linking reported robot failures, paired manufacturer follow-ups and arithmetic on two published tissue and graft studies. No clinical images, intervention or simulator replay.
+- Compared three response protocols on the [same surgical questions and device summaries](reports/screening/models.md). The local runs used verified NVIDIA and Google publisher weights on a MacBook Air. The Mini produced no scores. The [later report audit](reports/screening/later.md) keeps missing information separate from an explicit denial.
+
+## Mini AISurgery combined review · 2026-12-26
+
+- Linked the [evidence supplement](reports/cardiac-gyn-evidence-expansion.md) and [join review](reports/surgical-expansion-join-review.md). Count matching PMDA and Takenaka reader sensitivities once. Exact linkage remains unverified.
+- Separated the [22-description sensitivity analysis](reports/screening/later.md) from the broader 23-description reference. Minimized the [device cases](reports/screening/robot-cases.md) and public quiz. [Historical model scores](reports/screening/models.md#device-reports) still describe the original prompts. No new model runs.
+- Updated the [documentary validator](audit/validate.py) to inventory tracked paths and support read-only verification against the index.
