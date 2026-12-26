@@ -1,0 +1,6 @@
+fold,original_t50_train,excluded_by_tests,purged_t50_train,swapped_t50_train,c80_swaps,endoscapes_swaps,expected_gain_random,c80_train,endoscapes_train,c80_val,t50_val,endoscapes_val,unique_train,unique_val,unique_test,cross_role_ids,cumulative_distinct_recovered,source_ids
+1,35,13,17,22,4,1,2.025000,32,115,8,4,40,147,52,78,0,5,S124;S125
+2,35,15,17,20,2,1,0.691667,32,114,6,4,40,147,50,80,0,5,S124;S125
+3,35,13,18,22,4,0,2.000000,32,115,8,4,39,148,51,78,0,5,S124;S125
+4,35,13,18,22,3,1,1.310714,33,114,7,4,40,148,51,78,0,5,S124;S125
+5,35,12,19,23,3,1,1.310714,34,114,7,3,40,149,50,78,0,5,S124;S125

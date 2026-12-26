@@ -1,22 +1,25 @@
 # Package validation
 
-Checked: 2026-12-26T04:03:31.263492+00:00
+Checked: 2026-12-26T04:25:41.863185+00:00
 
 Result: PASS for documentary integrity checks. This is not clinical validation, a systematic-review quality score or independent scientific replication.
 
-Sources: 201 records / 198 distinct original URLs. Local Markdown links checked: 181. Sensitive-pattern flags: 0.
+Sources: 201 records / 198 distinct original URLs. Local Markdown links checked: 210. Sensitive-pattern flags: 0.
 
 | Table | Rows |
 |---|---:|
 | annotation_audit | 17 |
+| choice_audit | 6 |
 | clinical_device_studies | 9 |
 | dataset_relations | 29 |
 | datasets | 35 |
 | ecosystem_edges | 232 |
 | funding | 32 |
+| guide_deals | 4 |
 | institutions | 159 |
 | models | 36 |
 | overlap_stress | 72 |
+| peg_audit | 44 |
 | people | 75 |
 | registry_scan | 107 |
 | regulation | 42 |
@@ -24,6 +27,7 @@ Sources: 201 records / 198 distinct original URLs. Local Markdown links checked:
 | simulation_runs | 10 |
 | source_relations | 15 |
 | sources | 201 |
+| split_tradeoff | 5 |
 | study_comparison | 15 |
 
 Checks include CSV/JSONL parsing, source identifiers, selected foreign keys, bibliographic-index freshness, local Markdown links, URL syntax and limited secret/privacy patterns. The [critical-claim table](claim_checks.csv) is a separate interpretive audit. [Coverage limits](coverage.md) explain access and evidence limitations.

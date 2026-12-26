@@ -1,0 +1,171 @@
+'use strict';
+// The graph shows one neighborhood at a time. Line widths carry no dollar meaning.
+const {ids,models,funds,edges}=atlasData;
+const cmrClose='https://ally-bridge.com/news/cmr-surgical-confirms-completion-of-strategic-alliance-with-stryker/';
+function org(id){return orgs[ids.indexOf(id)]}
+function orgName(id){return esc(org(id)[0].split(' (historical')[0])}
+function orgLink(id){return '<a href="#organizations/'+id+'">'+orgName(id)+'</a>'}
+function modelButton(id){
+  return '<button class="model" data-model="'+id+'">'+esc(models[id].name)+'</button>';
+}
+function orgNode(id,label,sources){
+  return '<div class="neighbor"><a href="#organizations/'+id+'"><small>'+esc(label)+'</small>'+orgName(id)+'</a><div class="refs">'+refs(sources,true)+'</div></div>';
+}
+function wires(){
+  const net=$('#network');
+  if(!net.offsetWidth || matchMedia('(max-width:740px)').matches) return;
+  const hub=net.querySelector('.hub').getBoundingClientRect();
+  const rect=net.getBoundingClientRect();
+  net.querySelector('svg').innerHTML=all('#network .neighbor').map(node=>{
+    const box=node.getBoundingClientRect(), left=box.left<hub.left;
+    const x=(left?box.right:box.left)-rect.left, y=box.top+box.height/2-rect.top;
+    const u=(left?hub.left:hub.right)-rect.left, v=hub.top+hub.height/2-rect.top, middle=(x+u)/2;
+    return '<path d="M'+x+' '+y+' C'+middle+' '+y+' '+middle+' '+v+' '+u+' '+v+'"/>';
+  }).join('');
+}
+function network(id){
+  const pick=$('#org-pick');
+  if(!pick.options.length){
+    pick.innerHTML=[...ids].sort((a,b)=>org(a)[0].localeCompare(org(b)[0])).map(i=>'<option value="'+i+'">'+orgName(i)+'</option>').join('');
+    pick.onchange=()=>location.hash='organizations/'+pick.value;
+    new ResizeObserver(wires).observe($('#network'));
+  }
+  pick.value=id;
+  const left=[],right=[];
+  for(const [a,b,rel,links] of edges){
+    if(a!==id && b!==id)continue;
+    const f=funds[rel],other=a===id?b:a;
+    if(f){
+      const type=rel==='F002'?'Strategic alliance':rel==='F004'?'Financing group':f.parent==='F019'?'Up to $'+f.amount/1e6+'M':f.parent?'Part of a round':f.amount?'Financing':rel==='F020'?'Investment':'Research support';
+      const direction=a===id?'Recipient':'Backer';
+      const year=f.date?f.date.slice(0,4):f.parent==='F019'?'2026':'';
+      left.push(orgNode(other,direction+' · '+type+(year?' · '+year:''),links));
+    }else right.push(orgNode(other,rel,links));
+  }
+  for(const [key,m] of Object.entries(models)){
+    if(m.groups.includes(id))right.unshift('<div class="neighbor"><small>'+esc(m.task)+' · '+esc(m.kind)+'</small>'+modelButton(key)+'</div>');
+  }
+  const [,type,,role,project,links]=org(id);
+  const events=Object.keys(funds).filter(key=>funds[key].org===id && fundingGroup(key));
+  const group=(name,nodes)=>'<div class="cluster">'+(nodes.length?'<b>'+name+'</b>'+nodes.join(''):'')+'</div>';
+  $('#network').innerHTML='<svg aria-hidden="true"></svg>'+group('Funding links',left)+
+    '<div class="hub"><small>'+esc(id==='I028'?'University & health system':type)+'</small><h3>'+orgName(id)+'</h3><p>'+esc(role)+'</p>'+
+    (project?'<p>'+esc(project)+'</p>':'')+'<div class="refs">'+refs(links,true)+'</div>'+
+    (['I004','I005'].includes(id)?'<a class="cashlink" href="'+cmrClose+'">December alliance update ↗</a>':'')+
+    (events.length?'<a class="cashlink" href="#funding/'+events[0]+'">View funding ↗</a>':'')+
+    (!left.length&&!right.length?'<p>No further connections recorded.</p>':'')+'</div>'+group('Projects & partners',right);
+  wires();
+}
+function matrix(){
+  const kinds={'Software':'Development tools','Recordings':'Past cases & video','Simulation':'Simulation','Lab':'Bench & animal tests','People':'Studies with people','Clinical tools':'Clinical tools'};
+  const task=$('#task').value;
+  $('#matrix').innerHTML=Object.entries(kinds).map(([kind,title])=>{
+    const list=Object.keys(models).filter(i=>models[i].kind===kind&&(!task||models[i].task===task));
+    return list.length?'<div class="band"><div style="--share:'+list.length/Object.values(models).filter(m=>!task||m.task===task).length*100+'%"><b>'+title+'</b> · '+list.length+'</div><div>'+list.map(modelButton).join('')+'</div></div>':'';
+  }).join('');
+}
+document.addEventListener('click',e=>{
+  const btn=e.target.closest('[data-model]');
+  if(!btn)return;
+  const m=models[btn.dataset.model];
+  showDialog('<div class="eyebrow">'+esc(m.task)+' · '+esc(m.kind)+'</div><h2 id="dialog-title">'+esc(m.name)+'</h2><p>'+esc(m.goal)+'</p><p>'+esc(m.limit)+'</p>'+
+    (m.groups.length?'<div class="suggest">Related organizations '+m.groups.map(orgLink).join('')+'</div>':'')+
+    '<div class="refs">'+refs(m.refs,true)+'</div>');
+});
+const chartGroups={
+  robots:{note:'Each bar shows one funding round in US dollars. Several investors can share a round.',items:{
+    F012:'Series G · Dexter',F003:'Series D · Symani',F011:'Series B · eye surgery',F010:'Series D · then called Memic',F001:'Venture round · Maestro',F009:'Series C extension · MIRA'}},
+  air:{note:'ARPA-H announced up to $175.3M over five years. Its seven project limits add to $183.5M. The sources leave the $8.2M difference unexplained. Payments depend on milestones.',items:{
+    F026:'ARIES',F027:'A-RISE',F028:'Magnetic robots',F029:'Soft growing robot',F030:'TAIR testing platform',F031:'M3bot',F032:'FLEX-AIR'}},
+  video:{note:'Selected rounds for operating room software and virtual training. The Caresyntax bar covers the equity commitment. Its separate $100M credit line may never have been fully drawn.',items:{
+    F004:'Equity commitment',F006:'Series C',F013:'Series C',F008:'Series A extension',F014:'Series B',F018:'Series A'}}
+};
+for(const d of atlasData.deals){
+  chartGroups[d.group].items[d.key]=d.round;
+  funds[d.key]={extra:d,amount:Number(d.usd),names:[d.participant],date:d.announced,refs:[]};
+}
+function fundingGroup(id){return Object.keys(chartGroups).find(k=>Object.prototype.hasOwnProperty.call(chartGroups[k].items,id))}
+function money(focus){
+  const select=$('#capital'), key=fundingGroup(focus)||select.value, group=chartGroups[key];
+  select.value=key;
+  const keys=Object.keys(group.items).sort((a,b)=>funds[b].amount-funds[a].amount);
+  const max=funds[keys[0]].amount;
+  const rows=keys.map(k=>{
+    const f=funds[k], year=f.date.slice(0,4)||'2026', d=f.extra;
+    const name=d?esc(d.recipient):orgName(f.org);
+    const source=d?'<a href="'+esc(d.source)+'">Funding announcement</a>':'';
+    const part=k==='F003'?'The €17M co-investment is part of this round.':k==='F006'?'The $12.5M British Patient Capital contribution is part of this round.':k==='F012'?'Johnson &amp; Johnson announced a separate investment in 2026 without disclosing its size.':'';
+    const links=[...new Set([...f.refs,...(k==='F012'?funds.F020.refs:[]),...(k==='F006'?funds.F007.refs:[])])];
+    return '<details '+(k===focus?'open':'')+'><summary><span>'+name+'<small>'+year+' · '+group.items[k]+'</small></span>'+
+      '<i style="--bar:'+f.amount/max*100+'%"></i><b>'+(key==='air'?'≤ ':'')+'$'+f.amount/1e6+'M</b></summary>'+
+      '<p>'+esc(d?d.purpose:org(f.org)[3])+' '+part+'</p><p>Named in the announcement · '+esc(f.names.join(', '))+'</p>'+(d?'':'<div class="suggest">'+orgLink(f.org)+'</div>')+'<div class="refs">'+source+refs(links,true)+'</div></details>';
+  }).join('');
+  $('#money').innerHTML='<p class="small">'+group.note+'</p><div class="rounds">'+rows+'</div>'+
+    (key==='air'?'<div class="refs">'+refs(['S091'])+'</div>':key==='robots'?'<div class="deal"><h3>Strategic investments</h3><p>Medtronic reported paying about <b>$650M</b> for its investment in Cornerstone Robotics. The earlier announcement put it at about $700M. The filing doesn’t explain the difference.</p><div class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1613103/000162828026076741/R14.htm">Medtronic filing</a><a href="https://www.sec.gov/Archives/edgar/data/1613103/000162828026060473/R27.htm">Earlier estimate</a></div><p>Stryker agreed to invest about <b>$400M</b> in CMR Surgical. CMR confirmed in December that the alliance had taken effect. Stryker holds an option to buy the remaining shares.</p><div class="refs">'+refs(['E002'])+'<a href="'+cmrClose+'">Closing update</a></div></div>':'')+
+    '<a class="next" href="https://github.com/pranava0x0/surgerysi/blob/main/reports/robotics-investment.md">More deals and sources '+arrow+'</a>';
+}
+function showAtlas(view,key){
+  for(const a of all('.subnav a')){
+    if(a.hash==='#'+view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  }
+  for(const part of ['connections','models','funding','directory']){
+    $('#'+part).hidden=part==='connections'?view!=='organizations':part==='directory'?!['organizations','directory'].includes(view):part!==view;
+  }
+  if(view==='organizations')network(ids.includes(key)?key:'I028');
+  if(view==='models'){$('#task').onchange=matrix;matrix()}
+  if(view==='funding'){$('#capital').onchange=()=>money();money(key)}
+}
+
+function showChecks(){
+  function scale(label,n,total){
+    return '<div>'+label+'<b>'+n+' / '+total+'</b><i style="--bar:'+n/total*100+'%"></i></div>';
+  }
+  const choice=$('#choices'), split=$('#robot-split'), fold=$('#fold');
+  function answer(){
+    const q=atlasData.choices[choice.value], rotated=$('#rotate button:last-child').getAttribute('aria-pressed')==='true';
+    const total=q.mcq*(rotated?4:1);
+    $('#choice-bars').innerHTML='<p>Correct answers by position</p>'+[...'ABCD'].map(letter=>scale(letter,rotated?q.mcq:q[letter],total)).join('')+
+      '<p>Always pick A · <b>'+(rotated?25:(100*q.A/total).toFixed(1))+'%</b><br>Pick the longest · <b>'+q.longest_pct+'%</b></p><p>'+(rotated?'Each question appears four times, once with each answer in first place. ':'')+'Ties for longest split the credit equally.</p>';
+  }
+  all('#rotate button').forEach(btn=>btn.onclick=()=>{press(btn);answer()});
+  choice.onchange=answer;
+  split.onchange=()=>{
+    const counts=atlasData.robots[split.value], total=counts.reduce((a,b)=>a+b);
+    $('#robot-bars').innerHTML=['Clean finishes','Recoveries','Failures'].map((name,i)=>scale(name,counts[i],total)).join('')+
+      '<p>'+({test:'With zero failures, the fraction of failures caught is undefined.',outside:'This group alone can’t tell us how often an alarm goes off unnecessarily.',all:'These counts describe the recordings in the collection. They cannot tell us how often robots fail in practice.'})[split.value]+'</p>';
+  };
+  fold.onchange=()=>{
+    const k=+fold.value, rows=atlasData.slots;
+    const [n,a,b]=k?rows[k-1]:rows.reduce((s,r)=>r.map((v,i)=>v+s[i]),[0,0,0]);
+    $('#slot-bars').innerHTML=scale('After exclusions',a,n)+scale('After swaps',b,n)+'<p><b>'+ (b-a)+' slots recovered.</b> '+(n-b)+' still conflict with a test. A slot means one recording in one round.</p>';
+  };
+  answer();split.onchange();fold.onchange();
+}
+
+// An illustrated pair with identical endpoints. The full research harness
+// randomizes color, position and shape, and includes four answer choices.
+function pairedDemo(){
+  const slider=$('#pair-frame');
+  const offsets=[0,3,6,9,12,9,6,3,0,3,6,9,12,9,6,3,0];
+  const mixed=[0,9,4,1,16,13,5,8,12,6,7,14,15,3,10,11,2];
+  function draw(){
+    const step=Number(slider.value), mode=$('#pair-order').value;
+    const n=mode==='shuffled'?mixed[step]:step;
+    const first=offsets[n<=8?n:0],second=offsets[n>8?n:0];
+    $('#pair-position').textContent=(step+1)+' / 17';
+    $('#pair-panels').innerHTML=['A','B'].map((letter,i)=>{
+      const swap=i===1&&mode!=='shuffled';
+      const blue=swap?second:first, gold=swap?first:second;
+      return '<div><b>Clip '+letter+'</b><svg role="img" aria-label="'+(blue?'Blue square raised':gold?'Gold circle raised':'Both shapes at rest')+'" viewBox="0 0 104 56">'+
+      '<path d="M8 44H96" stroke="#8492ad" stroke-width=".6"/><rect x="15" y="'+(32-blue)+'" width="12" height="12" fill="#558bff"/>'+
+      '<circle cx="42" cy="'+(38-gold)+'" r="6" fill="#fbbb35"/><path fill="#2ec2a9" d="M63 31l7 7-7 7-7-7z"/><path fill="#e96084" d="M83 31l7 13H76z"/></svg></div>';
+    }).join('');
+    $('#pair-note').textContent=mode==='shuffled'?'Both clips now show the same sequence. The original answers still differ.':
+      step===0||step===16?'Both clips look identical here. Step through the middle frames.':
+      step===8?'Both shapes have returned to the starting line.':
+      step<8?'The blue square moves first in A. The gold circle moves first in B.':'Now the other shape moves in each clip.';
+  }
+  slider.oninput=draw;
+  $('#pair-order').onchange=draw;
+  draw();
+}
