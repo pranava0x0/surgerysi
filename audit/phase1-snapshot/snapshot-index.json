@@ -1,0 +1,150 @@
+{
+  "snapshot": "first pass before Phase B; derived files only",
+  "files": [
+    {
+      "original_path": "README.md",
+      "sha256": "6ee9a72e6305f79c8bb479c968b0898fd07ae50c91701e7511effeceba28aef8",
+      "bytes": 5610
+    },
+    {
+      "original_path": "PROGRESS.md",
+      "sha256": "04bc5c5185ce306531a409fae4f02c70fff34b07c36332e6da757f38284e0ad4",
+      "bytes": 5926
+    },
+    {
+      "original_path": "data/institutions.csv",
+      "sha256": "878f5f1909b64f5b9fb969caba6a6fcbf14bf01300542bb597df4185eda9475b",
+      "bytes": 30869
+    },
+    {
+      "original_path": "data/funding.csv",
+      "sha256": "8a053bb7a87271f8a87a9a35cadd0d6cde278b2767acfc5f3008a940714915cc",
+      "bytes": 5600
+    },
+    {
+      "original_path": "data/people.csv",
+      "sha256": "868a890f1bcd157169c68322a5d5c5e489523e22d202581d620747df9086fa18",
+      "bytes": 6736
+    },
+    {
+      "original_path": "data/datasets.csv",
+      "sha256": "957e30fbb21e3a3fb547552b13bc3af3247206f58e792238ce83ceee98c7d541",
+      "bytes": 9946
+    },
+    {
+      "original_path": "data/ecosystem_graph.json",
+      "sha256": "70a7d0e899caa51ac050bed9982990db2449284f3a41a789d8728e677d141049",
+      "bytes": 213608
+    },
+    {
+      "original_path": "data/sources.jsonl",
+      "sha256": "3c8fd641abaee5d39701d9334ee957ecc58e4f2a77fdef2c16cc0715147a7490",
+      "bytes": 76305
+    },
+    {
+      "original_path": "data/regulation.csv",
+      "sha256": "0d7a1ef2132f379230bbdd9d8f82ab24c7fa92bfc7c1393400f8ace3a851d098",
+      "bytes": 8391
+    },
+    {
+      "original_path": "data/README.md",
+      "sha256": "859e23ccc60207d75e331293a9cc7c271eb8e23ee95f32ccea6ffaa1bef98682",
+      "bytes": 5076
+    },
+    {
+      "original_path": "data/dataset_relations.csv",
+      "sha256": "f6562af833f7f15475e16557f01435d47de1ea7a818104fb61d1e798f0ed233e",
+      "bytes": 620
+    },
+    {
+      "original_path": "data/models.csv",
+      "sha256": "be8ae3e6f8407ea9edd0b89b11b24fc98bb744ac3cc38371ca6b285920a75c74",
+      "bytes": 8870
+    },
+    {
+      "original_path": "data/ecosystem_edges.csv",
+      "sha256": "a7262539989262d51bbf29d7878532c66b2d982fc1337c512579ba5e6b3d5e56",
+      "bytes": 21170
+    },
+    {
+      "original_path": "data/ecosystem_sources.jsonl",
+      "sha256": "949b43990007338c5cad4e1c10e649a771b555b12da22bce7ebff06a8cfd9b43",
+      "bytes": 27708
+    },
+    {
+      "original_path": "data/sources.csv",
+      "sha256": "d70a91b319c80d3e02db3980b2e5698f172057f79a3305634e446762a9c940da",
+      "bytes": 33874
+    },
+    {
+      "original_path": "reports/ecosystem-map.md",
+      "sha256": "c341cc2e4b52912e08fc135dfb55f5c9ed2f69e17e2fd32703faa2007d222d8a",
+      "bytes": 3938
+    },
+    {
+      "original_path": "reports/sources.md",
+      "sha256": "036407ef37782a705fa6c166ea541ddea1b1e63a9d3e0a529afd85210e93fb50",
+      "bytes": 42919
+    },
+    {
+      "original_path": "reports/landscape.md",
+      "sha256": "7e2c23c65c5aebf747e9a45b0ccced136b7f806ef9dbe35fcaf4d9387f518612",
+      "bytes": 21351
+    },
+    {
+      "original_path": "reports/ecosystem.md",
+      "sha256": "1251c4cb501d0e3c80fd416013e713e2101b045fccdbf24e3056b6133018b526",
+      "bytes": 20947
+    },
+    {
+      "original_path": "reports/gynecology.md",
+      "sha256": "ad8d43cf7121b8a9e9b2071d9c030e840e80f12bbda9169ebbb0c528d072607b",
+      "bytes": 14705
+    },
+    {
+      "original_path": "reports/ecosystem-map.html",
+      "sha256": "ab3fdcee6beac184f77c2f414ab948f1d2880814699649be8a32ab6062bd9982",
+      "bytes": 186851
+    },
+    {
+      "original_path": "reports/open-questions-and-plan.md",
+      "sha256": "84108e3d657e4ddca82a5277b5b5b06bcddccb269f07713a683eb6fa37f934bf",
+      "bytes": 12031
+    },
+    {
+      "original_path": "reports/provenance-audit.md",
+      "sha256": "c32c21ca027c7cc48befd6bdf78826aea81eafa1e6660c65c78170369ef19a97",
+      "bytes": 1400
+    },
+    {
+      "original_path": "reports/cardiac.md",
+      "sha256": "ac5c69686ea7c49d489f15e3ac3228c07adee8a98f4d1a400ad1e832afa7295f",
+      "bytes": 13959
+    },
+    {
+      "original_path": "reports/regulation-and-assurance.md",
+      "sha256": "95cd3fcd5ea5b88fa50848f54feb0c1c13871f2e5ba30b60cd62333e6288a402",
+      "bytes": 12418
+    },
+    {
+      "original_path": "audit/validation.json",
+      "sha256": "8c76d9039564b17ddf6b96aaff40a32cb87c3d8743932cc0059b2ad7e6d75f1e",
+      "bytes": 1363
+    },
+    {
+      "original_path": "audit/validation.md",
+      "sha256": "4fdefda235361124a4aa40e50d1f8f5baeae1e61eea6acf595e0f3611909eb01",
+      "bytes": 1380
+    },
+    {
+      "original_path": "audit/sha256-manifest.json",
+      "sha256": "6f915205e8b4fffdb0c28686da6997625d71d023ab0024b2ef367f2bb8a1deb9",
+      "bytes": 6619
+    },
+    {
+      "original_path": "audit/claim_checks.csv",
+      "sha256": "f04225cfcea1239ac7ca848e6e78b6da5bec2b4e8441d92f7164baa8eaae9bf9",
+      "bytes": 3575
+    }
+  ]
+}

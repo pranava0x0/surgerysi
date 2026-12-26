@@ -1,0 +1,208 @@
+edge_id,source_entity_id,target_entity_id,relation,date,status,funding_id,description,source_ids
+R001,I085,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R002,I025,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R003,P003,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R004,P047,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R005,I086,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R006,I087,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R007,I003,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R008,P051,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R009,P052,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R010,P053,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R011,P054,I006,funding_relationship,2023-05-17,secured_per_announcement,F001,,E001
+R012,I005,I004,conditional_investment,2026-10-12,subject_to_closing_conditions,F002,,E002
+R013,I088,I007,funding_relationship,2026-10-08,raised_per_announcement,F003,,E003;E028
+R014,I089,I007,funding_relationship,2026-10-08,raised_per_announcement,F003,,E003;E028
+R015,I090,I007,funding_relationship,2026-10-08,raised_per_announcement,F003,,E003;E028
+R016,I091,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R017,I092,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R018,I093,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R019,I094,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R020,I095,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R021,I096,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R022,I097,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R023,I098,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R024,I099,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R025,I100,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R026,I101,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R027,I102,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R028,I103,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R029,I104,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R030,I105,I017,announced_syndicate_unallocated,2024-08-15,historical_primary_index_only,F004,Participation in combined equity/debt announcement; component allocations unverified.,E004
+R031,I107,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R032,I108,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R033,I109,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R034,I110,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R035,I111,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R036,I112,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R037,I113,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R038,I114,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R039,I115,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R040,I116,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R041,I117,I019,funding_relationship,2022-06-14,raised_per_announcement,F006,,E005
+R042,I110,I019,component_of_round,2022-06-14,invested_per_funder,F007,,E027
+R043,I118,I016,funding_relationship,2022-07-22,raised_per_announcement,F008,,E006
+R044,I119,I016,funding_relationship,2022-07-22,raised_per_announcement,F008,,E006
+R045,I037,I016,funding_relationship,2022-07-22,raised_per_announcement,F008,,E006
+R046,I120,I016,funding_relationship,2022-07-22,raised_per_announcement,F008,,E006
+R047,I121,I016,funding_relationship,2022-07-22,raised_per_announcement,F008,,E006
+R048,I122,I016,funding_relationship,2022-07-22,raised_per_announcement,F008,,E006
+R049,P055,I016,funding_relationship,2022-07-22,raised_per_announcement,F008,,E006
+R050,I123,I016,funding_relationship,2022-07-22,raised_per_announcement,F008,,E006
+R051,P056,I016,funding_relationship,2022-07-22,raised_per_announcement,F008,,E006
+R052,I124,I009,funding_relationship,2023-09-19,announced,F009,,E007
+R053,I125,I009,funding_relationship,2023-09-19,announced,F009,,E007
+R054,I126,I009,funding_relationship,2023-09-19,announced,F009,,E007
+R055,I127,I009,funding_relationship,2023-09-19,announced,F009,,E007
+R056,I128,I009,funding_relationship,2023-09-19,announced,F009,,E007
+R057,I129,I009,funding_relationship,2023-09-19,announced,F009,,E007
+R058,I130,I009,funding_relationship,2023-09-19,announced,F009,,E007
+R059,I131,I008,funding_relationship,2021-04-12,closed_per_announcement,F010,,E011
+R060,I132,I008,funding_relationship,2021-04-12,closed_per_announcement,F010,,E011
+R061,I133,I008,funding_relationship,2021-04-12,closed_per_announcement,F010,,E011
+R062,I134,I008,funding_relationship,2021-04-12,closed_per_announcement,F010,,E011
+R063,I135,I015,funding_relationship,2025-06-24,completed_per_announcement,F011,,E013
+R064,P003,I015,funding_relationship,2025-06-24,completed_per_announcement,F011,,E013
+R065,I136,I015,funding_relationship,2025-06-24,completed_per_announcement,F011,,E013
+R066,I137,I015,funding_relationship,2025-06-24,completed_per_announcement,F011,,E013
+R067,I138,I010,funding_relationship,2025-11-18,closed_per_announcement,F012,,E014
+R068,I139,I021,funding_relationship,2022-03-24,secured_per_announcement,F013,,E022
+R069,I140,I021,funding_relationship,2022-03-24,secured_per_announcement,F013,,E022
+R070,I141,I021,funding_relationship,2022-03-24,secured_per_announcement,F013,,E022
+R071,I142,I021,funding_relationship,2022-03-24,secured_per_announcement,F013,,E022
+R072,I143,I021,funding_relationship,2022-03-24,secured_per_announcement,F013,,E022
+R073,I144,I022,funding_relationship,2022-08-11,raised_per_investor,F014,,E023
+R074,I145,I022,funding_relationship,2022-08-11,raised_per_investor,F014,,E023
+R075,I053,I044,funding_relationship,2018-01-02,received_per_university,F017,,E026
+R076,I054,I044,funding_relationship,2018-01-02,received_per_university,F017,,E026
+R077,I146,I020,funding_relationship,2023-05-04,announced,F018,,E032
+R078,I147,I020,funding_relationship,2023-05-04,announced,F018,,E032
+R079,I003,I010,funding_relationship,2026-01-13,announced,F020,,E033
+R080,I090,I007,component_of_round,2026-10-09,included_in_parent_round,F021,,E028
+R081,I148,I007,component_of_round,2026-10-09,included_in_parent_round,F021,,E028
+R082,I050,I027,funding_relationship,2025-07-09,acknowledged,F022,,S006
+R083,I049,I027,funding_relationship,2026-01-16,acknowledged,F023,,S087
+R084,I051,I027,funding_relationship,2026-01-16,acknowledged,F024,,S087
+R085,I052,I029,funding_relationship,,acknowledged,F025,,S025
+R086,I015,I149,first_human_study_investigator_site,2026-04-07,manufacturer_reported,,,E038
+R087,I034,I150,cardiac_video_study_coauthorship,2025-07-21,publication,,,S033
+R088,I034,I151,cardiac_video_study_coauthorship,2025-07-21,publication,,,S033
+R089,I005,I004,US_commercial_agency,2026-10-12,announced,,,E002
+R090,I005,I004,exclusive_acquisition_option,2026-10-12,option_not_acquisition,,,E002
+R091,I025,I049,research_platform_collaboration,2026-12-01,vendor_reported,,,S098
+R092,I003,I039,early_access_installation_agreement,2026-11-19,announced_future_installation,,,S100
+R093,I016,I037,urology_gynecology_research_collaboration,2021-07-20,company_reported_financial_interest_disclosed,,,E030
+R094,I020,I036,analytics_deployment,2025-02-02,provider_reported,,,E031
+R095,I014,I042,clinical_development_collaboration,,provider_reported,,,E021
+R096,I077,I014,industrial_development_partner,,provider_reported,,,E021
+R097,I078,I014,industrial_development_partner,,provider_reported,,,E021
+R098,I013,I041,investigational_study_partner,2026-10-28,manufacturer_reported,,,E020
+R099,I012,I043,bridging_study_site,2026-08,issuer_reported,,,E008
+R100,I008,I079,early_clinical_use,2022-07-05,manufacturer_reported,,,E034
+R101,I008,I080,early_clinical_use,2022-07-05,manufacturer_reported,,,E034
+R102,I010,I081,provider_customer_statement,,manufacturer_hosted,,,E037
+R103,I045,I010,spin_off_origin,2012,company_reported,,,E037
+R104,I030,I031,international_training_partnership,2023,institutional_report,,,S072
+R105,I084,I031,institutional_partnership,2023,institutional_report,,,S072
+R106,I027,I028,study_coauthorship,2025,publication,,,S006
+R107,I027,I069,dataset_coauthorship,2026,publication,,,S087
+R108,I029,I061,representation_research_collaboration,2026,author_repository,,,S025
+R109,I029,I062,representation_research_collaboration,2026,author_repository,,,S025
+R110,I029,I063,representation_research_collaboration,2026,author_repository,,,S025
+R111,I032,I033,dataset_clinical_collaboration,2022,author_dataset_page,,,S026
+R112,I064,I065,study_coauthorship,2023,publication,,,S039
+R113,I064,I066,study_coauthorship,2023,publication,,,S039
+R114,I067,I068,study_coauthorship,2023,publication,,,S041
+R115,I082,I064,acknowledged_research_support,2023-11-14,indexed_funding_correction,,,S084
+R116,I049,I055,AIR_performer_award,2026-08-06,milestone_conditional_program,F019,Program ceiling is not per-performer allocation.,S091
+R117,I049,I056,AIR_performer_award,2026-08-06,milestone_conditional_program,F019,Program ceiling is not per-performer allocation.,S091
+R118,I049,I057,AIR_performer_award,2026-08-06,milestone_conditional_program,F019,Program ceiling is not per-performer allocation.,S091
+R119,I049,I058,AIR_performer_award,2026-08-06,milestone_conditional_program,F019,Program ceiling is not per-performer allocation.,S091
+R120,I049,I059,AIR_performer_award,2026-08-06,milestone_conditional_program,F019,Program ceiling is not per-performer allocation.,S091
+R121,I049,I060,AIR_performer_award,2026-08-06,milestone_conditional_program,F019,Program ceiling is not per-performer allocation.,S091
+R122,I049,I028,AIR_performer_award,2026-08-06,milestone_conditional_program,F019,Program ceiling is not per-performer allocation.,S091
+R123,I025,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R124,I027,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R125,I028,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R126,I004,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R127,I006,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R128,I009,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R129,I032,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R130,I071,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R131,I072,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R132,I073,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R133,I074,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R134,I075,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R135,I076,I083,Open_H_contributor,2026,dataset_card_attribution,,,S046
+R136,P001,I006,public_professional_involvement,2023-05-17,role_at_source_date,,CEO; also Sofinnova MD Start partner,E001
+R137,P002,I006,public_professional_involvement,2019 founding per 2023 source,role_at_source_date,,Founder; laparoscopic surgeon,E001
+R138,P003,I006,public_professional_involvement,2023;2025,role_at_source_date,,Moon board chair; ForSight participating investor,E001;E013
+R139,P003,I015,public_professional_involvement,2023;2025,role_at_source_date,,Moon board chair; ForSight participating investor,E001;E013
+R140,P004,I019,public_professional_involvement,2022-06-14,role_at_source_date,,Founder/CEO; NHS surgeon,E005;E027
+R141,P005,I006,public_professional_involvement,2023-05-17,role_at_source_date,,Sofinnova chair; Moon board appointment,E001
+R142,P006,I025,public_professional_involvement,2023-05-17,role_at_source_date,,NVentures head; Moon board observer,E001
+R143,P006,I006,public_professional_involvement,2023-05-17,role_at_source_date,,NVentures head; Moon board observer,E001
+R144,P007,I004,public_professional_involvement,2026-10-12,role_at_source_date,,CMR CEO,E002
+R145,P008,I005,public_professional_involvement,2026-10-12,role_at_source_date,,Stryker group president; CMR board role announced,E002
+R146,P008,I004,public_professional_involvement,2026-10-12,role_at_source_date,,Stryker group president; CMR board role announced,E002
+R147,P009,I007,public_professional_involvement,2026-10-08,role_at_source_date,,CEO,E003
+R148,P010,I008,public_professional_involvement,2021;2022,role_at_source_date,,Co-founder/CEO in historical releases,E011;E034
+R149,P011,I009,public_professional_involvement,2023-09-19,role_at_source_date,,President/CEO in financing release,E007
+R150,P012,I010,public_professional_involvement,2025-11-18,role_at_source_date,,CEO,E014
+R151,P013,I010,public_professional_involvement,2025-11-18,role_at_source_date,,Executive chairman appointment,E014
+R152,P014,I012,public_professional_involvement,2026-10-13,role_at_source_date,,Chairman/CEO,E008
+R153,P015,I041,public_professional_involvement,2026-10-28,role_at_source_date,,Global Robotics Institute medical director; study PI,E020
+R154,P016,I015,public_professional_involvement,2025-06-24,role_at_source_date,,Co-founder; president; chief medical officer,E013
+R155,P017,I016,public_professional_involvement,2022-07-22,role_at_source_date,,CEO/co-founder,E006
+R156,P018,I018,public_professional_involvement,2026-12-14,role_at_source_date,,President/CEO,E009
+R157,P019,I020,public_professional_involvement,2023-05-09,role_at_source_date,,Founder identified by investor,E029
+R158,P020,I027,public_professional_involvement,2025;2026,role_at_source_date,,Research coauthor and scientific leadership,S006;S087
+R159,P021,I027,public_professional_involvement,2025;2026,role_at_source_date,,Research coauthor,S006;S087
+R160,P021,I028,public_professional_involvement,2025;2026,role_at_source_date,,Research coauthor,S006;S087
+R161,P022,I027,public_professional_involvement,2026-01-16,role_at_source_date,,Surgery coauthor; clinical expertise credited,S087
+R162,P023,I047,public_professional_involvement,undated program page,role_at_source_date,,SAVE program director; Stanford surgeon,E024
+R163,P023,I028,public_professional_involvement,undated program page,role_at_source_date,,SAVE program director; Stanford surgeon,E024
+R164,P024,I038,public_professional_involvement,2023-04-05,role_at_source_date,,Cardiac AI trial coauthor,S032
+R165,P024,I028,public_professional_involvement,2023-04-05,role_at_source_date,,Cardiac AI trial coauthor,S032
+R166,P025,I029,public_professional_involvement,2025;2026,role_at_source_date,,Surgical video research coauthor,S008;S025
+R167,P026,I029,public_professional_involvement,2025;2026,role_at_source_date,,Clinical surgical data-science coauthor,S008;S025
+R168,P026,I062,public_professional_involvement,2025;2026,role_at_source_date,,Clinical surgical data-science coauthor,S008;S025
+R169,P027,I032,public_professional_involvement,2022;2023,role_at_source_date,,Research coauthor,S026;S028
+R170,P028,I032,public_professional_involvement,2022,role_at_source_date,,Research coauthor,S026
+R171,P029,I033,public_professional_involvement,2022,role_at_source_date,,Clinical coauthor,S026
+R172,P029,I032,public_professional_involvement,2022,role_at_source_date,,Clinical coauthor,S026
+R173,P030,I034,public_professional_involvement,2025-07-21,role_at_source_date,,Research coauthor,S033
+R174,P031,I035,public_professional_involvement,2020;2022,role_at_source_date,,Dataset research coauthor,S027;S086
+R175,P032,I035,public_professional_involvement,2020;2022,role_at_source_date,,Clinical dataset collaborator,S027;S086
+R176,P033,I036,public_professional_involvement,2025-02-02,role_at_source_date,,Professor of surgery; chief quality officer,E031
+R177,P034,I039,public_professional_involvement,2026-11-19,role_at_source_date,,Clinical lead; FORTE investigator,S100
+R178,P034,I040,public_professional_involvement,2026-11-19,role_at_source_date,,Clinical lead; FORTE investigator,S100
+R179,P035,I041,public_professional_involvement,2022-07-05,role_at_source_date,,Gynecologic surgeon and clinical presenter,E034
+R180,P036,I044,public_professional_involvement,2018-01-02,role_at_source_date,,Center director at historical announcement,E026
+R181,P037,I049,public_professional_involvement,2026-08-06,role_at_source_date,,AIR program manager,S091
+R182,P038,I061,public_professional_involvement,2025;2026,role_at_source_date,,Research coauthor,S008;S025
+R183,P039,I064,public_professional_involvement,2023,role_at_source_date,,Cardiac registry study coauthor,S039
+R184,P040,I064,public_professional_involvement,2023,role_at_source_date,,Cardiac registry study coauthor,S039
+R185,P041,I065,public_professional_involvement,2023,role_at_source_date,,Registry-modeling study coauthor,S039
+R186,P041,I066,public_professional_involvement,2023,role_at_source_date,,Registry-modeling study coauthor,S039
+R187,P042,I067,public_professional_involvement,2023-12-08,role_at_source_date,,Planning-study coauthor,S041
+R188,P043,I067,public_professional_involvement,2023-12-08,role_at_source_date,,Planning-study coauthor,S041
+R189,P044,I027,public_professional_involvement,2026-01-16,role_at_source_date,,Dataset coauthor,S087
+R190,P044,I069,public_professional_involvement,2026-01-16,role_at_source_date,,Dataset coauthor,S087
+R191,P045,I079,public_professional_involvement,2022-07-05,role_at_source_date,,Gynecologic surgeon; clinical presenter,E034
+R192,P046,I081,public_professional_involvement,undated,role_at_source_date,,Market CEO in manufacturer-hosted statement,E037
+R193,P047,I006,public_professional_involvement,2023-05-17,role_at_source_date,,Participating investor,E001
+R194,P048,I007,public_professional_involvement,2026-10-08,role_at_source_date,,BioStar founder; round-lead investor representative,E003
+R195,P049,I009,public_professional_involvement,2023-09-19,role_at_source_date,,Arboretum managing partner; board appointment,E007
+R196,P050,I009,public_professional_involvement,2023-09-19,role_at_source_date,,InVivium general partner; board observer,E007
+R197,P051,I006,public_professional_involvement,2023-05-17,role_at_source_date,,Named participating investor,E001
+R198,P052,I006,public_professional_involvement,2023-05-17,role_at_source_date,,Named participating investor,E001
+R199,P053,I006,public_professional_involvement,2023-05-17,role_at_source_date,,Named participating investor,E001
+R200,P054,I006,public_professional_involvement,2023-05-17,role_at_source_date,,Named participating investor,E001
+R201,P055,I016,public_professional_involvement,2022-07-22,role_at_source_date,,Named participating investor,E006
+R202,P056,I016,public_professional_involvement,2022-07-22,role_at_source_date,,Named participating investor,E006
+R203,P057,I015,public_professional_involvement,2026-04-07,role_at_source_date,,Surgeon named in first-human company report,E038
+R204,P058,I149,public_professional_involvement,2026-04-07,role_at_source_date,,Principal investigator; Asian Eye Institute,E038
+R205,P059,I021,public_professional_involvement,2026-12-25 profile,role_at_source_date,,CEO; appointment August 2024,E039
+R206,P060,I021,public_professional_involvement,2026-12-25 profile,role_at_source_date,,Co-founder; chief strategy officer,E039
+R207,P061,I150,public_professional_involvement,2025-07-21,role_at_source_date,,Clinical study coauthor,S033

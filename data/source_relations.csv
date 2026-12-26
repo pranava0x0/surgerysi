@@ -1,0 +1,12 @@
+relation_id,source_ids,relation,scope,status
+SG001,S006;S007,same_study,SRT-H publication and preprint,confirmed_public_identity
+SG002,S033;S083;S106,same_study_and_artifacts,TMVP/SurgFormer article manuscript code,confirmed_public_identity
+SG003,S107;S108;S117,same_dataset_artifacts,GynSurg paper landing repo,confirmed_public_identity
+SG004,S038;S039;S113,review_primary_cohort_overlap_unknown,Review study table unavailable; do not count as extra patients,unknown
+SG005,S115;S116,challenge_and_deposit,ASOCA40case deposit; challenge test separately described,documented_shared_resource
+SG006,S001;S003,benchmark_provenance_uncertain,Developer benchmark vs inaccessible originalpost,unresolved
+SG007,E018;E047,same_document_deeper_reading,MIRA decision original and PhaseB clinical evidence extraction,confirmed_identical_url
+SG008,E035;E048,same_document_deeper_reading,Dexter FDA record original and PhaseB RAVEN extraction,confirmed_identical_url
+SG009,S078;E050,same_document_deeper_reading,IS5000 cardiac decision original and PhaseB evidence extraction,confirmed_identical_url
+SG010,E043;E044;E051,same_publication_mirrors,ExpandURO primary publication abstract/index/publisher metadata,confirmed_DOI_and_title
+SG011,E041;E042;E046,decision_and_registry_link,FDA decision plus clinical summary and umbrella registry access checkpoint,confirmed_link_not_full_registry_read

@@ -1,0 +1,5 @@
+relation_id,from_dataset,from_split,to_dataset,to_split,relation,documented_overlap_count,unit,scope,source_ids
+DR001,D007,train,D008,test,shared_source_videos,4,videos,Selected published split comparison; not a full overlap inventory,S062
+DR002,D007,test,D008,train,shared_source_videos,12,videos,Selected published split comparison; not a full overlap inventory,S062
+DR003,D009,train,D007,test,shared_source_videos,5,videos,Selected published split comparison; not a full overlap inventory,S062
+DR004,D002,unspecified,D004,unspecified,derived_subset,,images,Parent/derivative relation; split linkage not verified,S086

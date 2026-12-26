@@ -1,0 +1,31 @@
+check_id,claim_or_interpretation,source_ids,verdict,scope_or_correction
+C001,Original seed post verified,S001,not_verified,Original content inaccessible; no reconstructed quotation
+C002,Simulation proves safe completion,S003,rejected,Developer explicitly distinguishes endpoint and safety failures
+C003,Seed model ranking is statistically established,S003,rejected,Single run per model and fidelity limitations
+C004,Platform existence verifies benchmark integration,S004,rejected,Specific third-party integration remains unverified
+C005,SRT-H demonstrates autonomous human surgery,S006;S007,rejected,Ex vivo study; preprint and journal are same evidence
+C006,All foundation-model training data are open,S022;S028,rejected,Restricted/private components recorded
+C007,SurgVISTA correction changes reported performance,S023,resolved_notice_scope,Notice adds omitted author; no performance change stated; no independent efficacy validation
+C008,Different dataset name means independent cases,S062;S086,rejected,Documented overlap and derivative relations
+C009,GLENDA overview counts describe every release,S027,corrected,Original overview separated from v1.5 contents
+C010,Code license automatically licenses data,S083,rejected,Separate dataset permission unverified
+C011,Prospectively collected registry means prospective intervention,S039,rejected,Retrospective modeling analysis
+C012,ML invariably improves cardiac prediction meaningfully,S038;S039,rejected,Modest gains and calibration limitations
+C013,Echo trial establishes cardiac surgical benefit,S032,rejected,Interpretation-workflow endpoint
+C014,Small planning trial establishes broad gynecologic efficacy,S041,rejected,Small scope and endpoint-importance uncertainty
+C015,LACC is an AI trial,S080,rejected,Approach comparison in cervical cancer; primary indexed reading only
+C016,Hugo initial US label includes gynecology,S014;S015,rejected,Verified initial adult urologic scope
+C017,Hugo has one unambiguous decision date,S014;S015,unresolved_discrepancy,Database and corrected administrative cover differ
+C018,Maestro assistance means autonomous tissue manipulation,S079,rejected,Positioning/tracking scope
+C019,OTTAVA decision implies gyn or cardiac clearance,S099,rejected,Specified general upper-abdominal scope
+C020,Current PCCP permits arbitrary adaptation,S009,rejected,Bounded specified modifications and validation framework
+C021,Original human-factors issue date is current PDF date,S064,corrected,Current August 2026 PDF separately dated
+C022,Autonomy discussion paper is final guidance,S044,rejected,Explicit discussion status
+C023,RASD draft is implementation-ready final guidance,S101;S102,rejected,Draft status retained
+C024,EU AI Act current deadline settled in this review,S048;S097,unresolved_discrepancy,FAQ and original text differ; amendment not verified
+C025,Standards metadata establishes conformance,S050;S051;S052;S096,rejected,Normative text and device assessment not performed
+C026,ARPA-H announced milestones are achieved clinical results,S091,rejected,Conditional future research milestones
+C027,Commercial announcement proves completed installation,S100,rejected,Future wording retained
+C028,ImitateCholec episodes are independent clinical operations,S087,rejected,Segmented ex vivo demonstrations and capture limits
+C029,No bounded clinical robotic functions exist,E015,rejected,Product-specific clinical bounded function documented
+C030,Commercial gynecology platform equals autonomous AI,E012;E018;E035,rejected,Surgeon-controlled indicated assistance

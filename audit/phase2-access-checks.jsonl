@@ -1,0 +1,21 @@
+{"date": "2026-12-25", "source_id": "S001", "route": "Original X post", "reader_result": "inaccessible", "scope": "No original provenance recovered", "http_status": null}
+{"date": "2026-12-25", "source_id": "S003", "route": "Developer benchmark repeat", "reader_result": "inaccessible", "scope": "Preserve first-pass selected reading; no new verification", "http_status": null}
+{"date": "2026-12-25", "source_id": "S104", "route": "EUR-Lex alternate HTML then ELI/PDF", "reader_result": "metadata read; later challenge", "scope": "Title/OJ date only; operative text S105", "http_status": null}
+{"date": "2026-12-25", "source_id": "S105", "route": "EUR-Lex consolidated Article113", "reader_result": "read", "scope": "Scoped current dates verified", "http_status": null}
+{"date": "2026-12-25", "source_id": "S106", "route": "OpenReview manuscript", "reader_result": "challenge; indexed section read", "scope": "Patient/split details provisional to indexed primary scope", "http_status": null}
+{"date": "2026-12-25", "source_id": "S107", "route": "arXiv HTMLv1", "reader_result": "read selected methods", "scope": "No PDF downloaded", "http_status": null}
+{"date": "2026-12-25", "source_id": "S108", "route": "Official dataset landing", "reader_result": "read", "scope": "License inconsistency preserved", "http_status": null}
+{"date": "2026-12-25", "source_id": "S110", "route": "PubMed/PMC and public PDF", "reader_result": "challenge/inaccessible; indexed abstract", "scope": "No full-methods assessment", "http_status": null}
+{"date": "2026-12-25", "source_id": "S111", "route": "Publisher/PDF/PMC", "reader_result": "inaccessible/challenge; indexed primary sections", "scope": "No full data-access assessment", "http_status": null}
+{"date": "2026-12-25", "source_id": "S112", "route": "medRxiv HTML/PDF", "reader_result": "inaccessible; indexed primary sections", "scope": "Preprint scope", "http_status": null}
+{"date": "2026-12-25", "source_id": "S113", "route": "PubMed", "reader_result": "abstract read", "scope": "Full study table not read", "http_status": null}
+{"date": "2026-12-25", "source_id": "S114", "route": "BMJ", "reader_result": "inaccessible; indexed abstract", "scope": "Framework scope only", "http_status": null}
+{"date": "2026-12-25", "source_id": "S115", "route": "Challenge page", "reader_result": "inaccessible; indexed primary", "scope": "Release distinction from S116", "http_status": null}
+{"date": "2026-12-25", "source_id": "S116", "route": "UKDS repository", "reader_result": "read", "scope": "No account/contact/download", "http_status": null}
+{"date": "2026-12-25", "source_id": "S117", "route": "Repository directory then split-generator bodies", "reader_result": "directory read; bodies inaccessible", "scope": "Grouping not verified", "http_status": null}
+{"date": "2026-12-25", "source_id": "S118", "route": "Publisher/PubMed then institutional mirror", "reader_result": "original inaccessible; mirror abstract read", "scope": "No full methods", "http_status": null}
+{"date": "2026-12-25", "source_id": "S119", "route": "Repository/license", "reader_result": "read", "scope": "No code/media downloaded", "http_status": null}
+{"date": "2026-12-25", "source_id": "S120", "route": "Official CAMUS dataset/training pages; test/download attempts", "reader_result": "direct inaccessible; primary indexed dataset/training text", "scope": "Patient/site/training-rater details only; license not resolved", "http_status": null}
+{"date": "2026-12-25", "source_id": "S121", "route": "ClinicalTrials.gov study page and public v2API", "reader_result": "shell/challenge and APIerror; officialindexedsections read", "scope": "Dated registry metadata only; no clinical records", "http_status": null}
+{"date": "2026-12-25", "source_id": "S122", "route": "ClinicalTrials.gov study page and public v2API", "reader_result": "shell/challenge and APIerror; officialindexedsections read", "scope": "Dated registry metadata only; no clinical records", "http_status": null}
+{"date": "2026-12-25", "source_id": "S123", "route": "ClinicalTrials.gov study page and public v2API", "reader_result": "shell/challenge and APIerror; officialindexedsections read", "scope": "Dated registry metadata only; no clinical records", "http_status": null}
