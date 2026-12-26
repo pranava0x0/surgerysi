@@ -24,6 +24,8 @@ The package contains **230 source records, 159 organizations, 75 people, 32 fina
 
 [PE6 search radius stress test](reports/phantom-radius.md) brings a look-alike inside PE5’s search radius and independently shifts the background. Only the far, aligned hybrid condition passed every criterion. [Change distance and background motion](docs/index.html#models/radius).
 
+[PE7 competing matches](reports/phantom-margin.md) tests whether a runner-up score and motion consistency help a tracker abstain. Both rules reduced mix-ups but withheld correct answers and missed more returns. [Compare the paired decisions](docs/index.html#models/margin).
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)

@@ -10,13 +10,13 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
 <script defer src="index-data.js?v=8"></script>
-<script defer src="atlas-data.js?v=8"></script>
-<script defer src="atlas.js?v=7"></script>
+<script defer src="atlas-data.js?v=9"></script>
+<script defer src="atlas.js?v=8"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=10"></script>
-<link rel="stylesheet" href="specialties.css?v=8">
+<link rel="stylesheet" href="specialties.css?v=9">
 <script defer src="specialties.js"></script>
 </head>
 <body>
@@ -368,7 +368,33 @@
 <p class="small">The diagram shows a target 28 px right of its starting point. Shifting the search area 44 px left puts this target outside the circle. The measurements below cover the complete trajectories.</p>
 <div id="ra-output" aria-live="polite" aria-atomic="true"></div>
 <p>Each rule answered 80% of open development samples. Visible error averages only accepted calls. A call within 8 px of the look-alike counts as a possible mix-up. Prompt return means the first call landed within 8 px of the target in the first two samples after reopening.</p>
-<div class="refs"><a data-study="phantom-radius">Full results and uncertainty</a><a data-study="phantom-radius-plan">Frozen protocol</a><a href="#models/appearance">Earlier template test</a></div>
+<div class="refs"><a href="#models/margin">Compare competing matches</a><a data-study="phantom-radius">Full results and uncertainty</a><a data-study="phantom-radius-plan">Frozen protocol</a><a href="#models/appearance">Earlier template test</a></div>
+</section>
+<section id="margin" hidden aria-labelledby="mg-title">
+<div class="eyebrow">PE7 · Simulated textures · 64 paired layouts</div>
+<h3 id="mg-title">Does a close second mean we should wait?</h3>
+<p>Two patches compete with the target. Local searches the whole image. Hybrid searches within 64 pixels of the position suggested by background motion. Margin checks how much the winner beats the runner-up. Temporal also checks the winner against the previous match.</p>
+<p id="mg-result">With nearby look-alikes, Temporal halved the number of visible samples answered. Mean error on those answers was 76.31 px versus 73.01 px for Hybrid. Prompt correct returns fell from 47 to 30 of 128 episodes.</p>
+<div class="ph-controls">
+<label>Condition<select id="mg-scene">
+<option value="primary">Near look-alikes · Pooled</option>
+<optgroup label="Look-alikes">
+<option value="ambiguous-near-aligned">Near · Aligned</option><option value="ambiguous-near-biased">Near · Shifted</option>
+<option value="ambiguous-far-aligned">Far · Aligned</option><option value="ambiguous-far-biased">Far · Shifted</option>
+</optgroup>
+<optgroup label="Distinct patches">
+<option value="distinct-near-aligned">Distinct near · Aligned</option><option value="distinct-near-biased">Distinct near · Shifted</option>
+<option value="distinct-far-aligned">Distinct far · Aligned</option><option value="distinct-far-biased">Distinct far · Shifted</option>
+</optgroup></select></label>
+<label>Measure<select id="mg-metric">
+<option value="substitute">Mistaken locations</option><option value="visible">Visible coverage</option>
+<option value="correct">Correct visible calls</option><option value="error">Error on visible calls</option>
+<option value="hidden">False calls behind shutter</option><option value="out">False calls after exit</option>
+<option value="prompt">Prompt return</option><option value="eventual">Eventual return</option>
+</select></label></div>
+<div id="mg-output" aria-live="polite" aria-atomic="true"></div>
+<p>Pooled combines aligned and shifted backgrounds. All four rules answered 80% of open development samples. Location checks use an 8-pixel tolerance. A location near a substitute is evidence of a possible mix-up. These simulated positions cannot establish identity.</p>
+<div class="refs"><a data-study="phantom-margin">Results and uncertainty</a><a data-study="phantom-margin-plan">Frozen design</a><a href="#models/radius">Earlier radius test</a></div>
 </section>
 <div id="path-rows" aria-live="polite"></div>
 <p class="small">A study result gives no device clearance. IMDRF calls for representative cases, independent tests and suitable references. For DICOM’s Clean Pixel Data option, covering identifying text with an overlay leaves the underlying pixels intact.</p>
