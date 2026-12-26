@@ -9,14 +9,14 @@
 <link rel="preload" as="font" href="assets/newsreader.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="atlas.css">
-<script defer src="index-data.js?v=6"></script>
-<script defer src="atlas-data.js?v=2"></script>
-<script defer src="atlas.js"></script>
+<script defer src="index-data.js?v=7"></script>
+<script defer src="atlas-data.js?v=3"></script>
+<script defer src="atlas.js?v=2"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=8"></script>
-<link rel="stylesheet" href="specialties.css?v=2">
+<script defer src="guide.js?v=9"></script>
+<link rel="stylesheet" href="specialties.css?v=3">
 <script defer src="specialties.js"></script>
 </head>
 <body>
@@ -131,11 +131,11 @@
 <p>Overhead cameras record the aorta, right atrium and right ventricle. The study compared a YOLO detector with a SAM 2 tracker. An engineer extended masks across frames and corrected them with clinical input.</p>
 <p><b>Evidence limit.</b> Two people should independently label when a structure disappears, when it becomes visible again and whether it is the same structure. A corrected model outline can carry the tracker’s own errors.</p>
 <p class="sp-rights">Restricted deposit · The record says random IDs replace surgery dates. Full privacy checks and a case map to the paper remain unverified. Noncommercial research by request.</p>
-<div class="refs" data-refs="S141 S142"></div></article>
+<p><a class="path-link" href="#models/heart">Trace the training masks</a></p><div class="refs" data-refs="S141 S142"></div></article>
 <article id="ct-adult" hidden><div class="sp-kicker">Workflow and teams · D006</div>
 <h2>Valve, bypass and aorta</h2>
 <p><b>Mitral repair.</b> SurgFormer uses 57 thoracoscopic procedures for phase and instrument recognition and anticipation. The 30 training and 27 validation videos share a novice operator. The authors report 12 additional videos from three different surgeons. Hospital separation remains unknown.</p>
-<div class="refs" data-refs="S106 S083"></div>
+<p><a class="path-link" href="#models/valve">Why better average overlap hid a drop for one leaflet</a></p><div class="refs" data-refs="S106 S083"></div>
 <p><b>Coronary artery bypass grafting (CABG).</b> A three-hospital study rated teamwork in 14,500 segments from 1,000 source videos. The methods and results give conflicting durations. These ratings cannot label a vessel’s return.</p>
 <p><b>Aortic surgery.</b> An aorta mask in a congenital clip cannot establish performance in adult aortic operations. A separate cohort with time-linked landmarks is needed.</p>
 <p class="sp-rights">Mitral video terms unverified · Bypass data confidential · Adult aortic benchmark open question</p>
@@ -144,7 +144,7 @@
 <h2>Lobes and segments</h2>
 <p><b>LungSurg.</b> A lobectomy study used 222 videos from eight centers for segmentation and phase classification. Labels include the pulmonary artery, pulmonary vein and bronchus. Check whether the same branch can be followed through a gap.</p>
 <p class="sp-rights">The authors describe de-identified study videos, 165 for training and 57 for validation. They restrict sensitive raw recordings under a data use agreement. Terms for a partial validation release remain unverified.</p>
-<div class="refs" data-refs="S144"></div>
+<p><a class="path-link" href="#models/lung">Compare anatomy and phase training</a></p><div class="refs" data-refs="S144"></div>
 <p><b>LungRes80.</b> The segmentectomy collection lists 269,806 phase-labeled frames across 80 procedures. The split is 50 training, 15 validation and 15 test videos. Phase timing alone cannot identify an individual branch.</p>
 <p class="sp-rights">Academic application · CC BY-NC-ND 4.0 stated. The repository restricts redistribution and publication of derivatives.</p>
 <div class="refs" data-refs="S145"></div>
@@ -187,7 +187,7 @@
 <p>Random background points remain. At its separately calibrated cutoff, the two-tick rule made no false calls in these 256 trials.</p></div></div>
 <p><b>And when the target returns?</b> In separate trials with a crossing point, a clean recovery required silence during the gap and a correct first call within three visible ticks. The two-tick rule managed 304 of 512, compared with 302 for camera stabilization alone. The difference was inconclusive.</p>
 <p class="sp-rights">Simulated coordinates only · We fixed cutoffs using 24 other geometries. All three rules missed our goals of identifying the target on at least 70% of visible ticks and raising false alarms in at most 10% of no-return trials.</p>
-<div class="refs"><a data-study="landmark-calibration">See the test and actual coverage</a></div>
+<div class="refs"><a data-study="landmark-calibration">See the test and actual coverage</a><a href="#models/tissue">Compare a tissue tracker</a><a href="#models/endpoint">Real camera · Porcine endpoints</a></div>
 </div></div>
 <div class="sp-test"><div><div class="eyebrow">Synthetic experiment · MF1</div><h2>Which markers vanish?</h2></div>
 <div><p>In a simulation, losing two neighboring references increased the outer ring’s error relative to the inner ring by 7.24 pixels. Losing two opposite references changed the gap by just 0.004 pixels.</p>
@@ -218,7 +218,7 @@
 <div><h3>Can software mark phases?</h3>
 <p>In a laparoscopic prolapse reconstruction study, researchers compared sequence models across seven folds. The same surgeon performed all 14 successful cases. Frame scores and event order can favor different models.</p>
 <p class="sp-rights">D039 · Published study · No verified reusable corpus or identity labels</p>
-<div class="refs" data-refs="S150"></div></div></div>
+<p><a class="path-link" href="#models/pelvis">From gallbladder videos to prolapse phases</a></p><div class="refs" data-refs="S150"></div></div></div>
 <div class="ur-entry">
 <div class="ur-stat"><span>100</span> selected frames</div>
 <div><h3>Can software outline visible nerves?</h3>
@@ -232,6 +232,10 @@
 <p>Mark every edit and separate the operations first. If follow-up ends at a cut, the return time is unknown. Keep that case separate from a target that stayed hidden for the whole observation period.</p>
 <p class="sp-rights">D044 · The article reports publication consent and carries CC BY 4.0. We could not verify movie reuse, de-identification or time labels for a benchmark.</p>
 <div class="refs" data-refs="S158"></div></div></div>
+<details><summary>When a nerve does not light up, is it absent?</summary>
+<p>In a separate retrospective series, one surgeon’s team reported superior hypogastric nerve fluorescence in 11 of 15 robotic sacrocolpopexies. The other four cases show why a missing signal alone cannot prove absence. Record the camera mode and allow an uncertain label.</p>
+<p>The paper gives two counts for the middle sacral artery. Results and Discussion report 12 of 15. The abstract pairs 13 of 15 with 80%. We keep both readings unresolved. These are observations of visibility, with no AI accuracy test.</p>
+<div class="refs" data-refs="S163"></div></details>
 <details><summary>Which prolapse procedures are missing?</summary>
 <p>Separate uterine-preserving hysteropexy, vaginal apical suspension and anterior or posterior repairs from sacrocolpopexy. Obliterative repairs such as colpocleisis form another category. Each needs its own visibility definitions and case labels. No eligible footage was verified here.</p>
 <div class="refs" data-refs="S148"></div></details>
@@ -257,7 +261,7 @@
 <div class="sp-test"><div><div class="eyebrow">Proxy evidence · Hysterectomy</div><h2>What can transfer?</h2></div>
 <div><p>AutoLaparo’s 21 hysterectomy videos motivate a camera-motion test. The paper and website disagree on split counts. We need verified timing, operation groups and academic access before testing.</p>
 <p>A separate synthetic test shows why visible frames alone can mislead. Even with a two-tick check, a tracker made a false call in 104 of 512 trials where a point never returned. These were simulated points, with no surgical footage.</p>
-<div class="refs" data-refs="S026 S153"></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a data-study="landmark-calibration">False sightings in simulation</a><a data-study="motion-factorial">Missing references</a></div></div></div>
+<div class="refs" data-refs="S026 S153"></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a href="#models/proxy">Check hysterectomy pretraining</a><a data-study="landmark-calibration">False sightings in simulation</a><a data-study="motion-factorial">Missing references</a></div></div></div>
 <p class="small">In 2023 the specialty changed its name from Female Pelvic Medicine and Reconstructive Surgery (FPMRS) to URPS.</p><div class="refs" data-refs="S147"></div>
 <a class="next" href="#cardiothoracic">Explore cardiothoracic surgery <svg><use href="#arrow"/></svg></a>
 </div></section>
@@ -271,7 +275,17 @@
 <p class="small">Each line represents a relationship in a study, a project or a funding announcement. Select a name to follow it. Some organizations have only a directory entry.</p>
 </div>
 <div id="models" hidden>
-<div class="view-head"><h2>Where did they test it?</h2><select id="task" aria-label="Filter models by task"><option value="">All tasks</option><option>Robotics</option><option>Video</option><option>Imaging</option><option>Risk &amp; planning</option></select></div>
+<div class="pathway">
+<div class="eyebrow">Study methods · Research evidence</div>
+<h2 id="path-title" tabindex="-1">What did the model learn?</h2>
+<p id="path-intro">Pretraining gives a model a starting point. Task training can change just the output layer or the whole network. A separate post-training step would need its own evidence. To check calibration, compare stated confidence with observed correctness.</p>
+<div class="path-controls"><a class="path-index" href="#models/catalog">Browse all 41 models ↓</a><label>Compare studies by <select id="stage-pick"><option value="0">Pretraining</option><option value="1">Task training</option><option value="2" selected>Validation</option><option value="3">Return and abstention</option></select></label>
+<a href="#models" id="path-back" hidden>← Compare all tasks</a></div>
+<div id="path-rows" aria-live="polite"></div>
+<p class="small">A study result gives no device clearance. IMDRF calls for representative cases, independent tests and suitable references. For DICOM’s Clean Pixel Data option, covering identifying text with an overlay leaves the underlying pixels intact.</p>
+<div class="refs" data-refs="S164 S165"></div><div class="refs"><a data-study="specialty-training">Training and validation notes</a><a data-study="porcine-endpoint">Porcine endpoint report</a></div>
+</div>
+<div class="view-head"><h2 id="model-index" tabindex="-1">Where did they test it?</h2><select id="task" aria-label="Filter models by task"><option value="">All tasks</option><option>Robotics</option><option>Video</option><option>Imaging</option><option>Risk &amp; planning</option></select></div>
 <p class="small">A study with people can measure whether a doctor changed an estimate. A study of past cases can use thousands of recordings. Neither tells us, on its own, whether patients recovered faster.</p>
 <div id="matrix" aria-live="polite"></div>
 </div>
