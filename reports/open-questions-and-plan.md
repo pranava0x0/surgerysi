@@ -1,6 +1,8 @@
 # Research opportunities, unresolved questions and phased plan
 
-Snapshot: 2026-12-25 UTC. Priorities below are research judgments based on the inspected evidence, not market forecasts or clinical recommendations. High feasibility means public documentary/measurement work can proceed with modest resources; it does not mean a clinical system is ready.
+Snapshot: 2026-12-26 UTC. Priorities below are research judgments based on the inspected evidence, not market forecasts or clinical recommendations. High feasibility means public documentary/measurement work can proceed with modest resources; it does not mean a clinical system is ready.
+
+The original ranking is retained for context. [Phase C results](frontier.md) and [study plan](clinical-roadmap.md) supersede the earlier roadmap where noted.
 
 ## Opportunity ranking
 
@@ -24,11 +26,11 @@ Ordering favors questions that can improve the reliability of many later studies
 | ID | Priority | Unresolved question | What would resolve it | Current disposition |
 |---|---|---|---|---|
 | Q01 | High | What exactly was in the original Veridien post? | Accessible original with timestamp and full attribution | X inaccessible; developer benchmark page separately read |
-| Q02 | High | Which model versions and interfaces were evaluated? | Provider identifiers/configuration with reproducible run metadata | Third-party names remain unverified |
+| Q02 | High | Which model versions and interfaces were evaluated? | Provider identifiers/configuration with reproducible run metadata | Developer labels and harness settings recovered. Immutable provider versions unresolved [S003](https://veridienlabs.com/benchmarks/) |
 | Q03 | High | What simulator and physics versions produced the benchmark? | Public configuration, rule definitions and independent fidelity assessment | Platform attribution not independently established |
 | Q04 | High | Can completion and safety scores be independently reconstructed? | Permitted raw logs, exclusions, interventions and all runs | Rerendered demonstrations insufficient |
 | Q05 | Resolved scope | What does the SurgVISTA correction change? | Authorized correction mirror and institutional abstract read | Adds omitted author Ömer Sümer; no performance change stated |
-| Q06 | High | Which pretraining cases recur in evaluation datasets? | Publisher mappings or privacy-preserving case/group provenance | Some CAMMA relations known; broader audit incomplete |
+| Q06 | High | Which pretraining cases recur in evaluation datasets? | Publisher mappings or privacy-preserving case/group provenance | [Fixed and five alternative partitions tested](split-experiment.md). Pretraining access unknown |
 | Q07 | High | Are TMVP data permitted for the intended study? | Explicit dataset license/DUA, version and split manifest | Partly narrowed: indexed methods identify patients/split; dataset permission still unresolved [S106](https://openreview.net/pdf/ac145a17582c8b255095a2f143d9d915279757c1.pdf) |
 | Q08 | High | How many independent patients/sites/operators are represented? | Dataset-specific group counts and sampling provenance | Many fields remain unknown rather than inferred |
 | Q09 | High | Are visual labels clinically anchored and reproducible? | Rater protocol, reliability, adjudication and reference definition | No universal reference standard assumed |
@@ -39,12 +41,12 @@ Ordering favors questions that can improve the reliability of many later studies
 | Q14 | Medium | Are apparent gains robust to stronger baselines and calibration? | Refitted baseline, grouped uncertainty and temporal/site tests | Cardiac evidence cautions against AUROC-only comparisons |
 | Q15 | Medium | What is the educational benefit of AI coaching? | Appropriate learner-held-out and prospective educational outcomes | Skill-score prediction alone insufficient |
 | Q16 | Medium | Is documentation assistance faithful under missing observations? | Omission/hallucination/error-correction analysis | No surgical documentation product-specific validation audited here |
-| Q17 | Medium | Which datasets link video to longitudinal outcomes lawfully? | Public governance, linkage method and access terms | No such independent public benchmark verified in this pass |
+| Q17 | Medium | Which datasets link video to longitudinal outcomes lawfully? | Public governance, linkage method and access terms | A planned registry links video and outcomes. Rights and availability unresolved [S139](https://clinicaltrials.gov/api/v2/studies?query.term=%28%22artificial+intelligence%22+OR+%22deep+learning%22+OR+%22computer+vision%22%29+AND+%28%22laparoscopic%22+OR+%22robotic+surgery%22+OR+%22cardiac+surgery%22+OR+hysterectomy%29) |
 | Q18 | Medium | How well are underserved settings and complex cases represented? | Geography, population, exclusions and hardware metadata | Regional coverage remains uneven |
 | Q19 | Medium | Are partnership and funding announcements completed events? | Closing/disbursement/installation records with dates | Ecosystem ledger separates stages and financial types |
 | Q20 | Medium | Do commercial systems improve relevant patient outcomes? | Indication-matched comparative studies with adequate follow-up | Authorization and installed base are not substitute endpoints |
 | Q21 | Medium | Are dataset/model reuse terms internally consistent? | Matched code, weight, corpus and derivative-output terms | Version-specific audit needed before any reuse |
-| Q22 | Lower | Which non-US regulatory decisions broaden the map? | Original national decisions and local-language labels | Canada/GB/EU partial; other jurisdictions incompletely searched |
+| Q22 | Lower | Which non-US regulatory decisions broaden the map? | Original national decisions and local-language labels | Japanese labels added [S136](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01) [S137](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30700BZX00342000_A_01_01). International coverage partial |
 
 ## Phased continuation
 
@@ -68,7 +70,7 @@ The [annotation table](../data/annotation_audit.csv) now records declared rater 
 
 Potential questions include sensitivity to case grouping, calibration of published risk scores, agreement under uncertain labels, and missing-modality effects. Before any data use, verify exact terms, absence of prohibited personal-data processing, a bounded analysis question and a reproducible split. Use only lawfully accessible public benchmark material and avoid identifying participants. No patient-record requests, training on patient information or model deployment are part of the present authorization.
 
-This phase is a design direction, not work claimed completed. No new paid compute or APIs are required for the documentary work. If a proposed experiment would exceed current permissions or involve clinical use, it must remain a proposal.
+The [metadata experiment](split-experiment.md) is complete. Empirical model effects remain untested. No new paid compute or APIs are required for the documentary work. If a proposed experiment would exceed current permissions or involve clinical use, it must remain a proposal.
 
 ### Phase E — periodic evidence refresh
 
@@ -83,7 +85,7 @@ A credible follow-up should reduce a named uncertainty, preserve the source trai
 | ID | Question | Current disposition |
 |---|---|---|
 | Q23 | Which GynSurg license governs each component? | Paper/landing inconsistency; unannotated component also requires agreement [S107](https://arxiv.org/html/2506.11356v1) [S108](https://ftp.itec.aau.at/datasets/GynSurge/) |
-| Q24 | Are GynSurg folds case-disjoint and components mutually independent? | Generator directory seen; bodies inaccessible; no unique-case total inferred [S117](https://github.com/Sahar-Nasiri/GynSurg/tree/main/Semantic_Segmentation_Dataset) |
+| Q24 | Are GynSurg folds case-disjoint and components mutually independent? | Three segmentation scripts read. No locked common manifest verified [S117](https://github.com/Sahar-Nasiri/GynSurg/tree/main/Semantic_Segmentation_Dataset) |
 | Q25 | What are the exact external cohorts in newer multicenter gynecology studies? | Reported center separation is promising; full flow and thresholds not verified [S110](https://pubmed.ncbi.nlm.nih.gov/40503769/) [S112](https://www.medrxiv.org/content/10.64898/2026.05.13.26353100v1.full) |
 | Q26 | How much do cardiac review cohorts overlap primary registry studies? | Full review table unavailable; no additive patient total [S113](https://pubmed.ncbi.nlm.nih.gov/42308697/) |
 

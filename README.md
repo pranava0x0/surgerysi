@@ -2,11 +2,19 @@
 
 GitHub repository: [pranava0x0/surgerysi](https://github.com/pranava0x0/surgerysi). The local project remains AISurgery.
 
-Public-source surgical AI research, with cardiac and gynecologic deep dives and an organizational/funding map. Snapshot: **2026-12-25 UTC**. All deliverables live in `[local path omitted]`. This is a broad narrative evidence review, not a systematic review, clinical guide or robot implementation.
+Public-source surgical AI research, with cardiac and gynecologic deep dives and an organizational/funding map. Snapshot: **2026-12-26 UTC**. All deliverables live in `[local path omitted]`. This is a broad narrative evidence review, not a systematic review, clinical guide or robot implementation.
 
-The package contains **174 source records, 155 organizations, 68 people, 25 financing/grant records and 214 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
+The package contains **201 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
 
-## Start here
+## Phase C · start here
+
+**[Frontier and audit](reports/frontier.md)** covers the other Mac’s handoff, simulated Astra runs, clinical trials, funding discrepancies and new evidence through December 26.
+
+- **[Reproduced split experiment](reports/split-experiment.md)** finds 28/50 test videos shared with other development sets when fixed exclusions are carried into alternate folds. The fold-specific correction keeps every test video. A single-target alternative preserves all 35 CholecT50 training videos per fold.
+- **[Clinical research plan](reports/clinical-roadmap.md)** proposes a first-view reader study, dry bench controls, governance and explicit stopping conditions. Includes a tested synthetic schedule.
+- [Metadata experiments](research/overlap.py) · [Registry screen](data/registry_scan.csv) · [Simulation scorecards](data/simulation_runs.csv)
+
+## Earlier reports and updated map
 
 1. [Interactive ecosystem map](reports/ecosystem-map.html) — offline search across organizations, people, financing and documented relationships. No account, server or network service required.
 2. [Ecosystem analysis](reports/ecosystem.md) — companies, nonprofits, universities, providers, funders and comparison with incumbents. [Map guide](reports/ecosystem-map.md).
@@ -25,16 +33,16 @@ The package contains **174 source records, 155 organizations, 68 people, 25 fina
 | [Core source ledger](data/sources.jsonl) | S-prefixed original URLs, dates, authors, locators, support and uncertainty |
 | [Ecosystem source ledger](data/ecosystem_sources.jsonl) | E-prefixed financing, corporate, institutional and device sources |
 | [Readable source index](reports/sources.md) / [CSV index](data/sources.csv) | Bibliographic links, reading scope and access status |
-| [Models](data/models.csv) | 31 version/task/method/evidence comparisons |
-| [Datasets](data/datasets.csv) | 33 resources/corpora, counts and units, access, permission and validity limits |
-| [Regulatory and standards tracker](data/regulation.csv) | 40 decisions, legal/guidance documents, standards and format references |
+| [Models](data/models.csv) | 36 version/task/method/evidence comparisons |
+| [Datasets](data/datasets.csv) | 35 resources/corpora, counts and units, access, permission and validity limits |
+| [Regulatory and standards tracker](data/regulation.csv) | 42 decisions, legal/guidance documents, standards and format references |
 | [Organizations](data/institutions.csv) / [people](data/people.csv) | Dated roles, clinical/research credits, projects and uncertainties |
 | [Financing](data/funding.csv) / [relationships](data/ecosystem_edges.csv) | Distinct event types, nonadditive amounts and source-backed connections |
 | [Complete graph JSON](data/ecosystem_graph.json) | Reusable organizational network and source metadata |
 | [Dataset relations](data/dataset_relations.csv) | 29 published overlap/derivative/component records, including the full 27-pair CAMMA split matrix |
-| [Annotation audit](data/annotation_audit.csv) / [study comparisons](data/study_comparison.csv) | 17 metadata audits and 14 study/design comparisons |
-| [Source relations](data/source_relations.csv) | 11 same-study/artifact or unresolved cohort relationships |
-| [Device study crosswalk](data/clinical_device_studies.csv) / [non-device registries](data/research_registries.csv) | Nine device evidence units and three dated research-registry records |
+| [Annotation audit](data/annotation_audit.csv) / [study comparisons](data/study_comparison.csv) | 17 metadata audits and 15 study/design comparisons |
+| [Source relations](data/source_relations.csv) | 15 same-study/artifact or unresolved cohort relationships |
+| [Device study crosswalk](data/clinical_device_studies.csv) / [selected research registries](data/research_registries.csv) | Nine device evidence units and four selected research-registry records |
 | [Data dictionary](data/README.md) | Keys, missing values, dates, evidence stages and join conventions |
 
 Organization nodes include funders, providers and research institutions; they are not all startups. Source counts are document records, not independent studies. Blank values mean unknown or unverified, never zero. Financing rounds, contributions, debt facilities, valuations and grant ceilings must not be summed indiscriminately.
@@ -43,13 +51,15 @@ Organization nodes include funders, providers and research institutions; they ar
 
 Outcome completion is an inadequate standalone benchmark. Perception accuracy, clinical assistance, bounded automation, preclinical autonomy and whole-operation claims require different evidence. The map distinguishes existing manufacturer/provider tools from newer research demonstrations and preserves unfavorable or inconclusive results.
 
-The seed X post remains inaccessible. Its developer benchmark page was read but later became inaccessible on recheck; model identities and exact simulator integration remain unverified. Important gaps include source-case independence, private training corpora, outcome linkage, non-US regulatory coverage and unresolved current legal/decision records. Phase B resolves the EU AI Act timeline discrepancy for the specified high-risk provisions through the July 2026 consolidated text. Hugo’s general-surgery FDA decision is also matched. Dataset permissions, Veridien provenance and incomplete clinical registry histories remain explicit.
+The seed X post remains inaccessible. The benchmark page was recovered via direct HTTP. Developer labels and some settings are known. Backend versions, complete logs and simulator integration remain unverified. Important gaps include source-case independence, private training corpora, outcome linkage, non-US regulatory coverage and unresolved current legal/decision records. Phase B resolves the EU AI Act timeline discrepancy for the specified high-risk provisions through the July 2026 consolidated text. Hugo’s general-surgery FDA decision is also matched. Dataset permissions, Veridien provenance and incomplete clinical registry histories remain explicit.
 
 [Coverage limits](audit/coverage.md), [critical-claim checks](audit/claim_checks.csv), [source corrections](audit/source-corrections.jsonl), [URL probes](audit/url_checks.jsonl), [Phase B access checks](audit/phase2-access-checks.jsonl) and [local-repo borrowing trail](audit/local-repo-leads.md) make those boundaries reviewable. Sources from SI Policy, Robotics Leadership and other local research were leads only; their public originals were checked where available.
 
 ## Validation and maintenance
 
 See [validation results](audit/validation.md), [machine-readable results](audit/validation.json), [ecosystem checks](audit/ecosystem-validation.md) and the [SHA-256 manifest](audit/sha256-manifest.json). These validate documentary integrity, not clinical efficacy. No original source bytes are archived; hashes cover generated local files. The 29-file [first-pass snapshot](audit/phase1-snapshot/snapshot-index.json) is also checked for unchanged bytes. [Original-material policy](originals/README.md).
+
+Run `python3 research/verify.py` for offline Phase C checks. Optional `python3 audit/map_smoke.py` uses Playwright and Chromium.
 
 From this canonical directory, `python3 audit/build_index.py` refreshes the source index and plain citation links; `python3 audit/build_ecosystem.py` refreshes the local graph/viewer; `python3 audit/validate.py` checks schemas, references, links and limited sensitive-content patterns, then refreshes integrity outputs. No network access or packages are required by these maintenance scripts. `audit/refine_sources.py` and the Phase B addition/integration scripts preserve one-time editing history; they are not routine refresh commands and should not be rerun as a batch.
 

@@ -9,4 +9,8 @@ SG007,E018;E047,same_document_deeper_reading,MIRA decision original and PhaseB c
 SG008,E035;E048,same_document_deeper_reading,Dexter FDA record original and PhaseB RAVEN extraction,confirmed_identical_url
 SG009,S078;E050,same_document_deeper_reading,IS5000 cardiac decision original and PhaseB evidence extraction,confirmed_identical_url
 SG010,E043;E044;E051,same_publication_mirrors,ExpandURO primary publication abstract/index/publisher metadata,confirmed_DOI_and_title
-SG011,E041;E042;E046,decision_and_registry_link,FDA decision plus clinical summary and umbrella registry access checkpoint,confirmed_link_not_full_registry_read
+SG011,E041;E042;E046,decision_and_registry_link,FDA decision plus clinical summary and umbrella registry access checkpoint,umbrella_confirmed_api_v2
+SG012,S060;S062;S124;S125,shared_dataset_artifacts,Fixed and alternative split definitions on shared video pool,matched_metadata
+SG013,S135;S136;E052,same_product_different_evidence,"SurVis-Hys label, product claims and prospective registry. Reader study linkage unresolved.",no_pooled_inference
+SG014,E060;E061,same_award,FLEX-AIR directory and recipient announcement,amount_scale_from_recipient
+SG015,S140;E052;S112,possible_overlap,Same gains as commercial description and investigator overlap with phase study. No assumption of identical weights or independent patients.,unresolved

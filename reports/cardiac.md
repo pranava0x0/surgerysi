@@ -1,6 +1,8 @@
 # Cardiac surgery: evidence, data and research opportunities
 
-Snapshot: 2026-12-25 UTC. This is research analysis, not clinical guidance. The [landscape](landscape.md) defines evidence stages; [datasets](../data/datasets.csv), [models](../data/models.csv), [regulatory decisions](../data/regulation.csv) and [ecosystem](ecosystem.md) provide structured companion records. Sources marked indexed-only support provisional statements pending original-page verification.
+Snapshot: 2026-12-26 UTC. This is research analysis, not clinical guidance. The [landscape](landscape.md) defines evidence stages; [datasets](../data/datasets.csv), [models](../data/models.csv), [regulatory decisions](../data/regulation.csv) and [ecosystem](ecosystem.md) provide structured companion records. Sources marked indexed-only support provisional statements pending original-page verification.
+
+**December 26 update.** Open-heart tracking used six evaluation clips from three cases. CAMERA is a prospective CABG skill protocol. A separate mitral education trial measures unplanned healthcare use. See the [cardiac study design](clinical-roadmap.md) and [registry screen](frontier.md). [S133](https://pmc.ncbi.nlm.nih.gov/articles/PMC12887455/) [S134](https://pmc.ncbi.nlm.nih.gov/articles/PMC13442487/) [S139](https://clinicaltrials.gov/api/v2/studies?query.term=%28%22artificial+intelligence%22+OR+%22deep+learning%22+OR+%22computer+vision%22%29+AND+%28%22laparoscopic%22+OR+%22robotic+surgery%22+OR+%22cardiac+surgery%22+OR+hysterectomy%29)
 
 ## What is established in this review
 

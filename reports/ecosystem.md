@@ -1,6 +1,8 @@
 # Surgical AI organizations, funders and clinical networks
 
-Snapshot: **25 December 2026**. This is a broad, source-backed research map, not an exhaustive corporate directory or investment recommendation. It contains **155 organization nodes, 68 publicly credited people, 25 financing/grant records, 214 relationship records and 51 dedicated ecosystem sources**, alongside the project's core sources. Of the organization nodes, 63 are separately named investors/funders; 33 have a company-related classification, including platform suppliers, industrial partners and one historical company. These counts must not be presented as 155 surgical AI startups.
+Snapshot: **26 December 2026**. This is a broad, source-backed research map, not an exhaustive corporate directory or investment recommendation. It contains **159 organization nodes, 75 publicly credited people, 32 financing/grant records, 232 relationship records and 61 dedicated ecosystem sources**, alongside the project's core sources. Of the organization nodes, 63 are separately named investors/funders; 33 have a company-related classification, including platform suppliers, industrial partners and one historical company. These counts must not be presented as 159 surgical AI startups.
+
+See the [frontier audit](frontier.md) for the seven AIR award ceilings, their disagreement with the announced total, and Japanese recognition software.
 
 Explore the [offline interactive map](ecosystem-map.html), [map guide](ecosystem-map.md), [organization matrix](../data/institutions.csv), [people](../data/people.csv), [financing](../data/funding.csv), [relationships](../data/ecosystem_edges.csv), and [source ledger](../data/ecosystem_sources.jsonl). All figures below are dated observations; funding announcements are not independently audited cash receipts.
 

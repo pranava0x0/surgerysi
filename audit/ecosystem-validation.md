@@ -1,10 +1,10 @@
 # Ecosystem validation
 
-Snapshot and checks: 25 December 2026. Scope is the ecosystem agent's files; the root project performs the integrated source, privacy, local-link and package-hash review separately.
+Snapshot and checks: 26 December 2026. Scope is the ecosystem agent's files; the root project performs the integrated source, privacy, local-link and package-hash review separately.
 
-**Passed:** `python3 audit/validate_ecosystem.py` verifies unique file-scoped IDs; organization/person/financing/source references; positive documented amounts with explicit currency; graph JSON parity with CSVs; all source references in the two ecosystem Markdown reports; absent external script/network APIs; JavaScript syntax; and rendering all **211 entity selections** under a minimal DOM stub. This is a logic/syntax check, not a browser screenshot, screen-reader test or formal accessibility certification.
+**Passed:** `python3 audit/validate_ecosystem.py` verifies unique file-scoped IDs; organization/person/financing/source references; positive documented amounts with explicit currency; graph JSON parity with CSVs; all source references in the two ecosystem Markdown reports; absent external script/network APIs; JavaScript syntax; and rendering all **234 entity selections** under a minimal DOM stub. The separate [Chromium test](map_smoke.py) checked search, keyboard navigation, filtering, selected headings and viewport overflow across all 234 selections at 390, 900 and 1366 pixels after fixing grid overflow. Graph and table regions scroll locally. Screen-reader and clinical validation remain outside scope.
 
-Final captured counts: **150 organizations, 61 people, 25 financing/grant records, 207 edges, 40 E-prefixed sources**. The organization count includes 63 separately classified investors/funders and 33 company-related nodes, not 150 product companies. I106 was removed as an invalid inferred placeholder; valid stable IDs were preserved. R-prefixed edge IDs are file-scoped and separate from regulatory tracker identifiers.
+Final captured counts: **159 organizations, 75 people, 32 financing/grant records, 232 edges, 61 E-prefixed sources**. The organization count includes 63 separately classified investors/funders and 33 company-related nodes, including Jmees. I106 was removed as an invalid inferred placeholder; valid stable IDs were preserved. R-prefixed edge IDs are file-scoped and separate from regulatory tracker identifiers.
 
 Manual claim checks preserved the following material distinctions:
 

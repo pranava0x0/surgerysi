@@ -1,6 +1,8 @@
 # Surgical AI: public evidence landscape
 
-Research snapshot: 2026-12-25 UTC. Public-source narrative evidence map, not a systematic review, clinical guide or exhaustive device inventory. Stable source IDs resolve through [the source index](sources.md) and [machine-readable ledger](../data/sources.jsonl). Read this with the [cardiac](cardiac.md), [gynecology](gynecology.md), [ecosystem](ecosystem.md), [regulatory](regulation-and-assurance.md) and [research-plan](open-questions-and-plan.md) reports. Unknown fields are retained explicitly.
+Research snapshot: 2026-12-26 UTC. Public-source narrative evidence map, not a systematic review, clinical guide or exhaustive device inventory. Stable source IDs resolve through [the source index](sources.md) and [machine-readable ledger](../data/sources.jsonl). Read this with the [cardiac](cardiac.md), [gynecology](gynecology.md), [ecosystem](ecosystem.md), [regulatory](regulation-and-assurance.md) and [research-plan](open-questions-and-plan.md) reports. Unknown fields are retained explicitly.
+
+**December 26 update.** The [frontier audit](frontier.md) expands the one-task appraisal below to all seven posted operation cards, reviews SharpSurg and counterfactual testing, and links to a new split experiment. [S003](https://veridienlabs.com/benchmarks/) [S126](https://arxiv.org/abs/2612.09684v1) [S127](https://arxiv.org/abs/2612.25474v1)
 
 ## Scope and central distinction
 
@@ -38,7 +40,7 @@ The important research question is how evaluation distinguishes completion, rule
 
 ## Models and techniques: what is demonstrated
 
-The [25-row model matrix](../data/models.csv) records versions, modalities, evidence setting, permissions and reproducibility. It is a task-based comparison; scores from different tasks are deliberately not placed on one leaderboard.
+The [model matrix](../data/models.csv) records versions, modalities, evidence setting, permissions and reproducibility. It is a task-based comparison; scores from different tasks are deliberately not placed on one leaderboard.
 
 **Generalist multimodal models.** Text/image understanding, explanation and planning-like outputs can be studied without implying action competence. MedGemma 1.5 4B is a medical development model with specific access terms, not evidence of operative autonomy [S074](https://huggingface.co/google/medgemma-1.5-4b-it). For any proprietary model, the exact endpoint/version, prompts, tools, observation history and update date are part of the experiment. A name in a third-party demonstration does not establish the provider's identity or reproducible configuration.
 
@@ -56,7 +58,7 @@ The [25-row model matrix](../data/models.csv) records versions, modalities, evid
 
 ## Data: access, diversity and independence
 
-The [26-row dataset matrix](../data/datasets.csv) separates public metadata, request-based access, restricted registries and synthetic resources. No dataset or patient records were downloaded. Blank counts mean unverified, not zero; a frame or clip is not a patient, and a video may not be a complete procedure.
+The [dataset matrix](../data/datasets.csv) separates public metadata, request-based access, restricted registries and synthetic resources. No dataset or patient records were downloaded. Blank counts mean unverified, not zero; a frame or clip is not a patient, and a video may not be a complete procedure.
 
 Three forms of diversity should be measured separately: anatomy/procedure coverage; clinical population and site coverage; and capture-system coverage. A corpus can be large on the first measure and weak on the others. Public educational videos may be edited, selected for teaching and narrated after the event. Repeated demonstrations, augmentation and consecutive frames increase observations without proportionally increasing independent cases.
 

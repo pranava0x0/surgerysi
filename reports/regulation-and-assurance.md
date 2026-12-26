@@ -1,6 +1,8 @@
 # Regulation, standards and assurance
 
-Snapshot: 2026-12-25 UTC. A source-backed research tracker, not a device-specific legal determination. The [structured tracker](../data/regulation.csv) records document status, dates, versions and unresolved questions. Regulatory decisions below concern specified products and indications; no permission is inferred for experimental AI additions.
+Snapshot: 2026-12-26 UTC. A source-backed research tracker, not a device-specific legal determination. The [structured tracker](../data/regulation.csv) records document status, dates, versions and unresolved questions. Regulatory decisions below concern specified products and indications; no permission is inferred for experimental AI additions.
+
+**Japan.** First-edition labels distinguish recognition support during total hysterectomy from assistance during pelvic or lateral node dissection. Edition dates in R041–R042 do not establish approval dates or current software versions. [S136](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01) [S137](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30700BZX00342000_A_01_01)
 
 ## US pathways and device evidence
 

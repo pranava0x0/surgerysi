@@ -53,3 +53,8 @@ C051,MIRA zero related serious events means zero adverse events,E047,rejected,No
 C052,Hominis100percent completion establishes absence of healing problems,E049,rejected,Delayed healing in7of30 reported
 C053,Cardiac IS5000 evidence is a prospective AI-specific trial,E050,rejected,Retrospective historical Premier cohorts plus literature/bridging
 C054,ExpandURO enrolled and treated totals are interchangeable,E043;E044,rejected,144enrolled versus137treated
+C055,Fixed video exclusions transfer unchanged to every fold,S062;S124;S125,rejected,Overlap stress test with fixed exclusions found shared development videos in every CV fold
+C056,SurVis-Hys label proves fewer injuries,S135;S136;E052,rejected,Recognition and patient outcomes differ
+C057,AIR individual ceilings reconcile with announcement,S091;E054;E055;E056;E057;E058;E059;E060;E061,unresolved,USD 183.5m versus 175.3m
+C058,All Expand URO endpoints use 137 participants,E045,rejected,136 effectiveness and 134 safety
+C059,Developer labels identify immutable benchmark versions,S003,rejected,Backend versions and raw logs unavailable

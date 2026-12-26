@@ -1,6 +1,6 @@
 # Data dictionary and reading guide
 
-All records are a 2026-12-25 research snapshot. CSV files use UTF-8 with a header row. Empty CSV cells and JSON `null` mean unknown, unverified or not applicable as explained in the row; they do not mean zero. An explicit zero is used only for a supported zero, such as no human patients in an ex vivo animal-tissue dataset.
+Records reflect a December 25–26, 2026 snapshot. CSV files use UTF-8 with a header row. Empty CSV cells and JSON `null` mean unknown, unverified or not applicable as explained in the row; they do not mean zero. An explicit zero is used only for a supported zero, such as no human patients in an ex vivo animal-tissue dataset.
 
 ## Core sources
 
@@ -56,3 +56,10 @@ Counts in the integrity audit are counts of records, not distinct studies, indep
 The annotation table is a focused metadata extraction, not a complete PROBAST+AI score. None of these tables authorizes data access or establishes patient-level independence from absence of a reported overlap.
 
 `research_registries.csv` records three non-device research plans with indexed update dates, status and actual-versus-estimated enrollment. Direct registry reading failed; no current status beyond that dated scope is asserted. A withdrawn zero-enrollment plan is not a negative model-performance trial.
+
+## Phase C extensions
+
+- [Overlap stress test](overlap_stress.csv) keys are scenario, variant and test_dataset. Each count is a source video within that dataset. shared_dev includes training and validation elsewhere. remaining is test_n minus shared_dev. In t50_only, D007 and D009 have no evaluation role and test_n is zero. [Methods](../reports/split-experiment.md).
+- [Registry scan](registry_scan.csv) uses registry_id as key. query denotes broad search matches, follow_up denotes additional targeted records. Results is the registry posting flag, independent of publication. Enrollment type is essential. Individual URLs and the API vintage accompany each row. The selected research registry table also includes Japan.
+- [Simulation scorecards](simulation_runs.csv) use one row per reported operation attempt, excluding missing runs and the separate peg task. Minutes and scores are developer reports. No grades were independently reconstructed.
+- F026–F032 reference the same program as F019. Start dates belong in notes where announcement dates are unknown. A program ceiling cannot be added to its component awards. Their discrepancy is open.

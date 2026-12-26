@@ -18,7 +18,7 @@ Evidence: `vendor_primary`. Reading: `selected_sections`. Access: `read`. Locato
 
 [Frontier-model surgical benchmarks](https://veridienlabs.com/benchmarks/) — Veridien. Date: undated/unverified.
 
-Evidence: `developer_benchmark`. Reading: `selected_sections`. Access: `read_then_recheck_failed`. Locator: Hysterectomy; grading details; limitations.
+Evidence: `developer_benchmark`. Reading: `scorecards_and_grading_notes`. Access: `read_direct_http_after_reader_failure`. Locator: Seven operation cards plus peg transfer. HTML SHA256 03c0a0faf116a51f22e3aba6ae709d3e1889e3640470f1fa23a51d5b92df6121.
 
 ## S004
 
@@ -680,7 +680,7 @@ Evidence: `peer_reviewed_retrospective_multicenter_study`. Reading: `primary_ind
 
 [Deep learning-based recognition model for surgical phases of minimally invasive hysterectomy: A multicentre retrospective study](https://www.medrxiv.org/content/10.64898/2026.05.13.26353100v1.full) — Ryo Koike; Shin Takenaka; Yukio Suzuki; Hiroki Matsuzaki; Koji Matsumoto and coauthors. Date: 2026-05-17.
 
-Evidence: `preprint_retrospective_multicenter_study`. Reading: `primary_index_selected_sections`. Access: `inaccessible_direct`. Locator: Abstract; indexed Methods; PDF page3.
+Evidence: `preprint_retrospective_multicenter_study`. Reading: `selected_full_text`. Access: `read_direct_http`. Locator: Methods, results, funding and disclosures.
 
 ## S113
 
@@ -710,7 +710,7 @@ Evidence: `dataset_repository_metadata`. Reading: `selected_sections`. Access: `
 
 [GynSurg repository metadata and split-generator directory](https://github.com/Sahar-Nasiri/GynSurg/tree/main/Semantic_Segmentation_Dataset) — Sahar Nasirihaghighi; GynSurg authors. Date: undated/unverified.
 
-Evidence: `repository_metadata`. Reading: `metadata_only`. Access: `read_directory_code_inaccessible`. Locator: Directory listing; root README.
+Evidence: `repository_metadata`. Reading: `three_segmentation_generators`. Access: `read_github_api`. Locator: 4226b2c74b93c9f26daa889155f634ba01006cbb, TrainIDs_generator_{anatomy,auxtool,instrument}.py.
 
 ## S118
 
@@ -735,19 +735,121 @@ Evidence: `dataset_documentation`. Reading: `primary_index_selected_sections`. A
 
 [Assessment of Artificial Intelligence Algorithms for ROTEM](https://clinicaltrials.gov/study/NCT07043556) — Ondokuz Mayis University; responsible party Burhan Dost. Date: 2026-07-02.
 
-Evidence: `trial_registry_metadata`. Reading: `primary_index_selected_sections`. Access: `direct_shell_or_challenge_api_failed`. Locator: Status; enrollment; withdrawal explanation; study design.
+Evidence: `trial_registry`. Reading: `selected_registry_fields`. Access: `read_api_v2`. Locator: https://clinicaltrials.gov/api/v2/studies/NCT07043556 protocolSection.
 
 ## S122
 
 [Research and Application of Ultrasonic Intelligent Diagnosis System for Ovarian Mass](https://clinicaltrials.gov/study/NCT06528236) — Zhejiang Provincial Peoples Hospital. Date: 2024-07-30.
 
-Evidence: `trial_registry_metadata`. Reading: `primary_index_selected_sections`. Access: `direct_shell_or_challenge_api_failed`. Locator: Status; study design; cohorts; outcomes.
+Evidence: `trial_registry`. Reading: `selected_registry_fields`. Access: `read_api_v2`. Locator: https://clinicaltrials.gov/api/v2/studies/NCT06528236 protocolSection.
 
 ## S123
 
-[AURORA: AI-based responder and risk assessment in cardiac surgery](https://clinicaltrials.gov/study/NCT07583290) — Beijing Anzhen Hospital; responsible party Xiaotong Hou. Date: 2026-05-13.
+[Artificial Intelligence for Ulinastatin Responder Outcome & Risk Assessment in CPB](https://clinicaltrials.gov/study/NCT07583290) — Beijing Anzhen Hospital; responsible party Xiaotong Hou. Date: 2026-05-13.
 
-Evidence: `trial_registry_metadata`. Reading: `primary_index_selected_sections`. Access: `direct_shell_or_challenge_api_failed`. Locator: Status; study overview; enrollment and dates.
+Evidence: `trial_registry`. Reading: `selected_registry_fields`. Access: `read_api_v2`. Locator: https://clinicaltrials.gov/api/v2/studies/NCT07583290 protocolSection.
+
+## S124
+
+[CAMMA overlap resources, pinned](https://github.com/CAMMA-public/camma_dataset_overlaps/tree/8347b9f4cb02ebe739747903e6eada272ee9d25e/resources) — CAMMA. Date: undated/unverified.
+
+Evidence: `split_metadata`. Reading: `four_json_tables`. Access: `read`. Locator: Three split files and mapping_to_endoscapes.
+
+## S125
+
+[CholecT50 PyTorch split loader](https://github.com/CAMMA-public/cholect50/blob/354020eb217086a07be4b225d803c7fea7760b7a/dataloader_pth.py) — CAMMA. Date: undated/unverified.
+
+Evidence: `dataset_code`. Reading: `selected_code`. Access: `read`. Locator: cholect50-crossval table and validation slicing.
+
+## S126
+
+[SharpSurg](https://arxiv.org/abs/2612.09684v1) — Wei et al.. Date: 2026-12-06.
+
+Evidence: `preprint`. Reading: `abstract`. Access: `read`. Locator: Abstract and version history.
+
+## S127
+
+[Counterfactual action faithfulness in surgical world models](https://arxiv.org/abs/2612.25474v1) — Wu et al.. Date: 2026-12-15.
+
+Evidence: `preprint`. Reading: `abstract`. Access: `read`. Locator: Abstract and version history.
+
+## S128
+
+[SurgCheck](https://arxiv.org/abs/2605.01911v2) — Shin et al.. Date: 2026-05-05.
+
+Evidence: `preprint`. Reading: `abstract`. Access: `read`. Locator: Abstract and version history.
+
+## S129
+
+[Surg-R1 and SurgBench](https://arxiv.org/abs/2603.12430v1) — Jiang et al.. Date: 2026-03-12.
+
+Evidence: `preprint`. Reading: `abstract`. Access: `read`. Locator: Abstract and version history.
+
+## S130
+
+[SurgAtlas](https://arxiv.org/abs/2606.25905v2) — Bellos et al.. Date: 2026-09-02.
+
+Evidence: `preprint`. Reading: `abstract`. Access: `read`. Locator: Abstract and version history.
+
+## S131
+
+[FoMo-FD failure detection](https://arxiv.org/abs/2607.27511v2) — Huang et al.. Date: 2026-11-25.
+
+Evidence: `preprint`. Reading: `abstract`. Access: `read`. Locator: Abstract and version history.
+
+## S132
+
+[Clinically deployed AI in minimally invasive and robot-assisted surgery](https://pubmed.ncbi.nlm.nih.gov/43159751/) — Cella et al.. Date: 2026-11-03.
+
+Evidence: `scoping_review`. Reading: `abstract`. Access: `read`. Locator: Eligibility and results.
+
+## S133
+
+[CAMERA cardiac skill assessment protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC12887455/) — Xin Yuan et al.. Date: 2026.
+
+Evidence: `study_protocol`. Reading: `abstract_via_europe_pmc_xml`. Access: `read`. Locator: Methods and analysis.
+
+## S134
+
+[Segmentation of cardiac anatomy in open-heart surgery](https://pmc.ncbi.nlm.nih.gov/articles/PMC13442487/) — Maj Stenmark et al.. Date: 2026-08-06.
+
+Evidence: `original_research`. Reading: `abstract_via_europe_pmc_xml`. Access: `read`. Locator: Tracking evaluation.
+
+## S135
+
+[Japanese multicenter hysterectomy study UMIN000060173](https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000068776) — Showa Medical University and National Cancer Center Hospital East. Date: 2026-12-07.
+
+Evidence: `trial_registry`. Reading: `selected_fields`. Access: `read`. Locator: Modified date, study design, eligibility, funding, results, progress.
+
+## S136
+
+[SurVis-Hys Japanese device labeling](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30600BZX00166000_A_01_01) — PMDA device labeling. Date: 2024-09.
+
+Evidence: `device_label`. Reading: `Japanese_selected_sections`. Access: `read`. Locator: First edition, page 1, intended purpose and approval number.
+
+## S137
+
+[SurVis-Pel Japanese device labeling](https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/343514_30700BZX00342000_A_01_01) — PMDA device labeling. Date: 2025-12.
+
+Evidence: `device_label`. Reading: `Japanese_selected_sections`. Access: `read`. Locator: First edition, page 1, intended purpose and approval number.
+
+## S138
+
+[Human subject research decision charts](https://www.hhs.gov/ohrp/regulations-and-policy/decision-charts-2018/index.html) — HHS OHRP. Date: undated/unverified.
+
+Evidence: `official_guidance`. Reading: `selected_sections`. Access: `read`. Locator: Charts 1, 2 and 8.
+
+## S139
+
+[ClinicalTrials.gov broad surgical AI metadata screen](https://clinicaltrials.gov/api/v2/studies?query.term=%28%22artificial+intelligence%22+OR+%22deep+learning%22+OR+%22computer+vision%22%29+AND+%28%22laparoscopic%22+OR+%22robotic+surgery%22+OR+%22cardiac+surgery%22+OR+hysterectomy%29) — ClinicalTrials.gov. Date: 2026-12-22.
+
+Evidence: `registry_query`. Reading: `structured_fields`. Access: `read`. Locator: API v2, dataTimestamp 2026-12-22T10:00:05, research/registries.py.
+
+## S140
+
+[Hysterectomy organ recognition reader study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13105684/) — Takenaka et al.. Date: 2026-01-20.
+
+Evidence: `reader_study`. Reading: `selected_full_text`. Access: `read`. Locator: Methods, Figure 1 caption and organ-specific results.
 
 ## E001
 
@@ -1015,15 +1117,15 @@ Evidence: `primary_publication_index`. Reading: `indexed_abstract_and_metadata`.
 
 ## E045
 
-[Expand URO ClinicalTrials.gov record access checkpoint](https://clinicaltrials.gov/study/NCT05696444) — ClinicalTrials.gov; study submitter. Date: undated/unverified.
+[Medtronic Hugo™ Robotic Assisted Surgery (RAS) System in Urologic Surgery (Expand URO)](https://clinicaltrials.gov/study/NCT05696444) — ClinicalTrials.gov; study submitter. Date: 2026-11-03.
 
-Evidence: `registry_access_checkpoint`. Reading: `shell_only`. Access: `shell_only_api_unavailable`. Locator: Public study URL; rendered shell.
+Evidence: `trial_registry`. Reading: `selected_registry_fields`. Access: `read_api_v2`. Locator: https://clinicaltrials.gov/api/v2/studies/NCT05696444 protocolSection and resultsSection participant flow and primary outcomes.
 
 ## E046
 
-[Product Surveillance Registry ClinicalTrials.gov access checkpoint](https://clinicaltrials.gov/study/NCT01524276) — ClinicalTrials.gov; study submitter. Date: undated/unverified.
+[Product Surveillance Registry](https://clinicaltrials.gov/study/NCT01524276) — ClinicalTrials.gov; study submitter. Date: 2026-12-21.
 
-Evidence: `registry_access_checkpoint`. Reading: `shell_only`. Access: `shell_only_api_unavailable`. Locator: Public study URL; rendered shell.
+Evidence: `trial_registry`. Reading: `selected_registry_fields`. Access: `read_api_v2`. Locator: https://clinicaltrials.gov/api/v2/studies/NCT01524276 protocolSection.
 
 ## E047
 
@@ -1054,3 +1156,63 @@ Evidence: `regulatory_clinical_summary`. Reading: `selected_sections`. Access: `
 [Expand URO publisher online-publication metadata](https://bjui-journals.onlinelibrary.wiley.com/doi/10.1111/bju.70314) — BJU International; Abern et al.. Date: 2026-05-14.
 
 Evidence: `publisher_metadata`. Reading: `indexed_metadata`. Access: `indexed_primary`. Locator: Indexed First published field and abstract.
+
+## E052
+
+[SurVis-Hys product claims](https://www.jmees-inc.com/en/products/survis-hys/) — Jmees. Date: undated/unverified.
+
+Evidence: `manufacturer`. Reading: `selected_sections`. Access: `read`. Locator: Overview, joint development and evidence.
+
+## E053
+
+[Touch Surgery Performance Insights](https://www.medtronic.com/en-us/healthcare-professionals/specialties/touch-surgery/performance-insights.html) — Medtronic. Date: undated/unverified.
+
+Evidence: `manufacturer`. Reading: `selected_sections`. Access: `read`. Locator: Phase insights and trends.
+
+## E054
+
+[AIR award ARIES](https://arpa-h.gov/explore-funding/awards/4652) — ARPA-H. Date: 2026-08-04.
+
+Evidence: `award_record`. Reading: `award_fields`. Access: `read`. Locator: Award start date, PI, amount, prime.
+
+## E055
+
+[AIR award A-RISE](https://arpa-h.gov/explore-funding/awards/4653) — ARPA-H. Date: 2026-07-14.
+
+Evidence: `award_record`. Reading: `award_fields`. Access: `read`. Locator: Award start date, PI, amount, prime.
+
+## E056
+
+[AIR award Magnetic soft-continuum robots](https://arpa-h.gov/explore-funding/awards/4654) — ARPA-H. Date: 2026-07-24.
+
+Evidence: `award_record`. Reading: `award_fields`. Access: `read`. Locator: Award start date, PI, amount, prime.
+
+## E057
+
+[AIR award Soft growing robot](https://arpa-h.gov/explore-funding/awards/4655) — ARPA-H. Date: 2026-07-08.
+
+Evidence: `award_record`. Reading: `award_fields`. Access: `read`. Locator: Award start date, PI, amount, prime.
+
+## E058
+
+[AIR award TAIR testbed](https://arpa-h.gov/explore-funding/awards/4656) — ARPA-H. Date: 2026-06-30.
+
+Evidence: `award_record`. Reading: `award_fields`. Access: `read`. Locator: Award start date, PI, amount, prime.
+
+## E059
+
+[AIR award M3bot](https://arpa-h.gov/explore-funding/awards/4657) — ARPA-H. Date: 2026-06-30.
+
+Evidence: `award_record`. Reading: `award_fields`. Access: `read`. Locator: Award start date, PI, amount, prime.
+
+## E060
+
+[AIR award FLEX-AIR](https://arpa-h.gov/explore-funding/awards/4658) — ARPA-H. Date: 2026-06-30.
+
+Evidence: `award_record`. Reading: `award_fields`. Access: `read`. Locator: Award start date, PI, amount, prime.
+
+## E061
+
+[Berkeley FLEX-AIR award](https://engineering.berkeley.edu/news/2026/08/berkeley-researchers-receive-arpa-h-award/) — Berkeley Engineering, Marni Ellery. Date: 2026-08-25.
+
+Evidence: `recipient_announcement`. Reading: `selected_sections`. Access: `read`. Locator: Opening and PI description.
