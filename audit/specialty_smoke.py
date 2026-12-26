@@ -1,0 +1,144 @@
+"""Local guide specialty routes, controls, keyboard, contrast and source targets."""
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+from playwright.sync_api import sync_playwright
+
+root = Path(__file__).resolve().parents[1]
+url = (root / 'docs/index.html').as_uri()
+# Computed solid backgrounds and foregrounds. Inspect artwork and focus separately.
+check = """() => {
+ const lum = c => {
+   const v = c.match(/[0-9.]+/g).slice(0,3).map(x=>x/255).map(x=>x<=.04045 ? x/12.92 : ((x+.055)/1.055)**2.4);
+   return .2126*v[0]+.7152*v[1]+.0722*v[2];
+ };
+ let min=Infinity;
+ const bad=[];
+ for (const e of document.querySelectorAll('header *, .specialty:not([hidden]) *')) {
+   if(!e.getClientRects().length || ![...e.childNodes].some(n=>n.nodeType===3 && n.textContent.trim())) continue;
+   let el=e;
+   while(el && getComputedStyle(el).backgroundColor==='rgba(0, 0, 0, 0)') el=el.parentElement;
+   const a=lum(getComputedStyle(e).color), b=lum(el?getComputedStyle(el).backgroundColor:'rgb(255,255,255)');
+   const ratio=(Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+   min=Math.min(min,ratio);
+   if (ratio<4.5 || e.getBoundingClientRect().right>innerWidth+1 || e.getBoundingClientRect().left < -1 ||
+       (e.clientWidth && e.scrollWidth>e.clientWidth+1)) bad.push([e.innerText.slice(0,30),ratio]);
+ }
+ if(document.documentElement.scrollWidth>innerWidth) bad.push('page overflow');
+ return {min,bad};
+}"""
+
+with sync_playwright() as runtime:
+    browser = runtime.chromium.launch()
+    for width in (320, 390, 740, 768, 960, 961, 1024, 1150, 1280, 1440):
+        page = browser.new_page(viewport={'width': width, 'height': 844}, offline=True,
+                                has_touch=width <= 390, reduced_motion='reduce')
+        page.set_default_timeout(4000)
+        errors = []
+        page.on('pageerror', lambda err: errors.append(str(err)))
+        page.goto(url)
+        page.evaluate("document.fonts.ready")
+        ratios = []
+
+        def check_view():
+            result = page.evaluate(check)
+            assert not result['bad'], (width, result)
+            ratios.append(result['min'])
+
+        def navigate(view):
+            if page.locator('#hamburger').is_visible():
+                page.click('#hamburger')
+                check_view()
+            link = page.locator(f'#nav a[href="#{view}"]')
+            if width <= 390:
+                link.tap()
+            else:
+                link.click()
+            page.wait_for_selector('#'+view)
+            assert link.get_attribute('aria-current') == 'page'
+            assert page.title().startswith(link.inner_text())
+            assert page.locator('.page:visible').count() == 1
+            check_view()
+
+        def panel(name, expected):
+            button = page.locator(f'[aria-controls="{name}"]')
+            # The selected color pair reverses immediately, with no low-contrast midpoint.
+            assert button.evaluate("b => getComputedStyle(b).transitionDuration") == '0s'
+            button.press('Enter')
+            assert page.locator('#'+name).is_visible()
+            assert button.get_attribute('aria-pressed') == 'true'
+            assert expected in page.inner_text('#'+name)
+            check_view()
+
+        if page.is_visible('#hamburger'):
+            def focused(selector):
+                assert page.locator(selector + ':focus').count() == 1, (width, selector)
+
+            def open_and_tab(last, key):
+                focused('#hamburger')
+                page.keyboard.press(key)
+                assert page.get_attribute('#hamburger', 'aria-expanded') == 'true'
+                for i, target in enumerate(('overview', 'research', 'cardiothoracic', 'urogynecology')):
+                    if i:
+                        page.keyboard.press('Tab')
+                    focused(f'#nav a[href="#{target}"]')
+                    if target == last:
+                        break
+
+            for selector in ('.skip', 'header .brand', 'header .glossary', '#hamburger'):
+                page.keyboard.press('Tab')
+                focused(selector)
+            for target in ('cardiothoracic', 'urogynecology'):
+                open_and_tab(target, 'Enter')
+                page.keyboard.press('Escape')
+                assert page.is_hidden('#nav')
+                assert page.get_attribute('#hamburger', 'aria-expanded') == 'false'
+                open_and_tab(target, 'Space')
+                page.keyboard.press('Enter')
+                page.wait_for_selector('#'+target)
+                focused('#main')
+                assert page.is_hidden('#nav')
+                page.keyboard.press('Shift+Tab')
+                focused('#hamburger')
+            open_and_tab('overview', 'Enter')
+            page.keyboard.press('Shift+Tab')
+            focused('header .brand')
+            assert page.is_hidden('#nav')
+
+        navigate('cardiothoracic')
+        lr = page.inner_text('#cardiothoracic .sp-test')
+        assert all(s in lr for s in ('75%', 'cutoff', 'visibility labels', 'all 16'))
+        panel('ct-deposit', '86,241')
+        panel('ct-paper', '2,400')
+        panel('ct-adult', '14,500')
+        panel('ct-thorax', '269,806')
+        panel('ct-robot', 'Five teaching videos')
+        panel('ct-congenital', 'right ventricle')
+        navigate('urogynecology')
+        panel('ur-continence', 'Midurethral')
+        panel('ur-anatomy', 'Levator ani')
+        anatomy = page.inner_text('#ur-anatomy')
+        assert all(s in anatomy for s in ('CC BY 4.0', '110', '111', '101', '102', 'privacy'))
+        assert page.is_visible('#ur-anatomy a[href="https://zenodo.org/records/10800787#rights"]')
+        panel('ur-prolapse', '0.40')
+        page.locator('#ur-prolapse summary').press('Space')
+        assert page.get_by_text('Separate uterine-preserving', exact=False).is_visible()
+        check_view()
+        for href in page.locator('.specialty a').evaluate_all('links=>links.map(a=>a.href)'):
+            parsed = urlsplit(href)
+            if parsed.scheme == 'file':
+                assert Path(unquote(parsed.path)).is_file(), href
+            else:
+                assert parsed.scheme == 'https' and parsed.hostname and not parsed.username
+        assert page.evaluate("""[...document.querySelectorAll('.specialty [data-refs]')].every(box=>
+              box.dataset.refs.split(' ').map(id=>guideData.sources[id][1]).join('|')===
+              [...box.querySelectorAll('a')].map(a=>a.getAttribute('href')).join('|'))""")
+        page.click('#urogynecology a.next')
+        page.wait_for_selector('#cardiothoracic')
+        page.go_back()
+        page.wait_for_selector('#urogynecology')
+        page.reload()
+        page.wait_for_selector('#ur-prolapse')
+        assert not errors, errors
+        print('PASS', width, 'min contrast', round(min(ratios), 2))
+        page.close()
+    browser.close()

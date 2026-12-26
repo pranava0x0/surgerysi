@@ -5,7 +5,11 @@ const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;'
 const arrow = '<svg><use href="#arrow"/></svg>';
 const {sources,orgs,experiment} = guideData;
 const shortTitles = {
-  S043:'FDA guide', S006:'Robotics study', S126:'SharpSurg preprint', S134:'Heart study',
+  S141:'Tracking paper', S142:'Zenodo record', S134:'Article record', S106:'Mitral study', S083:'SurgFormer code',
+  S143:'Bypass study', S144:'LungSurg paper', S145:'LungRes80 access', S146:'Robotic atlas abstract',
+  S147:'AUGS history', S148:'Prolapse terminology', S149:'Continence terminology', S150:'Zhang study',
+  S151:'ESGE abstract · p. 79', S152:'PFUS1 paper', S156:'PFUS1 deposit and license', S026:'AutoLaparo site', S153:'AutoLaparo paper',
+  S043:'FDA guide', S006:'Robotics study', S126:'SharpSurg preprint',
   S135:'Trial plan', S140:'Reader study', S136:'Japanese device label', S003:'Simulation results',
   S038:'Cardiac risk study', S039:'UK heart registry study', S062:'Video overlaps',
   S124:'Source lists', S125:'Test groups', S138:'Human research rules', S069:'FDA oversight', S067:'Study reporting'
@@ -167,8 +171,12 @@ all('.directory').forEach(directory);
 function menu(open){
   $('#nav').classList.toggle('open',open);
   $('#hamburger').setAttribute('aria-expanded',open);
+  if(open) $('#nav a').focus();
 }
 $('#hamburger').onclick=()=>menu(!$('#nav').classList.contains('open'));
+document.addEventListener('focusin',e=>{
+  if($('#nav').classList.contains('open') && !e.target.closest('#nav, #hamburger')) menu(false);
+});
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && $('#nav').classList.contains('open')){menu(false);$('#hamburger').focus()}});
 function route(){
   const id=location.hash.slice(1);

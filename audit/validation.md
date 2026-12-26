@@ -1,20 +1,20 @@
 # Package validation
 
-Latest source access (UTC) 2026-12-26 · 222 tracked paths
+Latest source access (UTC) 2026-12-26 · 237 tracked paths
 
 Result: PASS for documentary integrity checks. This is not clinical validation, a systematic-review quality score or independent scientific replication.
 
-Sources: 201 records / 198 distinct original URLs. Local Markdown links checked: 425. Sensitive-pattern flags: 0.
+Sources: 217 records / 214 distinct original URLs. Local Markdown links checked: 452. Sensitive-pattern flags: 0.
 
 | Table | Rows |
 |---|---:|
-| annotation_audit | 17 |
+| annotation_audit | 19 |
 | cardiac_eval | 70 |
 | cardiac_shift | 44 |
 | choice_audit | 6 |
 | clinical_device_studies | 9 |
-| dataset_relations | 29 |
-| datasets | 35 |
+| dataset_relations | 30 |
+| datasets | 42 |
 | ecosystem_edges | 232 |
 | funding | 32 |
 | guide_deals | 4 |
@@ -31,8 +31,8 @@ Sources: 201 records / 198 distinct original URLs. Local Markdown links checked:
 | research_registries | 4 |
 | robot_eval | 20 |
 | simulation_runs | 10 |
-| source_relations | 15 |
-| sources | 201 |
+| source_relations | 19 |
+| sources | 217 |
 | split_tradeoff | 5 |
 | study_comparison | 15 |
 | vision_check | 16 |

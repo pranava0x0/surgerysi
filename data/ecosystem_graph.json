@@ -6940,6 +6940,102 @@
       "access": "read",
       "scope": "selected_full_text"
     },
+    "S141": {
+      "title": "Congenital open-heart segmentation and tracking · publisher text",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11701-026-03775-x.pdf",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_publisher_text_and_prior_XC3"
+    },
+    "S142": {
+      "title": "Congenital cardiac masks · restricted deposit v1",
+      "url": "https://zenodo.org/records/23164700",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_primary_text"
+    },
+    "S143": {
+      "title": "Bypass team collaboration video study",
+      "url": "https://link.springer.com/article/10.1186/s13019-026-04233-3",
+      "access": "indexed_or_prior_reading",
+      "scope": "prior_publisher_reading_XC4"
+    },
+    "S144": {
+      "title": "LungSurg · thoracoscopic lobectomy",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/mco2.70613",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_primary_text"
+    },
+    "S145": {
+      "title": "LungRes80 · VATS workflow",
+      "url": "https://github.com/RascalGdd/LungRes80",
+      "access": "read_direct",
+      "scope": "direct_repository_readme"
+    },
+    "S146": {
+      "title": "Uniportal robotic lobectomy video atlas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37035651/",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_primary_text"
+    },
+    "S147": {
+      "title": "Urogynecology and Reconstructive Pelvic Surgery",
+      "url": "https://www.augs.org/about-augs/history/",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_primary_text"
+    },
+    "S148": {
+      "title": "Surgical terminology for pelvic organ prolapse",
+      "url": "https://www.augs.org/wp-content/uploads/2025/04/Joint_Report_on_Terminology_for_Surgical.3-1.pdf",
+      "access": "read_direct",
+      "scope": "direct_selected_pdf"
+    },
+    "S149": {
+      "title": "Surgical terminology for stress urinary incontinence",
+      "url": "https://www.augs.org/wp-content/uploads/2025/04/Joint_Report_on_Terminology_for_Surgical.2.pdf",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_primary_text"
+    },
+    "S150": {
+      "title": "Sacrocolpopexy phase segmentation",
+      "url": "https://link.springer.com/article/10.1007/s11548-021-02544-5",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_primary_text"
+    },
+    "S151": {
+      "title": "Autonomic nerve segmentation in robotic sacrocolpopexy",
+      "url": "https://fvvo.eu/pdf/58770459-5a06-4076-a747-5b73e24cd7c0/issues/2025-017-001-supplement-cover.pdf?v=1768801003994#page=79",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_primary_text"
+    },
+    "S152": {
+      "title": "PFUS1 · dynamic pelvic floor ultrasound",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12765247/",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_primary_text"
+    },
+    "S153": {
+      "title": "AutoLaparo · task definitions and splits",
+      "url": "https://arxiv.org/pdf/2208.02049#page=5",
+      "access": "indexed_or_prior_reading",
+      "scope": "indexed_text_and_prior_XG1"
+    },
+    "S154": {
+      "title": "SurgT event annotations · pinned metadata",
+      "url": "https://github.com/BrunoSil22/SurgT-Event-Annotations/tree/556d7437c6b11c51925724525e3f0270f1de1d10",
+      "access": "indexed_or_prior_reading",
+      "scope": "prior_direct_VH1_replay"
+    },
+    "S155": {
+      "title": "SurgAtlas · pinned question release",
+      "url": "https://huggingface.co/datasets/filbel/SurgAtlas/tree/e1c06ef9005b39c8a4e1b650cc8b3bdee0cba25b",
+      "access": "indexed_or_prior_reading",
+      "scope": "local_pinned_metadata"
+    },
+    "S156": {
+      "title": "PFUS1 · pelvic floor ultrasound deposit v1",
+      "url": "https://zenodo.org/records/10800787#rights",
+      "access": "read_direct",
+      "scope": "direct_record_metadata"
+    },
     "E001": {
       "title": "Moon Surgical financing and board",
       "url": "https://sofinnovapartners.com/news/moon-surgical-appoints-fred-moll-md-as-board-chair-and-raises-additional-usd55-4-million-in-new-funding-with-leading-investors-sofinnova-partners-and-nvidia",
