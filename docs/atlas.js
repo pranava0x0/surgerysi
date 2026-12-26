@@ -203,6 +203,11 @@ const pathways = {
     'A contrastive objective separates matching and competing templates. The tracker searches over several keyframes after losing the patch.',
     'On SurgT the tracker beat CoTracker3 on box overlap (0.721 vs 0.715), yet had larger center error (1.09% vs 0.64% of the frame diagonal). Long gaps were mainly synthetic.',
     'The similarity cutoff of 0.7 is a decision rule. To measure reliability, count alarms during absence and wrong identities on the first accepted return.'],
+  radius:['Inside the search radius','PE6 · Simulated optical phantom · No learned model',[],
+    'A target and a similar patch move over a textured background. Both keep their appearance. Fractional shifts change how their edges and patterns land on the image grid.',
+    'Global tracking follows image motion. Local matching checks the entire image. The hybrid searches for the original texture near the global estimate. We calibrate each cutoff on the same 32 development layouts.',
+    'The hybrid passed all criteria only with a distant look-alike and an aligned background. With the look-alike nearby it reported a position in 330 of 448 hidden samples, even without a background shift.',
+    'A rule can follow a convincing substitute while the target is absent. Check false reports behind the shutter and after departure separately, then test the first call after return.'],
   appearance:['Which patch is the target?', 'PE5 · Simulated textures · No learned model',[],
     'The reader sees the starting location and pixels. It keeps a 15 × 15 patch from the first image. The simulator separately supplies the coordinates and visibility used for scoring.',
     'Global registration checks agreement between two motion estimates. Local matching searches the whole image for the starting texture. The hybrid searches near the direct motion estimate.',
@@ -225,6 +230,8 @@ const pathways = {
     'We never matched individual points. A center can stay fixed while points trade places. The labels cannot score visibility between endpoints, wrong identities or time to return.']
 };
 function showPathway(key){
+  $('#radius').hidden = key!=='radius';
+  if(key==='radius') showRadius();
   $('#appearance').hidden = key!=='appearance';
   if(key==='appearance') showAppearance();
   $('#phantom').hidden = key!=='phantom';
@@ -245,7 +252,7 @@ function showPathway(key){
       const content = selected ? stages.map((label,k)=>'<dt>'+label+'</dt><dd>'+esc(body[k])+'</dd>').join('')
         : '<dt>'+title+'</dt><dd>'+esc(body[i])+'</dd>';
       return '<section><div><span>'+esc(kind)+'</span></div><dl>'+content+
-        '</dl><div class="refs">'+(slug==='appearance' ? '<a href="#models/phantom">Duration study</a>' : slug==='phantom' ? '<a href="#models/drift">Earlier motion study</a>' : refs(links))+'</div></section>';
+        '</dl><div class="refs">'+(slug==='radius' ? '<a href="#models/appearance">Earlier template test</a>' : slug==='appearance' ? '<a href="#models/phantom">Duration study</a>' : slug==='phantom' ? '<a href="#models/drift">Earlier motion study</a>' : refs(links))+'</div></section>';
     }).join('');
   }
   pick.onchange = display;
@@ -354,5 +361,40 @@ function showAppearance(){
   decoy.value = 'copy';
   allConditions.checked = false;
   texture.onchange = decoy.onchange = allConditions.onchange = draw;
+  draw();
+}
+
+function showRadius(){
+  const distance = $('#ra-distance'), bias = $('#ra-bias');
+  const titles = ['Hybrid','Local','Global guard'];
+  function percent([calls,n]){
+    return (calls*100/n).toFixed(1)+'%';
+  }
+  function draw(){
+    const near = distance.value==='near', shifted = bias.value==='biased';
+    const data = atlasData.radius[distance.value+'-'+bias.value];
+    $('#ra-center').setAttribute('transform',shifted?'translate(-44 0)':'translate(0 0)');
+    $('#ra-copy').setAttribute('x',near?139:39);
+    const metrics = [
+      ['hidden','False calls behind shutter'],['out','False calls after departure'],
+      ['open','Open samples near look-alike'],['visible','Visible samples answered'],
+      ['decoy','Visible calls near look-alike'],['error','Mean visible error'],['prompt','Prompt returns']
+    ];
+    const heading = (near?'Near':'Far')+' · '+(shifted?'Shifted background':'Aligned background');
+    $('#ra-output').innerHTML = '<h4>'+heading+'</h4><p>The look-alike was inside the measured search radius at '+
+      data.inside+' of '+data.total+' samples. The target was inside at '+data.target+' of '+
+      data.visible+' visible samples. The false-call ceiling is 10% for each type of absence.</p>'+
+      metrics.map(([key,label])=>'<section><h5>'+label+'</h5><div>'+
+        ['hybrid','local','guarded'].map((name,i)=>{
+          const value = data[name][key];
+          const above = ['hidden','out'].includes(key) && value[0]>.1*value[1];
+          const detail = key==='error' ? value.toFixed(2)+' px' :
+            percent(value)+'<small>'+value.join('/')+(above?' · Above limit':'')+'</small>';
+          return '<div'+(above?' class="ra-over"':'')+'><span>'+titles[i]+'</span><strong>'+detail+'</strong></div>';
+        }).join('')+'</div></section>').join('');
+  }
+  distance.value = 'near';
+  bias.value = 'aligned';
+  distance.onchange = bias.onchange = draw;
   draw();
 }
