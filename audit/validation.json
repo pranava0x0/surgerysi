@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-26T02:40:38.624245+00:00",
+  "checked_utc": "2026-12-26T02:54:44.406673+00:00",
   "scope": "Document integrity, references, limited secret/privacy heuristics; not clinical validation or scientific replication",
   "source_records": 201,
   "frozen_snapshot_files_verified": 29,
@@ -51,7 +51,7 @@
   "phase2_access_records": 21,
   "distinct_cited_sources_in_markdown": 188,
   "critical_claim_checks": 59,
-  "local_markdown_links_checked": 173,
+  "local_markdown_links_checked": 181,
   "url_probes": 102,
   "url_probe_results": {
     "reader_inaccessible": 14,

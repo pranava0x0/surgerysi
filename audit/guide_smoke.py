@@ -1,0 +1,71 @@
+"""Run against a local guide or a live Pages URL. Only visits the guide itself."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import sys
+url=sys.argv[1] if len(sys.argv)>1 else (Path(__file__).resolve().parents[1]/'docs/index.html').as_uri()
+
+with sync_playwright() as runtime:
+    b=runtime.chromium.launch()
+    for width in [320,390,768,1024,1440]:
+        page=b.new_page(viewport={'width':width,'height':844},reduced_motion='reduce')
+        page.set_default_timeout(4500)
+        errors=[]
+        page.on('pageerror',lambda error:errors.append(str(error)))
+        page.on('response',lambda r: errors.append(r.url) if r.status>=400 else None)
+        page.goto(url)
+        page.evaluate("document.fonts.ready")
+        def fits():
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(width,page.url)
+        def nav(link):
+            if page.locator('#hamburger').is_visible():
+                page.click('#hamburger')
+            page.click('nav a[href="#'+link+'"]')
+            page.wait_for_selector('#'+link)
+            fits()
+        fits()
+        assert page.evaluate("document.querySelector('.plate img').naturalWidth>0")
+        for pin in ['heart','tool','arm']:
+            page.click('.pin.'+pin)
+            page.wait_for_selector('dialog[open]')
+            page.keyboard.press('Escape')
+        page.click('header .glossary')
+        page.fill('#word','calibration')
+        assert 'Calibration' in page.inner_text('#terms')
+        page.click('.close')
+        page.click('a[href="#basics"]')
+        page.click('[data-topic=see]')
+        page.click('dialog [data-topic=predict]')
+        page.click('dialog [data-topic=act]')
+        page.click('dialog a.primary')
+        page.wait_for_selector('#research')
+        fits()
+        for name in ['cardiac','robots','simulation','organs']:
+            page.click('[data-study='+name+']')
+            fits()
+        for rule,num in [('fixed_exclusions',28),('fold_purge',0),('t50_only',0),('unadjusted',33)]:
+            page.select_option('#rule',rule)
+            assert page.locator('#dots .on').count()==num
+        nav('organizations')
+        page.fill('#organizations input','Jmees')
+        assert page.locator('#organizations .row').count()==1
+        page.fill('#organizations input','')
+        page.select_option('#organizations select','Companies')
+        assert '33 companies' in page.inner_text('#organizations [role=status]').replace('organizations','companies')
+        page.click('#organizations .more')
+        assert page.locator('#organizations .row').count()==24
+        nav('build')
+        assert page.inner_text('#amount')=='360 GB'
+        page.locator('#hours').press('End')
+        assert page.inner_text('#amount')=='9 TB'
+        nav('sources')
+        page.fill('#sources input','S140')
+        assert 'reader study' in page.inner_text('#sources .rows')
+        page.fill('#sources input','zzznothing')
+        assert 'No matches' in page.inner_text('#sources [role=status]')
+        nav('overview')
+        page.get_by_role('button',name='No',exact=True).click()
+        assert 'Correct.' in page.inner_text('#feedback')
+        assert not errors,errors
+        print('PASS',width)
+        page.close()
+    b.close()
