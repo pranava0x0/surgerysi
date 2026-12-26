@@ -136,7 +136,7 @@
 .drift-panel polyline,.drift-panel line{stroke:#93f1d3;stroke-width:3;vector-effect:non-scaling-stroke}
 .drift-panel line{stroke:#ffd59f;stroke-width:2.5}
 #drift-frame{display:block;accent-color:#ffd59f;height:32px;margin:0 0 8px}
-#drift-peak{background:transparent;color:#fff;border:1px solid #9aafc3;border-radius:8px;padding:10px 14px}
+#drift-peak,#drift-breach{background:transparent;color:#fff;border:1px solid #9aafc3;border-radius:8px;padding:10px 14px}
 .drift-panel :focus-visible{outline:3px solid white;outline-offset:3px}
 #drift-limit{margin:10px 0 30px}
 #drift-errors>div{display:grid;grid-template-columns:130px 1fr 96px;gap:10px;align-items:center;border-bottom:1px solid #c5cdd4;padding:9px 0}
@@ -149,3 +149,9 @@
  #drift-errors i{grid-area:2/1/3/-1}
  .drift-panel svg{height:115px}
 }
+.drift-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.drift-pair button{padding:16px;border:1px solid #8495aa;border-radius:10px;text-align:left;background:white;color:#183455}
+.drift-pair strong{display:block;font:500 clamp(22px,3vw,34px)/1.15 var(--serif);margin-top:7px}
+.drift-pair [aria-pressed=true]{background:#e8f1fb;box-shadow:inset 0 0 0 2px #245ab1}
+#drift-guard{border-left:4px solid #965203;padding-left:14px;margin-bottom:30px}
+@media(max-width:520px){.drift-pair{grid-template-columns:1fr}.drift-pair button{padding:12px}}
