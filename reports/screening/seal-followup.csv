@@ -1,0 +1,13 @@
+key,description,manufacturer_finding,qualification
+21088979,unknown,Dislodged grip ring,Returned cord damage prevented functional sealing test
+21135357,negative,Broken conductor and failed electrical continuity,Bench failure to cauterize confirmed
+21171981,unknown,Loose jaw cable and failed initialization,Complaint reproduced during testing
+21361648,unknown,Broken conductor,Complaint confirmed
+22583880,negative,Generator log error 25913,Field and bench testing could not reproduce it
+22611413,negative,Generator log confirmation and high starting impedance entry,Separate review could not establish the cause
+22912033,negative,Bent tube and loose grip cable on return,Damage prevented testing and timing was unclear
+23344762,unknown,Low grip torque and log code 22024,Bent tube prevented functional seal test
+23468573,positive,Grip ring dislodged and three high starting impedance events,No definitive cause or timing relative to first concern
+23528883,negative,Generator error 25913 in logs,No confirmed link to use and device passed bench tests
+23761289,unknown,Loose cable and low torque,Failed initialization and sealing in testing
+23775278,unknown,Loose cable and failed initialization,Complaint confirmed

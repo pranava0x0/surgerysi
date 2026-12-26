@@ -1,0 +1,30 @@
+report,specialty,label,summary
+21088979,gyn,unknown,The sealer tip would not close. Another instrument was used. No patient consequence was reported.
+21135357,gyn,negative,The vessel sealer would not cauterize. Follow-up said no error occurred at that point.
+21171981,gyn,unknown,The blade did not retract completely. Another sealer was used without further difficulty.
+21361648,gyn,unknown,The sealer failed to activate across two generators. The operation ended without a reported injury.
+22583880,gyn,negative,Sealing seemed inadequate even after replacing the instrument. The log review found no related errors. Staff saw no messages.
+22611413,gyn,negative,A second sealer showed the same behavior. Neither related error logs nor displayed messages were reported.
+22912033,gyn,negative,An inspection had shown no damage. The physician questioned seal quality. No errors were reported.
+23344762,gyn,unknown,Sealing failed. No loose fragment or patient consequence was reported.
+23468573,gyn,positive,Staff noted poor sealing at first. About ten minutes later the instrument faulted with a screen message. The reporter did not know the code.
+23528883,gyn,negative,The sealer was not working properly. The follow-up states there were no errors at the time of the problem.
+23761289,gyn,unknown,The sealing cycle failed to finish. No patient impact was known.
+23775278,gyn,unknown,The sealer did not finish its cycle. No fragment was reported inside the patient.
+21121634,heart,unknown,A retractor had a loose wire. No injury was reported.
+21348166,heart,unknown,The applied clip would not release from the instrument. No loose fragment was reported.
+21388593,heart,positive,The team reported loss of control. Technical support later identified several errors in the logs.
+21393841,heart,unknown,A needle driver cable broke near the end of the operation. The procedure was completed.
+21679195,heart,unknown,The retractor moved from its position. Support asked whether the whole arm or the tip was drifting.
+21805260,heart,positive,The video feed was disrupted and the system had a nonrecoverable error. The support engineer initially could not retrieve logs.
+21810003,heart,unknown,The console fan produced a loud noise during setup. Staff changed consoles.
+21833812,heart,unknown,An instrument was reported as incompatible with a cannula. The problem persisted after an equipment change.
+21904624,heart,unknown,A cable came loose at the tip of the forceps. The problem was found at the end of the procedure.
+22075882,heart,unknown,The matching grips had failed on a previous day. The caller reported no current problem.
+22670105,heart,unknown,A user noticed a damaged endoscope. The outcome was unknown.
+22986275,heart,positive,An arm problem continued after multiple resets. A log review confirmed an error code.
+23042066,heart,unknown,An arm shifted slightly when staff switched to another arm during retraction.
+23316290,heart,positive,Recoverable connection errors between the table and the system persisted after restart.
+23408902,heart,unknown,The surgeon reported drifting arms and requested a service visit. The case continued.
+23688264,heart,positive,After the case the customer described recoverable faults during surgery. Support found related faults in prior logs.
+23929213,heart,negative,An arm moved unexpectedly. The investigation found no errors associated with that arm.

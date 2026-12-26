@@ -1,17 +1,16 @@
 {
-  "checked_utc": "2026-12-26T04:52:19.101498+00:00",
+  "checked_utc": "2026-12-26T06:46:21.895733+00:00",
   "scope": "Document integrity, references, limited secret/privacy heuristics; not clinical validation or scientific replication",
   "source_records": 201,
   "frozen_snapshot_files_verified": 29,
   "distinct_original_urls": 198,
   "source_access_status_counts": {
     "redirect_rendered_summary": 1,
-    "read": 160,
+    "read": 161,
     "original_redirected": 1,
     "indexed_primary": 6,
     "indexed_primary_direct_challenge": 1,
     "read_api_v2": 5,
-    "inaccessible": 1,
     "read_direct_http_after_reader_failure": 1,
     "open_failed_index_read": 4,
     "summary_only": 1,
@@ -64,7 +63,7 @@
   "phase2_access_records": 21,
   "distinct_cited_sources_in_markdown": 188,
   "critical_claim_checks": 59,
-  "local_markdown_links_checked": 271,
+  "local_markdown_links_checked": 325,
   "url_probes": 102,
   "url_probe_results": {
     "reader_inaccessible": 14,

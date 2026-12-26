@@ -1,5 +1,5 @@
 id,title,authors_orgs,publication_date,evidence_type,reading_scope,access_status,supporting_locator,original_url,mirror_url,accessed_utc
-S001,Seed social post,Veridien,,developer_social,none,inaccessible,Post,https://x.com/VeridienAI/status/2136269723289751916,,2026-12-25
+S001,Veridien simulated hysterectomy announcement,Veridien,2026-12-25,developer_social,post_text_and_author_followup,read,Original post text and author follow-up 2136269735167963250. UTC date,https://x.com/VeridienAI/status/2136269723289751916,,2026-12-26
 S002,Training products,Veridien,,vendor_primary,selected_sections,read,Products; Publications; Partners; reservation terms,https://veridienlabs.com/,,2026-12-25
 S003,Frontier-model surgical benchmarks,Veridien,,developer_benchmark,scorecards_and_grading_notes,read_direct_http_after_reader_failure,Seven operation cards plus peg transfer. HTML SHA256 03c0a0faf116a51f22e3aba6ae709d3e1889e3640470f1fa23a51d5b92df6121,https://veridienlabs.com/benchmarks/,,2026-12-26
 S004,Isaac for Healthcare,NVIDIA,,vendor_documentation,selected_sections,read,Platform overview,https://developer.nvidia.com/isaac/healthcare,,2026-12-25

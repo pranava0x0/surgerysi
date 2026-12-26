@@ -10,6 +10,12 @@ The package contains **201 source records, 159 organizations, 75 people, 32 fina
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
 
+## What could a second check catch?
+
+[Interactive guide](docs/screening.html) · [Research priorities](reports/screening/README.md) · [Astra, Nemotron and Gemma](reports/screening/models.md)
+
+A hysterectomy team questioned a vessel seal before an instrument fault appeared. We compared FDA descriptions with follow-up investigations, tested how models read the reports and recalculated published results for endometriosis and heart bypass.
+
 ## Independent model evaluations
 
 | Study | Main comparison | Follow-up |
@@ -77,7 +83,7 @@ Organization nodes include funders, providers and research institutions; they ar
 
 Outcome completion is an inadequate standalone benchmark. Perception accuracy, clinical assistance, bounded automation, preclinical autonomy and whole-operation claims require different evidence. The map distinguishes existing manufacturer/provider tools from newer research demonstrations and preserves unfavorable or inconclusive results.
 
-The seed X post remains inaccessible. The benchmark page was recovered via direct HTTP. Developer labels and some settings are known. Backend versions, complete logs and simulator integration remain unverified. Important gaps include source-case independence, private training corpora, outcome linkage, non-US regulatory coverage and unresolved current legal/decision records. Phase B resolves the EU AI Act timeline discrepancy for the specified high-risk provisions through the July 2026 consolidated text. Hugo’s general-surgery FDA decision is also matched. Dataset permissions, Veridien provenance and incomplete clinical registry histories remain explicit.
+We read the [original X post](https://x.com/VeridienAI/status/2136269723289751916) and the [developer scorecard](https://veridienlabs.com/benchmarks/#hysterectomy). Developer labels and some settings are known. Backend versions, complete logs and simulator integration remain unverified. Important gaps include source-case independence, private training corpora, outcome linkage, non-US regulatory coverage and unresolved current legal/decision records. Phase B resolves the EU AI Act timeline discrepancy for the specified high-risk provisions through the July 2026 consolidated text. Hugo’s general-surgery FDA decision is also matched. Dataset permissions, Veridien provenance and incomplete clinical registry histories remain explicit.
 
 [Coverage limits](audit/coverage.md), [critical-claim checks](audit/claim_checks.csv), [source corrections](audit/source-corrections.jsonl), [URL probes](audit/url_checks.jsonl), [Phase B access checks](audit/phase2-access-checks.jsonl) and [local-repo borrowing trail](audit/local-repo-leads.md) make those boundaries reviewable. Sources from SI Policy, Robotics Leadership and other local research were leads only; their public originals were checked where available.
 
