@@ -1,0 +1,7 @@
+release,partition,rows,mcq,source_videos,A,B,C,D,always_a_pct,rotated_a_pct,longest_pct,unique_longest_hits,tied_longest,shared_source_videos,shared_items
+expert_validated,mis,1428,106,98,92,12,2,0,86.8,25.0,66.0,67,6,10,0
+expert_validated,open,1464,99,88,93,5,1,0,93.9,25.0,63.7,60,9,4,1
+expert_validated,pooled,2892,205,186,185,17,3,0,90.2,25.0,64.9,127,15,14,1
+test_vqa_full,mis,4321,371,337,325,46,0,0,87.6,25.0,69.1,250,19,10,0
+test_vqa_full,open,4421,384,351,345,37,2,0,89.8,25.0,67.2,253,18,4,1
+test_vqa_full,pooled,8742,755,688,670,83,2,0,88.7,25.0,68.1,503,37,14,1

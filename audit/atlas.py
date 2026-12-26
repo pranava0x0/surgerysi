@@ -1,0 +1,121 @@
+"""Build the public charts from the dated ledgers and reviewed plain-language captions."""
+import csv
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def read(name):
+    with (ROOT/'data'/(name+'.csv')).open(newline='') as stream:
+        return list(csv.DictReader(stream))
+
+
+# A paper, tool or benchmark can have several participating groups. A shared
+# citation by itself is insufficient to establish that an institution built it.
+# Short name | task | evidence group | what was tested | limits | selected orgs
+CAPTIONS = """Veridien benchmark|Robotics|Simulation|Two general AI systems attempted simulated operations.|None of the ten attempts met all the developer’s rules. The simulator also had faults.|023
+MedGemma|Imaging|Software|A family of models for interpreting medical images and text.|The developer’s tests do not establish how it would perform in surgery.|026
+SurgVLP|Video|Recordings|Matches surgical footage with words from lectures.|Narration can give away which step comes next.|029 061
+HecVL|Video|Recordings|Links short actions in a video to longer steps in an operation.|We could not verify which recordings were kept out of training.|029
+PeskaVLP|Video|Recordings|Uses descriptions of procedures to interpret surgical footage.|Related procedures may share visual clues.|029
+SURGE|Video|Recordings|Recognizes tools, actions and stages across several collections of video.|Some collections reuse recordings. Check the split for each test.|029 061 062 063
+SurgVISTA|Video|Recordings|Researchers tested video recognition on 13 datasets.|Some data are private, which limits independent checks.|034 069 070
+LemonFM|Video|Recordings|Learns visual features from surgical video for reuse on other tasks.|Several videos can come from a single operation.|
+Endo-FM|Video|Recordings|Interprets video from cameras that look inside the body.|The view during surgery can differ from the footage used for training.|032
+Surgical-DINO|Video|Recordings|Estimates how far tissue is from the camera.|Different cameras can change the estimate.|
+SurgicalSAM|Video|Recordings|Outlines instruments in an image.|Accuracy depends in part on the hints the model receives.|
+SurgSAM2|Video|Recordings|Follows an outline from one frame to the next.|Processing speed depends on the computer used.|
+SurgFormer|Video|Recordings|Identifies the current stage of heart surgery and predicts what comes next.|The study includes 57 cases. Performance at a new hospital remains uncertain.|034 150 151
+EchoNet|Imaging|People|Clinicians reviewed estimates of how much blood the heart pumps with each beat.|The trial measured revisions to estimates. It did not track surgical recovery.|028 038
+STS risk calculator|Risk & planning|Clinical tools|Estimates risks for patients considering heart surgery.|The estimates may fit some patient populations better than others.|046
+Heart registry models|Risk & planning|Recordings|Use records of past operations to estimate the risk of death.|A comparison on existing records cannot show how the estimates affect decisions.|064 065 066
+MRI planning study|Risk & planning|People|Researchers tested whether MRI scans could help plan a procedure inside the uterus.|The pilot was small. The effect on patient outcomes remains unclear.|067 068
+Surgical Robot Transformer|Robotics|Lab|Learns specific movements from demonstrations.|The tests cover selected tasks.|
+SRT-H|Robotics|Lab|A robot performed a sequence of steps using tissue outside the body.|The team evaluated eight specimens. A living patient adds movement and other challenges.|027 028
+STAR|Robotics|Lab|A supervised robot joined sections of intestine in animal research.|A person supervised the task.|
+GR00T-H|Robotics|Lab|Uses visual information and instructions to predict robot actions.|Tests with different robots leave open how it would perform in patient care.|025 083
+Cosmos-H|Robotics|Simulation|Predicts how a scene might change after a robot moves.|A convincing image can still show the wrong physical response.|025 083
+SurRoL|Robotics|Simulation|A practice environment for testing robot movements in simulation and on the bench.|Simulated material can behave differently from tissue.|032
+Isaac for Healthcare|Robotics|Software|Tools for building simulated environments and generating training examples.|Each simulation needs its own checks against physical measurements.|025
+HYDROS / FirstAssist|Risk & planning|Clinical tools|Helps plan treatment for a prostate condition.|The device review covers a particular use under clinician control.|011
+GynSurg actions|Video|Recordings|Recognizes events in gynecologic surgery clips.|Clips from one procedure can look nearly identical.|035 152 156
+GynSurg outlines|Video|Recordings|Outlines instruments and anatomy in gynecologic surgery.|Some tests supply a point inside the correct outline. A live system would need to find that point.|035 152 156
+RTMDet|Video|Recordings|Locates tools in recordings of gynecologic surgery.|Tracking tools alone cannot establish whether coaching improves performance.|
+OMLC-RS|Imaging|Recordings|Classifies ovarian tumors using images taken before surgery.|Results varied across centers.|
+Xception|Video|Recordings|Identifies the stage of an operation to remove the uterus.|The paper reports 200 training cases. The full path from eligible cases to evaluation remains unclear.|
+EchoCLIP|Imaging|Recordings|Finds related heart ultrasound images and text.|These tests concern heart scans taken outside the surgical task.|038
+SharpSurg|Robotics|Lab|A robot tried to recover when a task went wrong in three pigs.|The 41 events came from three animals. The robot requested help five times.|
+SurgVerse|Robotics|Simulation|Predicts what a robot action will look like on video.|In one test the model showed success for 18 of 24 failed grasps.|
+Surg-R1|Video|Recordings|Answers questions about surgical images.|Testing on six outside datasets still leaves room for clues in the wording.|
+FoMo-FD|Robotics|Lab|Flags robot failures in simulation and on a test bench.|How often would an operator hear a false alarm over an hour?|
+Open-heart SAM 2 + YOLO|Video|Recordings|Tracks the outline of moving heart structures.|The final test used six clips from three operations.|"""
+
+relations = """first_human_study_investigator_site|First human study
+cardiac_video_study_coauthorship|Heart video study
+US_commercial_agency|US sales agreement
+exclusive_acquisition_option|Option to buy
+research_platform_collaboration|Research platform
+early_access_installation_agreement|Planned installation
+urology_gynecology_research_collaboration|Research partner
+analytics_deployment|Video analysis
+clinical_development_collaboration|Clinical development
+industrial_development_partner|Development partner
+investigational_study_partner|Study partner
+bridging_study_site|Study site
+early_clinical_use|Early use
+provider_customer_statement|Customer account
+spin_off_origin|Company origin
+international_training_partnership|Training partner
+institutional_partnership|Institutional partner
+study_coauthorship|Study coauthor
+dataset_coauthorship|Dataset coauthor
+representation_research_collaboration|SURGE research
+dataset_clinical_collaboration|Clinical data partner
+acknowledged_research_support|Research support
+Open_H_contributor|Open-H contributor
+joint_development|Joint development
+study_sponsor_institutions|Study sponsor
+study_cosponsor|Study co-sponsor
+study_funding_source|Study funding"""
+labels = dict(s.split('|') for s in relations.splitlines())
+orgs = {o['institution_id']:o for o in read('institutions')}
+models = {}
+assert len(read('models')) == len(CAPTIONS.splitlines())
+for n, (row, caption) in enumerate(zip(read('models'), CAPTIONS.splitlines()), 1):
+    assert row['model_id'] == f'M{n:03}'
+    name, task, kind, goal, limit, groups = caption.split('|')
+    ids = ['I'+x for x in groups.split()]
+    refs = row['source_ids'].split(';')
+    assert all(set(refs).intersection(orgs[i]['source_ids'].split(';')) for i in ids)
+    models[row['model_id']] = dict(name=name, task=task, kind=kind, goal=goal, limit=limit,
+                                   groups=ids, refs=refs, title=row['model_or_family'])
+assert list(models)==[f'M{i:03}' for i in range(1,37)]
+funds = {}
+for r in read('funding'):
+    funds[r['funding_id']] = dict(org=r['recipient_id'], date=r['announcement_date'],
+        amount=int(r['amount']) if r['amount'] else None, currency=r['currency'],
+        parent=r['overlap_parent_funding_id'], names=r['funder_names'].split(';'),
+        refs=r['source_ids'].split(';'))
+edges = []
+for r in read('ecosystem_edges'):
+    a,b = r['source_entity_id'],r['target_entity_id']
+    if a not in orgs or b not in orgs or r['relation']=='AIR_performer_award':
+        continue  # AIR individual award entries carry the specific ceiling.
+    fid = r['funding_id']
+    if fid:
+        assert funds[fid]['org']==b
+    edges.append([a,b,fid or labels[r['relation']],r['source_ids'].split(';')])
+choices = {r['partition']:{k:float(r[k]) for k in ('A','B','C','D','mcq','longest_pct')}
+           for r in read('choice_audit') if r['release']=='expert_validated'}
+pegs = read('peg_audit')
+robots = {key:[sum(int(r[k]) for r in pegs if key=='all' or r['split']==key)
+               for k in ['perfect','recovery','failure']] for key in ['test','outside','all']}
+slots = [[int(r[k]) for k in ['original_t50_train','purged_t50_train','swapped_t50_train']]
+         for r in read('split_tradeoff')]
+assert choices['pooled']['A']==185 and robots['test']==[150,37,0] and robots['outside']==[0,0,194]
+assert [sum(col) for col in zip(*slots)]==[175,89,109]
+deals = read('guide_deals')
+assert all(d['source'].startswith('https://') and int(d['usd'])>0 for d in deals)
+data = dict(deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
+(ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')

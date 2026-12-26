@@ -10,7 +10,17 @@ The package contains **201 source records, 159 organizations, 75 people, 32 fina
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
 
-## Phase C · start here
+## Experiments and field guide
+
+[Connections](https://pranava0x0.github.io/surgerysi/#organizations) · [36 models and tools](https://pranava0x0.github.io/surgerysi/#models) · [Funding](https://pranava0x0.github.io/surgerysi/#funding) · [Experiments](https://pranava0x0.github.io/surgerysi/#experiments)
+
+- [Research agenda](reports/research-agenda.md) and [counterchecks](reports/counterchecks.md). A fixed answer letter solves 185 of 205 expert multiple-choice questions as stored. Test whether a model follows the image when the wording stays the same.
+- [Paired motion controls](reports/paired-controls.md). Generate 40 pairs, hide the key and score 1,600 trials. Only synthetic controls have run.
+- [Robotics audit](reports/peg-audit.md). The standard test skips all 194 separately labeled failures across 11 Óbuda collections. Include successful retries alongside failures when testing an alarm.
+- [Training label pilot](reports/pilot.md). Recover 20 training slots from five videos by changing validation membership while preserving the test lists.
+- [Investment update](reports/robotics-investment.md) and [additional chart entries](data/guide_deals.csv). The updated report covers later disclosures including the Stryker alliance closing. The original ledgers above preserve each announcement as of its source date. Follow-up reports link additional primary materials directly.
+
+## Phase C
 
 **[Frontier and audit](reports/frontier.md)** covers the other Mac’s handoff, simulated Astra runs, clinical trials, funding discrepancies and new evidence through December 26.
 

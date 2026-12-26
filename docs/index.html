@@ -4,12 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>surgerysi</title>
-<meta name="description" content="An illustrated beginner’s guide to artificial intelligence in surgery. Explore clinical studies, surgical robots, the people doing the research and what it takes to build a model.">
+<meta name="description" content="How AI reads surgical videos, estimates risk and controls robots. An illustrated guide to the studies, who funded the work and how to test a model.">
 <link rel="icon" href="assets/mark.svg">
 <link rel="preload" as="font" href="assets/newsreader.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script defer src="index-data.js"></script>
-<script defer src="guide.js?v=2"></script>
+<link rel="stylesheet" href="atlas.css">
+<script defer src="index-data.js?v=3"></script>
+<script defer src="atlas-data.js"></script>
+<script defer src="atlas.js"></script>
+<script defer src="guide.js?v=3"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -22,27 +25,27 @@
 <header><div class="wrap bar">
 <a class="brand" href="#overview"><img src="assets/mark.svg" width="36" height="36" alt="">surgery<span>si</span></a>
 <nav id="nav" aria-label="Main">
-<a href="#overview" aria-current="page">Overview</a><a href="#research">Research</a><a href="#organizations">Who’s involved</a><a href="#build">Build a model</a><a href="#sources">Sources</a>
+<a href="#overview" aria-current="page">Overview</a><a href="#research">Research</a><a href="#organizations">Field guide</a><a href="#experiments">Experiments</a><a href="#build">Build a model</a><a href="#sources">Sources</a>
 </nav>
 <button class="glossary" data-glossary><svg><use href="#book"/></svg>Glossary</button>
 <button id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
 </div></header>
 <main id="main" tabindex="-1">
-<noscript>This illustrated guide needs JavaScript for the studies, directory and glossary. Enable it to explore the full guide.</noscript>
+<noscript>Turn on JavaScript to open the studies, directory and glossary.</noscript>
 <section id="overview" class="page">
 <div class="hero"><div class="wrap">
 <div class="intro">
 <div class="eyebrow">A beginner’s guide</div>
 <h1>Surgical AI,<br><em>explained.</em></h1>
-<p>Can AI spot an organ on screen? Can a robot operate on its own? The answers depend on the task and where it was tested.</p>
-<div class="actions"><a class="primary" href="#basics">Start with the basics <svg class="down"><use href="#arrow"/></svg></a><a class="link" href="#research">Explore research <svg><use href="#arrow"/></svg></a></div>
+<p>AI can draw an outline around an organ on screen. A surgeon can steer a robotic arm. What would it take for the robot to make its own next move?</p>
+<div class="actions"><a class="primary" href="#basics">How AI works <svg class="down"><use href="#arrow"/></svg></a><a class="link" href="#research">Read the studies <svg><use href="#arrow"/></svg></a></div>
 </div>
 <div class="plate">
 <img src="assets/heart.webp" alt="Illustration of robotic forceps next to a human heart" width="1536" height="1024" fetchpriority="high">
 <button class="pin heart" data-topic="heart" aria-label="Explore the heart"><svg><use href="#plus"/></svg></button>
 <button class="pin tool" data-topic="tool" aria-label="Explore the surgical instrument"><svg><use href="#plus"/></svg></button>
 <button class="pin arm" data-topic="arm" aria-label="Explore the robotic arm"><svg><use href="#plus"/></svg></button>
-<span class="caption"><svg><use href="#plus"/></svg> Select a point to learn more</span>
+<span class="caption"><svg><use href="#plus"/></svg> Heart, forceps and robotic arm</span>
 </div></div></div>
 <div id="basics" class="wrap section" tabindex="-1">
 <div class="eyebrow">The basics</div>
@@ -50,67 +53,132 @@
 <div class="cards">
 <button data-topic="see"><span class="number">01</span><span class="spot eye"></span><strong>See</strong><span>Find organs and tools in a surgical video.</span><svg><use href="#arrow"/></svg></button>
 <button data-topic="predict"><span class="number">02</span><span class="spot brain"></span><strong>Predict</strong><span>Estimate the chance of a complication.</span><svg><use href="#arrow"/></svg></button>
-<button data-topic="act"><span class="number">03</span><span class="spot hand"></span><strong>Act</strong><span>Help a robot perform a specific task.</span><svg><use href="#arrow"/></svg></button>
+<button data-topic="act"><span class="number">03</span><span class="spot hand"></span><strong>Act</strong><span>Guide a robot’s movements in a lab.</span><svg><use href="#arrow"/></svg></button>
 </div></div>
 <div class="tint"><div class="wrap section split">
-<div><div class="eyebrow">Reading the evidence</div><h2>What counts as proof?</h2><p>A robot can succeed in a computer simulation and still fail in the real world. Start by asking where the test happened and what the researchers measured.</p><a class="link" href="#research">See the studies <svg><use href="#arrow"/></svg></a></div>
+<div><div class="eyebrow">Reading the evidence</div><h2>Where did they test it?</h2><p>A robot can finish a simulated operation even after it breaks a safety rule. One developer recorded exactly that when two AI systems tried the same task.</p><a class="link" href="#research">Compare the studies <svg><use href="#arrow"/></svg></a></div>
 <div class="steps">
-<details open><summary>In a simulation</summary><p>Software recreates a task. Researchers can repeat a difficult situation, but the simulated materials may behave differently from real tissue.</p></details>
-<details><summary>In a lab</summary><p>Researchers try a device on a physical model or tissue outside the body. They can measure movement and errors without involving a patient.</p></details>
-<details><summary>In a hospital</summary><p>Watching recorded cases, testing a tool during an operation and measuring patient recovery each answer different questions. Look for a fair comparison and follow-up.</p></details>
+<details open><summary>In a simulation</summary><p>A computer can replay the same difficult moment a hundred times. Real tissue may stretch or tear differently.</p></details>
+<details><summary>In a lab</summary><p>Researchers can film a robot working on a practice model. How often does it drop an object? How often does a person have to take over?</p></details>
+<details><summary>In a hospital</summary><p>A recording can show when a warning appeared. To find out whether the warning prevented injuries, researchers need to compare patient outcomes with and without it.</p></details>
 </div></div></div>
-<div class="wrap section split"><div><div class="eyebrow">Quick check</div><h2>If a robot moves, who’s in control?</h2></div>
-<div><p>A surgeon uses a console to move robotic instruments. Does that mean AI is performing the operation?</p>
+<div class="wrap highlights"><a href="#funding">Robotics investments <svg><use href="#arrow"/></svg></a><a href="#models">Compare models <svg><use href="#arrow"/></svg></a><a href="#experiments">Our experiments <svg><use href="#arrow"/></svg></a></div>
+<div class="wrap section split"><div><div class="eyebrow">Quick check</div><h2>Who moves the instruments?</h2></div>
+<div><p>A robot copies the surgeon’s hand movements at a control panel. Is AI performing the operation?</p>
 <div class="options quiz"><button>Yes</button><button>No</button></div><p id="feedback" role="status"></p></div></div>
 </section>
 <section id="research" class="page wrap inner" hidden>
 <div class="eyebrow">Research</div><h1>What the studies <em>show.</em></h1>
 <div class="options" id="studies"><button data-study="organs">Gynecology</button><button data-study="cardiac">Heart surgery</button><button data-study="robots">Robots</button><button data-study="simulation">Simulation</button></div>
 <article class="study" id="study" aria-live="polite"></article>
-<div id="experiment" tabindex="-1" class="section split"><div><div class="eyebrow">Our experiment</div><h2>Did the AI get a peek at the test?</h2>
-<p>Imagine studying with the answer sheet. The same problem can happen when a surgical video appears in one collection used for learning and another used for testing.</p>
-<p>We compared video IDs across three collections. Try changing the rule for which videos to set aside.</p>
+<div id="experiment" tabindex="-1" class="section split"><div><div class="eyebrow">Our experiment</div><h2>How many test videos repeat?</h2>
+<p>One hospital recording can turn up in several video collections. A model trained on one collection could then face a test on footage it has already seen.</p>
+<p>We checked 50 test videos against two other collections. Each blue dot marks a video that also appears in a list for training or checking the model during development.</p>
 <div class="refs" data-refs="S062 S124 S125"></div></div>
-<div class="experiment"><label for="rule">How should we separate the videos?</label>
-<select id="rule"><option value="unadjusted">Use the original groups</option><option selected value="fixed_exclusions">Reuse one exclusion list</option><option value="fold_purge">Recheck every test group</option><option value="t50_only">Protect one collection only</option></select>
+<div class="experiment"><label for="rule">Which videos should we set aside?</label>
+<select id="rule"><option value="unadjusted">Keep the original lists</option><option selected value="fixed_exclusions">Remove the same videos each time</option><option value="fold_purge">Check for repeats before each test</option><option value="t50_only">Test on one collection only</option></select>
 <div id="dots" aria-hidden="true"></div><div id="finding" aria-live="polite"></div>
 </div></div>
-<details><summary>How we calculated the overlap</summary><p>We used published video identifiers from Cholec80, CholecT50 and Endoscapes. We rotated through five groups of ten CholecT50 videos. Each dot represents one test video. We counted it once if it also appeared in the other collections’ training or tuning groups. No footage was needed.</p><p>These are possible ways to combine the collections. The counts cannot tell us whether a particular model saw the videos, how much that changed its score or whether the same patients appear under other IDs.</p></details>
-<div class="section split"><div><div class="eyebrow">Clinical research</div><h2>What are hospitals testing?</h2><p>A trial registry is a public record of a study. Even if a study has finished, its results may still be unknown.</p></div>
+<details><summary>How we calculated the overlap</summary><p>We used the published lists for Cholec80, CholecT50 and Endoscapes. In each of five rounds we set aside ten different CholecT50 videos for testing. We counted a match once even if the same recording appeared in both other collections.</p><p>We compared video IDs. We didn’t watch the footage or train a model. We can’t tell whether a model saw these videos, whether the overlap changed its score or whether the same patient appears under different IDs.</p></details>
+<div class="section split"><div><div class="eyebrow">Clinical research</div><h2>What are hospitals testing?</h2><p>Hospitals can publish a study plan in a public registry long before they report the results. These entries describe what the teams set out to measure.</p></div>
 <div class="steps">
-<details open><summary>Can surgeons see key structures more clearly?</summary><p>A Toronto team compared surgery with and without AI guidance. Experts reviewed recordings to see whether surgeons had a clear view of important anatomy. The study listed 64 participants and no posted results in the December snapshot.</p><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://clinicaltrials.gov/study/NCT07186803">Toronto trial</a></div></details>
-<details><summary>Can video instructions help patients?</summary><p>Cedars-Sinai is studying AI-generated educational videos for people having a heart valve repaired. The team plans to count unexpected calls, messages and visits after surgery.</p><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://clinicaltrials.gov/study/NCT07036926">Heart valve study</a></div></details>
-<details><summary>Does a highlight prevent an injury?</summary><p>In Japan, software can highlight likely locations of the bladder and ureter. A study aims to track serious injuries in 2,600 participants using a comparison with past cases. That number is a goal. The record did not report how many people took part or what happened.</p><div class="refs" data-refs="S135 S136"></div></details>
+<details open><summary>Can surgeons get a clearer view?</summary><p>In Toronto, a trial of 64 people compared gallbladder surgery with and without AI guidance. Experts were to judge from video whether surgeons had a clear view of the structures they needed to identify. The trial had ended by December 2026. The registry listed no results.</p><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://clinicaltrials.gov/study/NCT07186803">Toronto trial</a></div></details>
+<details><summary>Do video instructions cut down on calls?</summary><p>Cedars-Sinai is testing instructions delivered by AI-generated videos for people having a heart valve repaired. Researchers plan to count unplanned calls, messages and visits after surgery.</p><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://clinicaltrials.gov/study/NCT07036926">Heart valve study</a></div></details>
+<details><summary>Do highlights prevent injuries?</summary><p>A Japanese team plans to compare serious urinary tract injuries in operations with AI highlights against injuries in earlier operations. The team aimed to enroll 2,600 people. The registry gave neither a final count nor results.</p><div class="refs" data-refs="S135 S136"></div></details>
 </div></div>
-<a class="next" href="#organizations">Meet the organizations <svg><use href="#arrow"/></svg></a>
+<a class="next" href="#experiments">See our experiments</a>
+<a class="next" href="#organizations">See who funds the research <svg><use href="#arrow"/></svg></a>
 </section>
 <section id="organizations" class="page wrap inner" hidden>
-<div class="eyebrow">Who’s involved</div><h1>Organizations<em>.</em></h1>
-<div class="directory" data-collection="orgs"></div>
+<div class="eyebrow">Field guide</div><h1>Who builds <em>what?</em></h1>
+<div class="subnav" aria-label="Field guide views"><a href="#organizations">Connections</a><a href="#models">Models &amp; tools</a><a href="#funding">Investments</a><a href="#directory">Directory</a></div>
+<div id="connections">
+<div class="view-head"><h2>Research partners and funding</h2><select id="org-pick" aria-label="Organization on the map"></select></div>
+<div id="network" aria-live="polite"></div>
+<div class="suggest">More connections <a href="#organizations/I025">NVIDIA</a><a href="#organizations/I027">Johns Hopkins</a><a href="#organizations/I049">ARPA-H</a><a href="#organizations/I010">Distalmotion</a><a href="#organizations/I029">Strasbourg</a></div>
+<p class="small">Each line represents a relationship in a study, a project or a funding announcement. Select a name to follow it. Some organizations have only a directory entry.</p>
+</div>
+<div id="models" hidden>
+<div class="view-head"><h2>Where did they test it?</h2><select id="task" aria-label="Filter models by task"><option value="">All tasks</option><option>Robotics</option><option>Video</option><option>Imaging</option><option>Risk &amp; planning</option></select></div>
+<p class="small">A study with people can measure whether a doctor changed an estimate. A study of past cases can use thousands of recordings. Neither tells us, on its own, whether patients recovered faster.</p>
+<div id="matrix" aria-live="polite"></div>
+</div>
+<div id="funding" hidden>
+<div class="view-head"><h2>Who funded the work?</h2><select id="capital" aria-label="Type of funding"><option value="robots">Robot makers</option><option value="air">ARPA-H robotics awards</option><option value="video">Software &amp; training</option></select></div>
+<div id="money" aria-live="polite"></div>
+</div>
+<div id="directory"><h2>Organization directory</h2>
+<div class="directory" data-collection="orgs"></div></div>
+</section>
+<section id="experiments" class="page wrap inner" hidden>
+<div class="eyebrow">Experiments</div><h1>What gives the <em>answer away?</em></h1>
+<p class="lead">We checked answer keys, recording numbers and test lists. We never needed to watch an operation or train a model.</p>
+<article class="split">
+<div><div class="eyebrow">01 &nbsp; Surgical video</div><h2>Pick A every time.</h2>
+<p>That gets 185 of 205 questions right in the expert-reviewed SurgAtlas files. You don’t even have to read the question.</p>
+<p>We moved each answer through all four positions. Always picking A now scores 25%. Picking the longest answer still scores about 65%.</p>
+<p>Only 205 of the 2,892 questions offered four choices. The public code that asks the questions repeats the choices in the same order. We can’t tell how much that affected any published model score.</p>
+<div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/research-agenda.md">Method and next test</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/counterchecks.md">Check the scoring code</a></div></div>
+<div class="testbox"><label for="choices">Which questions?</label><select id="choices"><option value="pooled">All 205 multiple-choice questions</option><option value="mis">Minimally invasive surgery</option><option value="open">Open surgery</option></select>
+<div class="options" id="rotate"><button aria-pressed="true">Original order</button><button aria-pressed="false">Rotate all four ways</button></div><div id="choice-bars" class="scale" aria-live="polite"></div></div>
+</article>
+<article class="split">
+<div><div class="eyebrow">02 &nbsp; Robotics</div><h2>Where are the failures?</h2>
+<p>When a robot drops a practice peg, the operator can sometimes pick it up and finish. An alarm that interrupts every retry could make the task harder.</p>
+<p>Óbuda University’s 11 Open-H collections include 194 attempts labeled as failures. The team kept them in a separate group. The standard test includes 37 recoveries and zero failures.</p>
+<p>To test an alarm, include both. Count how often it misses a failure and how often it interrupts a successful retry.</p>
+<div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/peg-audit.md">Read the robotics audit</a><a href="#organizations/I074">Óbuda University</a></div></div>
+<div class="testbox"><label for="robot-split">Which recordings count?</label><select id="robot-split"><option value="test">Standard test</option><option value="outside">Separate failure group</option><option value="all">All 11 collections, all groups</option></select><div class="scale" id="robot-bars" aria-live="polite"></div></div>
+</article>
+<article class="split">
+<div><div class="eyebrow">03 &nbsp; Training data</div><h2>Can we keep more labels?</h2>
+<p>The same recording can carry labels for tools in one collection and actions in another. If we train on one copy and test on the other, the model has seen the operation before.</p>
+<p>We kept the test lists fixed and swapped recordings between the training and tuning lists. Across five rounds we recovered 20 training slots from five distinct videos. We still need to test whether those extra labels help.</p>
+<div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/pilot.md">How the swaps work</a><a href="#experiment">Original overlap test</a></div></div>
+<div class="testbox"><label for="fold">CholecT50 training slots</label><select id="fold"><option value="0">All five rounds</option><option value="1">Round 1</option><option value="2">Round 2</option><option value="3">Round 3</option><option value="4">Round 4</option><option value="5">Round 5</option></select><div class="scale" id="slot-bars" aria-live="polite"></div></div>
+</article>
+<article class="split">
+<div><div class="eyebrow">04 &nbsp; Motion</div><h2>Which shape moved first?</h2>
+<p>These two clips contain exactly the same pictures in a different order. A model has to get both answers right to score a point.</p>
+<p>We generated 40 pairs and tested each with four arrangements of the answer choices. A rule that tracks the first color to move got both clips right in all 160 trials with frames in order. With the frames shuffled it solved none, even though it still got half the individual clips right.</p>
+<p>This example uses shapes. We haven’t tested a video model yet.</p>
+<div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-controls.md">Run the test</a></div></div>
+<div class="testbox"><label for="pair-order">Frame order</label><select id="pair-order"><option value="full">Original</option><option value="shuffled">Same shuffle for both clips</option></select>
+<div id="pair-panels"></div><label for="pair-frame">Frame <output id="pair-position" for="pair-frame"></output></label>
+<input id="pair-frame" type="range" min="0" max="16" value="4"><p id="pair-note" aria-live="polite"></p></div>
+</article>
+<div class="section split"><div><div class="eyebrow">Next experiments</div><h2>Which tests are worth running?</h2>
+<div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/research-agenda.md">Research plan</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-controls.md">Test code and controls</a></div></div>
+<div class="steps">
+<details open><summary>Can a video model beat a still image?</summary><p>Run the same model twice. Give it the first and last images, then the full sequence in a fresh session. If the full sequence adds little, check for clues in the wording or background before filming more examples.</p></details>
+<details><summary>Can an alarm beat a timer?</summary><p>Replay recorded peg transfers. Compare an alarm that tracks gripper movement with one that uses elapsed time alone. Keep the false alarm rate fixed. Does the gripper signal catch failures sooner without interrupting more recoveries?</p></details>
+<details><summary>When should an overlay disappear?</summary><p>Draw two nearly identical branches on a computer. Hide a section and ask software to place an outline on the right branch. When two locations look equally plausible, does hiding the outline cut mistakes? Count how often the software also hides a correct outline.</p><div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/robotics-investment.md">Image guidance projects and proposed tests</a></div></details>
+<details><summary>Does highlighting beat a second look?</summary><p>With a hospital partner and study approval, give readers the same time to review a clip again, with or without a highlight. Count both corrections and right answers that turn into mistakes. If the second look alone explains the gain, the highlight adds little.</p></details>
+</div></div>
 </section>
 <section id="build" class="page wrap inner" hidden>
 <div class="eyebrow">Build a model</div><h1>How does AI <em>spot scissors?</em></h1>
 <p class="lead">Suppose you photograph surgical scissors on a blue towel and every other instrument on a white one. An AI model could get every photo right just by checking the color of the towel.</p>
 <div class="section split"><div><h2>What happens if you swap the towels?</h2><p>Put the scissors on white and a pair of tweezers on blue. If the model now calls the tweezers “scissors,” it may be relying on the background.</p><p>You can run this experiment at home with a phone, a laptop and household tools.</p><a href="#experiment" class="link">Check for repeated videos <svg><use href="#arrow"/></svg></a></div>
 <div class="steps">
-<details open><summary>01 &nbsp; How training works</summary><p>Label each photo “scissors” or “other.” The model is the part of the software that predicts which label fits a photo. Training software compares those predictions with your labels and adjusts the numbers inside the model to reduce errors. In these photos, towel color alone gives away the answer.</p></details>
+<details open><summary>01 &nbsp; How training works</summary><p>Label each photo “scissors” or “other.” The model predicts a label. Training software compares that prediction with yours and adjusts how much different clues count. Here, color alone can give the right answer.</p></details>
 <details><summary>02 &nbsp; Test with new photos</summary><p>Photograph each tool on both towels. Keep these photos out of training. Count how often the model misses scissors and how often it mistakes another tool for scissors. Compare the counts for each towel.</p></details>
 <details><summary>03 &nbsp; Try it in a practice lab</summary><p>In a surgical video, you might see only the tips of the scissors. Record a practice session with the blades partly hidden, then fully visible. How often does the model miss them in each view?</p></details>
 <details><summary>04 &nbsp; Work with a hospital</summary><p>A hospital team might want to find the first time scissors appear in each recording. How much footage would a reviewer still have to watch?</p><p>Arrange institutional review and permission to use the recordings first. Keep each patient’s clips together so the same patient never appears in both training and testing. Any live evaluation needs its own safety plan and approvals.</p><div class="refs" data-refs="S138 S069 S067"></div></details>
 </div></div>
-<div class="calculator split"><div><div class="eyebrow">Storage calculator</div><h2>How much space does video take?</h2><p>Adjust the recording time and video quality to estimate storage for one camera. Higher bitrates store more information every second.</p><p class="small">Decimal units. Hours × megabits per second × 0.45 gives gigabytes. Allow extra room for backups, labels, exported images and saved models.</p></div>
+<div class="calculator split"><div><div class="eyebrow">Storage calculator</div><h2>How much space does video take?</h2><p>One camera recording at 8 megabits per second uses about 3.6 GB an hour. The bitrate tells you how much data the camera saves each second.</p><p class="small">Hours × megabits per second × 0.45 = gigabytes (GB). A terabyte (TB) is 1,000 GB.</p></div>
 <div class="controls">
 <label for="hours">Hours of footage <output id="duration" for="hours"></output></label><input type="range" id="hours" min="1" max="2500" value="100">
 <label for="rate">Bitrate <output id="bitrate" for="rate"></output></label><input type="range" id="rate" min="1" max="30" value="8">
 <div>Estimated video storage<output id="amount" for="hours rate"></output></div>
 </div></div>
-<div class="section split"><h2>Plan for the full project</h2><div><p>Rough working storage for examples, processed data and saved models. These are planning estimates. The actual amount depends on what you keep.</p>
-<dl><dt>Small image experiment</dt><dd>10–50 GB</dd><dt>Recognizing stages of surgery</dt><dd>100–500 GB</dd><dt>Specialty video model</dt><dd>0.5–2 TB</dd><dt>Adapting a video and language model</dt><dd>1–5 TB</dd><dt>Large model trained from scratch</dt><dd>10–100+ TB</dd></dl></div></div>
+<div class="section split"><h2>How much storage for a whole project?</h2><div><p>Saving individual images from a video can take more space than the recording itself. These rough estimates include processed files and saved models. Allow extra room for backups.</p>
+<dl><dt>Small image experiment</dt><dd>10–50 GB</dd><dt>Recognizing stages of surgery</dt><dd>100–500 GB</dd><dt>Video model for one type of surgery</dt><dd>0.5–2 TB</dd><dt>Adapting a video and language model</dt><dd>1–5 TB</dd><dt>Large model trained from scratch</dt><dd>10–100+ TB</dd></dl></div></div>
 </section>
 <section id="sources" class="page wrap inner" hidden>
-<div class="eyebrow">Sources</div><h1>Read the <em>originals.</em></h1>
-<p class="lead">The 201 references include research papers, product descriptions and trial plans. Some cover the same study.</p>
-<details><summary>How to read this guide</summary><p>This is a selected review of public material through December 26, 2026. A preprint is an early paper that may change. A registry describes plans or reported results. A company can explain its product, but an independent study is better evidence of patient benefit.</p><p>In the reading list, filters group sources by where they were published. An entry can reflect only an abstract or index record. We have not independently repeated the clinical studies. Illustrations are AI-generated and are not anatomical references.</p></details>
+<div class="eyebrow">Sources</div><h1>Reading <em>list.</em></h1>
+<p class="lead">A paper, a trial record and a company announcement can all describe the same study. The index lists each source separately. Newer funding disclosures and test files appear alongside the charts and in the linked reports.</p>
+<details><summary>What we reviewed</summary><p>We selected public records available through December 26, 2026. For some papers we could read only a summary or a listing. We haven’t repeated the clinical studies.</p><p>Company announcements describe products and financing. Trial records describe what researchers planned and sometimes include results. Preprints are papers shared before peer review.</p><p>AI generated the illustrations. They may contain anatomical errors.</p></details>
 <div class="directory" data-collection="sources"></div>
 </section>
 </main>
