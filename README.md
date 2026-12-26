@@ -16,6 +16,8 @@ The package contains **230 source records, 159 organizations, 75 people, 32 fina
 
 [Accumulated motion on a separate release](reports/porcine-drift.md) compares one global shift with a chain of short shifts. [Explore the two estimates by frame](docs/index.html#models/drift). Only the endpoint has a scoring reference, with one test clip and one development clip.
 
+[Replication on session 11](reports/porcine-replication.md) reversed the first test result. Five-frame shifts missed by 175.74 px, one direct shift by 132.65 px and holding still by 72.82 px. A rule based on disagreement in the development clip abstained on the only new clip.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
@@ -95,7 +97,7 @@ The [cardiac and gynecologic evidence supplement](reports/cardiac-gyn-evidence-e
 | [Organizations](data/institutions.csv) / [people](data/people.csv) | Dated roles, clinical/research credits, projects and uncertainties |
 | [Financing](data/funding.csv) / [relationships](data/ecosystem_edges.csv) | Distinct event types, nonadditive amounts and source-backed connections |
 | [Complete graph JSON](data/ecosystem_graph.json) | Reusable organizational network and source metadata |
-| [Dataset relations](data/dataset_relations.csv) | 31 overlap, ancestry and component records, including the full 27-pair CAMMA split matrix |
+| [Dataset relations](data/dataset_relations.csv) | 33 overlap, ancestry and component records, including the full 27-pair CAMMA split matrix |
 | [Annotation audit](data/annotation_audit.csv) / [study comparisons](data/study_comparison.csv) | 19 metadata audits and 15 study/design comparisons |
 | [Source relations](data/source_relations.csv) | 21 same-study/artifact or unresolved cohort relationships |
 | [Device study crosswalk](data/clinical_device_studies.csv) / [selected research registries](data/research_registries.csv) | Nine device evidence units and four selected research-registry records |

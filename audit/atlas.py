@@ -124,16 +124,21 @@ assert [sum(col) for col in zip(*slots)]==[175,89,109]
 deals = read('guide_deals')
 assert all(d['source'].startswith('https://') and int(d['usd'])>0 for d in deals)
 # Only derived separation and endpoint scores reach the guide.
-receipt = json.loads((ROOT/'reports/porcine-drift-receipt.json').read_text())
 drift = {}
-for name,row in receipt['estimates'].items():
-    session = name.split('/')[1]
-    vectors = row['vectors']
-    gap = [round(math.dist(a,b),2) for a,b in zip(vectors['direct'],vectors['chain'])]
-    assert len(gap)==len(row['samples']) and session not in drift
-    errors = receipt['scores'][name]['px_pct']
-    drift[session] = dict(samples=row['samples'], gap=gap,
-                          errors=[round(errors[k][0],2) for k in ('fixed','direct','chain','swapped')])
-assert set(drift)=={'03','04'}
+for study in ('drift', 'replication'):
+    receipt = json.loads((ROOT/f'reports/porcine-{study}-receipt.json').read_text())
+    for name,row in receipt['estimates'].items():
+        session = name.split('/')[1]
+        vectors = row['vectors']
+        gap = [round(math.dist(a,b),2) for a,b in zip(vectors['direct'],vectors['chain'])]
+        assert len(gap)==len(row['samples']) and session not in drift
+        errors = receipt['scores'][name]['px_pct']
+        rules = ['fixed','direct','chain','swapped']
+        if study == 'replication':
+            rules.insert(3,'ten')
+            assert errors['guarded'] is None and row['first_breach'] in row['samples']
+        drift[session] = dict(samples=row['samples'], gap=gap, breach=row.get('first_breach'),
+                              errors=[round(errors[k][0],2) for k in rules])
+assert set(drift)=={'03','04','11'}
 data = dict(drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
 (ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')

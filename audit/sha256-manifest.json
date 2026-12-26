@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14919,
-      "sha256": "d9193d9625a68f1ef562f1bd9f786e23ac0a9624f1b46d79a81a6463bd338f18"
+      "bytes": 15197,
+      "sha256": "b8897271c033241bbdd2d99b4e7793d60041a45f82f60a5cf93dbe5a4fdfa4d8"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -24,8 +24,8 @@
     },
     {
       "path": "audit/atlas.py",
-      "bytes": 11456,
-      "sha256": "196355b045f04c8babaec469e1363687b93ffc9930b6a6dad3c45781658d5341"
+      "bytes": 11749,
+      "sha256": "febe37307b1f7d9452bb1a6ec5a8d616f35b21864aabc0c32c2444e44c3a34b3"
     },
     {
       "path": "audit/build_ecosystem.py",
@@ -89,8 +89,8 @@
     },
     {
       "path": "audit/guide_smoke.py",
-      "bytes": 9577,
-      "sha256": "0c2b40b82dae65f085da6f6abe02e84e1a81a431149d3ce9da1e4f8b7190593e"
+      "bytes": 10736,
+      "sha256": "62f8494610d66149701e5c2f367648befe9bd6eb1a22ff5aaa319d1a003cde38"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -273,6 +273,11 @@
       "sha256": "81a6d600b6f43f7c7636d3ca9e29e81c1c5c395a7b35484c5c9186c649933595"
     },
     {
+      "path": "audit/porcine_replication_smoke.py",
+      "bytes": 7370,
+      "sha256": "12189bb88e11182731e60caec3b80af8683c7b7fee3edce5c170be93a18f8eb8"
+    },
+    {
       "path": "audit/porcine_smoke.py",
       "bytes": 3024,
       "sha256": "d3717f8d686e113c06878f2c87f802fd572e7f578ccb56cca5dd626eb1ae13f6"
@@ -320,12 +325,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2304,
-      "sha256": "8d7e9579ebf97cc23c903a4ebd78cdf656b8e0ce3d8b47109e8e7ee0dab96d64"
+      "sha256": "8dab90c9aa7cd27ec071e0e28cab8c6806b63fb313cb037086306284ae7fbb26"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "0ca2426a143e366abc4a0724121919a1d5bf19d507ecb406fc24841e4e463ed0"
+      "sha256": "7ebbbe2a91a71d95cb2b8d7a893eb7c3a4841f6971ab5a4c1fc09111a5fc637e"
     },
     {
       "path": "data/README.md",
@@ -359,13 +364,13 @@
     },
     {
       "path": "data/dataset_relations.csv",
-      "bytes": 4555,
-      "sha256": "9378fef58c5e1190924cf8272f191e842ee2d2004086cc6dd52f693decca7ce1"
+      "bytes": 4867,
+      "sha256": "2c0bb7f66c098db7dfae346dd04e4f1c0c3fd432b6083c5a7ce9058bb42a98b5"
     },
     {
       "path": "data/datasets.csv",
-      "bytes": 18217,
-      "sha256": "eca3aa2cab93a08e714e67119054bb5acaf7e19fab76efddcd59cf6b7a29f1fd"
+      "bytes": 18233,
+      "sha256": "aa18cf86fca9b8f6865aee6af0b0525cdabfeb7abaf740f3cb67e2cd8995f98d"
     },
     {
       "path": "data/ecosystem_edges.csv",
@@ -544,8 +549,8 @@
     },
     {
       "path": "docs/atlas-data.js",
-      "bytes": 25585,
-      "sha256": "b95240920e39f25d64d29ef1bd89c1e9797c003abf6e6cc579c8c55baeaa9e4c"
+      "bytes": 26771,
+      "sha256": "9b77ce44f256503455ae32cc56acf152686040ba178a5b299f321468d135ddd3"
     },
     {
       "path": "docs/atlas.css",
@@ -554,8 +559,8 @@
     },
     {
       "path": "docs/atlas.js",
-      "bytes": 20826,
-      "sha256": "b6fd06876af6e7cc397c1110330159e46a450e157ebd968c82a4e6e97607fd2d"
+      "bytes": 21414,
+      "sha256": "e7926ebe394053294af0081ca115c114669e9df799c1b4d06b590562cdbe6a93"
     },
     {
       "path": "docs/guide.js",
@@ -569,8 +574,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 49768,
-      "sha256": "c10aa9616d3595e32193d8ec0fb2a02c23630691c5e2b770b3aa51090018c516"
+      "bytes": 50876,
+      "sha256": "cd161a74b2b60bf8b88b82ba55fe15a9f3a7c0a0d72d4138bdf04c7a3e129dad"
     },
     {
       "path": "docs/results-data.js",
@@ -609,8 +614,8 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 9328,
-      "sha256": "fe5a55a4c43a7c68993299a85eae1c10b111a2f369a42641881aeeff7cd160af"
+      "bytes": 9906,
+      "sha256": "e619634caee42254c8f9da8fc9bf6a8ba3d8e15c9eaeee538b5221c64c8a7f53"
     },
     {
       "path": "docs/specialties.js",
@@ -821,6 +826,21 @@
       "path": "reports/porcine-endpoint.md",
       "bytes": 6040,
       "sha256": "abb7c182cf7241acc678cce5d90e034637cb1871a01149956dafb9d302f7d23b"
+    },
+    {
+      "path": "reports/porcine-replication-plan.md",
+      "bytes": 3525,
+      "sha256": "c0f9a9d4996970efaf3153da89eba7c44ca038c0453cde40d7ea76fbdc43fc34"
+    },
+    {
+      "path": "reports/porcine-replication-receipt.json",
+      "bytes": 19869,
+      "sha256": "65b6daf67e515f6d1b04b4869c5cf4641274d61f0a5695a2e4e1cb799cf1ba64"
+    },
+    {
+      "path": "reports/porcine-replication.md",
+      "bytes": 8348,
+      "sha256": "51f134b5d22a1f8fffbb5a091a6567e59ae6c1432217e2ef19067e975f4210ff"
     },
     {
       "path": "reports/provenance-audit.md",
@@ -1166,6 +1186,11 @@
       "path": "research/porcine_frames.swift",
       "bytes": 1378,
       "sha256": "6b7d6cfc03379c201410e55afc826569b0e49a6e9d7a058e4117737eddb94e1f"
+    },
+    {
+      "path": "research/porcine_replication.py",
+      "bytes": 6636,
+      "sha256": "05c3dedf374696002bbcf3acb7b3aeb01fb143bd61f96aa481f3563224948245"
     },
     {
       "path": "research/reader_design.py",
