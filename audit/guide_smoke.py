@@ -65,16 +65,39 @@ with sync_playwright() as runtime:
         assert page.locator('#matrix .model').count()==42
         for index,label in enumerate(('S2M2-S','whole network','0.645','occlusion')):
             page.select_option('#stage-pick',str(index))
-            assert page.locator('#path-rows section').count()==13
+            assert page.locator('#path-rows section').count()==14
             assert label in page.inner_text('#path-rows'), (width, label)
             fits()
-        for slug,token in [('annular','0.4798'),('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
+        for slug,token in [('bilateral','3/144'),('annular','0.4798'),('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
                            ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19'),('appearance','72.6'),('radius','330 of 448'),('margin','60.6%')]:
             page.locator(f'#path-rows dt a[href="#models/{slug}"]').press('Enter')
             page.wait_for_selector('#path-back')
             assert page.locator('#path-title:focus').count()==1
             assert page.locator('#path-rows dt').count()==4
             assert token in page.inner_text('#path-rows').lower()
+            if slug=='bilateral':
+                assert page.is_visible('#bilateral a[data-study="bilateral-events"]')
+                assert all(token in page.inner_text('#bilateral') for token in
+                           ('3/48', '3/22', '41 false triggers', '36/72'))
+                assert page.locator('#be-rows tr').nth(2).locator('td').all_text_contents()==['5','10','9']
+                assert page.locator('#be-rows tr').nth(3).locator('td').all_text_contents()==['0','0','24']
+                for group in ('repeat','both','motion'):
+                    page.select_option('#be-truth',group)
+                    for view,n in [('clear',48),('turn',48),('continuous',24),('gap',24),('obscured',48),('all',144)]:
+                        page.select_option('#be-view',view)
+                        count = n//2 if group=='motion' else n
+                        assert f'{count} clips per rule' in page.inner_text('#be-caption')
+                        values = list(map(int,page.locator('#be-rows td').all_text_contents()))
+                        assert len(values)==12 and all(sum(values[i:i+3])==count for i in range(0,12,3))
+                        if group=='repeat' and view=='obscured':
+                            assert values[9:]==[3,19,26]
+                        if group=='repeat' and view=='all':
+                            assert values[::3]==[133,77,13,3]
+                        if group=='motion' and view=='all':
+                            assert values[::3]==[5,2,3,2]
+                        fits()
+                page.select_option('#be-truth','both')
+                page.select_option('#be-view','gap')
             if slug=='annular':
                 assert page.is_visible('#annular a[data-study="annular-points"]')
                 assert '111/240' in page.inner_text('#ap-chart')

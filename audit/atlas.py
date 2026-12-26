@@ -223,5 +223,12 @@ study = json.loads((ROOT/'reports/annular-points-receipt.json').read_text())
 annular = [{k: row[k] for k in ('gap','light','cover','reader','kind','images','exact','abstain','merge','split')
             if k in row} for row in study['cells']]
 assert len(annular) == 96 and all(row['images'] == 40 for row in annular)
-data = dict(annular=annular, margin=margin, radius=radius, appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
+study = json.loads((ROOT/'reports/bilateral-events-receipt.json').read_text())
+bilateral = {}
+for key, row in study['groups'].items():
+    counts = {k: row.get(k, 0) for k in ('both', 'repeat', 'abstain')}
+    assert sum(counts.values()) == row['clips']
+    bilateral[key] = dict(clips=row['clips'], **counts)
+assert len(bilateral) == 72
+data = dict(bilateral=bilateral, annular=annular, margin=margin, radius=radius, appearance=appearance, phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
 (ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
