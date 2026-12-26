@@ -65,17 +65,38 @@ with sync_playwright() as runtime:
         assert page.locator('#matrix .model').count()==41
         for index,label in enumerate(('S2M2-S','whole network','0.645','occlusion')):
             page.select_option('#stage-pick',str(index))
-            assert page.locator('#path-rows section').count()==8
+            assert page.locator('#path-rows section').count()==9
             assert label in page.inner_text('#path-rows'), (width, label)
             fits()
         for slug,token in [('valve','0.688'),('heart','six'),('lung','0.607'),('pelvis','14'),
-                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32')]:
-            page.locator(f'#path-rows a[href="#models/{slug}"]').press('Enter')
+                           ('proxy','78.73%'),('tissue','1.09%'),('endpoint','16.41'),('drift','81.32'),('phantom','17.19')]:
+            page.locator(f'#path-rows dt a[href="#models/{slug}"]').press('Enter')
             page.wait_for_selector('#path-back')
             assert page.locator('#path-title:focus').count()==1
             assert page.locator('#path-rows dt').count()==4
             assert token in page.inner_text('#path-rows').lower()
-            assert page.locator('#path-rows a[href^="https://"]').count()
+            if slug=='phantom':
+                assert page.is_visible('#phantom a[data-study="phantom-duration"]')
+                assert 'Visibility failed' in page.inner_text('#ph-verdict')
+                assert 'Six extra' in page.inner_text('#ph-opportunity')
+                for length in ('528','68'):
+                    page.select_option('#ph-length',length)
+                    for policy in ('pool','chain','fixed','PE3','short','direct'):
+                        page.select_option('#ph-policy',policy)
+                        result = page.inner_text('#ph-output')
+                        for value in (('45/64','2156/2240','4146/4584') if length=='528'
+                                      else ('50/64','311/320','606/654')):
+                            assert value in result
+                        if length=='528' and policy=='pool':
+                            assert '34/64' in result
+                        if length=='528' and policy=='direct':
+                            assert '13.10 px' in result
+                        fits()
+                page.locator('#ph-length').press('2')
+                assert '45/64' in page.inner_text('#ph-output')
+            else:
+                assert not page.is_visible('#phantom')
+                assert page.locator('#path-rows a[href^="https://"]').count()
             fits()
             if slug=='drift':
                 assert page.input_value('#drift-clip')=='11'

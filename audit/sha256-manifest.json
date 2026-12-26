@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15197,
-      "sha256": "b8897271c033241bbdd2d99b4e7793d60041a45f82f60a5cf93dbe5a4fdfa4d8"
+      "bytes": 15478,
+      "sha256": "8d448b4c8ab5a8aa9785e57a51eb1e3dcfc719f69ce61df9b01d3714db4246ec"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -24,8 +24,8 @@
     },
     {
       "path": "audit/atlas.py",
-      "bytes": 11749,
-      "sha256": "febe37307b1f7d9452bb1a6ec5a8d616f35b21864aabc0c32c2444e44c3a34b3"
+      "bytes": 12474,
+      "sha256": "144798011759f1888f359abb4e9c388ae4ac989116c3d924bcd9b05e4c6e39f2"
     },
     {
       "path": "audit/build_ecosystem.py",
@@ -89,8 +89,8 @@
     },
     {
       "path": "audit/guide_smoke.py",
-      "bytes": 10736,
-      "sha256": "62f8494610d66149701e5c2f367648befe9bd6eb1a22ff5aaa319d1a003cde38"
+      "bytes": 12013,
+      "sha256": "938fed093a0499335aee24b17592ca0ac042133b83d92675bbd74b947e1fd896"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -106,6 +106,11 @@
       "path": "audit/map_smoke.py",
       "bytes": 1527,
       "sha256": "958f30b70b9b5f4f3f119fdc32ba355de6b582f0330cd6fe10b67d1c3a542ebc"
+    },
+    {
+      "path": "audit/phantom_duration_smoke.py",
+      "bytes": 8306,
+      "sha256": "985de78c1ea4e280ea1165490ef196160ed8030f29a474e0357ad79c996b3ba0"
     },
     {
       "path": "audit/phase1-snapshot/PROGRESS.md",
@@ -325,12 +330,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2304,
-      "sha256": "8dab90c9aa7cd27ec071e0e28cab8c6806b63fb313cb037086306284ae7fbb26"
+      "sha256": "8e58b93c78fe1a17e3f98dba01f77546465e13a939799c5d732478924c2c5152"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "7ebbbe2a91a71d95cb2b8d7a893eb7c3a4841f6971ab5a4c1fc09111a5fc637e"
+      "sha256": "cf2c582f27b2a540c0fb0cad779e3f75237a185c542686296d672bce1e777668"
     },
     {
       "path": "data/README.md",
@@ -549,8 +554,8 @@
     },
     {
       "path": "docs/atlas-data.js",
-      "bytes": 26771,
-      "sha256": "9b77ce44f256503455ae32cc56acf152686040ba178a5b299f321468d135ddd3"
+      "bytes": 27743,
+      "sha256": "e808a7d7ea5647aec558694c11214fc38e193aa65c72592c0e4924721a7be7b0"
     },
     {
       "path": "docs/atlas.css",
@@ -559,8 +564,8 @@
     },
     {
       "path": "docs/atlas.js",
-      "bytes": 21414,
-      "sha256": "e7926ebe394053294af0081ca115c114669e9df799c1b4d06b590562cdbe6a93"
+      "bytes": 23492,
+      "sha256": "d52a527f75d0ff127551ccd99b56ae4b54454b56ed5008f4979f5d2d9597be43"
     },
     {
       "path": "docs/guide.js",
@@ -574,8 +579,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 50876,
-      "sha256": "cd161a74b2b60bf8b88b82ba55fe15a9f3a7c0a0d72d4138bdf04c7a3e129dad"
+      "bytes": 53157,
+      "sha256": "f2ae14a8c5166b73cdc25eb0665817d8855a917eff02864f264e1f0abdb4520c"
     },
     {
       "path": "docs/results-data.js",
@@ -614,8 +619,8 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 9906,
-      "sha256": "e619634caee42254c8f9da8fc9bf6a8ba3d8e15c9eaeee538b5221c64c8a7f53"
+      "bytes": 11300,
+      "sha256": "236ac0e9af7caa80d8442d2e285bd17026e7f05726ba1c33d239d4fdff898848"
     },
     {
       "path": "docs/specialties.js",
@@ -786,6 +791,21 @@
       "path": "reports/peg-audit.md",
       "bytes": 3652,
       "sha256": "9bfcec26b0ccdb4c5a6b0e60180282bc77ff3808625c3b252840ddcaeec2d726"
+    },
+    {
+      "path": "reports/phantom-duration-plan.md",
+      "bytes": 5342,
+      "sha256": "4d4041110c5ff4057044740b64b9ce368f2a3401ad7b06cd724b5d21f7146e94"
+    },
+    {
+      "path": "reports/phantom-duration-receipt.json",
+      "bytes": 26390,
+      "sha256": "72370b7702d912cc9397f4ff618662c6c1fff82a6aa72e88bf6901f850063f49"
+    },
+    {
+      "path": "reports/phantom-duration.md",
+      "bytes": 7978,
+      "sha256": "bf4c378e1bfd45343dca9cc5c5f4007f17aa1d3aa866426ee9c9531c78f56897"
     },
     {
       "path": "reports/phase2-assessment.md",
@@ -1166,6 +1186,11 @@
       "path": "research/peg_audit.py",
       "bytes": 2176,
       "sha256": "8b40281b694e5b7029ffec0ee42a4f944ca9c8cd816aa2293b19f90cf13f2c45"
+    },
+    {
+      "path": "research/phantom_duration.py",
+      "bytes": 13503,
+      "sha256": "880170851ef82f0ee6edbd69f6eca43eec3b3f34a81716626ed915d70c582d5c"
     },
     {
       "path": "research/porcine_drift.py",
