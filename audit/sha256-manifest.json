@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16648,
-      "sha256": "8f66a6f2f2cc29b88706a4ca7a638c1f0b88933c197b009bce117289ef46fc08"
+      "bytes": 16828,
+      "sha256": "88749ecf5f940ba73bc2474032e02ce9393a07eacad8a48dc4cbfdf082c4db51"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -29,8 +29,13 @@
     },
     {
       "path": "audit/atlas.py",
-      "bytes": 16631,
-      "sha256": "294bb3fd6cd0880b80a6ddfd095e6677144ddf72b31c646aee359f424fa3609a"
+      "bytes": 16990,
+      "sha256": "8a49dcb44e3b2f5514cc721e6228c2cff3828bf0fcd7cc9920591ce956dd518e"
+    },
+    {
+      "path": "audit/bilateral_events_smoke.py",
+      "bytes": 7704,
+      "sha256": "62d517dd33cb175a127dcdf151a56de1fb1ce73bc833889c9e45118cb0035e13"
     },
     {
       "path": "audit/build_ecosystem.py",
@@ -94,8 +99,8 @@
     },
     {
       "path": "audit/guide_smoke.py",
-      "bytes": 17201,
-      "sha256": "a3af19bc0a8b7dbdd5c0eff147a2539681701503fca915c8ed8a2f7cbbf63b5c"
+      "bytes": 18863,
+      "sha256": "1745beb4244ac510a9f611ad00d9049bd4a42b3ad3bfbc5f275e0a902da7fb1b"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -329,8 +334,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 8450,
-      "sha256": "e835d647e8f8d80ea8e677e65c8da0ffc692bc63562810b42704dd406d2d5f19"
+      "bytes": 8582,
+      "sha256": "d17de0a0f4ecba1f4a548f7e5b10682f0a040fa5d2caee4b72aa7e5f2d0a4a4d"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -350,12 +355,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "7b990a892c0e3a8270b8f62fe12265ee01deaaca09f42bde8ec0e7817eddc6f6"
+      "sha256": "d89d54788cbe0ff0257a07e52331032ca7c69176e7bb40760645c0b60f47d889"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "608316547a8d77ecaed02f188ea54a3ad1a5349963d9d0c3fd819cdaa4b6167d"
+      "sha256": "2ef29077635084623bc4674f69fccdf68d88cf59591d839ed8eae921f969e21e"
     },
     {
       "path": "data/README.md",
@@ -574,8 +579,8 @@
     },
     {
       "path": "docs/atlas-data.js",
-      "bytes": 52597,
-      "sha256": "143893c033d926d4b23842b82a3b2eb1c8d3d428a8618f68a68d4359bc011534"
+      "bytes": 57477,
+      "sha256": "c0f78d1007d5b305b3e04a41d5e7795738be45f163e0f6c94edd37f8b7731326"
     },
     {
       "path": "docs/atlas.css",
@@ -584,8 +589,8 @@
     },
     {
       "path": "docs/atlas.js",
-      "bytes": 35057,
-      "sha256": "b0cf841f3f3dbfa5558f96b50f2eabe5fecc5625e98110d91980eac6e1cfb77b"
+      "bytes": 37158,
+      "sha256": "8292b5c7ee11201fbc80e8fb2b18c6fa9caab557cfd19b150f7f4e0d54e2cf64"
     },
     {
       "path": "docs/guide.js",
@@ -599,8 +604,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 64150,
-      "sha256": "d3b3ede28302e0fa15df911002bb1a911e6f08c4c2e0be729603a2d89d302db8"
+      "bytes": 67253,
+      "sha256": "64128312c2dbc1758ab6703369b59c0127fa0cc3038b95171e935d2637dc2aaa"
     },
     {
       "path": "docs/results-data.js",
@@ -639,8 +644,8 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 17629,
-      "sha256": "baaa3788d4250392095d97da72bbf8816e5f85e82ecd19c86abd8791a64e3743"
+      "bytes": 19095,
+      "sha256": "b553a00c98f8a74e8ccaecec9298185ca0548124826d749cdf58ce7ab7077f03"
     },
     {
       "path": "docs/specialties.js",
@@ -676,6 +681,21 @@
       "path": "reports/annular-points.md",
       "bytes": 9608,
       "sha256": "cccb3e2f20399af5d05444537426c6b63233164c7c75230e5d44145605d2ecac"
+    },
+    {
+      "path": "reports/bilateral-events-plan.md",
+      "bytes": 5179,
+      "sha256": "3d626c838e45d39b020a809797574e420230ec63e9eba86c1bd069f0f13b12b9"
+    },
+    {
+      "path": "reports/bilateral-events-receipt.json",
+      "bytes": 49245,
+      "sha256": "26640c5918e61c6b403c4b92c3a78ba8f54714eb5614f4ceebaa005f8d5507ea"
+    },
+    {
+      "path": "reports/bilateral-events.md",
+      "bytes": 12353,
+      "sha256": "297dbfcaf97fbab42512d2f37012d35fd0ffcc489f431d655f3cd9caf2a7e10e"
     },
     {
       "path": "reports/cardiac-eval.md",
@@ -1191,6 +1211,11 @@
       "path": "research/annular_points.py",
       "bytes": 8127,
       "sha256": "d4d57986572a1c633dd46d1188fd0f96b969b24edea415f667caaf61370d0059"
+    },
+    {
+      "path": "research/bilateral_events.py",
+      "bytes": 11138,
+      "sha256": "8d723c60dc45dd0c30b4dd08450be33b63bb4ef84aa7ff4ce3b502351d0d75b1"
     },
     {
       "path": "research/cardiac_eval.py",
