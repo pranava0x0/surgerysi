@@ -42,14 +42,14 @@ const glossary = {
   'Gynecology':'The area of medicine that cares for the reproductive system, including the uterus and ovaries.',
   'Hysterectomy':'An operation to remove the uterus.',
   'Laparoscopy':'Surgery using a camera and instruments through small openings.',
-  'Model':'A program that turns inputs into outputs, such as a video frame into a label for the tool shown.',
+  'Model':'The part of an AI system that makes a prediction. For example, a model can estimate how likely it is that a photo shows scissors. Training adjusts how much weight it gives to clues such as shape or color.',
   'Preprint':'A research paper shared before formal peer review. Its findings may change.',
   'Registry':'A record of studies or patients. A trial registry can describe a plan before results exist.',
   'Robot-assisted surgery':'An operation in which a surgeon uses a robotic system to control instruments.',
   'Sensitivity':'How often a test correctly spots something when it is present. It does not count false alarms.',
   'SI · Surgical intelligence':'Using information from surgery to better understand what happens during an operation and improve care.',
   'Simulation':'A controlled imitation of a real situation, often on a computer.',
-  'Training and testing':'Training uses examples to teach a model. Testing uses separate examples to check what it learned.',
+  'Training and testing':'During training, software adjusts a model based on its errors. During testing, the model stays fixed while researchers check its predictions on new examples.',
   'Ureter':'One of two tubes that carry urine from the kidneys to the bladder.',
   'Validation':'Checking how well a model works. An external check uses a different setting, such as another hospital.'
 };
