@@ -67,6 +67,6 @@ The [non-device registry check](../data/research_registries.csv) identifies a wi
 2. Obtain readable public full methods for the newer multicenter gynecology studies before grading their external validation or comparing numerical results.
 3. Reconcile device registries, publications and FDA summaries at the cohort and configuration level. A trial registration is a protocol record, not proof of results.
 4. Extend annotation auditing with independent reviewers if later authorized. The current table is a scoped documentary audit, not a full PROBAST+AI assessment. [S114](https://www.bmj.com/content/388/bmj-2024-082505)
-5. Keep Veridien's original post/model provenance unresolved unless an authentic accessible source appears. Repeated failed access and repost agreement do not establish the original content.
+5. Phase B could not verify the original Veridien post. A [later check](screening/README.md) recovered the text and author link. Model builds and trajectories remain unverified.
 
 The strongest immediate research opportunities remain measurement, provenance and permission work. This second pass provides concrete examples of each problem, rather than upgrading simulation or retrospective scores into clinical claims.
