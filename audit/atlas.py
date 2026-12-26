@@ -140,5 +140,19 @@ for study in ('drift', 'replication'):
         drift[session] = dict(samples=row['samples'], gap=gap, breach=row.get('first_breach'),
                               errors=[round(errors[k][0],2) for k in rules])
 assert set(drift)=={'03','04','11'}
-data = dict(drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
+# PE4 uses synthetic layouts only. Preserve the denominator and undefined errors.
+experiment = json.loads((ROOT/'reports/phantom-duration-receipt.json').read_text())
+phantom = {}
+for n,arm,period,state,rule,obs,calls,_,error,_ in experiment['cells']:
+    entry = phantom.setdefault(n,{}).setdefault(rule,{})
+    if arm=='open' and period=='end':
+        entry['open'] = [calls,obs,None if error is None else round(error,2)]
+    if state in ('hidden','out'):
+        counts = entry.setdefault(state,[0,0])
+        counts[0] += calls
+        counts[1] += obs
+assert set(phantom)=={68,528}
+for rules in phantom.values():
+    assert len(rules)==7 and all(set(r)=={'open','hidden','out'} for r in rules.values())
+data = dict(phantom=phantom, drift=drift, deals=deals, choices=choices, robots=robots, slots=slots, ids=list(orgs),models=models,funds=funds,edges=edges)
 (ROOT/'docs/atlas-data.js').write_text('const atlasData = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')

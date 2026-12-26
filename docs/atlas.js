@@ -203,6 +203,11 @@ const pathways = {
     'A contrastive objective separates matching and competing templates. The tracker searches over several keyframes after losing the patch.',
     'On SurgT the tracker beat CoTracker3 on box overlap (0.721 vs 0.715), yet had larger center error (1.09% vs 0.64% of the frame diagonal). Long gaps were mainly synthetic.',
     'The similarity cutoff of 0.7 is a decision rule. To measure reliability, count alarms during absence and wrong identities on the first accepted return.'],
+  phantom:['When should tracking stop?', 'PE4 · Simulated optical phantom · No model',[],
+    'A textured patch moves independently across a moving background. Simulator coordinates supply its position and visibility. The reader gets only the starting point and image intensities.',
+    'Using 32 development layouts, we set a common cutoff or separate short and long cutoffs. The two rules each accepted 48 of 64 endpoints. No model weights changed.',
+    'Matching cutoffs by duration raised long-clip coverage by 17.19 percentage points. On short clips coverage fell from 64 to 50 of 64. The matched rule failed both visibility tests.',
+    'A tracker can follow background motion despite losing the patch. Test false calls during occlusion and departure separately. A call after reopening does not confirm identity.'],
   drift:['Short shifts or one long shift?','PE2 + PE3 · Porcine video · Three sessions',['S168','S169'],
     'We used three left-camera clips from the 2024 STIR challenge. This separate release shares the earlier study’s data family. No training or animal-level independence claim.',
     'Starting at the pooled mask center, add global shifts every five frames and include the last frame. Compare with one direct shift and with holding still.',
@@ -215,6 +220,8 @@ const pathways = {
     'We never matched individual points. A center can stay fixed while points trade places. The labels cannot score visibility between endpoints, wrong identities or time to return.']
 };
 function showPathway(key){
+  $('#phantom').hidden = key!=='phantom';
+  if(key==='phantom') showPhantom();
   $('#drift').hidden = key!=='drift';
   if(key==='drift') showDrift();
   const selected = Object.hasOwn(pathways,key);
@@ -231,7 +238,7 @@ function showPathway(key){
       const content = selected ? stages.map((label,k)=>'<dt>'+label+'</dt><dd>'+esc(body[k])+'</dd>').join('')
         : '<dt>'+title+'</dt><dd>'+esc(body[i])+'</dd>';
       return '<section><div><span>'+esc(kind)+'</span></div><dl>'+content+
-        '</dl><div class="refs">'+refs(links)+'</div></section>';
+        '</dl><div class="refs">'+(slug==='phantom' ? '<a href="#models/drift">Earlier motion study</a>' : refs(links))+'</div></section>';
     }).join('');
   }
   pick.onchange = display;
@@ -282,5 +289,29 @@ function showDrift(){
   }
   clip.value = '11';
   clip.onchange = draw;
+  draw();
+}
+
+function showPhantom(){
+  const length = $('#ph-length');
+  const policy = $('#ph-policy');
+  function draw(){
+    const data = atlasData.phantom[length.value];
+    function bar(rule,label,key){
+      const [calls,total,error] = data[rule][key];
+      const pct = 100*calls/total;
+      const note = key!=='open' ? '' : error===null ? ' · No accepted error' :
+        ' · '+error.toFixed(2)+' px mean error';
+      return '<div class="ph-row"><span>'+esc(label)+'</span><strong>'+calls+'/'+total+
+        ' ('+pct.toFixed(1)+'%)'+note+'</strong><div aria-hidden="true"><i style="width:'+pct+'%"></i></div></div>';
+    }
+    const groups = [['open','Open endpoints answered'],['hidden','False calls behind shutter'],['out','False calls after departure']];
+    $('#ph-output').innerHTML = groups.map(([key,title])=>
+      '<div class="ph-group"><h4>'+title+'</h4>'+bar('matched','Duration-matched',key)+
+      bar(policy.value,policy.selectedOptions[0].textContent,key)+'</div>').join('');
+  }
+  length.value = '528';
+  policy.value = 'pool';
+  length.onchange = policy.onchange = draw;
   draw();
 }
