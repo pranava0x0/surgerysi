@@ -20,3 +20,5 @@ SG018,S130;S155,same_project,Paper and pinned annotation release,source_overlap_
 SG019,S152;S156,same_project,PFUS1 article and Zenodo v1 deposit. Deposit license applies to the dataset.,counts_conflict
 SG020,S160;S026;S153,pretraining_exposure,Listed AutoLaparo counts 25 versus 21. Operation identity unverified.,counts_conflict
 SG021,S166;S167,same_project,STIRC2025 deposit and benchmark paper,same_release
+SG022,S168;S169,same_project,STIRC2024 deposit and benchmark paper,same_release
+SG023,S166;S167;S168;S169,shared_acquisition_family,Separate STIR releases. PE1 and PE2 selected members differ in bytes. Animal and sequence crosswalk unavailable.,overlap_unknown
