@@ -1,0 +1,18 @@
+{
+  "calibration": [
+    732101,
+    732124
+  ],
+  "cutoffs": {
+    "fixed": 14.850073,
+    "stabilized": 2.247317,
+    "two_tick": 3.668663
+  },
+  "evaluation": [
+    854901,
+    854932
+  ],
+  "plan_sha256": "3525c9a11d60ba45e97e2d7ff9f953f0912730ff219836aed8f8b1172c1b5ca6",
+  "program_sha256": "a058bf151a8a8e5e2ef03e9e7e3ebba1ef866b5789e0a5c101430709a154fa59",
+  "visible_per_reader": 8448
+}

@@ -5,6 +5,7 @@ const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;'
 const arrow = '<svg><use href="#arrow"/></svg>';
 const {sources,orgs,experiment} = guideData;
 const shortTitles = {
+  S157:'Pulmonary-AV repository', S158:'Mohr study and rights', S159:'Utrecht esophagectomy study',
   S141:'Tracking paper', S142:'Zenodo record', S134:'Article record', S106:'Mitral study', S083:'SurgFormer code',
   S143:'Bypass study', S144:'LungSurg paper', S145:'LungRes80 access', S146:'Robotic atlas abstract',
   S147:'AUGS history', S148:'Prolapse terminology', S149:'Continence terminology', S150:'Zhang study',
