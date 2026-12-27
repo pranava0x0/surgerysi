@@ -15,9 +15,12 @@
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=12"></script>
+<script defer src="guide.js?v=13"></script>
 <link rel="stylesheet" href="specialties.css?v=27">
 <script defer src="specialties.js?v=17"></script>
+<link rel="stylesheet" href="phantom.css">
+<script defer src="phantom-weights.js"></script>
+<script defer src="phantom.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -44,6 +47,7 @@
 <h1>Surgical AI,<br><em>explained.</em></h1>
 <p>AI can draw an outline around an organ on screen. A surgeon can steer a robotic arm. What would it take for the robot to make its own next move?</p>
 <div class="actions"><a class="primary" href="#basics">How AI works <svg class="down"><use href="#arrow"/></svg></a><a class="link" href="#research">Read the studies <svg><use href="#arrow"/></svg></a></div>
+<a class="pm-invite" href="#memory">Try the tracking lab <svg><use href="#arrow"/></svg></a>
 </div>
 <div class="plate">
 <img src="assets/heart.webp" alt="Illustration of robotic forceps next to a human heart" width="1536" height="1024" fetchpriority="high">
@@ -101,7 +105,7 @@
 <div><div class="eyebrow">Cardiothoracic surgery</div>
 <h1>Heart <em>&amp; lung</em></h1>
 <p class="lead">Can a tracker find the same structure after it disappears? Start with the operations behind the frames.</p>
-<p class="sp-status">Real studies · No footage cleared for our benchmark</p></div>
+<p class="sp-status">Real studies · No footage cleared for our benchmark</p><a class="link" href="#memory">Track a simulated rim mark →</a></div>
 <div class="ct-panel">
 <div class="sp-kicker">Congenital heart · Two records</div>
 <div class="sp-switch" role="group" aria-label="Compare cardiac records">
@@ -434,7 +438,7 @@
 <div class="ur-top"><div class="wrap">
 <div class="eyebrow">Urogynecology and Reconstructive Pelvic Surgery · URPS</div>
 <h1>Pelvic <em>support</em></h1>
-<p class="lead">Explore prolapse videos, test how motion patterns repeat in a continence simulator, or examine the evidence for pelvic floor imaging.</p>
+<p class="lead">Explore prolapse videos, test how motion patterns repeat in a continence simulator, or examine the evidence for pelvic floor imaging.</p><a class="link" href="#memory/ports">Match two simulated flashes →</a>
 <div class="sp-switch ur-switch" role="group" aria-label="Pelvic research area">
 <button aria-controls="ur-prolapse" aria-pressed="true">Prolapse</button>
 <button aria-controls="ur-continence" aria-pressed="false">Continence</button>
@@ -1010,8 +1014,48 @@ if (location.protocol==='file:') {
 </div></div>
 </div>
 </section>
+<section id="memory" class="page" hidden aria-labelledby="pm-title">
+<div class="pm-wrap">
+<div class="pm-top"><a href="#build">Build a model</a><span>PM1 · Simulation</span></div>
+<h1 id="pm-title">Which mark <em>came back?</em></h1>
+<div class="pm-modes" aria-label="Tracking question" role="group"><a href="#memory">Heart rim</a><a href="#memory/ports">Paired ports</a></div>
+<p id="pm-task"></p>
+<div class="pm-lab">
+<div>
+<div class="pm-stage">
+<svg id="pm-film" viewBox="0 0 330 116" role="img" aria-labelledby="pm-alt"></svg>
+<div class="pm-captions"><span>01 · Start</span><span>02 · Turn</span><span>03 · Return</span></div>
+</div>
+<div class="pm-dial"><label for="pm-angle">Mount</label><input type="range" id="pm-angle" min="-55" max="55" step="5" value="10"><output for="pm-angle" id="pm-deg"></output></div>
+<div class="pm-keys">
+<button id="pm-order" aria-pressed="false">Reverse order</button>
+<button id="pm-light" aria-pressed="false">Flip lamp</button>
+<button id="pm-glare" aria-pressed="false">Add glare</button>
+<button id="pm-turn" aria-pressed="false">Hidden U-turn</button>
+</div>
+</div>
+<div class="pm-side">
+<div id="pm-live" role="status" aria-atomic="true">
+<div class="pm-line"><span>Paired training</span><b id="pm-read"></b></div>
+<div class="pm-line"><span>Geometry rule</span><b id="pm-geo"></b></div>
+<div class="pm-line"><span>Actual path</span><b id="pm-truth"></b></div>
+<p id="pm-explain"></p>
+</div>
+<details><summary>Compare training</summary>
+<div class="pm-line"><span>Biased lamp</span><b id="pm-bias"></b></div>
+<div class="pm-line"><span>Last view only</span><b id="pm-last"></b></div>
+<div id="pm-bars"></div><p id="pm-score"></p><p>One model saw a lamp that usually gave away the turn. Its twin saw each turn under both lamps. Flip the lamp to test the shortcut. The readers use white pixels and lamp position. Gold rings mark the question.</p></details>
+<details><summary>What failed on 256 test layouts?</summary>
+<p>With a misleading lamp, both temporal models scored 512/512 when forced. Under tilt plus glare, the paired model answered 0/1,024. Geometry got 976/1,024 right.</p>
+<p>Give each film two opposite hidden paths and even a confident tracker gets half wrong. These are abstract objects. No anatomy or surgical video was tested.</p>
+<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/phantom-memory.md">Read the experiment ↗</a></details>
+<a id="pm-return" href="#cardiothoracic/adult"></a>
+</div>
+</div>
+</div>
+</section>
 <section id="build" class="page wrap inner" hidden>
-<div class="eyebrow">Build a model</div><h1>How does AI <em>spot scissors?</em></h1>
+<div class="eyebrow">Build a model</div><h1>How does AI <em>spot scissors?</em></h1><a class="link" href="#memory">Try the tracking lab →</a>
 <p class="lead">Suppose you photograph surgical scissors on a blue towel and every other instrument on a white one. An AI model could get every photo right just by checking the color of the towel.</p>
 <div class="section split"><div><h2>What happens if you swap the towels?</h2><p>Put the scissors on white and a pair of tweezers on blue. If the model now calls the tweezers “scissors,” it may be relying on the background.</p><p>You can run this experiment at home with a phone, a laptop and household tools.</p><a href="#experiment" class="link">Check for repeated videos <svg><use href="#arrow"/></svg></a></div>
 <div class="steps">
