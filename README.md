@@ -38,6 +38,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [SC1 sling simulator audit](reports/sling-clusters.md) asks whether a motion pattern recurs across people. Open [Urogynecology](https://pranava0x0.github.io/surgerysi/#urogynecology) and choose **Continence** to test different ways the same published cluster totals could arise.
 
+[TB1 thoracic phase audit](reports/thoracic-boundaries.md) checks whether a scoring rule can credit a phase missing from a prediction. Open [Cardiothoracic](https://pranava0x0.github.io/surgerysi/#cardiothoracic) and choose **Thoracic VATS** to compare two mirrored omissions.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)

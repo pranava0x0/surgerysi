@@ -118,3 +118,74 @@ function showSlingClusters() {
 }
 document.getElementById('sc-study').addEventListener('change', showSlingClusters);
 showSlingClusters();
+
+// TB1. In this family only the middle positions can be wrong.
+// The outgoing boundary takes precedence wherever both windows cover a frame.
+const tbWidth = document.getElementById('tb-width');
+const tbSwitch = document.getElementById('tb-switch');
+const tbMethods = {
+  strict: 'Every raw prediction stands. Neither trace contains B.',
+  ordered: 'In the public evaluator, the later window wins an overlap. It accepts B or C there, even where the earlier window would have accepted A.',
+  union: 'Experimental rule. Allow either window to give credit. This removes the directional preference but can hide more omissions.',
+  anchored: 'Experimental rule. Allow either window only if the raw trace contains a correct B inside this run. One lucky hit could still unlock credit.'
+};
+function drawPhaseStrip(row, letters) {
+  row.replaceChildren();
+  for (const letter of letters) {
+    const cell = document.createElement('span');
+    cell.textContent = letter;
+    cell.className = 'tb-' + letter;
+    row.append(cell);
+  }
+}
+function compareBoundaries() {
+  const w = Number(tbWidth.value);
+  tbSwitch.max = String(w);
+  const q = Number(tbSwitch.value);
+  const rule = document.querySelector('#tb-rule input:checked').value;
+  document.getElementById('tb-length').textContent = w + (w === 1 ? ' frame' : ' frames');
+  document.getElementById('tb-count').textContent = q + ' of ' + w;
+  document.getElementById('tb-explain').textContent = tbMethods[rule];
+  drawPhaseStrip(document.getElementById('tb-reference'), 'A' + 'B'.repeat(w) + 'C');
+  const traces = document.getElementById('tb-traces');
+  traces.replaceChildren();
+  const counts = [q, w-q].map((cut, index) => {
+    const inside = 'A'.repeat(cut) + 'C'.repeat(w-cut);
+    const result = Array.from(inside, (letter, i) => {
+      if (rule === 'strict' || rule === 'anchored') return letter;
+      const entry = i < 5;
+      const exit = i >= w-5;
+      if (exit && letter === 'C') return 'B';
+      if (entry && letter === 'A' && (!exit || rule === 'union')) return 'B';
+      return letter;
+    });
+    const credited = result.filter(x => x === 'B').length;
+    const title = document.createElement('div');
+    title.className = 'tb-key';
+    const score = document.createElement('span');
+    score.textContent = credited + ' / ' + w + ' B frames credited';
+    title.append(index ? 'Mirror' : 'First', score);
+    traces.append(title);
+    for (const [label, middle] of [['Raw', inside], ['Scored', result.join('')]]) {
+      const name = document.createElement('div');
+      name.className = 'tb-label';
+      name.textContent = label;
+      const row = document.createElement('div');
+      row.className = 'tb-strip';
+      drawPhaseStrip(row, 'A' + middle + 'C');
+      traces.append(name, row);
+    }
+    return credited;
+  });
+  document.getElementById('tb-preview').textContent =
+    `B frames credited · First ${counts[0]}/${w} · Mirror ${counts[1]}/${w}`;
+  const gap = Math.abs(counts[0]-counts[1]);
+  const difference = gap ? 'The scores differ by ' + gap + (gap === 1 ? ' frame.' : ' frames.')
+    : q === w-q ? 'The two switch positions coincide.' : 'Both traces get equal credit.';
+  document.getElementById('tb-reading').textContent =
+    difference + ' The predictions still contain zero B frames. Only the scoring rule can add them here.';
+}
+tbWidth.addEventListener('input', compareBoundaries);
+tbSwitch.addEventListener('input', compareBoundaries);
+document.getElementById('tb-rule').addEventListener('change', compareBoundaries);
+compareBoundaries();
