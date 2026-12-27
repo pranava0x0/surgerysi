@@ -1,0 +1,547 @@
+{
+  "hashes": {
+    "imaging-clock-plan.md": "1038883d5c3d0eb2ee8905e89754c2200e61deb21c9d88477827e48648e95790",
+    "imaging-pilot.json": "cde917b9f1c229b6e66356d52f2bc2c577b7b21fd0c29dc9663ae30d61144edf",
+    "imaging-phantom.js": "7f3c7e34dfafa40b8e79e9eb9dd296f9d1f68fca2c1bb2e13f52990250afbeb7",
+    "imaging-witness.js": "2547679da361ac871db6fc4a5622363c637ca14061d0c0a9cb7ae4912cf25797",
+    "imaging-clock.cjs": "7b95615f667ab8f2621ad74b06b9520b5b560a46e34641c5762091fc4a1f9e8d"
+  },
+  "paired": 128,
+  "observations": "47f4c92cb74224e1ca30a936071f12dd23fe24ef022c39947e43cb257d686801",
+  "conditions": {
+    "ordinary": {
+      "images": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "seven": {
+        "sync": {
+          "accepted": 121,
+          "wrong": 0,
+          "withheld": 7
+        },
+        "other": {
+          "accepted": 28,
+          "wrong": 28,
+          "withheld": 100
+        },
+        "joint": 93
+      },
+      "dual": {
+        "sync": {
+          "accepted": 112,
+          "wrong": 0,
+          "withheld": 16
+        },
+        "other": {
+          "accepted": 2,
+          "wrong": 2,
+          "withheld": 126
+        },
+        "joint": 110
+      },
+      "receipt": {
+        "sync": {
+          "accepted": 112,
+          "wrong": 0,
+          "withheld": 16
+        },
+        "other": {
+          "accepted": 112,
+          "wrong": 112,
+          "withheld": 16
+        },
+        "joint": 0
+      },
+      "abstain": {
+        "sync": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 0
+      },
+      "contrast": {
+        "delta": 17,
+        "won": 24,
+        "lost": 7,
+        "interval": [
+          7,
+          28
+        ],
+        "pass": true
+      }
+    },
+    "stress": {
+      "images": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "seven": {
+        "sync": {
+          "accepted": 52,
+          "wrong": 0,
+          "withheld": 76
+        },
+        "other": {
+          "accepted": 27,
+          "wrong": 27,
+          "withheld": 101
+        },
+        "joint": 36
+      },
+      "dual": {
+        "sync": {
+          "accepted": 22,
+          "wrong": 0,
+          "withheld": 106
+        },
+        "other": {
+          "accepted": 2,
+          "wrong": 2,
+          "withheld": 126
+        },
+        "joint": 22
+      },
+      "receipt": {
+        "sync": {
+          "accepted": 22,
+          "wrong": 0,
+          "withheld": 106
+        },
+        "other": {
+          "accepted": 22,
+          "wrong": 22,
+          "withheld": 106
+        },
+        "joint": 0
+      },
+      "abstain": {
+        "sync": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 0
+      },
+      "contrast": {
+        "delta": -14,
+        "won": 5,
+        "lost": 19,
+        "interval": [
+          -24,
+          -5
+        ],
+        "pass": false
+      }
+    },
+    "simultaneousSignError": {
+      "images": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "seven": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "dual": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "receipt": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "abstain": {
+        "sync": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 0
+      },
+      "contrast": {
+        "delta": 0,
+        "won": 0,
+        "lost": 0,
+        "interval": [
+          0,
+          0
+        ]
+      }
+    },
+    "lag7": {
+      "images": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "seven": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "dual": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 128
+      },
+      "receipt": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "abstain": {
+        "sync": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 0
+      },
+      "contrast": {
+        "delta": 128,
+        "won": 128,
+        "lost": 0,
+        "interval": [
+          128,
+          128
+        ]
+      }
+    },
+    "lag11": {
+      "images": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "seven": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 128
+      },
+      "dual": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 128
+      },
+      "receipt": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "abstain": {
+        "sync": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 0
+      },
+      "contrast": {
+        "delta": 0,
+        "won": 0,
+        "lost": 0,
+        "interval": [
+          0,
+          0
+        ]
+      }
+    },
+    "lag21": {
+      "images": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "seven": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "dual": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 25,
+          "wrong": 25,
+          "withheld": 103
+        },
+        "joint": 103
+      },
+      "receipt": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "abstain": {
+        "sync": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 0
+      },
+      "contrast": {
+        "delta": 103,
+        "won": 103,
+        "lost": 0,
+        "interval": [
+          94,
+          112
+        ]
+      }
+    },
+    "lag77": {
+      "images": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "seven": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "dual": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "receipt": {
+        "sync": {
+          "accepted": 128,
+          "wrong": 0,
+          "withheld": 0
+        },
+        "other": {
+          "accepted": 128,
+          "wrong": 128,
+          "withheld": 0
+        },
+        "joint": 0
+      },
+      "abstain": {
+        "sync": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "other": {
+          "accepted": 0,
+          "wrong": 0,
+          "withheld": 128
+        },
+        "joint": 0
+      },
+      "contrast": {
+        "delta": 0,
+        "won": 0,
+        "lost": 0,
+        "interval": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

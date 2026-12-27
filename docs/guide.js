@@ -207,7 +207,7 @@ function route(){
   const atlas=['organizations','directory','models','funding'].includes(view);
   const panel=specialtyRoutes.get(id);
   const lab=view==='memory' || view==='glimpse';
-  const target=lab?$('#'+view):panel?panel.closest('.page'):view==='experiments'?$('#experiments'):atlas?$('#organizations'):id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
+  const target=(lab||view==='imaging')?$('#'+view):panel?panel.closest('.page'):view==='experiments'?$('#experiments'):atlas?$('#organizations'):id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
   all('.page').forEach(page=>page.hidden=page!==target);
   if(atlas) showAtlas(view,key);
   if(view==='experiments') showResults(key);
