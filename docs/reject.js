@@ -15,9 +15,9 @@
     el('bars').innerHTML=neg.map((n,i)=>
       '<div class="rr-row"><span>'+['Unrelated','One rim changed','Beyond range'][i]+'</span><b>'+n+'</b></div>'+
       '<div class="rr-track"><i style="width:'+n/3.2+'%"></i></div>').join('')
-    const risk=calls?(wrong*100/calls).toFixed(1)+'% error among answers.':'No answers. Error rate undefined.'
-    el('note').textContent=matched?'Retrospective only. Selecting 256 valid-pair answers changes which invalid pairs pass. '+risk:
-      'Frozen before testing. '+risk
+    const risk=calls?(wrong*100/calls).toFixed(1)+'% error among answers.':'The error rate is undefined because the reader gave no answers.'
+    el('note').textContent=matched?'Retrospective selection of 256 valid-pair answers changes which invalid pairs pass. '+risk:
+      'We fixed the cutoff before testing. '+risk
     const methodText={
       learned:'The trained network scores the best proposed match.',
       robust:'The physics rule checks the weaker rim and the strongest rival, even beyond the allowed range.',
@@ -28,7 +28,7 @@
       base:'Both sensors use the original response patterns.',
       gain:'Individual bands change strength without a calibration update.',
       new:'The new sensor equations are supplied. Choose stale to keep the same pixels but use the old equations.',
-      stale:'Same new pixels, old sensor equations. Choose updated to restore the correct equations.'
+      stale:'The reader applies old equations to the new sensor images. Select updated to use the current equations.'
     }[sensor]
     el('context').textContent=methodText+' '+sensorText
   }

@@ -65,9 +65,9 @@
       if (a.hash === location.hash) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
-    set('title', ports ? 'Same port or different?' : 'Which mark came back?');
-    set('task', ports ? 'Urogynecology · Do both gold flashes come from one port? The view turns behind a screen.'
-      : 'Cardiothoracic · Follow the gold rim mark. Does it return above or below after the screen?');
+    set('title', ports ? 'Identifying the source port' : 'Heart rim tracking');
+    set('task', ports ? 'The view rotates behind a screen. Do both gold flashes come from one port?'
+      : 'Follow the gold rim mark. Does it return above or below after the screen?');
     set('return', ports ? 'See urogynecology evidence →' : 'See adult heart evidence →');
     item('return').href = ports ? '#urogynecology' : '#cardiothoracic/adult';
     const sign = pressed('order') ? -1 : 1;
@@ -101,9 +101,9 @@
     set('score', 'The line marks each model’s cutoff from separate layouts. Below it the model says “Unsure”.');
     set('geo', answer(geo));
     set('truth', answer(truth));
-    set('explain', hidden ? 'The truth flipped. No observed pixel changed. Neither reader can see the hidden U-turn.'
+    set('explain', hidden ? 'The hidden U-turn reverses the correct answer without changing any pixel the readers can see.'
       : glare ? 'Glare adds a third bright spot. Try tilting the mount to 45°.'
-      : 'Try a hidden U-turn. Can the readers tell when the path changes behind the screen?');
+      : 'Enable the hidden U-turn to compare each prediction with the new path.');
   }
   for (const key of ['order','light','glare','turn']) {
     item(key).onclick = () => {
