@@ -1,5 +1,6 @@
 """Local guide specialty routes, controls, keyboard, contrast and source targets."""
 import csv
+from fractions import Fraction
 from collections import Counter
 import json
 from pathlib import Path
@@ -11,6 +12,7 @@ url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
 flow = json.loads((root / 'reports/flow-pairing-receipt.json').read_text())['test']
+airflow = json.loads((root / 'reports/reverse-airflow-receipt.json').read_text())['readers']
 mesh = json.loads((root / 'reports/mesh-interaction-receipt.json').read_text())
 mesh_cells = json.loads((root / 'reports/mesh-interaction-input.json').read_text())
 mitral = json.loads((root / 'reports/mitral-reference-receipt.json').read_text())['results']
@@ -321,6 +323,23 @@ with sync_playwright() as runtime:
                 assert (sa.count('B'),sb.count('B')) == (expected[q],expected[w-q])
                 assert f'First {expected[q]}/{w} · Mirror {expected[w-q]}/{w}' in preview
             check_view()
+        assert page.url.endswith('#cardiothoracic/thorax')
+        assert page.is_visible('#ra-study a[data-study="reverse-airflow"]')
+        assert 'twelfth row' in page.inner_text('#ra-study')
+        choice = page.locator('#ra-weight')
+        assert choice.input_value() == 'balanced'
+        choice.press('m')
+        assert choice.input_value() == 'macro'
+        for score, lead in [('macro','Vacuum level'), ('balanced','Duration')]:
+            choice.select_option(score)
+            assert page.inner_text('#ra-winner').startswith(lead + ' leads')
+            keys = ('duration','level','order','reverse')
+            scores = [100*float(Fraction(airflow[r][score])) for r in keys]
+            assert page.locator('#ra-scores b').all_text_contents() == [f'{v:.1f}%' for v in scores]
+            bars = page.locator('#ra-scores i').evaluate_all('a=>a.map(b=>parseFloat(b.style.width))')
+            assert len(bars) == 4 and all(abs(v-b) < .001 for v,b in zip(scores,bars))
+            assert ('sole scored row' in page.inner_text('#ra-why')) == (score == 'macro')
+            check_view()
         panel('ct-robot', 'Five teaching videos')
         assert '1,504 frames' in page.inner_text('#ct-robot')
         panel('ct-congenital', 'right ventricle')
@@ -529,7 +548,8 @@ with sync_playwright() as runtime:
         page.wait_for_selector('#urogynecology')
         page.reload()
         page.wait_for_selector('#ur-prolapse')
-        for route, name in [('urogynecology/prolapse', 'ur-prolapse'),
+        for route, name in [('cardiothoracic/thorax', 'ct-thorax'),
+                            ('urogynecology/prolapse', 'ur-prolapse'),
                             ('cardiothoracic/adult', 'ct-adult'), ('urogynecology/continence', 'ur-continence')]:
             page.goto(url + '#' + route)
             page.reload()
