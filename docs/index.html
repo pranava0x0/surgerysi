@@ -40,6 +40,9 @@
 <link rel="stylesheet" href="reject.css">
 <script defer src="reject-data.js"></script>
 <script defer src="reject.js"></script>
+<link rel="stylesheet" href="sync.css">
+<script defer src="sync-data.js"></script>
+<script defer src="sync.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -153,6 +156,26 @@
 <p>Each rim has 40 sectors and eight radial bins. Color shows measured intensity. Switch on Features to compare the reader’s channels before correlation. Bright bands show positive values and dark bands show negative values. Learned has four channels. Inverse and Phase share the same two. The inner ring stays still. Toggle alignment to move the outer echo from the supplied order into the leading fit. The labels name that proposed pairing, even if the reader abstains. Each bar shows the positive part of the best correlation for one offset over both pairings and directions. Equal peaks can also occur within a single bar.</p>
 <p>Learned fits two small projections. Inverse uses the known sensor equations. Phase uses the same inverse but normalizes frequency amplitudes. All search offsets from −8 to +8. The evidence score is the smaller of the best correlation and three times its lead over second place. Each reader has its own cutoff. This score is not a probability.</p>
 <p>Try Phase on pair 7, then compare Learned. Switch to Unrelated to break correspondence entirely. Practice pairs are separate from the test. These are abstract circular patterns inspired by a valve rim.</p></details>
+<details id="rs-study"><summary>Can a moving rim reveal a delay?</summary>
+<p>Six frames, two sensors. Move the echo one tick late. Its average stays the same. Can a reader tell the timing changed?</p>
+<div class="rs-panel">
+<div class="rs-toggle" role="group" aria-label="Practice timing">
+<button data-sync="sync" aria-pressed="true">In sync</button>
+<button data-sync="late" aria-pressed="false">Tick late</button>
+<button data-sync="still" aria-pressed="false">Frozen</button>
+</div>
+<div class="rs-strip" aria-hidden="true">
+<div>Reference</div><canvas id="rs-ref" width="900" height="150"></canvas>
+<div>Echo</div><canvas id="rs-echo" width="900" height="150"></canvas>
+</div>
+<div id="rs-status" role="status" aria-atomic="true">
+<div id="rs-note"></div>
+<div id="rs-answers"></div>
+</div>
+</div>
+<p>Recorded decisions on a separate practice movie. Both rings were scored. One channel of one ring is shown in a common orientation. Frame numbers are for display only. Scores have separate cutoffs.</p>
+<p>With the original sensors, the analytical timing rule caught all 240 delays but accepted 13 pairs with one unrelated rim, one above the limit. A learned rule answered 235 of 240 valid pairs correctly and withheld the rest. It rejected all four kinds of mismatch. With stale sensor equations it withheld every valid pair.</p>
+<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/ring-sync.md">See RP3 results and limits ↗</a></details>
 <details id="rr-study"><summary>What does saying “unknown” cost?</summary>
 <p>In a new synthetic test, a small network learned when to reject a proposed alignment. No reader met all the requirements. Explore the recorded counts below.</p>
 <div class="rr-options">
