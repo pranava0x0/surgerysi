@@ -8,6 +8,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 ## Imaging lab
 
+[Look inside two identical outlines](https://pranava0x0.github.io/surgerysi/#imaging/inside). Switch between pixels and learned features, reverse the scan or shift it eight columns. [EE2](reports/internal-echo.md) answered 90% of synthetic comparisons with unknown direction and made 66 errors in 152 answers after displacement.
+
 [Match a projection to an echo](https://pranava0x0.github.io/surgerysi/#imaging/match) with two small image encoders trained here. Reverse the echo axis to expose a confident mistake. [EE1 training and evaluation](reports/echo-encoder.md) includes a width-based shortcut check and separate exposure-index controls.
 
 [Compare two timing signals](https://pranava0x0.github.io/surgerysi/#imaging) or [slide through hidden depth](https://pranava0x0.github.io/surgerysi/#imaging/depth). Explore [heart motion](https://pranava0x0.github.io/surgerysi/#imaging/heart) and [pelvic plane selection](https://pranava0x0.github.io/surgerysi/#imaging/pelvis) with original geometric diagrams. [Imaging review and pilot](reports/imaging.md) · [IC1 timing experiment and replay](reports/imaging-clock.md) · [59 source readings](reports/imaging-sources.jsonl), separate from the core source count. No patient images or real-device tests.
