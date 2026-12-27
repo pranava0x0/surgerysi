@@ -589,3 +589,20 @@
 #ra-scores div:nth-child(2) i{background:#ffc989}
 #ra-scores div:nth-child(n+3) i{background:repeating-linear-gradient(125deg,#dae6f6 0 5px,transparent 5px 8px)}
 #ra-study #ra-why{border-top:1px solid #7894ad;margin:18px 0 0;padding-top:12px;color:#eef6ff;font-size:16px;line-height:1.5}
+
+/* BT1 · aggregate policy means on a shared 0–4 mm scale */
+#bt-study{margin:28px 0;padding-bottom:24px;border-bottom:1px solid #92acca}
+.bt-panel{background:#edf3fa;color:#142f50;padding:clamp(12px,3vw,28px);margin:20px 0;font-size:16px}
+.bt-panel label{font-weight:650}
+#bt-pool{display:block;width:100%;font:inherit;color:inherit;background:white;border:1px solid #526e8b;min-height:44px;margin-top:6px;padding:6px;scroll-margin-top:100px}
+.bt-toggle{display:flex;align-items:center;gap:9px;min-height:52px}
+#bt-peek{flex:none;width:19px;height:19px;accent-color:#154e9d;margin:0}
+#bt-summary{display:block;border-top:1px solid #94abc2;padding-top:16px;font:600 clamp(20px,2vw,26px)/1.22 Georgia,serif}
+#bt-study #bt-warning{font-size:16px;line-height:1.5;color:inherit;margin:8px 0 20px}
+.bt-key{font-weight:650}
+#bt-rows{margin:10px 0;padding:0;list-style:none}
+#bt-rows li{display:grid;grid-template-columns:1fr auto;gap:7px;padding:10px 0;font-size:16px;font-variant-numeric:tabular-nums}
+#bt-rows span{grid-column:1/-1;background:#d1dfed}
+#bt-rows i{display:block;height:12px;background:#154e9d}
+#bt-rows li+li i{background:#882e51}
+#bt-study .bt-caption{font-size:15px;line-height:1.5;margin:10px 0 0;color:inherit}

@@ -12,6 +12,7 @@ url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
 flow = json.loads((root / 'reports/flow-pairing-receipt.json').read_text())['test']
+bronch = json.loads((root / 'reports/bronchoscopy-transfer-receipt.json').read_text())
 airflow = json.loads((root / 'reports/reverse-airflow-receipt.json').read_text())['readers']
 mesh = json.loads((root / 'reports/mesh-interaction-receipt.json').read_text())
 mesh_cells = json.loads((root / 'reports/mesh-interaction-input.json').read_text())
@@ -280,6 +281,35 @@ with sync_playwright() as runtime:
                                               'correct' if d['prediction']==d['label'] else 'wrong')
                 check_view()
         panel('ct-thorax', '269,806')
+        assert page.is_visible('#bt-study a[data-study="bronchoscopy-transfer"]')
+        assert '74 of 144' in page.inner_text('#bt-study')
+        pool, peek = page.locator('#bt-pool'), page.locator('#bt-peek')
+        assert 'full benchmark' in page.inner_text('#bt-study')
+        assert 'recording order' in page.inner_text('#bt-study')
+        assert pool.input_value() == 'primary' and not peek.is_checked()
+        pool.press('l')
+        assert pool.input_value() == 'restricted'
+        for mode in ('restricted','primary'):
+            pool.select_option(mode)
+            for policy in ('hindsight','first'):
+                peek.press('Space')
+                assert peek.is_checked() == (policy == 'hindsight')
+                score = bronch[mode]
+                gain = score['excess']['default'] - score['excess'][policy]
+                direction = 'more' if gain < 0 else 'less'
+                assert page.inner_text('#bt-summary') == f'{abs(gain):.2f} mm {direction} error on average'
+                assert ('Hindsight' in page.inner_text('#bt-warning')) == peek.is_checked()
+                rows = page.locator('#bt-rows li')
+                assert rows.count() == 2
+                expected = [score['excess'][name] for name in ('default',policy)]
+                assert page.locator('#bt-rows b').all_text_contents() == [f'{v:.3f}' for v in expected]
+                assert 'six other series' in rows.first.inner_text()
+                label = 'scoring answers' if peek.is_checked() else 'part 0'
+                assert label in rows.last.inner_text()
+                bars = page.locator('#bt-rows i').evaluate_all('a=>a.map(b=>parseFloat(b.style.width))')
+                assert len(bars) == 2 and all(0 <= b <= 100 and abs(25*v-b) < .001
+                                             for b,v in zip(bars,expected))
+                check_view()
         assert 'Pulmonary-AV' in page.inner_text('#ct-thorax')
         assert page.is_visible('#tb-study a[data-study="thoracic-boundaries"]')
         assert 'First 4/4 · Mirror 0/4' in page.inner_text('#tb-preview')

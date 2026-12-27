@@ -598,3 +598,38 @@ function weighAirflow() {
 }
 raWeight.addEventListener('change', weighAirflow);
 weighAirflow();
+
+// BT1 · mean excess error across all seven series, in mm.
+const btMeans = {
+  primary: {default: 2.024, first: 3.568, hindsight: 0.380},
+  restricted: {default: 0.383, first: 1.045, hindsight: 0.121}
+};
+const btPool = document.getElementById('bt-pool');
+const btPeek = document.getElementById('bt-peek');
+function showTrackerChoices() {
+  const means = btMeans[btPool.value];
+  const category = btPeek.checked ? 'hindsight' : 'first';
+  const label = btPeek.checked ? 'Using scoring answers' : 'Using part 0';
+  const list = document.getElementById('bt-rows');
+  list.replaceChildren();
+  for (const [name, error] of [['Using six other series', means.default], [label, means[category]]]) {
+    const item = document.createElement('li');
+    const value = document.createElement('b');
+    value.textContent = error.toFixed(3);
+    const line = document.createElement('span');
+    const mark = document.createElement('i');
+    mark.style.width = (error * 25) + '%';
+    line.append(mark);
+    item.append(name, value, line);
+    list.append(item);
+  }
+  const gain = means.default - means[category];
+  document.getElementById('bt-summary').textContent = Math.abs(gain).toFixed(2) +
+    ' mm ' + (gain < 0 ? 'more' : 'less') + ' error on average';
+  document.getElementById('bt-warning').textContent = btPeek.checked ?
+    'Hindsight control. The selector gets the same answers it is scored on.' :
+    'The part 0 choice uses a reference measurement from the same numbered series.';
+}
+btPool.addEventListener('change', showTrackerChoices);
+btPeek.addEventListener('change', showTrackerChoices);
+showTrackerChoices();
