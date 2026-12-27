@@ -27,13 +27,16 @@
 <link rel="stylesheet" href="imaging.css">
 <script defer src="imaging-phantom.js"></script>
 <script defer src="imaging-witness.js"></script>
-<script defer src="imaging.js?v=3"></script>
+<script defer src="imaging.js?v=4"></script>
 <link rel="stylesheet" href="echo.css">
 <script defer src="echo-weights.js"></script>
 <script defer src="echo.js"></script>
 <link rel="stylesheet" href="internal.css">
 <script defer src="internal-weights.js"></script>
 <script defer src="internal.js"></script>
+<link rel="stylesheet" href="ring.css">
+<script defer src="ring-weights.js"></script>
+<script defer src="ring.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -116,7 +119,41 @@
 <div class="im-wrap">
 <div class="im-head"><h1 id="im-title">Imaging <em>lab</em></h1><span>Radiology × surgery<br>Geometric simulation</span></div>
 <div class="im-tabs" role="group" aria-label="Imaging labs">
-<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/match">Match</a><a href="#imaging/inside">Inside</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/match">Match</a><a href="#imaging/inside">Inside</a><a href="#imaging/rings">Rings</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+</div>
+<div id="im-rings" hidden>
+<h2>Two rings. One rotation.</h2>
+<p class="im-lead">Can one turn and direction align both synthetic rims?</p>
+<div class="rp-grid">
+<div class="rp-instrument">
+<div class="rp-line"><span id="rp-name"></span><button id="rp-map" aria-pressed="false">Features</button><button id="rp-next">Next pair →</button></div>
+<div class="rp-discs">
+<canvas id="rp-one" width="480" height="480" role="img" aria-label="First rim and proposed partner"></canvas>
+<canvas id="rp-two" width="480" height="480" role="img" aria-label="Second rim and proposed partner"></canvas>
+</div>
+<div class="rp-legend"><span>Inner · reference</span><span>Outer · echo</span></div>
+<div class="rp-line"><span id="rp-peak">Best fit per shift</span><button id="rp-align" aria-pressed="true">Align echoes</button></div>
+<div id="rp-bars" aria-hidden="true"></div>
+<div class="rp-line rp-scale"><span>−8</span><span>0</span><span>+8</span></div>
+</div>
+<div>
+<div class="rp-readers" role="group" aria-label="Reader">
+<button data-rp="learned" aria-pressed="true">Learned</button><button data-rp="known" aria-pressed="false">Inverse</button><button data-rp="phase" aria-pressed="false">Phase</button>
+</div>
+<div class="rp-line"><label for="rp-shift">Offset <output id="rp-value" for="rp-shift"></output></label><input id="rp-shift" type="range" min="-15" max="15" step="1" value="-6"></div>
+<div class="rp-line"><button id="rp-flip" aria-pressed="false">Reverse</button>
+<select id="rp-case" aria-label="Match condition"><option value="ordinary">Same pair</option><option value="outside">Beyond range</option><option value="null">Unrelated</option><option value="mirror">Mirror twins</option><option value="erased">Identical echoes</option></select></div>
+<div id="rp-verdict" role="status" aria-atomic="true"><b id="rp-result"></b><div id="rp-detail"></div><div id="rp-note"></div></div>
+</div>
+</div>
+<details><summary>How to read the rings</summary>
+<p>Each rim has 40 sectors and eight radial bins. Color shows measured intensity. Switch on Features to compare the reader’s channels before correlation. Bright bands show positive values and dark bands show negative values. Learned has four channels. Inverse and Phase share the same two. The inner ring stays still. Toggle alignment to move the outer echo from the supplied order into the leading fit. The labels name that proposed pairing, even if the reader abstains. Each bar shows the positive part of the best correlation for one offset over both pairings and directions. Equal peaks can also occur within a single bar.</p>
+<p>Learned fits two small projections. Inverse uses the known sensor equations. Phase uses the same inverse but normalizes frequency amplitudes. All search offsets from −8 to +8. The evidence score is the smaller of the best correlation and three times its lead over second place. Each reader has its own cutoff. This score is not a probability.</p>
+<p>Try Phase on pair 7, then compare Learned. Switch to Unrelated to break correspondence entirely. Practice pairs are separate from the test. These are abstract circular patterns inspired by a valve rim.</p></details>
+<details><summary>Where confident answers failed</summary>
+<p>On 320 new pairs the learned reader made no errors in 315 calls. When each reader answered its highest-ranked 256, both Learned and Inverse made zero errors and Phase made ten.</p>
+<p>Learned withheld on every mirror and identical-echo pair, yet answered 146 of 320 unrelated pairs and 180 of 320 offsets outside its search range. A clear winner can still be wrong. No medical images or devices were tested.</p>
+<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/ring-pose.md">See the protocol and results ↗</a></details>
 </div>
 <div id="im-inside" hidden>
 <h2>Same outline. Different interior.</h2>

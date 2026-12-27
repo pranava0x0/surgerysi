@@ -8,6 +8,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 ## Imaging lab
 
+[Align two rims with one rotation](https://pranava0x0.github.io/surgerysi/#imaging/rings). Change the sensor offset, compare learned features with the known sensor equations, then switch to unrelated echoes. [RP1](reports/ring-pose.md) recovered all 315 poses it accepted on 320 synthetic pairs, yet answered 146 of 320 unrelated pairs.
+
 [Look inside two identical outlines](https://pranava0x0.github.io/surgerysi/#imaging/inside). Switch between pixels and learned features, reverse the scan or shift it eight columns. [EE2](reports/internal-echo.md) answered 90% of synthetic comparisons with unknown direction and made 66 errors in 152 answers after displacement.
 
 [Match a projection to an echo](https://pranava0x0.github.io/surgerysi/#imaging/match) with two small image encoders trained here. Reverse the echo axis to expose a confident mistake. [EE1 training and evaluation](reports/echo-encoder.md) includes a width-based shortcut check and separate exposure-index controls.
