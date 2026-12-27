@@ -189,3 +189,53 @@ tbWidth.addEventListener('input', compareBoundaries);
 tbSwitch.addEventListener('input', compareBoundaries);
 document.getElementById('tb-rule').addEventListener('change', compareBoundaries);
 compareBoundaries();
+
+// PX1. One illustrative layout from the fixed grid, with one-based display frames.
+const pxMotion = [0,1,2,4,6,4,2,1,0];
+const pxObserved = pxMotion.map((y,i) => i === 2 ? y + 10 : y);
+const pxFiltered = pxObserved.map((v,i,a) =>
+  [a[i-1] ?? v, v, a[i+1] ?? v].sort((x,y) => x-y)[1]);
+const pxFrame = document.getElementById('px-frame');
+const pxColumns = [];
+for (let x = -28; x <= 28; x++) {
+  const h = Math.floor(Math.sqrt(18**2 * (28**2-x**2)) / 28);
+  pxColumns.push(`M${58+x} ${27-h}h1v${2*h+1}h-1Z`);
+}
+document.getElementById('px-oval').setAttribute('d', pxColumns.join(' '));
+
+function renderPelvicPeak() {
+  const genuine = document.querySelector('#px-truth :checked').value === 'genuine';
+  const median = document.querySelector('#px-filter :checked').value === 'edge_median';
+  const truth = genuine ? pxObserved : pxMotion;
+  const estimate = median ? pxFiltered : pxObserved;
+  const t = Number(pxFrame.value)-1;
+  const X = i => 32 + 39*i;
+  const Y = v => 142 - v*10;
+  const points = a => a.map((v,i) => X(i)+','+Y(v)).join(' ');
+  const chart = [];
+  for (const y of [0,4,8,12]) {
+    chart.push(`<path d="M25 ${Y(y)}h328" stroke="#a3b4c0"/><text x="12" y="${Y(y)+5}">${y}</text>`);
+  }
+  chart.push(`<path d="M${X(t)} 9V148" stroke="#314661" stroke-dasharray="3 3" stroke-width="2"/>
+    <polyline points="${points(truth)}" fill="none" stroke="#12605e" stroke-width="5"/>
+    <polyline points="${points(estimate)}" fill="none" stroke="#792957" stroke-dasharray="6 4" stroke-width="3"/>`);
+  truth.forEach((v,i) => {
+    chart.push(`<circle cx="${X(i)}" cy="${Y(v)}" r="6" fill="white" stroke="#12605e" stroke-width="2"/>
+      <rect x="${X(i)-3.5}" y="${Y(estimate[i])-3.5}" width="7" height="7" fill="#792957"/>
+      <text x="${X(i)}" y="167">${i+1}</text>`);
+  });
+  document.getElementById('px-chart').innerHTML = chart.join('');
+  document.getElementById('px-position').textContent = (t+1) + ' of 9';
+  const sample = `True motion ${truth[t]} px · Estimate ${estimate[t]} px`;
+  document.getElementById('px-sample').textContent = sample;
+  pxFrame.setAttribute('aria-valuetext', `Frame ${t+1} of 9. ${sample}`);
+  const peak = Math.max(...truth), found = Math.max(...estimate);
+  const score = genuine ? 1 : (2*1577)/(2*1577+10);
+  document.getElementById('px-result').textContent =
+    `Frame 3 mask overlap (Dice) is ${(100*score).toFixed(2)}%. The true peak is ${peak} px at frame ${truth.indexOf(peak)+1}. The estimate peaks at ${found} px at frame ${estimate.indexOf(found)+1}.`;
+}
+for (const group of ['px-truth','px-filter']) {
+  document.getElementById(group).addEventListener('change', renderPelvicPeak);
+}
+pxFrame.addEventListener('input', renderPelvicPeak);
+renderPelvicPeak();
