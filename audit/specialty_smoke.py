@@ -10,6 +10,7 @@ root = Path(__file__).resolve().parents[1]
 url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
+edge = json.loads((root / 'reports/pelvic-edge-receipt.json').read_text())['cine']
 boundary = json.loads((root / 'reports/thoracic-boundaries-receipt.json').read_text())['results']['5']
 sling = json.loads((root / 'reports/sling-clusters-receipt.json').read_text())['signals']
 transfer = json.loads((root / "reports/mitral-transfer-receipt.json").read_text())["metrics"]
@@ -25,11 +26,18 @@ check = """() => {
    if(!e.getClientRects().length || ![...e.childNodes].some(n=>n.nodeType===3 && n.textContent.trim())) continue;
    let el=e;
    while(el && getComputedStyle(el).backgroundColor==='rgba(0, 0, 0, 0)') el=el.parentElement;
-   const a=lum(getComputedStyle(e).color), b=lum(el?getComputedStyle(el).backgroundColor:'rgb(255,255,255)');
+   const svg = e instanceof SVGTextElement ? e.ownerSVGElement : null;
+   const a=lum(svg?getComputedStyle(e).fill:getComputedStyle(e).color);
+   const b=lum(el?getComputedStyle(el).backgroundColor:'rgb(255,255,255)');
    const ratio=(Math.max(a,b)+.05)/(Math.min(a,b)+.05);
    min=Math.min(min,ratio);
-   if (ratio<4.5 || e.getBoundingClientRect().right>innerWidth+1 || e.getBoundingClientRect().left < -1 ||
-       (e.clientWidth && e.scrollWidth>e.clientWidth+1)) bad.push([e.innerText.slice(0,30),ratio]);
+   const rect=e.getBoundingClientRect();
+   // SVG text uses drawing coordinates. Check the rendered box against its viewport.
+   const box=svg && svg.getBoundingClientRect();
+   const clipped=svg ? (rect.left<box.left-1 || rect.right>box.right+1 ||
+     rect.top<box.top-1 || rect.bottom>box.bottom+1) : (e.clientWidth && e.scrollWidth>e.clientWidth+1);
+   if (ratio<4.5 || rect.right>innerWidth+1 || rect.left < -1 || clipped)
+     bad.push([e.textContent.slice(0,30),ratio]);
  }
  if(document.documentElement.scrollWidth>innerWidth) bad.push('page overflow');
  return {min,bad};
@@ -252,6 +260,48 @@ with sync_playwright() as runtime:
                     assert row.locator('strong').inner_text() == f'{shown} shared on average'
                 check_view()
         panel('ur-anatomy', 'Levator ani')
+        assert page.is_visible('#px-study a[data-study="pelvic-edge"]')
+        assert page.locator('#px-chart').bounding_box()['height'] >= 116
+        assert page.locator('#px-example svg').bounding_box()['height'] >= 110
+        assert page.locator('#px-oval').get_attribute('d').count('M') == 57
+        assert '99.68%' in page.inner_text('#px-result')
+        assert '6 px at frame 4' in page.inner_text('#px-result')
+        raw = [0,1,12,4,6,4,2,1,0]
+        filtered = [0,1,4,6,4,4,2,1,0]
+        truth = page.locator('#px-truth input:checked')
+        method = page.locator('#px-filter input:checked')
+        frame = page.locator('#px-frame')
+        frame.press('Home')
+        assert 'Frame 1 of 9' in frame.get_attribute('aria-valuetext')
+        frame.press('End')
+        assert 'Frame 9 of 9' in frame.get_attribute('aria-valuetext')
+        for case in ('bottom','genuine'):
+            if case == 'genuine':
+                truth.press('ArrowRight')
+            assert truth.input_value() == case
+            expected = raw if case == 'genuine' else [0,1,2,4,6,4,2,1,0]
+            for name, values in [('edge_median',filtered),('edge',raw)]:
+                if method.input_value() != name:
+                    method.press('ArrowRight')
+                assert method.input_value() == name
+                peak = edge[case][name]
+                same = expected.index(max(expected)) == values.index(max(values))
+                assert peak['unique' if same else 'miss'] == peak['n'] == 576
+                result = page.inner_text('#px-result')
+                assert ('100.00%' if case == 'genuine' else '99.68%') in result
+                assert f'true peak is {max(expected)} px at frame {expected.index(max(expected))+1}' in result
+                assert f'estimate peaks at {max(values)} px at frame {values.index(max(values))+1}' in result
+                points = page.locator('#px-chart polyline').evaluate_all("""els=>els.map(
+                    e=>Array.from(e.points,p=>(142-p.y)/10))""")
+                assert points == [expected,values]
+                samples = frame.evaluate("""s=>Array.from({length:9},(_,i)=>{
+                  s.value = i+1;
+                  s.dispatchEvent(new Event('input'));
+                  return s.getAttribute('aria-valuetext');
+                })""")
+                assert samples == [f'Frame {i+1} of 9. True motion {expected[i]} px · Estimate {v} px'
+                                   for i,v in enumerate(values)]
+                check_view()
         anatomy = page.inner_text('#ur-anatomy')
         assert all(s in anatomy for s in ('CC BY 4.0', '110', '111', '101', '102', 'privacy'))
         assert page.is_visible('#ur-anatomy a[href="https://zenodo.org/records/10800787#rights"]')
