@@ -423,3 +423,71 @@ function compareAorticFields() {
 }
 document.getElementById('af-study').addEventListener('change', compareAorticFields);
 compareAorticFields();
+
+// FP1 · Derived pairing decisions, Alvarez et al., Figshare 27606642 (CC BY 4.0).
+const fpPicks = {
+  carry: [5, 10, 15, 20, 25, 30, 35, 40, 15],
+  initial: [5, 10, 15, 20, 25, 30, 35, 10, 45],
+  retuned: [5, 10, 15, 20, 25, 30, 35, 35, 15],
+  reverse: [30, 10, 15, 25, 20, 30, 15, 25, 40],
+  shift: [45, 10, 25, 20, 45, 30, 15, 20, 40],
+  sorted: [5, 10, 15, 15, 15, 25, 25, 35, 45],
+  zero: [5, 10, 5, 20, 45, 5, 10, 30, 25],
+};
+const fpOffsets = [[960, -40], [-310, 20], [870, -130], [580, 750], [400, -50], [140, 530], [-970, -110], [500, -710], [610, 760]];
+const fpRules = {
+  carry: 'Find the best offset for each candidate in seconds 1–3. Keep it fixed in seconds 5–7.',
+  zero: 'Compare seconds 5–7 with the watch starting at the same file time.',
+  reverse: 'Keep the early offset but run the later watch pattern backwards.',
+  shift: 'Keep the early offset and wrap the last half second of the watch pattern around to the start.',
+  sorted: 'Keep the early offset and sort both later patterns by energy, losing their order.',
+  initial: 'Choose the strongest match in the same early window used to search for offsets.',
+  retuned: 'Choose a new offset in the later window and score that same window.'
+};
+const fpMode = document.querySelector('#fp-mode');
+const fpPair = document.querySelector('#fp-pair');
+function inspectFlowPair() {
+  const i = Number(fpPair.value), rate = (i+1)*5;
+  const [early, late] = fpOffsets[i];
+  const value = rate+' mL/s';
+  fpPair.setAttribute('aria-valuetext', value);
+  document.querySelector('#fp-setting').textContent = value;
+  document.querySelector('#fp-reading').textContent =
+    'Phone '+rate+' picked watch '+fpPicks[fpMode.value][i]+'. For the intended pair, the first window gave a watch offset of '+
+    early+' ms. The second gave '+late+' ms. Positive offsets start the watch window later.';
+  Array.from(document.querySelectorAll('#fp-matrix .fp-line')).forEach((row, index) =>
+    row.classList.toggle('fp-selected', index === i));
+}
+function showFlowPairing() {
+  const picks = fpPicks[fpMode.value];
+  const correct = picks.filter((v, i) => v === (i+1)*5).length;
+  document.querySelector('#fp-score').textContent = correct+' of 9 matched';
+  document.querySelector('#fp-rule').textContent = fpRules[fpMode.value];
+  const matrix = document.querySelector('#fp-matrix');
+  const list = document.querySelector('#fp-list');
+  matrix.replaceChildren();
+  list.replaceChildren();
+  for (let i=0; i<=9; i++) {
+    const row = document.createElement('div');
+    if (i) row.className = 'fp-line';
+    for (let j=0; j<=9; j++) {
+      const cell = document.createElement(i && j ? 'i' : 'span');
+      if (!i || !j) cell.textContent = i+j ? (i+j)*5 : '';
+      else {
+        if (i === j) cell.classList.add('fp-true');
+        if (picks[i-1] === j*5) cell.classList.add('fp-pick');
+      }
+      row.append(cell);
+    }
+    matrix.append(row);
+    if (i) {
+      const item = document.createElement('li');
+      item.textContent = 'Phone '+i*5+' picked watch '+picks[i-1]+(picks[i-1] === i*5 ? ' · match' : ' · miss');
+      list.append(item);
+    }
+  }
+  inspectFlowPair();
+}
+fpMode.addEventListener('change', showFlowPairing);
+fpPair.addEventListener('input', inspectFlowPair);
+showFlowPairing();
