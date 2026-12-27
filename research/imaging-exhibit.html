@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hidden depth | AI Surgery imaging lab</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f4f3ed;--mint:#79f4d4;--dim:#b0c2d2;--hot:#ff996f;--line:#304457}
+body{background:radial-gradient(ellipse at 40% 10%,#173348,#0a1726 75%) fixed;color:var(--ink);margin:0;font:15px/1.4 system-ui,sans-serif}
+main{width:min(100%,660px);margin:auto;padding:clamp(12px,4vw,24px)}
+header,.row,figure,nav,.legend{display:flex;align-items:center;justify-content:space-between;gap:6px}
+header,figure,.legend,.mono{font:600 11px/1.35 ui-monospace,monospace;letter-spacing:.045em;color:var(--dim)}
+header{color:var(--mint);letter-spacing:.12em}
+h1{font:500 clamp(29px,7.7vw,44px)/1.05 Georgia,serif;letter-spacing:-.042em;margin:14px 0 6px}
+p{margin:0 0 12px;color:var(--dim);font-size:14px}nav{gap:3px;padding:3px;background:#081625;border-radius:13px}
+button,summary,input{cursor:pointer}
+button{border:0;background:none;color:var(--dim);font:600 13px system-ui;min-height:44px;border-radius:10px;padding:4px 6px;flex:1}
+button[aria-pressed=true]{background:var(--mint);color:#092c30}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #ffbb79;outline-offset:2px}
+section{border:1px solid var(--line);border-radius:17px;overflow:hidden;background:#091525;margin-top:12px}
+figure{margin:0;padding:11px 12px 4px;letter-spacing:0}svg{display:block;width:100%}
+#ref{font:inherit;color:var(--mint);text-align:left;flex:none;padding:0;text-decoration:underline;text-underline-offset:3px}
+figure{padding-block:0}
+.legend{justify-content:center;gap:18px;padding:9px 5px;font-size:11px;border-top:1px solid var(--line);letter-spacing:0}
+b{color:var(--mint)}.truth{color:var(--hot)}
+.controls{padding:12px 14px;background:#132538;border-top:1px solid var(--line)}
+.row{font-size:14px}output{font-variant-numeric:tabular-nums;font-weight:650}
+input{width:100%;margin:0;height:36px;accent-color:var(--mint)}
+#profile{height:36px;margin-top:4px}
+.actions{display:flex;gap:8px;margin-top:8px}.actions button{background:#20384c;color:var(--ink);border:1px solid #3a546a}.actions button[aria-pressed=true]{color:var(--mint);border-color:var(--mint)}
+#verdict{font-size:16px;line-height:1.35;margin:14px 0 4px;font-weight:650}
+small,details{color:var(--dim);font-size:13px}summary{padding:12px 0;color:var(--mint)}
+@media(max-width:369px){button{font-size:12px;padding:1px}header,figure,.legend{font-size:10px}main{padding:11px}.controls{padding:9px}}
+</style>
+<main>
+<header><span>AI SURGERY / IMAGING</span><span>RESEARCH ONLY</span></header>
+<h1>Where did depth go?</h1>
+<p>One synthetic ring, two views. Switch between Paired and Depth flip. Only the hidden truth moves.</p>
+<nav aria-label="View mismatch"><button>Paired</button><button>Depth flip</button><button>Two axes</button><button>Shadow</button></nav>
+<section>
+<figure><button id="ref" aria-label="Toggle projection and reference slice">Projection ↔</button><span>Speckled slice · XZ</span></figure>
+<svg viewBox="0 0 110 49" role="img" aria-label="Simulated projection or reference slice, and side echo with fitted and true outlines">
+<defs><clipPath id="cut"><rect width="54" height="49"/></clipPath></defs>
+<g clip-path="url(#cut)"><image id="left" x="-5" y="-7" width="64" height="64"/></g>
+<g transform="translate(56 0)" clip-path="url(#cut)"><g transform="translate(-5 -7)">
+<image id="right" width="64" height="64"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path id="actual" stroke="#ff996f" stroke-width=".94"/><path id="fit" stroke="#79f4d4" stroke-width=".47"/>
+</g></g></g>
+<path stroke="#304457" stroke-width=".3" d="M55 0V49"/>
+<path stroke="#add3e1" opacity=".7" fill="none" stroke-width=".3" d="M2 6V2H6M48 47H52V43M58 6V2H62M104 47H108V43"/>
+</svg>
+<div class="legend"><b id="est"></b><span class="truth" id="truth"></span><span id="error"></span></div>
+<div class="controls">
+<div class="row"><label for="depth">Slide the reference</label><output for="depth" id="z"></output></div>
+<svg id="profile" viewBox="0 0 340 36" preserveAspectRatio="none" role="img" aria-label="Relative alignment scores across depths"></svg>
+<input type="range" min="-8" max="8" step="1" id="depth" aria-label="Reference depth in cells">
+<div class="row mono"><span>−8</span><span id="scores">Fusion score by depth</span><span>+8</span></div>
+</div>
+</section>
+<div class="actions"><button id="a">Projection only</button><button id="b">Fit both views</button></div>
+<div aria-live="polite"><div id="verdict"></div><p id="why"></p></div>
+<small>Illustration only · geometric simulation · no patient data or clinical use</small>
+<details><summary>How the experiment works</summary>
+<p>One ring from 96 held-out designs. The projection adds every layer along depth. The speckled section cuts across those layers. Tap Projection to inspect the unshifted reference section. Colors are illustrative.</p>
+<p>Projection alone fixes depth at zero. Fusion adds normalized correlations, then checks horizontal disagreement and separation from a competing slice match. Bar heights show relative scores at the fitted horizontal shift. Dragging changes the inspected depth. The verdict always describes the original fit.</p>
+<p>Depth flip reverses the side sensor’s depth. Two axes adds a horizontal offset too. Shadow uses signal loss and shear. In this pilot the fusion check accepted 96 of 96 depth reversals, all wrong by more than two cells. Its calibration radius was zero on easy integer shifts. This cannot estimate real-world reliability.</p>
+</details>
+</main>
+<script>
+const data=/*EXAMPLE*/null
+const el=id=>document.getElementById(id),buttons=[...document.querySelectorAll('nav button')]
+let index=0,fusion=true,slice=false
+const sign=v=>v>0?'+'+v:String(v).replace('-','−')
+function reference(){
+  el('left').setAttribute('href',slice?data.slice:data.projection)
+  el('ref').textContent=slice?'Reference · XZ ↔':'Projection · XY ↔'
+}
+function draw(reset){
+  const d=data.modes[index],x=fusion?d.b:d.a,h=fusion?d.h:0
+  if(reset)el('depth').value=h
+  const z=Number(el('depth').value)
+  el('z').textContent=sign(z)+' cells'
+  el('right').setAttribute('href',d.us)
+  for(const [id,tx,tz] of [['fit',x,z],['actual',d.x,d.z]]){
+    el(id).setAttribute('d',data.path)
+    el(id).setAttribute('transform','translate('+tx+' '+tz+')')
+  }
+  el('est').textContent=(z===h?'Fit ':'Trial ')+sign(z)
+  el('truth').textContent='Truth '+sign(d.z)
+  const err=Math.hypot(x-d.x,z-d.z)
+  el('error').textContent='Error '+Number(err.toFixed(1))
+  const min=Math.min(...d.profile),span=Math.max(...d.profile)-min
+  el('profile').innerHTML=d.profile.map((v,i)=>{
+    const size=fusion?4+31*(v-min)/span:18
+    return '<rect rx="2" x="'+(i*20+3)+'" y="'+(36-size)+'" width="14" height="'+size+'" fill="'+(i===z+8?'#79f4d4':'#527492')+'"/>'
+  }).join('')
+  el('scores').textContent=fusion?'Fusion score by depth':'Equal at every depth'
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===index))
+  el('a').setAttribute('aria-pressed',!fusion)
+  el('b').setAttribute('aria-pressed',fusion)
+  el('verdict').textContent=fusion?(d.hold?'Withheld':'Accepted')+' · '+Number(Math.hypot(x-d.x,h-d.z).toFixed(1))+' cells off at best fit':'Projection · depth unknown'
+  el('why').textContent=fusion?[
+    'The side view supplies the missing depth. Flip it to see how the same pixels can mislead.',
+    'Both images are identical to Paired. The side view is out of sync, and the horizontal check misses it.',
+    'The two views disagree horizontally by '+d.gap+' cells. The check catches this mismatch.',
+    'The shadow weakens the best match. The check withholds a correct estimate.'
+  ][index]:'Sliding in depth leaves the projection unchanged. This rule picks zero to break the tie.'
+}
+buttons.forEach((b,i)=>b.onclick=()=>{index=i;fusion=true;draw(true)})
+el('a').onclick=()=>{fusion=false;draw(true)}
+el('b').onclick=()=>{fusion=true;draw(true)}
+el('ref').onclick=()=>{slice=!slice;reference()}
+el('depth').oninput=()=>draw(false)
+reference();draw(true)
+</script></html>

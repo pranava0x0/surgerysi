@@ -1,0 +1,80 @@
+{
+  "project": "AI Surgery · Imaging",
+  "node": "v24.21.0",
+  "architecture": "arm64",
+  "order": "LE",
+  "threshold": 0.2280512649820906,
+  "radius": 0,
+  "stats": {
+    "paired": {
+      "A": {
+        "median": 4,
+        "p95": 6,
+        "within2": 15
+      },
+      "B": {
+        "median": 0,
+        "p95": 0,
+        "within2": 96
+      },
+      "covered": 96,
+      "accepted": 96,
+      "wrongAccepted": 0,
+      "goodWithheld": 0
+    },
+    "shadow": {
+      "A": {
+        "median": 4,
+        "p95": 6,
+        "within2": 15
+      },
+      "B": {
+        "median": 0,
+        "p95": 0,
+        "within2": 96
+      },
+      "covered": 96,
+      "accepted": 0,
+      "wrongAccepted": 0,
+      "goodWithheld": 96
+    },
+    "lateral": {
+      "A": {
+        "median": 4,
+        "p95": 6,
+        "within2": 15
+      },
+      "B": {
+        "median": 9.433981132056603,
+        "p95": 13,
+        "within2": 0
+      },
+      "covered": 0,
+      "accepted": 0,
+      "wrongAccepted": 0,
+      "goodWithheld": 0
+    },
+    "depth": {
+      "A": {
+        "median": 4,
+        "p95": 6,
+        "within2": 15
+      },
+      "B": {
+        "median": 8,
+        "p95": 12,
+        "within2": 0
+      },
+      "covered": 0,
+      "accepted": 96,
+      "wrongAccepted": 96,
+      "goodWithheld": 0
+    }
+  },
+  "sha256": {
+    "plan.md": "c5578abc4c6e056a929cbf7ae2de8623f2698b348851aad3f1260f81deb6d302",
+    "phantom.js": "7f3c7e34dfafa40b8e79e9eb9dd296f9d1f68fca2c1bb2e13f52990250afbeb7",
+    "run.cjs": "222e9112cfbe9a57596c6938cdf858ee8841f12902383b31b8bf4bd9b46883ca",
+    "poses.csv": "6aa1e1bb7453a6885b08153643f65e65debdddd1b6f8173c598d918b2fbbf2a6"
+  }
+}
