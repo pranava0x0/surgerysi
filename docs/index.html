@@ -27,10 +27,13 @@
 <link rel="stylesheet" href="imaging.css">
 <script defer src="imaging-phantom.js"></script>
 <script defer src="imaging-witness.js"></script>
-<script defer src="imaging.js?v=2"></script>
+<script defer src="imaging.js?v=3"></script>
 <link rel="stylesheet" href="echo.css">
 <script defer src="echo-weights.js"></script>
 <script defer src="echo.js"></script>
+<link rel="stylesheet" href="internal.css">
+<script defer src="internal-weights.js"></script>
+<script defer src="internal.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -113,7 +116,50 @@
 <div class="im-wrap">
 <div class="im-head"><h1 id="im-title">Imaging <em>lab</em></h1><span>Radiology × surgery<br>Geometric simulation</span></div>
 <div class="im-tabs" role="group" aria-label="Imaging labs">
-<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/match">Match</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/match">Match</a><a href="#imaging/inside">Inside</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+</div>
+<div id="im-inside" hidden>
+<h2>Same outline. Different interior.</h2>
+<p class="im-lead">Which echo matches the blue projection? Both candidates have the same width profile up to reversal. Can the interior tell them apart?</p>
+<div class="ix-layout">
+<div>
+<div class="ix-view">
+<div class="ix-pair"><span id="ix-set"></span><button id="ix-map" aria-pressed="false">Feature view</button></div>
+<div class="ix-films">
+<div><span>Projection</span><canvas id="ix-p" width="48" height="32" role="img" aria-label="Projection of the query shape"></canvas></div>
+<div><span>Echo A</span><canvas id="ix-a" width="48" height="32" role="img" aria-label="First synthetic echo"></canvas></div>
+<div><span>Echo B</span><canvas id="ix-b" width="48" height="32" role="img" aria-label="Second synthetic echo"></canvas></div>
+</div>
+<div id="ix-caption"></div>
+</div>
+<div class="ix-actions"><button id="ix-query">Other object</button><button id="ix-swap">Swap A/B</button><button id="ix-next">Next set →</button></div>
+</div>
+<div>
+<div class="ix-pair"><label for="ix-mode">Echo axis</label><select id="ix-mode">
+<option value="reverse">Reversed</option><option value="forward">Aligned</option>
+<option value="roll">Shifted by 8</option><option value="mirror">Mirror rivals</option><option value="erased">Interior erased</option>
+</select></div>
+<div id="ix-results" role="status" aria-atomic="true">
+<div class="ix-pair"><b id="ix-true"></b><span>Score gap</span></div>
+<div id="ix-comparison"></div>
+<p id="ix-why"></p>
+</div>
+</div>
+</div>
+<details><summary>What do the colors and bars mean?</summary>
+<p>The encoders turn each column into eight learned features. The feature view shows positive values in mint and negative values in rose. Each echo is shown in its better-scoring direction. Returning to pixels restores the supplied order.</p>
+<p>The bar shows the difference between the two match scores. The mark is the minimum gap for answering, set on separate shapes. A gap is not a probability. The width reader ties, so it withholds. Swap candidates to check for an answer-order shortcut.</p>
+<p>The eight practice sets are separate from the test. Mirror rivals replace one object with an exact reflection. Erasing replaces both echoes with their average. These controls are deliberately ambiguous.</p></details>
+<details><summary>What worked on the 320 test sets?</summary>
+<table><caption>All four presentations accepted and correct</caption>
+<thead><tr><th>Reader</th><th>Sets</th><th>Errors / calls</th></tr></thead>
+<tbody><tr><th>Both directions</th><td>268</td><td>0 / 1,152</td></tr>
+<tr><th>Fixed axis</th><td>111</td><td>104 / 634</td></tr>
+<tr><th>Known pattern</th><td>269</td><td>0 / 1,132</td></tr>
+<tr><th>Width alone</th><td>0</td><td>No calls</td></tr></tbody></table>
+<p>Both directions helped with reversal. A shift outside those two possibilities still caused 66 errors in 152 calls. The known-pattern reader uses the simulator’s encoding rule. Each reader had its own cutoff. The model answered 90% of questions with unknown direction and only 12% after a shift. No real imaging was tested.</p>
+<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/internal-echo.md">See training and controls ↗</a>
+</details>
 </div>
 <div id="im-match" hidden>
 <h2>Which echo fits?</h2>
@@ -205,7 +251,7 @@
 <div class="im-lesson"><b>Research question</b><p id="im-test"></p></div>
 <a id="im-source"></a></div></div>
 </div>
-<div class="im-foot"><a href="#imaging/match">Try the trained model →</a><a href="#cardiothoracic/adult">Adult heart →</a><a href="#urogynecology/anatomy">Pelvic floor →</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging.md">Imaging review ↗</a></div>
+<div class="im-foot"><a href="#imaging/inside">Test identical widths →</a><a href="#imaging/match">Try the trained model →</a><a href="#cardiothoracic/adult">Adult heart →</a><a href="#urogynecology/anatomy">Pelvic floor →</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging.md">Imaging review ↗</a></div>
 </div></section>
 
 <section id="cardiothoracic" class="page specialty ct" hidden>
