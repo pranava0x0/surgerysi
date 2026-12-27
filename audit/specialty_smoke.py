@@ -11,6 +11,7 @@ url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
 flow = json.loads((root / 'reports/flow-pairing-receipt.json').read_text())['test']
+mitral = json.loads((root / 'reports/mitral-reference-receipt.json').read_text())['results']
 aortic = json.loads((root / 'reports/aortic-phase-receipt.json').read_text())['results']
 valve = json.loads((root / 'reports/valve-linkage-receipt.json').read_text())
 with (root / 'reports/bladder-factor-input.csv').open(newline='') as f:
@@ -217,6 +218,24 @@ with sync_playwright() as runtime:
         panel('ct-deposit', '86,241')
         panel('ct-paper', '2,400')
         panel('ct-adult', '14,500')
+        assert page.url.endswith('#cardiothoracic/adult')
+        assert page.is_visible('#mr-study a[data-study="mitral-reference"]')
+        for ref in ('coupled', 'opposite', 'forward'):
+            page.select_option('#mr-ref', ref)
+            for n in (2, 3):
+                page.locator('#mr-drop').press('Space')
+                assert page.is_checked('#mr-drop') == (n == 2)
+                r = mitral[ref]
+                gain = r['advantage'] if n == 3 else r['drop'][2]
+                leader = 'Speed' if gain > 0 else 'Lookup'
+                assert page.inner_text('#mr-head') == f'{leader} leads by {abs(gain):.3f} mmHg'
+                vals = [abs(r['signed'][method][i]) for i in range(n) for method in ('corrected', 'lookup')]
+                assert page.locator('#mr-bars .mr-value').all_text_contents() == [f'{v:.3f}' for v in vals]
+                bars = page.locator('#mr-bars i').evaluate_all('bars=>bars.map(b=>parseFloat(b.style.width))')
+                assert all(v <= 8 and abs(v*12.5-b) < .001 for v,b in zip(vals, bars))
+                assert ('Hard' in page.inner_text('#mr-bars')) == (n == 3)
+                assert ('Both the formula' in page.inner_text('#mr-note')) == (ref == 'coupled')
+                check_view()
         assert '0.4798' in page.inner_text('.ap-heart')
         assert page.locator(".ap-heart svg").bounding_box()["height"] >= 60
         assert page.is_visible('.ap-heart a[href="#models/annular"]')
@@ -488,6 +507,20 @@ with sync_playwright() as runtime:
         page.wait_for_selector('#urogynecology')
         page.reload()
         page.wait_for_selector('#ur-prolapse')
+        for route, name in [('cardiothoracic/adult', 'ct-adult'), ('urogynecology/continence', 'ur-continence')]:
+            page.goto(url + '#' + route)
+            page.reload()
+            page.wait_for_selector('#'+name)
+            button = page.locator(f'button[aria-controls="{name}"]')
+            assert button.get_attribute('aria-pressed') == 'true'
+            assert button.evaluate('b=>document.activeElement===b')
+            assert button.bounding_box()['y'] >= page.locator('header').bounding_box()['height']
+            assert button.bounding_box()['y'] < 400
+            nav = page.locator('#nav [aria-current="page"]')
+            assert nav.get_attribute('href') == '#' + route.split('/')[0]
+            check_view()
+        page.go_back()
+        page.wait_for_selector('#ct-adult')
         assert not errors, errors
         print('PASS', width, 'min contrast', round(min(ratios), 2))
         page.close()

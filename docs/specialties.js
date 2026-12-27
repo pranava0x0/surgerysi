@@ -1,15 +1,4 @@
 'use strict';
-for (const group of document.querySelectorAll('.sp-switch')) {
-  const buttons = Array.from(group.querySelectorAll('button'));
-  for (const button of buttons) {
-    button.addEventListener('click', () => {
-      for (const option of buttons) {
-        option.setAttribute('aria-pressed', String(option === button));
-        document.getElementById(option.getAttribute('aria-controls')).hidden = option !== button;
-      }
-    });
-  }
-}
 for (const link of document.querySelectorAll('a[data-study]')) {
   const base = location.protocol === 'file:' ? '../reports/' :
     'https://github.com/pranava0x0/surgerysi/blob/main/reports/';
@@ -491,3 +480,48 @@ function showFlowPairing() {
 fpMode.addEventListener('change', showFlowPairing);
 fpPair.addEventListener('input', inspectFlowPair);
 showFlowPairing();
+
+// MR1 absolute errors, in Soft 2.9, Soft 4.4, Hard 4.4 order.
+// The published receipt also includes every velocity permutation.
+const mrErrors = {
+  forward: [[2.672780739, 0.162287365, 1.32207815], [0.716480112, 0.229326582, 3.657035594]],
+  coupled: [[0.003548252, 0.004198257, 0.002123731], [2.45, 0.27, 5.18]],
+  opposite: [[7.495909962, 4.885457395, 1.350845713], [1.866261065, 4.906723274, 3.539962935]],
+};
+function compareReferences() {
+  const ref = document.getElementById('mr-ref').value;
+  const count = document.getElementById('mr-drop').checked ? 2 : 3;
+  const errors = mrErrors[ref];
+  const means = errors.map(row => row.slice(0, count).reduce((a, b) => a+b, 0) / count);
+  const gain = means[1] - means[0];
+  document.getElementById('mr-head').textContent =
+    (gain > 0 ? 'Speed' : 'Lookup') + ' leads by ' + Math.abs(gain).toFixed(3) + ' mmHg';
+  document.getElementById('mr-note').textContent =
+    'Mean absolute error across ' + count + ' conditions is ' + means[0].toFixed(3) +
+    ' for speed and ' + means[1].toFixed(3) + ' for lookup.' +
+    (ref === 'coupled' ? ' Both the formula and reference use Doppler speed.' : '');
+  const plot = document.getElementById('mr-bars');
+  plot.replaceChildren();
+  for (const [i, name] of ['Soft · 2.9', 'Soft · 4.4', 'Hard · 4.4'].slice(0, count).entries()) {
+    const title = document.createElement('strong');
+    title.textContent = name + ' L/min';
+    plot.append(title);
+    for (const [j, method] of ['Speed', 'Lookup'].entries()) {
+      const value = errors[j][i];
+      const row = document.createElement('div');
+      const track = document.createElement('span');
+      const bar = document.createElement('i');
+      bar.style.width = (100 * value / 8) + '%';
+      track.append(bar);
+      const number = document.createElement('data');
+      number.className = 'mr-value';
+      number.value = value;
+      number.textContent = value.toFixed(3);
+      row.append(method, track, number);
+      plot.append(row);
+    }
+  }
+}
+document.getElementById('mr-ref').addEventListener('change', compareReferences);
+document.getElementById('mr-drop').addEventListener('change', compareReferences);
+compareReferences();
