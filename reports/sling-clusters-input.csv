@@ -1,0 +1,4 @@
+pmid,signal,expert_n,novice_n,expert_clusters,novice_clusters
+41627304,hand,8,16,4,18
+41627304,head,8,16,3,17
+41627304,force,8,16,6,25
