@@ -525,3 +525,42 @@ function compareReferences() {
 document.getElementById('mr-ref').addEventListener('change', compareReferences);
 document.getElementById('mr-drop').addEventListener('change', compareReferences);
 compareReferences();
+
+// MX1 · Maurer et al., Table 2 (CC BY 4.0). Columns A–D in the linked report.
+// The two scale factors are fixed medians from Table 3.
+const mxMeasurements = {
+  DMPRS: [19.9, 20.0, 13.1, 11.3],
+  PE: [1.3, 1.2, 4.1, 3.2],
+  Restorelle: [2.1, 1.8, 3.2, 2.5],
+  UT: [4.5, 4.7, 11.8, 1.5],
+};
+const mxPick = document.getElementById('mx-pick');
+function showMeshTest() {
+  const values = mxMeasurements[mxPick.value];
+  const [a, b, c, d] = values;
+  values.forEach((v, i) => {
+    document.getElementById('mx-' + 'abcd'[i]).textContent = v.toFixed(1);
+  });
+  const raw = c * b / a;
+  const calibrated = raw * 55 / 28;
+  const simple = c * 4 / 7;
+  const chart = document.getElementById('mx-bars');
+  chart.replaceChildren();
+  for (const [label, x] of [['Measured', d], ['Raw estimate', raw],
+    ['Calibrated · three inputs', calibrated], ['Calibrated · dry only', simple]]) {
+    const row = document.createElement('div');
+    const value = document.createElement('b');
+    value.textContent = x.toFixed(2);
+    const track = document.createElement('span');
+    const bar = document.createElement('i');
+    bar.style.width = 100 * x / 26 + '%';
+    track.append(bar);
+    row.append(label, value, track);
+    chart.append(row);
+  }
+  document.getElementById('mx-result').textContent = mxPick.value +
+    ' · The calibrated three-input rule is off by ' + Math.abs(calibrated-d).toFixed(2) +
+    ' N/mm. The simpler rule misses by ' + Math.abs(simple-d).toFixed(2) + ' N/mm.';
+}
+mxPick.addEventListener('change', showMeshTest);
+showMeshTest();
