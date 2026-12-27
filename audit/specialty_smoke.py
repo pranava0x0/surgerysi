@@ -12,6 +12,8 @@ url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
 flow = json.loads((root / 'reports/flow-pairing-receipt.json').read_text())['test']
+motion = json.loads((root / 'reports/cardiac-motion-cues-receipt.json').read_text())['results']
+motion_input = json.loads((root / 'reports/cardiac-motion-cues-input.json').read_text())
 bronch = json.loads((root / 'reports/bronchoscopy-transfer-receipt.json').read_text())
 airflow = json.loads((root / 'reports/reverse-airflow-receipt.json').read_text())['readers']
 mesh = json.loads((root / 'reports/mesh-interaction-receipt.json').read_text())
@@ -223,6 +225,33 @@ with sync_playwright() as runtime:
         panel('ct-deposit', '86,241')
         panel('ct-paper', '2,400')
         panel('ct-adult', '14,500')
+        assert page.is_visible('#cm-study a[data-study="cardiac-motion-cues"]')
+        mode_pick = page.locator('#cm-mode')
+        switch = page.locator('#cm-switch')
+        assert mode_pick.input_value() == 'VNCconv' and not switch.is_checked()
+        mode_pick.press('c')
+        for mode in ('VNCpc','VNCconv'):
+            mode_pick.select_option(mode)
+            volume = motion[mode]['volume']
+            example = volume['constructed']
+            assert ('more' in page.inner_text('#cm-rule')) == (volume['direction'] > 0)
+            for rate in ('80','100'):
+                mu,sd = motion_input[mode]['volume'][rate]
+                assert f'{rate} bpm · {mu/10:.1f} ± {sd/10:.1f}' in page.inner_text('#cm-measured')
+            for side in ('many','few'):
+                switch.press('Space')
+                assert switch.is_checked() == (side == 'many')
+                count = example[side]['wins']
+                assert page.inner_text('#cm-outcome') == f"{count} of 9 correct · " + (
+                    'Majority' if count >= 5 else 'No majority')
+                pairs = page.locator('#cm-pairs tr').evaluate_all(
+                    'a=>a.map(r=>Array.from(r.cells,c=>c.textContent))')
+                assert len(pairs) == 9
+                for i,j in enumerate(example[side]['indices']):
+                    low,high = example['low20'][i],example['high20'][j]
+                    label = 'Correct' if (high-low)*volume['direction']>0 else 'Miss'
+                    assert pairs[i] == [f'{low/20:.2f}', f'{high/20:.2f}', label]
+                check_view()
         assert page.url.endswith('#cardiothoracic/adult')
         assert page.is_visible('#mr-study a[data-study="mitral-reference"]')
         for ref in ('coupled', 'opposite', 'forward'):

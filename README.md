@@ -58,6 +58,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [BT1 bronchoscopy study](reports/bronchoscopy-transfer.md) compares tracker selection rules across seven numbered lung phantom series. Toggle hindsight in [Thoracic VATS](https://pranava0x0.github.io/surgerysi/#cardiothoracic/thorax) to see how access to scoring answers changes the average error. Only aggregate results are published. Full replay reads the pinned upstream summary in memory.
 
+[CM1 cardiac motion study](reports/cardiac-motion-cues.md) asks how many scan comparisons a published group average can guarantee. Change the pairing of constructed measurements in [Adult heart](https://pranava0x0.github.io/surgerysi/#cardiothoracic/adult) without changing either group’s mean or spread.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
