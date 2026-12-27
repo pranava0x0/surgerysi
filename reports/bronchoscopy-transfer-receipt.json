@@ -1,0 +1,62 @@
+{
+  "code": "375050588a42cceba658b655aadb4ae340ca152a62252f2584a4eeada87d41e4",
+  "pin": "2a8b58b3e56ec025498beda8b5c0dfc648f8bb34",
+  "plan": "133a6a557178a887120a69983c86763bd77862e5ce98f21f45ed88cbe01dd976",
+  "primary": {
+    "excess": {
+      "default": 2.024,
+      "first": 3.568,
+      "fixed": 2.024,
+      "hindsight": 0.38
+    },
+    "gain": -1.544,
+    "losses": 5,
+    "negative_omissions": 7,
+    "passed": false,
+    "pooled_gain": -1.522,
+    "stable_only_loss": true,
+    "ties": 1,
+    "unrestricted": {
+      "better": 2394,
+      "equal": 6,
+      "total": 5040,
+      "worse": 2640
+    },
+    "wins": 1,
+    "within": {
+      "better": 68,
+      "equal": 2,
+      "total": 144,
+      "worse": 74
+    }
+  },
+  "restricted": {
+    "excess": {
+      "default": 0.383,
+      "first": 1.045,
+      "fixed": 0.383,
+      "hindsight": 0.121
+    },
+    "gain": -0.662,
+    "losses": 2,
+    "negative_omissions": 7,
+    "passed": false,
+    "pooled_gain": -0.484,
+    "stable_only_loss": true,
+    "ties": 5,
+    "unrestricted": {
+      "better": 2880,
+      "equal": 240,
+      "total": 5040,
+      "worse": 1920
+    },
+    "wins": 0,
+    "within": {
+      "better": 48,
+      "equal": 24,
+      "total": 144,
+      "worse": 72
+    }
+  },
+  "source": "0c32ca25274568c8a8ff295bfab97a5498209d7669a205bf5d4ca53645d53942"
+}

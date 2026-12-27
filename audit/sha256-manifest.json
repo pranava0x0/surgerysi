@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 59,
-      "sha256": "7f75805dc3f2d1f2498013bad3a99128b175add93c4800e48353fefa170bc22c"
+      "bytes": 175,
+      "sha256": "e2222ed8b6fe82340e2b33799da2927a4e41293e37fca9e03d33485dad284295"
     },
     {
       "path": "PROGRESS.md",
@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20821,
-      "sha256": "a4350665cf87cdf87f4739d5f2b1fd5b007f12a96c3a13a60d1b4a2e02a5e44d"
+      "bytes": 21215,
+      "sha256": "ef2c92d505a6b840cd361a68c057c8f9d8fe49a293833bfca8b88eccac6815bb"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 33297,
-      "sha256": "764accfc4ce62f73a2c1f5fd110fe5e072376f8cee2040ac995fe294626e7cf0"
+      "bytes": 35253,
+      "sha256": "5e831d078c442d0bd68a5070ae89689c49d43a640b516c24fdc70546d0b82acd"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -365,12 +365,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "b04baba0402f5dc7409b28fcd4024d7926a2636600944b31d1c15d174a150fb3"
+      "sha256": "b750b4eef9841f3f2bed3ab5cba5abe5e63a231bcf5e50afedc0a3bbcdbacbed"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "9f4d38d843a004667d405229ccf71fbc03629224bad09a233423223b7c5c97ba"
+      "sha256": "de08a7941ddfd757127aa5ba4ca732df26b675c47089e20648f3f1e90465e839"
     },
     {
       "path": "data/README.md",
@@ -614,8 +614,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 95237,
-      "sha256": "5ace0672d62e3cb13379b62dabd30a48dd376a939baabf61a1f118ff708d16e6"
+      "bytes": 97717,
+      "sha256": "257b459b8102f3363fb5a3645114e7c5783e1da5440714cc29b2c611e91d2282"
     },
     {
       "path": "docs/results-data.js",
@@ -654,13 +654,13 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 40845,
-      "sha256": "909d694f555036bd07d399fe168d666f7b5c0d322b26bff21ee5b343f23fa8ea"
+      "bytes": 42074,
+      "sha256": "152bfeb0a7549a4af0517181f49f54da13985152388afdb2c450bc6ebbcf7f8a"
     },
     {
       "path": "docs/specialties.js",
-      "bytes": 28894,
-      "sha256": "696cecb9953c3e997a00393229b10165d9aecfb060ec15d809e0cfb07c3d5fe8"
+      "bytes": 30511,
+      "sha256": "90f53e0d1f7829cd235fc3758f8b0da9b0a03fd08e7b65683387690e2091c5b6"
     },
     {
       "path": "docs/style.css",
@@ -751,6 +751,21 @@
       "path": "reports/bladder-factor.md",
       "bytes": 8480,
       "sha256": "bfcd0286bee792f25afd4bc1b21626d72180142322c296eab997d0f838b3c3be"
+    },
+    {
+      "path": "reports/bronchoscopy-transfer-plan.md",
+      "bytes": 3569,
+      "sha256": "133a6a557178a887120a69983c86763bd77862e5ce98f21f45ed88cbe01dd976"
+    },
+    {
+      "path": "reports/bronchoscopy-transfer-receipt.json",
+      "bytes": 1333,
+      "sha256": "50464b2bfe1ba57c92685bef341a60fd587f9ffa336f2427760cf9b9b9780102"
+    },
+    {
+      "path": "reports/bronchoscopy-transfer.md",
+      "bytes": 10840,
+      "sha256": "5c96144632496d45ebc9badf4a744a2ea17c4389a8544366e01eb1b7c44c1009"
     },
     {
       "path": "reports/cardiac-eval.md",
@@ -1488,6 +1503,11 @@
       "sha256": "d9eed9ed419f94b49e29fd80698c6589e030e114c8961b24df00959b75035925"
     },
     {
+      "path": "research/bronchoscopy_transfer.py",
+      "bytes": 8272,
+      "sha256": "375050588a42cceba658b655aadb4ae340ca152a62252f2584a4eeada87d41e4"
+    },
+    {
       "path": "research/cardiac_eval.py",
       "bytes": 8411,
       "sha256": "a49ca1ee5aa52c9a8c3b6624518b45d105cd7379bfaaa086455a3ec4b2b2882b"
@@ -1711,6 +1731,11 @@
       "path": "research/test_bladder_factor.py",
       "bytes": 6889,
       "sha256": "663f8e986e0950d82dafd01383c0c5f92fd19f6cbd0157c60fb7b8be495d99fe"
+    },
+    {
+      "path": "research/test_bronchoscopy_transfer.py",
+      "bytes": 7189,
+      "sha256": "ef6ca0e3714c89a58bf06f15d3f59d331896eb017fe356712ced9e5ba2ddab71"
     },
     {
       "path": "research/test_flow_pairing.py",
