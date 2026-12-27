@@ -52,6 +52,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [FP1 cross-device pairing](reports/flow-pairing.md) asks whether a phone and watch recording of the same water pump can be linked by sound. Compare timing controls under [Urogynecology → Continence](https://pranava0x0.github.io/surgerysi/#urogynecology/continence). This is an adjacent urology bench test.
 
+[MX1 mesh interaction study](reports/mesh-interaction.md) tests whether three physical stiffness measurements predict a fourth. Switch among four held-out materials in [Urogynecology → Prolapse](https://pranava0x0.github.io/surgerysi/#urogynecology/prolapse) and compare the effect of calibration.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)

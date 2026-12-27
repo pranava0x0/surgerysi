@@ -11,6 +11,8 @@ url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
 flow = json.loads((root / 'reports/flow-pairing-receipt.json').read_text())['test']
+mesh = json.loads((root / 'reports/mesh-interaction-receipt.json').read_text())
+mesh_cells = json.loads((root / 'reports/mesh-interaction-input.json').read_text())
 mitral = json.loads((root / 'reports/mitral-reference-receipt.json').read_text())['results']
 aortic = json.loads((root / 'reports/aortic-phase-receipt.json').read_text())['results']
 valve = json.loads((root / 'reports/valve-linkage-receipt.json').read_text())
@@ -476,6 +478,26 @@ with sync_playwright() as runtime:
         assert all(s in anatomy for s in ('CC BY 4.0', '110', '111', '101', '102', 'privacy'))
         assert page.is_visible('#ur-anatomy a[href="https://zenodo.org/records/10800787#rights"]')
         panel('ur-prolapse', '0.40')
+        assert page.url.endswith('#urogynecology/prolapse')
+        assert page.is_visible('#mx-study a[data-study="mesh-interaction"]')
+        assert '22 of 23' in page.inner_text('#mx-study')
+        pick = page.locator('#mx-pick')
+        pick.focus()
+        pick.press('u')
+        assert pick.input_value() == 'UT'
+        for i, code in enumerate(mesh['order']):
+            pick.select_option(code)
+            check_view()
+            inputs = [mesh_cells[code][key] for key in 'ABCD']
+            assert page.locator('#mx-study tbody td').all_text_contents() == inputs
+            values = [mesh['observed'][i]] + [
+                mesh['methods'][k]['predicted'][i] for k in ('raw', 'adjusted', 'dry')]
+            assert page.locator('#mx-bars b').all_text_contents() == [f'{v:.2f}' for v in values]
+            bars = page.locator('#mx-bars i').evaluate_all('a=>a.map(b=>parseFloat(b.style.width))')
+            assert len(bars) == 4 and all(0 < b <= 100 and abs(b-v*100/26) < .001
+                                          for b,v in zip(bars, values))
+            note = page.inner_text('#mx-result')
+            assert code in note and all(f'{abs(v-values[0]):.2f} N/mm' in note for v in values[2:])
         assert '97.4%' in page.inner_text('.ur-side')
         assert '3.8 s' in page.inner_text('.me-ports')
         assert page.locator('.me-ports li').count() == 3
@@ -507,7 +529,8 @@ with sync_playwright() as runtime:
         page.wait_for_selector('#urogynecology')
         page.reload()
         page.wait_for_selector('#ur-prolapse')
-        for route, name in [('cardiothoracic/adult', 'ct-adult'), ('urogynecology/continence', 'ur-continence')]:
+        for route, name in [('urogynecology/prolapse', 'ur-prolapse'),
+                            ('cardiothoracic/adult', 'ct-adult'), ('urogynecology/continence', 'ur-continence')]:
             page.goto(url + '#' + route)
             page.reload()
             page.wait_for_selector('#'+name)
