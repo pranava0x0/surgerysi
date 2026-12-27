@@ -6,6 +6,10 @@ Public-source surgical AI research, with cardiac and gynecologic deep dives and 
 
 The package contains **236 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
 
+## Imaging lab
+
+[Compare two timing signals](https://pranava0x0.github.io/surgerysi/#imaging) or [slide through hidden depth](https://pranava0x0.github.io/surgerysi/#imaging/depth). Explore [heart motion](https://pranava0x0.github.io/surgerysi/#imaging/heart) and [pelvic plane selection](https://pranava0x0.github.io/surgerysi/#imaging/pelvis) with original geometric diagrams. [Imaging review and pilot](reports/imaging.md) · [IC1 timing experiment and replay](reports/imaging-clock.md) · [59 source readings](reports/imaging-sources.jsonl), separate from the core source count. No patient images or real-device tests.
+
 ## Tracking lab
 
 [Spend one extra view](https://pranava0x0.github.io/surgerysi/#glimpse). Choose when to look between two identical endpoints. [PM2](reports/one-glimpse.md) recovered both paths on 317 of 384 synthetic disks with learned timing, versus 256 at the predicted peak. Under glare and shifted timing the order reversed.
