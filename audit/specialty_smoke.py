@@ -10,6 +10,7 @@ root = Path(__file__).resolve().parents[1]
 url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
+valve = json.loads((root / 'reports/valve-linkage-receipt.json').read_text())
 edge = json.loads((root / 'reports/pelvic-edge-receipt.json').read_text())['cine']
 boundary = json.loads((root / 'reports/thoracic-boundaries-receipt.json').read_text())['results']['5']
 sling = json.loads((root / 'reports/sling-clusters-receipt.json').read_text())['signals']
@@ -135,6 +136,45 @@ with sync_playwright() as runtime:
                 fill = bars.nth(i).locator('i').evaluate("""e =>
                     parseFloat(getComputedStyle(e,'::after').width)/e.getBoundingClientRect().width""")
                 assert abs(fill - alarms/256) < .001
+        assert page.is_visible('#vl-study a[data-study="valve-linkage"]')
+        reader, rule = page.locator('#vl-reader'), page.locator('#vl-rule')
+        assert (reader.input_value(), rule.input_value()) == ('ordered', 'joint')
+        reader.press('c')
+        assert reader.input_value() == 'clock'
+        reader.press('Tab')
+        assert rule.evaluate('e => document.activeElement === e')
+        page.locator('#vl-study summary').press('Space')
+        assert page.is_visible('#vl-text')
+        for method, outcomes in valve['results'].items():
+            reader.select_option(method)
+            for pairing in ('nearest', 'restricted', 'joint'):
+                rule.select_option(pairing)
+                expected = outcomes[pairing]
+                assert page.inner_text('#vl-score') == (
+                    f"{expected['exact']} correct · {expected['wrong']} wrong · {expected['withheld']} unresolved")
+                assert page.locator('#vl-text li').all_text_contents() == [
+                    q + (' paired with '+d if d else ' unresolved')
+                    for q, d in zip(valve['queries'], expected['links'])]
+                assert page.locator('#vl-right span').all_text_contents() == valve['gallery']
+                assert page.locator('#vl-map path.miss').count() == expected['wrong']
+                assert page.locator('#vl-map .tie').count() == expected['withheld']
+                if pairing != 'nearest':
+                    assert expected['unused'] in page.inner_text('#vl-detail')
+                ends = page.locator('#vl-map path').evaluate_all('''paths => paths.map(p => {
+                    const pos = n => p.getPointAtLength(n).matrixTransform(p.getScreenCTM()).y;
+                    return [pos(0), pos(p.getTotalLength())];
+                })''')
+                def centers(side):
+                    return page.locator('#vl-'+side+' span').evaluate_all('''spans => spans.map(s => {
+                        const b = s.getBoundingClientRect(); return b.y + b.height/2;
+                    })''')
+                left, right = centers('left'), centers('right')
+                targets = [(left[i], right[valve['gallery'].index(d)])
+                           for i, d in enumerate(expected['links']) if d]
+                assert len(ends) == len(targets)
+                assert all(abs(a-u)<1 and abs(b-v)<1 for (a,b),(u,v) in zip(ends, targets)), (ends, targets)
+                assert page.locator('#vl-map svg').bounding_box()['width'] >= 44
+                check_view()
         weight = page.locator('#mt-weight input:checked')
         assert weight.input_value() == 'F1'
         assert page.is_visible('.mt-study a[data-study="mitral-transfer"]')

@@ -440,3 +440,24 @@
 #px-result+p{margin-bottom:16px}
 #px-study #px-result{border-left:3px solid #792957;padding-left:12px;margin-top:20px;font-variant-numeric:tabular-nums}
 @media(max-width:740px){#px-plot{margin-top:16px}.px-legend{font-size:15px}#px-study fieldset label{font-size:15px;padding:7px 9px}}
+
+/* VL1. Five queries and six candidates share a fixed 252px drawing grid. */
+.vl-lab{background:#edf3fa;border-top:4px solid #154e9d;padding:clamp(12px,2vw,26px);color:#102c4c;border-radius:4px 4px 30px 4px}
+.vl-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px}
+.vl-inputs label{font-size:15px;font-weight:650}
+.vl-inputs select{display:block;width:100%;margin-top:5px;min-height:46px;background:white;border:1px solid #476483;border-radius:6px;padding:5px 8px;color:#102c4c;font:inherit;font-size:16px;cursor:pointer}
+.vl-inputs select:focus-visible{outline:3px solid #154e9d;outline-offset:2px}
+#vl-hint,#vl-detail,.vl-lab figcaption{font-size:15px;line-height:1.45;margin:10px 0;color:#253f5f}
+.vl-lab figure{margin:16px 0;padding:14px 0 0;border-block:1px solid #b2c5db}
+.vl-head{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
+#vl-map{display:grid;grid-template-columns:max-content 1fr max-content;align-items:center;gap:4px;font-size:clamp(13px,1.5vw,17px);font-weight:600;font-variant-numeric:tabular-nums}
+#vl-map span{display:flex;align-items:center;min-height:42px;white-space:nowrap}
+#vl-right span{justify-content:flex-end}
+#vl-right span:nth-child(3){text-decoration:underline dotted;text-underline-offset:4px}
+#vl-map svg{display:block;width:100%;height:252px;min-width:0;fill:none}
+#vl-map path{vector-effect:non-scaling-stroke;stroke:#006359;stroke-width:3}
+#vl-map path.miss{stroke:#9d3920;stroke-dasharray:6 4;stroke-width:2}
+#vl-map .tie{color:#664801}
+#vl-score{font:500 clamp(24px,2.3vw,36px)/1.18 var(--serif)}
+#vl-text{font-size:15px;padding-left:24px}
+.vl-lab summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600;color:#154e9d}
