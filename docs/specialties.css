@@ -606,3 +606,24 @@
 #bt-rows i{display:block;height:12px;background:#154e9d}
 #bt-rows li+li i{background:#882e51}
 #bt-study .bt-caption{font-size:15px;line-height:1.5;margin:10px 0 0;color:inherit}
+
+/* CM1 · keep reported and constructed quantities visually separate. */
+#cm-study{margin-top:32px;border-top:1px solid #95aeca;padding-top:26px}
+.cm-lab{background:#142f50;color:white;padding:clamp(12px,3vw,24px);margin:22px 0;font-size:16px}
+.cm-lab label,.cm-source b{font-weight:650}
+#cm-mode{display:block;width:100%;font:inherit;color:#142f50;background:white;min-height:44px;padding:5px;margin:8px 0 18px;scroll-margin-top:100px;border:none}
+#cm-mode:focus-visible{outline:3px solid white;outline-offset:3px}
+#cm-measured{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:8px;color:#adf1e8;font-variant-numeric:tabular-nums}
+#cm-study .cm-lab p{font-size:16px;line-height:1.5;color:inherit;margin:8px 0 14px}
+.cm-examples{background:#f6f9ff;color:#162e49;padding:clamp(10px,2vw,20px)}
+#cm-study .cm-examples p{margin-bottom:0}
+.cm-toggle{display:flex;gap:9px;align-items:center;min-height:52px}
+#cm-switch{width:19px;height:19px;flex:none;margin:0;accent-color:#154e9d}
+#cm-outcome{font:600 clamp(19px,2vw,25px)/1.3 Georgia,serif;border-top:1px solid #93abc3;padding-top:12px}
+.cm-examples table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+.cm-examples caption{text-align:left;margin:10px 0 6px}
+.cm-examples :is(td,th){text-align:center;padding:5px 2px;border-bottom:1px solid #ccd6de}
+#cm-pairs td:last-child{font-weight:650}
+.cm-hit td:last-child{color:#075047;background:#d7f1ec}
+.cm-miss td:last-child{color:#772447;background:#f6e3ed}
+@media(max-width:400px){.cm-examples table{font-size:14px}.cm-toggle{font-size:14px}}

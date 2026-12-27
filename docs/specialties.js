@@ -633,3 +633,56 @@ function showTrackerChoices() {
 btPool.addEventListener('change', showTrackerChoices);
 btPeek.addEventListener('change', showTrackerChoices);
 showTrackerChoices();
+
+// CM1 · Risch et al., Table 3, CC BY 4.0. Measured summaries in tenths.
+// The other arrays are constructed examples in twentieths and pairing indices.
+const cmData = {
+  VNCconv: {
+    published: [[68, 32], [103, 68]],
+    low: [8, 72, 136, 136, 136, 168, 168, 168, 232],
+    high: [70, 70, 138, 138, 138, 206, 274, 342, 478],
+    few: [6, 7, 0, 1, 8, 2, 3, 4, 5],
+    many: [0, 2, 3, 4, 5, 6, 7, 8, 1],
+  },
+  VNCpc: {
+    published: [[334, 93], [482, 152]],
+    low: [296, 482, 575, 668, 761, 761, 761, 854, 854],
+    high: [660, 660, 660, 812, 812, 1116, 1268, 1268, 1420],
+    few: [0, 1, 2, 3, 4, 5, 6, 7, 8],
+    many: [5, 7, 6, 8, 0, 1, 2, 3, 4],
+  },
+};
+const cmMode = document.getElementById('cm-mode');
+const cmSwitch = document.getElementById('cm-switch');
+function showMotionPairs() {
+  const sample = cmData[cmMode.value];
+  const rises = cmMode.value === 'VNCconv';
+  const observed = document.getElementById('cm-measured');
+  observed.replaceChildren();
+  sample.published.forEach(([mean, sd], i) => {
+    const item = document.createElement('span');
+    item.textContent = (i ? '100' : '80') + ' bpm · ' + (mean/10).toFixed(1) + ' ± ' + (sd/10).toFixed(1);
+    observed.append(item);
+  });
+  document.getElementById('cm-rule').textContent = 'The rule expects ' +
+    (rises ? 'more' : 'less') + ' apparent volume at the faster setting.';
+  const body = document.getElementById('cm-pairs');
+  body.replaceChildren();
+  let correct = 0;
+  const pairing = cmSwitch.checked ? sample.many : sample.few;
+  pairing.forEach((index, i) => {
+    const a = sample.low[i], b = sample.high[index];
+    const hit = rises ? b > a : b < a;
+    if (hit) correct++;
+    const row = body.insertRow();
+    row.insertCell().textContent = (a/20).toFixed(2);
+    row.insertCell().textContent = (b/20).toFixed(2);
+    row.insertCell().textContent = hit ? 'Correct' : 'Miss';
+    row.className = hit ? 'cm-hit' : 'cm-miss';
+  });
+  document.getElementById('cm-outcome').textContent = correct +
+    ' of 9 correct · ' + (correct >= 5 ? 'Majority' : 'No majority');
+}
+cmMode.addEventListener('change', showMotionPairs);
+cmSwitch.addEventListener('change', showMotionPairs);
+showMotionPairs();
