@@ -206,13 +206,13 @@ function route(){
   const [view,key]=id.split('/');
   const atlas=['organizations','directory','models','funding'].includes(view);
   const panel=specialtyRoutes.get(id);
-  const lab=view==='memory';
-  const target=lab?$('#memory'):panel?panel.closest('.page'):view==='experiments'?$('#experiments'):atlas?$('#organizations'):id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
+  const lab=view==='memory' || view==='glimpse';
+  const target=lab?$('#'+view):panel?panel.closest('.page'):view==='experiments'?$('#experiments'):atlas?$('#organizations'):id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
   all('.page').forEach(page=>page.hidden=page!==target);
   if(atlas) showAtlas(view,key);
   if(view==='experiments') showResults(key);
   all('nav a').forEach(a=>a.hash==='#'+(lab?'build':target.id)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  document.title=lab?'Tracking lab · surgerysi':target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
+  document.title=view==='glimpse'?'One glimpse · surgerysi':lab?'Tracking lab · surgerysi':target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
   if(panel){
     selectPanel(panel);
     panel.focus({preventScroll:true});
