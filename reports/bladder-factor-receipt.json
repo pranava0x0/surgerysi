@@ -1,0 +1,316 @@
+{
+  "band": {
+    "Cuboid": {
+      "150": {
+        "signed_pct": 22.893333,
+        "status": "outside"
+      },
+      "300": {
+        "signed_pct": 34.286667,
+        "status": "outside"
+      },
+      "50": {
+        "signed_pct": 23.38,
+        "status": "outside"
+      }
+    },
+    "Cylinder": {
+      "150": {
+        "signed_pct": 14.04,
+        "status": "outside"
+      },
+      "300": {
+        "signed_pct": 16.856667,
+        "status": "outside"
+      },
+      "50": {
+        "signed_pct": 13.7,
+        "status": "outside"
+      }
+    },
+    "Spherical": {
+      "150": {
+        "signed_pct": -25.14,
+        "status": "outside"
+      },
+      "300": {
+        "signed_pct": -22.313333,
+        "status": "outside"
+      },
+      "50": {
+        "signed_pct": -24.32,
+        "status": "outside"
+      }
+    },
+    "Triangular prism": {
+      "150": {
+        "signed_pct": -5.426667,
+        "status": "inside"
+      },
+      "300": {
+        "signed_pct": -3.446667,
+        "status": "inside"
+      },
+      "50": {
+        "signed_pct": -6.86,
+        "status": "outside"
+      }
+    },
+    "Unknown": {
+      "150": {
+        "signed_pct": 4.966667,
+        "status": "inside"
+      },
+      "300": {
+        "signed_pct": 5.78,
+        "status": "inside"
+      },
+      "50": {
+        "signed_pct": 1.78,
+        "status": "inside"
+      }
+    }
+  },
+  "code": "d9eed9ed419f94b49e29fd80698c6589e030e114c8961b24df00959b75035925",
+  "input": "d86e37db4fa93f72993d77035d237cabb6097d224336a3ce753edf06f709f578",
+  "plan": "0ee2e640399d24af9b033d69a628acfa3619273d8e2bb01d3a118d745be0b5fa",
+  "results": {
+    "fixed": {
+      "binding": [
+        [
+          "Unknown",
+          150
+        ],
+        [
+          "Cuboid",
+          150
+        ]
+      ],
+      "compatible": false,
+      "drop": {
+        "150": {
+          "compatible": false,
+          "slack": 0.024207450283
+        },
+        "300": {
+          "compatible": false,
+          "slack": 0.027112073855
+        },
+        "50": {
+          "compatible": false,
+          "slack": 0.027112073855
+        },
+        "Cuboid": {
+          "compatible": false,
+          "slack": 0.017966001201
+        },
+        "Cylinder": {
+          "compatible": false,
+          "slack": 0.027112073855
+        },
+        "Spherical": {
+          "compatible": false,
+          "slack": 0.027112073855
+        },
+        "Triangular prism": {
+          "compatible": false,
+          "slack": 0.027112073855
+        },
+        "Unknown": {
+          "compatible": false,
+          "slack": 0.024207450283
+        }
+      },
+      "omissions": {
+        "count": 12,
+        "first": [
+          [
+            "Cuboid",
+            50
+          ],
+          [
+            "Cuboid",
+            150
+          ],
+          [
+            "Cuboid",
+            300
+          ],
+          [
+            "Cylinder",
+            50
+          ],
+          [
+            "Cylinder",
+            150
+          ],
+          [
+            "Cylinder",
+            300
+          ],
+          [
+            "Spherical",
+            50
+          ],
+          [
+            "Spherical",
+            150
+          ],
+          [
+            "Spherical",
+            300
+          ],
+          [
+            "Triangular prism",
+            50
+          ],
+          [
+            "Triangular prism",
+            150
+          ],
+          [
+            "Triangular prism",
+            300
+          ]
+        ],
+        "ways": 125
+      },
+      "power": 1,
+      "product": "2802521/2654568",
+      "slack": 0.027112073855,
+      "wider": {
+        "compatible": false,
+        "slack": 0.02684730039
+      },
+      "witness": {
+        "rows": {
+          "Cuboid": "89/100",
+          "Cylinder": "81/100",
+          "Spherical": "13/25",
+          "Triangular prism": "33/50",
+          "Unknown": "18/25"
+        },
+        "targets": {
+          "150": "6127053581275981/28800000000000",
+          "300": "15677310619485759/35600000000000",
+          "50": "1472368587427843/20800000000000"
+        }
+      }
+    },
+    "free": {
+      "binding": [
+        [
+          "Cuboid",
+          150
+        ],
+        [
+          "Cuboid",
+          300
+        ],
+        [
+          "Unknown",
+          300
+        ],
+        [
+          "Unknown",
+          150
+        ]
+      ],
+      "compatible": false,
+      "drop": {
+        "150": {
+          "compatible": false,
+          "slack": 0.014571723729
+        },
+        "300": {
+          "compatible": false,
+          "slack": 0.010353821749
+        },
+        "50": {
+          "compatible": false,
+          "slack": 0.020210841055
+        },
+        "Cuboid": {
+          "compatible": false,
+          "slack": 0.010353821749
+        },
+        "Cylinder": {
+          "compatible": false,
+          "slack": 0.020210841055
+        },
+        "Spherical": {
+          "compatible": false,
+          "slack": 0.020210841055
+        },
+        "Triangular prism": {
+          "compatible": false,
+          "slack": 0.020210841055
+        },
+        "Unknown": {
+          "compatible": false,
+          "slack": 0.016960378482
+        }
+      },
+      "omissions": {
+        "count": 8,
+        "first": [
+          [
+            "Cuboid",
+            50
+          ],
+          [
+            "Cuboid",
+            150
+          ],
+          [
+            "Cylinder",
+            50
+          ],
+          [
+            "Cylinder",
+            150
+          ],
+          [
+            "Spherical",
+            50
+          ],
+          [
+            "Spherical",
+            150
+          ],
+          [
+            "Triangular prism",
+            50
+          ],
+          [
+            "Triangular prism",
+            150
+          ]
+        ],
+        "ways": 2025
+      },
+      "power": 2,
+      "product": "2537100219/2340038561",
+      "slack": 0.020210841055,
+      "wider": {
+        "compatible": false,
+        "slack": 0.020015062014
+      },
+      "witness": {
+        "rows": {
+          "Cuboid": "12339/200",
+          "Cylinder": "202471338818455791556493/3682701169975089346600",
+          "Spherical": "211830416163909/5829776234600",
+          "Triangular prism": "167908402374043707060573/3682701169975089346600",
+          "Unknown": "5918311035002069263/116951988630159400"
+        },
+        "targets": {
+          "150": "3608270681975660277506443595337/1183662207000413852600000000000",
+          "300": "584759943150797/91400000000000",
+          "50": "204042168211/200000000000"
+        }
+      }
+    }
+  },
+  "xml": "85efcf24c59b063928f8cc1304aa1dd0bcd56a1a9ffb0d086f333f4be79b2a68"
+}

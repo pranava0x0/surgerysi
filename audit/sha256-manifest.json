@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 19055,
-      "sha256": "a78fe041716ee59d6375e6aeda0428026c1a904e7d3a52dc97cee23edb4ac24a"
+      "bytes": 19346,
+      "sha256": "69419736952bc05b66058a5264822d1ebad50467d4d02a09a2beaf29b41d6d95"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 21269,
-      "sha256": "efa425ed34262de0a96e139d38aa00064c847351b6db1b264f8f48225593a5a2"
+      "bytes": 23599,
+      "sha256": "ad2e5256db231054bbecfbce9f063c28a5f8570c92b0952dd00afe2a2e474892"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -365,12 +365,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "376a0a5b08830153bb0fdc3f4c7c658109addd7d363c465eae387b2d6c8f8ad1"
+      "sha256": "b2b739f6c74ded9b0294ef6737b4fd0eebd3d799e4045e79598c91ef485b158f"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "aab601091e73a3cd3e33c2693af4e3d7712051266c7fbacce53c6c461b396d7b"
+      "sha256": "60bb12f2417a714128484adeaaed9287dbc9fc3688b1957039282f91bfc38328"
     },
     {
       "path": "data/README.md",
@@ -614,8 +614,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 83363,
-      "sha256": "c1b3d3bfde2b454c96d02e60768d0db8b47006b2033438df254e66bb2d487749"
+      "bytes": 85071,
+      "sha256": "cf0f46a0ddf3216696f99b40cf84d3f52c9f7a2058fdd5df7b43b64d62c1cba9"
     },
     {
       "path": "docs/results-data.js",
@@ -654,13 +654,13 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 30960,
-      "sha256": "53f3dae43d93338ea46442ffd697b90285d2b770f246fd85af5dae55e8a8bfc8"
+      "bytes": 33166,
+      "sha256": "f0ce5b1074f7a198a9410b2ac564cdb0cb80b9631c96407d5b696dcfde1ff2cb"
     },
     {
       "path": "docs/specialties.js",
-      "bytes": 15138,
-      "sha256": "ba671a82178b6838114c91226ca37c3a9f25baf50adddde78c7d4189093c7b84"
+      "bytes": 17143,
+      "sha256": "dc2ff512575b69fcec43a6c55e87d62fc0bc552e4975c035298405033e02629c"
     },
     {
       "path": "docs/style.css",
@@ -706,6 +706,26 @@
       "path": "reports/bilateral-events.md",
       "bytes": 12353,
       "sha256": "297dbfcaf97fbab42512d2f37012d35fd0ffcc489f431d655f3cd9caf2a7e10e"
+    },
+    {
+      "path": "reports/bladder-factor-input.csv",
+      "bytes": 205,
+      "sha256": "d86e37db4fa93f72993d77035d237cabb6097d224336a3ce753edf06f709f578"
+    },
+    {
+      "path": "reports/bladder-factor-plan.md",
+      "bytes": 2475,
+      "sha256": "0ee2e640399d24af9b033d69a628acfa3619273d8e2bb01d3a118d745be0b5fa"
+    },
+    {
+      "path": "reports/bladder-factor-receipt.json",
+      "bytes": 6639,
+      "sha256": "4a2e73ce05f0f06809febc6ecfec6ed0c8e0473d102af09e04b06f4bd6ea9b14"
+    },
+    {
+      "path": "reports/bladder-factor.md",
+      "bytes": 8480,
+      "sha256": "bfcd0286bee792f25afd4bc1b21626d72180142322c296eab997d0f838b3c3be"
     },
     {
       "path": "reports/cardiac-eval.md",
@@ -1343,6 +1363,11 @@
       "sha256": "8d723c60dc45dd0c30b4dd08450be33b63bb4ef84aa7ff4ce3b502351d0d75b1"
     },
     {
+      "path": "research/bladder_factor.py",
+      "bytes": 7893,
+      "sha256": "d9eed9ed419f94b49e29fd80698c6589e030e114c8961b24df00959b75035925"
+    },
+    {
       "path": "research/cardiac_eval.py",
       "bytes": 8411,
       "sha256": "a49ca1ee5aa52c9a8c3b6624518b45d105cd7379bfaaa086455a3ec4b2b2882b"
@@ -1531,6 +1556,11 @@
       "path": "research/surgical_expansion_join_gate.py",
       "bytes": 11550,
       "sha256": "81852ac0e612cc3f2535643a8175666c92714ef528400a94fc7265dd59bcea3d"
+    },
+    {
+      "path": "research/test_bladder_factor.py",
+      "bytes": 6889,
+      "sha256": "663f8e986e0950d82dafd01383c0c5f92fd19f6cbd0157c60fb7b8be495d99fe"
     },
     {
       "path": "research/test_landmark_calibration.py",
