@@ -10,6 +10,7 @@ root = Path(__file__).resolve().parents[1]
 url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
+aortic = json.loads((root / 'reports/aortic-phase-receipt.json').read_text())['results']
 valve = json.loads((root / 'reports/valve-linkage-receipt.json').read_text())
 with (root / 'reports/bladder-factor-input.csv').open(newline='') as f:
     phantom = list(csv.reader(f))[1:]
@@ -218,6 +219,42 @@ with sync_playwright() as runtime:
         assert '0.4798' in page.inner_text('.ap-heart')
         assert page.locator(".ap-heart svg").bounding_box()["height"] >= 60
         assert page.is_visible('.ap-heart a[href="#models/annular"]')
+        assert page.is_visible('#af-study a[data-study="aortic-phase"]')
+        assert page.is_visible('#af-study a[href="https://zenodo.org/records/1163562"]')
+        assert '21 of 24' in page.inner_text('#af-study')
+        root_pick, method = page.locator('#af-root :checked'), page.locator('#af-method')
+        assert method.input_value() == 'speed' and root_pick.input_value() == 'S'
+        if width <= 390:
+            page.locator('#af-root label').last.tap()
+            assert root_pick.input_value() == 'NS'
+            page.locator('#af-root label').first.tap()
+        for g in ('S', 'L', 'NS'):
+            if g != 'S':
+                root_pick.press('ArrowRight')
+            assert root_pick.input_value() == g
+            methods = aortic[g]['readers']
+            for choice in sorted(set(methods)-{'volume'}):
+                method.select_option(choice)
+                assert method.evaluate('''s => {
+                    const ctx = document.createElement("canvas").getContext("2d");
+                    ctx.font = getComputedStyle(s).font;
+                    return ctx.measureText(s.selectedOptions[0].text).width + 34 <= s.clientWidth;
+                }''')
+                for j, key in enumerate(('volume', choice)):
+                    expected = methods[key]
+                    strip = page.locator('#af-results .af-strip').nth(j)
+                    assert strip.locator('span').all_text_contents() == [
+                        {0:'E', 1:'L', None:'-'}[d['prediction']] for d in expected['decisions']]
+                    assert strip.locator('.af-hit').count() == expected['correct']
+                    assert strip.locator('.af-miss').count() == expected['wrong']
+                    assert strip.locator('.af-tie').count() == expected['withheld']
+                    assert page.locator('#af-results b').nth(j).inner_text().endswith(f"{expected['correct']}/8")
+                    labels = strip.locator('span').evaluate_all("items => items.map(e=>e.getAttribute('aria-label'))")
+                    for label, d in zip(labels, expected['decisions']):
+                        assert label.startswith('Early' if not d['label'] else 'Late')
+                        assert label.endswith('no call' if d['prediction'] is None else
+                                              'correct' if d['prediction']==d['label'] else 'wrong')
+                check_view()
         panel('ct-thorax', '269,806')
         assert 'Pulmonary-AV' in page.inner_text('#ct-thorax')
         assert page.is_visible('#tb-study a[data-study="thoracic-boundaries"]')

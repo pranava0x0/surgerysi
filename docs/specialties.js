@@ -342,3 +342,84 @@ function updateBladderComparison() {
 }
 document.querySelector('#bf-study').addEventListener('change', updateBladderComparison);
 updateBladderComparison();
+
+// AF1 · E/L are pump phase predictions in B00001, 6, 11, 16 order per phase.
+// Hasler & Obrist, Zenodo 1163562 (CC BY 4.0), derived decisions only.
+const afCalls = {
+  S: {
+    narrow: 'EEEEELEE',
+    pooled: 'EEELELEE',
+    projected: 'EEEEEEEE',
+    rotated: 'EEEEELEE',
+    slab: 'EEEEEEEE',
+    speed: 'EEEELLLE',
+    support: '--------',
+    volume: 'EEEEELEE',
+  },
+  L: {
+    narrow: 'LLEELLLL',
+    pooled: 'LEEELLLL',
+    projected: 'EELELLLL',
+    rotated: 'ELLLLELL',
+    slab: 'LLLELLLL',
+    speed: 'LEEELLLL',
+    support: '--------',
+    volume: 'EEEELLLL',
+  },
+  NS: {
+    narrow: 'EEEEELLL',
+    pooled: 'LEEELLLL',
+    projected: 'EEEEELLL',
+    rotated: 'EEEELLLL',
+    slab: 'EEEEELLL',
+    speed: 'LEEELLLL',
+    support: '--------',
+    volume: 'EEEELLLL',
+  },
+};
+const afDescriptions = {
+  speed: ['Speed', 'Keep average speed alone. Discard direction and location.'],
+  slab: ['Narrow · 2D', 'Keep the central fifth of the width and two in-plane components.'],
+  projected: ['Full · 2D', 'Keep the full width but drop the out-of-plane component.'],
+  narrow: ['Narrow · 3D', 'Keep all three components in the central fifth of the width.'],
+  pooled: ['Average', 'Average the whole field into one vector and compare directions.'],
+  rotated: ['Turned', 'Turn the narrow two-component test view upside down. Leave the references unchanged.'],
+  support: ['Coverage', 'Keep only the share of valid points in each region. Both reference patterns are identical.']
+};
+const afMethod = document.getElementById('af-method');
+function compareAorticFields() {
+  const calls = afCalls[document.querySelector('#af-root :checked').value];
+  const other = calls[afMethod.value];
+  const [name, description] = afDescriptions[afMethod.value];
+  document.getElementById('af-explain').textContent = description;
+  const truth = 'EEEELLLL';
+  const rows = document.getElementById('af-results');
+  rows.replaceChildren();
+  for (const [label, prediction] of [['Full · 3D', calls.volume], [name, other]]) {
+    const group = document.createElement('div');
+    const hit = Array.from(prediction).filter((v, i) => v === truth[i]).length;
+    const heading = document.createElement('b');
+    heading.textContent = label + ' · ' + hit + '/8';
+    group.append(heading);
+    const strip = document.createElement('div');
+    strip.className = 'af-strip';
+    Array.from(prediction).forEach((v, i) => {
+      const tile = document.createElement('span');
+      const correct = v === truth[i];
+      tile.className = v === '-' ? 'af-tie' : correct ? 'af-hit' : 'af-miss';
+      tile.textContent = v;
+      tile.setAttribute('role', 'img');
+      const outcome = v === '-' ? 'no call' : (v === 'E' ? 'early' : 'late') + (correct ? ', correct' : ', wrong');
+      tile.setAttribute('aria-label', (i < 4 ? 'Early' : 'Late') + ' sample ' + (1+i%4) + ', ' + outcome);
+      strip.append(tile);
+    });
+    group.append(strip);
+    rows.append(group);
+  }
+  const disagreements = Array.from(other).filter((v, i) => v !== calls.volume[i]).length;
+  document.getElementById('af-note').textContent = other === '--------' ?
+    'The coverage comparison withheld all eight calls.' :
+    'Different calls on ' + disagreements + ' of 8 measurements.';
+}
+document.getElementById('af-study').addEventListener('change', compareAorticFields);
+compareAorticFields();
