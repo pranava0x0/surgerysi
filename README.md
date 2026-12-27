@@ -8,29 +8,31 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 ## Specialty views
 
-[Cardiothoracic](docs/index.html#cardiothoracic) compares congenital tracking, adult heart surgery and thoracic workflows. [Urogynecology](docs/index.html#urogynecology) separates prolapse reconstruction and continence research from nonoperative pelvic imaging. The [real-video benchmark plan](reports/specialty-video-design.md) records permissions, label gaps and release checks. No human surgical footage has been cleared for this benchmark; the separate porcine endpoint diagnostic does not establish human-video eligibility.
+[Cardiothoracic](https://pranava0x0.github.io/surgerysi/#cardiothoracic) compares congenital tracking, adult heart surgery and thoracic workflows. [Urogynecology](https://pranava0x0.github.io/surgerysi/#urogynecology) separates prolapse reconstruction and continence research from nonoperative pelvic imaging. The [real-video benchmark plan](reports/specialty-video-design.md) records permissions, label gaps and release checks. No human surgical footage has been cleared for this benchmark; the separate porcine endpoint diagnostic does not establish human-video eligibility.
 
-[Compare training stages and validation](docs/index.html#models) across heart, thoracic and pelvic surgery. The [method notes](reports/specialty-training.md) trace the original tables and distinguish model adaptation, confidence checks and regulatory evidence.
+[Compare training stages and validation](https://pranava0x0.github.io/surgerysi/#models) across heart, thoracic and pelvic surgery. The [method notes](reports/specialty-training.md) trace the original tables and distinguish model adaptation, confidence checks and regulatory evidence.
 
 [Porcine endpoint diagnostic](reports/porcine-endpoint.md) uses three real-camera, nonhuman clips with infrared reference masks. A global shift helped on one test clip and tied on the other. No individual tracking or clinical claim.
 
-[Accumulated motion on a separate release](reports/porcine-drift.md) compares one global shift with a chain of short shifts. [Explore the two estimates by frame](docs/index.html#models/drift). Only the endpoint has a scoring reference, with one test clip and one development clip.
+[Accumulated motion on a separate release](reports/porcine-drift.md) compares one global shift with a chain of short shifts. [Explore the two estimates by frame](https://pranava0x0.github.io/surgerysi/#models/drift). Only the endpoint has a scoring reference, with one test clip and one development clip.
 
 [Replication on session 11](reports/porcine-replication.md) reversed the first test result. Five-frame shifts missed by 175.74 px, one direct shift by 132.65 px and holding still by 72.82 px. A rule based on disagreement in the development clip abstained on the only new clip.
 
-[PE4 simulated phantom](reports/phantom-duration.md) tests whether matching by duration helps a tracker decide when to stop. It gained 11 long endpoints and lost 14 short ones. False calls affected every absence episode. [Compare all seven rules](docs/index.html#models/phantom).
+[PE4 simulated phantom](reports/phantom-duration.md) tests whether matching by duration helps a tracker decide when to stop. It gained 11 long endpoints and lost 14 short ones. False calls affected every absence episode. [Compare all seven rules](https://pranava0x0.github.io/surgerysi/#models/phantom).
 
-[PE5 local appearance](reports/phantom-appearance.md) tests a frozen template against a look-alike. Limiting the search eliminated false presence in the simulated layouts but often left a changed target unanswered after return. [Explore the paired conditions](docs/index.html#models/appearance).
+[PE5 local appearance](reports/phantom-appearance.md) tests a frozen template against a look-alike. Limiting the search eliminated false presence in the simulated layouts but often left a changed target unanswered after return. [Explore the paired conditions](https://pranava0x0.github.io/surgerysi/#models/appearance).
 
-[PE6 search radius stress test](reports/phantom-radius.md) brings a look-alike inside PE5’s search radius and independently shifts the background. Only the far, aligned hybrid condition passed every criterion. [Change distance and background motion](docs/index.html#models/radius).
+[PE6 search radius stress test](reports/phantom-radius.md) brings a look-alike inside PE5’s search radius and independently shifts the background. Only the far, aligned hybrid condition passed every criterion. [Change distance and background motion](https://pranava0x0.github.io/surgerysi/#models/radius).
 
-[PE7 competing matches](reports/phantom-margin.md) tests whether a runner-up score and motion consistency help a tracker abstain. Both rules reduced mix-ups but withheld correct answers and missed more returns. [Compare the paired decisions](docs/index.html#models/margin).
+[PE7 competing matches](reports/phantom-margin.md) tests whether a runner-up score and motion consistency help a tracker abstain. Both rules reduced mix-ups but withheld correct answers and missed more returns. [Compare the paired decisions](https://pranava0x0.github.io/surgerysi/#models/margin).
 
 [AP1 annular points](reports/annular-points.md) compares two deterministic filters on 960 simulated pairs and 960 matched singletons. [Explore spacing and glare](https://pranava0x0.github.io/surgerysi/#models/annular).
 
 [BE1 bilateral events](reports/bilateral-events.md) tests four rules on 360 simulated clips. A long gap hides a rotation. A pulse can get credit despite being completely masked. [Compare decisions and abstention](https://pranava0x0.github.io/surgerysi/#models/bilateral).
 
 [BE2 pulse evidence](reports/pulse-evidence.md) tests whether subtracting local background light reduces false triggers. [Compare the three detectors](https://pranava0x0.github.io/surgerysi/#models/pulse) on matched simulated clips. All missed the combined targets.
+
+[ME1 real-camera evidence audit](reports/motion-evidence.md) compares two timing conventions in a porcine cardiac release. [Explore the clocks](https://pranava0x0.github.io/surgerysi/#cardiothoracic) and [check the physical bladder phantom evidence](https://pranava0x0.github.io/surgerysi/#urogynecology). No eligible motion-only test windows were established.
 
 ## Illustrated guide
 
@@ -56,7 +58,7 @@ Each report links the data source, aggregate scores and rerun instructions. None
 
 ## Test design on the Mac Mini
 
-[Can four frames reveal more than five?](reports/visual-evidence.md) Try the synthetic bead example in [Experiments → Test design](docs/index.html#experiments/checks). The study measures when two paths look identical under different sampling schedules. The separate blinded model test is pending.
+[Can four frames reveal more than five?](reports/visual-evidence.md) Try the synthetic bead example in [Experiments → Test design](https://pranava0x0.github.io/surgerysi/#experiments/checks). The study measures when two paths look identical under different sampling schedules. The separate blinded model test is pending.
 
 [What one missing marker changes](reports/motion-subset.md) compares two ways to measure motion across 48 synthetic presentations. A deterministic reader found opposite effects of recentering in contracting and moving fields, even though the direction scores stayed the same.
 
