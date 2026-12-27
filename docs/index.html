@@ -27,7 +27,10 @@
 <link rel="stylesheet" href="imaging.css">
 <script defer src="imaging-phantom.js"></script>
 <script defer src="imaging-witness.js"></script>
-<script defer src="imaging.js"></script>
+<script defer src="imaging.js?v=2"></script>
+<link rel="stylesheet" href="echo.css">
+<script defer src="echo-weights.js"></script>
+<script defer src="echo.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -110,7 +113,51 @@
 <div class="im-wrap">
 <div class="im-head"><h1 id="im-title">Imaging <em>lab</em></h1><span>Radiology × surgery<br>Geometric simulation</span></div>
 <div class="im-tabs" role="group" aria-label="Imaging labs">
-<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/match">Match</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+</div>
+<div id="im-match" hidden>
+<h2>Which echo fits?</h2>
+<p class="im-lead">Two trained image encoders compare each strip of the blue projection with both amber echoes.</p>
+<div class="ee-grid">
+<div>
+<div class="ee-box">
+<div class="ee-images">
+<div>Projection<canvas id="ee-query" width="48" height="32" role="img" aria-label="Simulated projection of a solid"></canvas></div>
+<div>Echo A<canvas id="ee-a" width="48" height="32" role="img" aria-label="First simulated echo"></canvas></div>
+<div>Echo B<canvas id="ee-b" width="48" height="32" role="img" aria-label="Second simulated echo"></canvas></div>
+</div>
+<div class="ee-key"><span>↑ Favors A</span><span>↓ Favors B</span></div>
+<svg id="ee-support" preserveAspectRatio="none" viewBox="0 0 312 68" role="img" aria-labelledby="ee-alt"></svg>
+<div id="ee-local"></div>
+<label class="ee-strip">Inspect strip<input id="ee-strip" type="range" min="1" max="24" value="6"></label>
+</div>
+<div class="ee-buttons"><button id="ee-other">Other shape</button><button id="ee-swap">Swap A/B</button><button id="ee-next">Next set →</button></div>
+</div>
+<div>
+<div id="ee-answer" role="status" aria-atomic="true">
+<div class="ee-line"><b id="ee-choice"></b><span id="ee-truth"></span></div>
+<div class="ee-line"><span id="ee-gap"></span><span id="ee-cut"></span></div>
+<div class="ee-scale"><div id="ee-fill"></div></div>
+<p id="ee-note"></p>
+</div>
+<label class="ee-line">Echo view<select id="ee-mode">
+<option value="ordinary">Original</option><option value="shadow">Shadow</option><option value="shift">Shift by 4 px</option><option value="both">Shift + shadow</option><option value="reverse">Reverse axis</option></select></label>
+<label class="ee-line">Exposure ID<select id="ee-tag">
+<option value="clean">Same index</option><option value="stale77">77 ticks old</option><option value="missing">Missing</option><option value="receiptCopy">Copied on arrival</option><option value="signError">Wrong coordinates</option></select></label>
+<p id="ee-valid" role="status"></p>
+</div>
+</div>
+<details><summary>What did the model learn?</summary>
+<p>Each encoder turns a strip into six numbers. The bars show how much each position adds to the score difference. The reader withholds its choice when the gap is too small. A larger gap can still favor the wrong object.</p>
+<p>Training used 768 smooth shapes and their alternatives. These six practice sets come from different seeds than the 256 test sets. Colors and strip indicators are display aids. All images are geometric simulations.</p></details>
+<details><summary>Why the training test failed</summary>
+<table><caption>Both shapes and both orders correct, out of 256 sets</caption><thead><tr><th>Reader</th><th>Forced</th><th>All accepted</th></tr></thead>
+<tbody><tr><th>Paired encoders</th><td>254</td><td>104</td></tr>
+<tr><th>Column sums</th><td>174</td><td>110</td></tr>
+<tr><th>Untrained</th><td>23</td><td>8</td></tr>
+<tr><th>Width, added later</th><td>250</td><td>120</td></tr></tbody></table>
+<p>The trained model answered 542 of 1,024 ordinary comparisons, below the 70% target. Reversing the echo axis made all 470 accepted answers wrong. Matching exposure IDs cannot fix an orientation error.</p>
+<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/echo-encoder.md">Training report and limits ↗</a></details>
 </div>
 <div id="im-time">
 <h2>Same pixels. Different instant.</h2>
@@ -158,7 +205,7 @@
 <div class="im-lesson"><b>Research question</b><p id="im-test"></p></div>
 <a id="im-source"></a></div></div>
 </div>
-<div class="im-foot"><a href="#cardiothoracic/adult">Adult heart →</a><a href="#urogynecology/anatomy">Pelvic floor →</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging.md">Imaging review ↗</a></div>
+<div class="im-foot"><a href="#imaging/match">Try the trained model →</a><a href="#cardiothoracic/adult">Adult heart →</a><a href="#urogynecology/anatomy">Pelvic floor →</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging.md">Imaging review ↗</a></div>
 </div></section>
 
 <section id="cardiothoracic" class="page specialty ct" hidden>
@@ -1167,7 +1214,7 @@ if (location.protocol==='file:') {
 </div>
 </section>
 <section id="build" class="page wrap inner" hidden>
-<div class="eyebrow">Build a model</div><h1>How does AI <em>spot scissors?</em></h1><a class="link" href="#memory">Try the tracking lab →</a><a class="link" href="#glimpse">Pick one extra frame →</a>
+<div class="eyebrow">Build a model</div><h1>How does AI <em>spot scissors?</em></h1><a class="link" href="#memory">Try the tracking lab →</a><a class="link" href="#glimpse">Pick one extra frame →</a><a href="#imaging/match" class="link">Compare two image encoders →</a>
 <p class="lead">Suppose you photograph surgical scissors on a blue towel and every other instrument on a white one. An AI model could get every photo right just by checking the color of the towel.</p>
 <div class="section split"><div><h2>What happens if you swap the towels?</h2><p>Put the scissors on white and a pair of tweezers on blue. If the model now calls the tweezers “scissors,” it may be relying on the background.</p><p>You can run this experiment at home with a phone, a laptop and household tools.</p><a href="#experiment" class="link">Check for repeated videos <svg><use href="#arrow"/></svg></a></div>
 <div class="steps">

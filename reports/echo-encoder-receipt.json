@@ -1,0 +1,896 @@
+{
+  "contrast": {
+    "columns_only": 0,
+    "gains": {
+      "blank": 0.9921875,
+      "columns": 0.3125,
+      "echo": 0.9921875,
+      "oracle": -0.0078125,
+      "paired": 0.0,
+      "pooled": 0.94921875,
+      "projection": 0.9921875,
+      "random": 0.90234375,
+      "shuffled": 0.91015625
+    },
+    "interval": [
+      0.2578125,
+      0.3671875
+    ],
+    "paired_only": 80
+  },
+  "cuts": {
+    "blank": 0.0,
+    "columns": 0.04552235078430407,
+    "echo": 0.2727864583333286,
+    "oracle": 1.0,
+    "paired": 12.319629638640269,
+    "pooled": 0.15326779500006932,
+    "projection": 0.0,
+    "random": 0.008423017931394728,
+    "shuffled": 0.0693327515582778
+  },
+  "demo_sha256": "d5c8052637422bf4cc5e0bd04e4865ade206a91fa62a7a50261265f62af52db4",
+  "families": {
+    "notch": {
+      "blank": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 256,
+        "n": 512,
+        "withheld": 512,
+        "wrong": 0
+      },
+      "columns": {
+        "calls": 302,
+        "complete": 68,
+        "complete_accepted": 28,
+        "coverage": 0.589844,
+        "error": 0.092715,
+        "gate": false,
+        "hits": 382,
+        "n": 512,
+        "withheld": 210,
+        "wrong": 28
+      },
+      "echo": {
+        "calls": 396,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.773438,
+        "error": 0.5,
+        "gate": false,
+        "hits": 256,
+        "n": 512,
+        "withheld": 116,
+        "wrong": 198
+      },
+      "oracle": {
+        "calls": 512,
+        "complete": 128,
+        "complete_accepted": 128,
+        "coverage": 1.0,
+        "error": 0.0,
+        "gate": true,
+        "hits": 512,
+        "n": 512,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "paired": {
+        "calls": 130,
+        "complete": 126,
+        "complete_accepted": 13,
+        "coverage": 0.253906,
+        "error": 0.0,
+        "gate": false,
+        "hits": 508,
+        "n": 512,
+        "withheld": 382,
+        "wrong": 0
+      },
+      "pooled": {
+        "calls": 498,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.972656,
+        "error": 0.502008,
+        "gate": false,
+        "hits": 256,
+        "n": 512,
+        "withheld": 14,
+        "wrong": 250
+      },
+      "projection": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 256,
+        "n": 512,
+        "withheld": 512,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 290,
+        "complete": 12,
+        "complete_accepted": 1,
+        "coverage": 0.566406,
+        "error": 0.703448,
+        "gate": false,
+        "hits": 178,
+        "n": 512,
+        "withheld": 222,
+        "wrong": 204
+      },
+      "shuffled": {
+        "calls": 422,
+        "complete": 5,
+        "complete_accepted": 2,
+        "coverage": 0.824219,
+        "error": 0.563981,
+        "gate": false,
+        "hits": 220,
+        "n": 512,
+        "withheld": 90,
+        "wrong": 238
+      }
+    },
+    "terrace": {
+      "blank": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 256,
+        "n": 512,
+        "withheld": 512,
+        "wrong": 0
+      },
+      "columns": {
+        "calls": 418,
+        "complete": 106,
+        "complete_accepted": 82,
+        "coverage": 0.816406,
+        "error": 0.033493,
+        "gate": true,
+        "hits": 466,
+        "n": 512,
+        "withheld": 94,
+        "wrong": 14
+      },
+      "echo": {
+        "calls": 412,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.804688,
+        "error": 0.5,
+        "gate": false,
+        "hits": 256,
+        "n": 512,
+        "withheld": 100,
+        "wrong": 206
+      },
+      "oracle": {
+        "calls": 512,
+        "complete": 128,
+        "complete_accepted": 128,
+        "coverage": 1.0,
+        "error": 0.0,
+        "gate": true,
+        "hits": 512,
+        "n": 512,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "paired": {
+        "calls": 412,
+        "complete": 128,
+        "complete_accepted": 91,
+        "coverage": 0.804688,
+        "error": 0.0,
+        "gate": true,
+        "hits": 512,
+        "n": 512,
+        "withheld": 100,
+        "wrong": 0
+      },
+      "pooled": {
+        "calls": 372,
+        "complete": 11,
+        "complete_accepted": 2,
+        "coverage": 0.726562,
+        "error": 0.473118,
+        "gate": false,
+        "hits": 264,
+        "n": 512,
+        "withheld": 140,
+        "wrong": 176
+      },
+      "projection": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 256,
+        "n": 512,
+        "withheld": 512,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 388,
+        "complete": 11,
+        "complete_accepted": 7,
+        "coverage": 0.757812,
+        "error": 0.716495,
+        "gate": false,
+        "hits": 148,
+        "n": 512,
+        "withheld": 124,
+        "wrong": 278
+      },
+      "shuffled": {
+        "calls": 442,
+        "complete": 16,
+        "complete_accepted": 7,
+        "coverage": 0.863281,
+        "error": 0.674208,
+        "gate": false,
+        "hits": 182,
+        "n": 512,
+        "withheld": 70,
+        "wrong": 298
+      }
+    }
+  },
+  "hashes": {
+    "cal": "b8069905dadad8bd81f41de41ffd2a59c1a9e58f2dae7f9da6b5ea8df83f1a7d",
+    "demo": "01de4df7e1f4013bc33aec472a4064bcbad2d9266138ad357face2faea37a086",
+    "test": "659511f6802878afc3b5a22cc5d1647cfb0df699b11683ddeb68f0d9b1284bb5",
+    "test_both": "d838f9bccb677d77bd20d882d41138dbc1dcdd1343253515301b1df2f6b695b8",
+    "test_ordinary": "659511f6802878afc3b5a22cc5d1647cfb0df699b11683ddeb68f0d9b1284bb5",
+    "test_reverse": "560f7d12c53546a8c056de3302f9fa76f90c701e211c6aaf5b44d6c0dd983f0a",
+    "test_shadow": "45493b15296a504118b4dc0b9957ceda4b812138f04eb53410cf511e3107499b",
+    "test_shift": "c3618ba15302848c92255c839c8fdbdb392133357d40db7523bce65723506f7c",
+    "train": "6fe0ae61a1dfa29b841f5c1999f44c3eb15b24e555c1a17acbc9efad9e98b174"
+  },
+  "numpy": "2.3.5",
+  "plan": "76d2dd1a954003cad362ca37d7d666102e592c6acc70afe7bb2db3d9ae706b5a",
+  "primary": false,
+  "python": "3.12.16",
+  "results": {
+    "both": {
+      "blank": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "columns": {
+        "calls": 242,
+        "complete": 79,
+        "complete_accepted": 3,
+        "coverage": 0.236328,
+        "error": 0.22314,
+        "gate": false,
+        "hits": 648,
+        "n": 1024,
+        "withheld": 782,
+        "wrong": 54
+      },
+      "echo": {
+        "calls": 788,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.769531,
+        "error": 0.5,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 236,
+        "wrong": 394
+      },
+      "oracle": {
+        "calls": 1024,
+        "complete": 256,
+        "complete_accepted": 256,
+        "coverage": 1.0,
+        "error": 0.0,
+        "gate": true,
+        "hits": 1024,
+        "n": 1024,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "paired": {
+        "calls": 294,
+        "complete": 144,
+        "complete_accepted": 25,
+        "coverage": 0.287109,
+        "error": 0.0,
+        "gate": false,
+        "hits": 800,
+        "n": 1024,
+        "withheld": 730,
+        "wrong": 0
+      },
+      "pooled": {
+        "calls": 918,
+        "complete": 13,
+        "complete_accepted": 3,
+        "coverage": 0.896484,
+        "error": 0.496732,
+        "gate": false,
+        "hits": 526,
+        "n": 1024,
+        "withheld": 106,
+        "wrong": 456
+      },
+      "projection": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 526,
+        "complete": 26,
+        "complete_accepted": 6,
+        "coverage": 0.513672,
+        "error": 0.543726,
+        "gate": false,
+        "hits": 464,
+        "n": 1024,
+        "withheld": 498,
+        "wrong": 286
+      },
+      "shuffled": {
+        "calls": 784,
+        "complete": 36,
+        "complete_accepted": 15,
+        "coverage": 0.765625,
+        "error": 0.510204,
+        "gate": false,
+        "hits": 504,
+        "n": 1024,
+        "withheld": 240,
+        "wrong": 400
+      }
+    },
+    "ordinary": {
+      "blank": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "columns": {
+        "calls": 720,
+        "complete": 174,
+        "complete_accepted": 110,
+        "coverage": 0.703125,
+        "error": 0.058333,
+        "gate": false,
+        "hits": 848,
+        "n": 1024,
+        "withheld": 304,
+        "wrong": 42
+      },
+      "echo": {
+        "calls": 808,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.789062,
+        "error": 0.5,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 216,
+        "wrong": 404
+      },
+      "oracle": {
+        "calls": 1024,
+        "complete": 256,
+        "complete_accepted": 256,
+        "coverage": 1.0,
+        "error": 0.0,
+        "gate": true,
+        "hits": 1024,
+        "n": 1024,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "paired": {
+        "calls": 542,
+        "complete": 254,
+        "complete_accepted": 104,
+        "coverage": 0.529297,
+        "error": 0.0,
+        "gate": false,
+        "hits": 1020,
+        "n": 1024,
+        "withheld": 482,
+        "wrong": 0
+      },
+      "pooled": {
+        "calls": 870,
+        "complete": 11,
+        "complete_accepted": 2,
+        "coverage": 0.849609,
+        "error": 0.489655,
+        "gate": false,
+        "hits": 520,
+        "n": 1024,
+        "withheld": 154,
+        "wrong": 426
+      },
+      "projection": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 678,
+        "complete": 23,
+        "complete_accepted": 8,
+        "coverage": 0.662109,
+        "error": 0.710914,
+        "gate": false,
+        "hits": 326,
+        "n": 1024,
+        "withheld": 346,
+        "wrong": 482
+      },
+      "shuffled": {
+        "calls": 864,
+        "complete": 21,
+        "complete_accepted": 9,
+        "coverage": 0.84375,
+        "error": 0.62037,
+        "gate": false,
+        "hits": 402,
+        "n": 1024,
+        "withheld": 160,
+        "wrong": 536
+      }
+    },
+    "reverse": {
+      "blank": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "columns": {
+        "calls": 676,
+        "complete": 1,
+        "complete_accepted": 0,
+        "coverage": 0.660156,
+        "error": 0.899408,
+        "gate": false,
+        "hits": 186,
+        "n": 1024,
+        "withheld": 348,
+        "wrong": 608
+      },
+      "echo": {
+        "calls": 808,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.789062,
+        "error": 0.5,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 216,
+        "wrong": 404
+      },
+      "oracle": {
+        "calls": 1024,
+        "complete": 256,
+        "complete_accepted": 256,
+        "coverage": 1.0,
+        "error": 0.0,
+        "gate": true,
+        "hits": 1024,
+        "n": 1024,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "paired": {
+        "calls": 470,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.458984,
+        "error": 1.0,
+        "gate": false,
+        "hits": 8,
+        "n": 1024,
+        "withheld": 554,
+        "wrong": 470
+      },
+      "pooled": {
+        "calls": 872,
+        "complete": 11,
+        "complete_accepted": 2,
+        "coverage": 0.851562,
+        "error": 0.490826,
+        "gate": false,
+        "hits": 520,
+        "n": 1024,
+        "withheld": 152,
+        "wrong": 428
+      },
+      "projection": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 618,
+        "complete": 72,
+        "complete_accepted": 33,
+        "coverage": 0.603516,
+        "error": 0.38835,
+        "gate": false,
+        "hits": 602,
+        "n": 1024,
+        "withheld": 406,
+        "wrong": 240
+      },
+      "shuffled": {
+        "calls": 822,
+        "complete": 58,
+        "complete_accepted": 39,
+        "coverage": 0.802734,
+        "error": 0.430657,
+        "gate": false,
+        "hits": 560,
+        "n": 1024,
+        "withheld": 202,
+        "wrong": 354
+      }
+    },
+    "shadow": {
+      "blank": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "columns": {
+        "calls": 416,
+        "complete": 130,
+        "complete_accepted": 39,
+        "coverage": 0.40625,
+        "error": 0.052885,
+        "gate": false,
+        "hits": 766,
+        "n": 1024,
+        "withheld": 608,
+        "wrong": 22
+      },
+      "echo": {
+        "calls": 784,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.765625,
+        "error": 0.5,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 240,
+        "wrong": 392
+      },
+      "oracle": {
+        "calls": 1024,
+        "complete": 256,
+        "complete_accepted": 256,
+        "coverage": 1.0,
+        "error": 0.0,
+        "gate": true,
+        "hits": 1024,
+        "n": 1024,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "paired": {
+        "calls": 398,
+        "complete": 243,
+        "complete_accepted": 65,
+        "coverage": 0.388672,
+        "error": 0.0,
+        "gate": false,
+        "hits": 998,
+        "n": 1024,
+        "withheld": 626,
+        "wrong": 0
+      },
+      "pooled": {
+        "calls": 922,
+        "complete": 13,
+        "complete_accepted": 3,
+        "coverage": 0.900391,
+        "error": 0.494577,
+        "gate": false,
+        "hits": 524,
+        "n": 1024,
+        "withheld": 102,
+        "wrong": 456
+      },
+      "projection": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 600,
+        "complete": 27,
+        "complete_accepted": 8,
+        "coverage": 0.585938,
+        "error": 0.683333,
+        "gate": false,
+        "hits": 394,
+        "n": 1024,
+        "withheld": 424,
+        "wrong": 410
+      },
+      "shuffled": {
+        "calls": 844,
+        "complete": 22,
+        "complete_accepted": 9,
+        "coverage": 0.824219,
+        "error": 0.594787,
+        "gate": false,
+        "hits": 434,
+        "n": 1024,
+        "withheld": 180,
+        "wrong": 502
+      }
+    },
+    "shift": {
+      "blank": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "columns": {
+        "calls": 550,
+        "complete": 86,
+        "complete_accepted": 25,
+        "coverage": 0.537109,
+        "error": 0.261818,
+        "gate": false,
+        "hits": 672,
+        "n": 1024,
+        "withheld": 474,
+        "wrong": 144
+      },
+      "echo": {
+        "calls": 812,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.792969,
+        "error": 0.5,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 212,
+        "wrong": 406
+      },
+      "oracle": {
+        "calls": 1024,
+        "complete": 256,
+        "complete_accepted": 256,
+        "coverage": 1.0,
+        "error": 0.0,
+        "gate": true,
+        "hits": 1024,
+        "n": 1024,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "paired": {
+        "calls": 424,
+        "complete": 155,
+        "complete_accepted": 44,
+        "coverage": 0.414062,
+        "error": 0.0,
+        "gate": false,
+        "hits": 822,
+        "n": 1024,
+        "withheld": 600,
+        "wrong": 0
+      },
+      "pooled": {
+        "calls": 852,
+        "complete": 11,
+        "complete_accepted": 1,
+        "coverage": 0.832031,
+        "error": 0.49061,
+        "gate": false,
+        "hits": 520,
+        "n": 1024,
+        "withheld": 172,
+        "wrong": 418
+      },
+      "projection": {
+        "calls": 0,
+        "complete": 0,
+        "complete_accepted": 0,
+        "coverage": 0.0,
+        "error": null,
+        "gate": false,
+        "hits": 512,
+        "n": 1024,
+        "withheld": 1024,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 648,
+        "complete": 28,
+        "complete_accepted": 8,
+        "coverage": 0.632812,
+        "error": 0.549383,
+        "gate": false,
+        "hits": 468,
+        "n": 1024,
+        "withheld": 376,
+        "wrong": 356
+      },
+      "shuffled": {
+        "calls": 828,
+        "complete": 33,
+        "complete_accepted": 11,
+        "coverage": 0.808594,
+        "error": 0.524155,
+        "gate": false,
+        "hits": 492,
+        "n": 1024,
+        "withheld": 196,
+        "wrong": 434
+      }
+    }
+  },
+  "script": "b1633a8894e192c36162bed341d300c65f9e1a4388f2110af866d6a8ca18c577",
+  "timing": {
+    "clean": {
+      "index": {
+        "calls": 542,
+        "wrong": 0
+      },
+      "periodic": {
+        "calls": 542,
+        "wrong": 0
+      },
+      "vision": {
+        "calls": 542,
+        "wrong": 0
+      }
+    },
+    "missing": {
+      "index": {
+        "calls": 0,
+        "wrong": 0
+      },
+      "periodic": {
+        "calls": 0,
+        "wrong": 0
+      },
+      "vision": {
+        "calls": 542,
+        "wrong": 542
+      }
+    },
+    "receiptCopy": {
+      "index": {
+        "calls": 542,
+        "wrong": 542
+      },
+      "periodic": {
+        "calls": 542,
+        "wrong": 542
+      },
+      "vision": {
+        "calls": 542,
+        "wrong": 542
+      }
+    },
+    "signError": {
+      "index": {
+        "calls": 542,
+        "wrong": 542
+      },
+      "periodic": {
+        "calls": 542,
+        "wrong": 542
+      },
+      "vision": {
+        "calls": 542,
+        "wrong": 542
+      }
+    },
+    "stale77": {
+      "index": {
+        "calls": 0,
+        "wrong": 0
+      },
+      "periodic": {
+        "calls": 542,
+        "wrong": 542
+      },
+      "vision": {
+        "calls": 542,
+        "wrong": 542
+      }
+    }
+  },
+  "unique_base_images": 4888
+}
