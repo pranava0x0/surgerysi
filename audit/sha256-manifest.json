@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 19346,
-      "sha256": "69419736952bc05b66058a5264822d1ebad50467d4d02a09a2beaf29b41d6d95"
+      "bytes": 19652,
+      "sha256": "a4da37e528529dec090627368712e41e0d9d60dbc8cbbbfcc552404cede591d8"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 23599,
-      "sha256": "ad2e5256db231054bbecfbce9f063c28a5f8570c92b0952dd00afe2a2e474892"
+      "bytes": 26085,
+      "sha256": "165938311ad97a33b10ffadf5bf0d3088f45192987efb7ae2ff0ffdab836146d"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -365,12 +365,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "b2b739f6c74ded9b0294ef6737b4fd0eebd3d799e4045e79598c91ef485b158f"
+      "sha256": "61a58fedaf366b2cb864964736fa0d852a4f6576e36e5c2bc3730c6c3aee4a08"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "60bb12f2417a714128484adeaaed9287dbc9fc3688b1957039282f91bfc38328"
+      "sha256": "628e77bcfa5ea12267bdcdf558daa592ea2f2779a10474c56c44a4cd1ff97edb"
     },
     {
       "path": "data/README.md",
@@ -614,8 +614,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 85071,
-      "sha256": "cf0f46a0ddf3216696f99b40cf84d3f52c9f7a2058fdd5df7b43b64d62c1cba9"
+      "bytes": 87476,
+      "sha256": "8752afd3d736d7d0e18e4b5fdf787a089fd4666940232bebd14b8f1c7e58862d"
     },
     {
       "path": "docs/results-data.js",
@@ -654,13 +654,13 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 33166,
-      "sha256": "f0ce5b1074f7a198a9410b2ac564cdb0cb80b9631c96407d5b696dcfde1ff2cb"
+      "bytes": 35273,
+      "sha256": "8958dffe0960b170438f6c10652125093efc0f3e5fdf48d19ab113df6774c71b"
     },
     {
       "path": "docs/specialties.js",
-      "bytes": 17143,
-      "sha256": "dc2ff512575b69fcec43a6c55e87d62fc0bc552e4975c035298405033e02629c"
+      "bytes": 20497,
+      "sha256": "06e0842dd74a58d79212e6925d4a058d710fa2a7c4273934d7416820b5255145"
     },
     {
       "path": "docs/style.css",
@@ -691,6 +691,31 @@
       "path": "reports/annular-points.md",
       "bytes": 9608,
       "sha256": "cccb3e2f20399af5d05444537426c6b63233164c7c75230e5d44145605d2ecac"
+    },
+    {
+      "path": "reports/aortic-phase-development.json",
+      "bytes": 36980,
+      "sha256": "39516dfe5df30bf1e471679637caa1837af744b9e23229598db0e1dc45829f2c"
+    },
+    {
+      "path": "reports/aortic-phase-input.json",
+      "bytes": 85702,
+      "sha256": "bdd016dcce9e306c32e96d16e74f0710333803c7fe7bc994d2960a4104b12699"
+    },
+    {
+      "path": "reports/aortic-phase-plan.md",
+      "bytes": 3928,
+      "sha256": "fb48ab0ff902b6596faaf4eafb44d3f6ef5661eb00a3fe300ab9fe2801b3b6f9"
+    },
+    {
+      "path": "reports/aortic-phase-receipt.json",
+      "bytes": 39628,
+      "sha256": "f0dc12852bb10e45602a7969d775d5002e3289d458dbed5c49c6e36c6012f1f3"
+    },
+    {
+      "path": "reports/aortic-phase.md",
+      "bytes": 9147,
+      "sha256": "9cc3683546e175739519ec09be19bc058d64cdfea6c655b15deb66054a5a7530"
     },
     {
       "path": "reports/bilateral-events-plan.md",
@@ -1358,6 +1383,11 @@
       "sha256": "d4d57986572a1c633dd46d1188fd0f96b969b24edea415f667caaf61370d0059"
     },
     {
+      "path": "research/aortic_phase.py",
+      "bytes": 12281,
+      "sha256": "93d7a83125626ad5be3c835d9f4c96344d442c11a18ec1a6cb96651a1b6efce5"
+    },
+    {
       "path": "research/bilateral_events.py",
       "bytes": 11138,
       "sha256": "8d723c60dc45dd0c30b4dd08450be33b63bb4ef84aa7ff4ce3b502351d0d75b1"
@@ -1556,6 +1586,11 @@
       "path": "research/surgical_expansion_join_gate.py",
       "bytes": 11550,
       "sha256": "81852ac0e612cc3f2535643a8175666c92714ef528400a94fc7265dd59bcea3d"
+    },
+    {
+      "path": "research/test_aortic_phase.py",
+      "bytes": 7260,
+      "sha256": "587931341103109f8abd591bee7b6b66c843e65129438e010493c016064a90ab"
     },
     {
       "path": "research/test_bladder_factor.py",
