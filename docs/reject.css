@@ -1,0 +1,34 @@
+#rr-study{font-size:15px;font-variant-numeric:tabular-nums}
+.rr-options,.rr-switch,.rr-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rr-options label{font-size:14px;font-weight:600;color:var(--body)}
+.rr-options select{display:block;margin-top:3px;width:100%;border:1px solid #8b98b2;border-radius:8px;padding:0 5px;background:var(--paper);color:var(--ink);min-height:44px}
+.rr-switch{border-radius:10px;background:#e7ebf4;margin:10px 0;padding:3px;gap:3px}
+#rr-study .rr-switch button{min-height:44px;border-radius:8px;font-size:14px;transition:none}
+.rr-switch [aria-pressed=true]{background:#2146c3;color:white}
+#rr-output{border-radius:16px;color:#eff6ff;background:linear-gradient(120deg,#0d2338,#111831);padding:18px}
+.rr-grid{gap:6%;align-items:center}
+.rr-title,.rr-row,#rr-key{display:flex;align-items:center;justify-content:space-between;line-height:1.3}
+.rr-title{font-size:17px;font-weight:650}
+.rr-title b,.rr-title span{color:#c8d9f2;font-size:14px;font-weight:500}
+#rr-cells{display:grid;grid-template-columns:repeat(40,1fr);gap:3px;margin:10px 0}
+#rr-cells i{background:#637894;aspect-ratio:1;border-radius:50%}
+#rr-cells .rr-good{background:#68e4d3}
+#rr-cells .rr-bad,.rr-track i{background:#ff996c}
+#rr-key{font-size:14px;color:#c8d9f2}
+#rr-key span:first-child{color:#68e4d3}
+#rr-key span:nth-child(2){color:#ffb192}
+.rr-row{margin-top:8px;font-size:14px}
+.rr-track{background:#40526a;position:relative;height:7px;border-radius:6px;margin-top:3px}
+.rr-track i{height:100%;display:block;border-radius:6px}
+.rr-track:after{content:"";width:2px;position:absolute;left:5%;top:-2px;bottom:-2px;background:#fff}
+#rr-note{border-top:1px solid #49566a;padding-top:10px;margin-top:16px;line-height:1.4;font-size:14px}
+@media(max-width:760px){
+ .rr-grid{grid-template-columns:1fr;gap:18px}
+ .rr-options{gap:6px}
+ #rr-cells{gap:2px}
+ #rr-output{padding:14px}
+}
+@media(max-width:360px){
+ .rr-options select,#rr-study .rr-switch button,#rr-key{font-size:12px}
+ .rr-title{font-size:15px}
+}
