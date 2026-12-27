@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=12"></script>
-<link rel="stylesheet" href="specialties.css?v=22">
-<script defer src="specialties.js?v=12"></script>
+<link rel="stylesheet" href="specialties.css?v=23">
+<script defer src="specialties.js?v=13"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -395,6 +395,36 @@
 <p>Mark every edit and separate the operations first. If follow-up ends at a cut, the return time is unknown. Keep that case separate from a target that stayed hidden for the whole observation period.</p>
 <p class="sp-rights">D044 · The article reports publication consent and carries CC BY 4.0. We could not verify movie reuse, de-identification or time labels for a benchmark.</p>
 <div class="refs" data-refs="S158"></div></div></div>
+<section id="mx-study" aria-labelledby="mx-title">
+<div class="sp-kicker">MX1 · Pelvic support materials · Physical bench</div>
+<h3 id="mx-title">Can three tests predict the fourth?</h3>
+<p>Maurer and colleagues stretched dry mesh and mesh embedded in soft elastomer. They repeated the comparison while restricting sideways contraction. Does embedding change stiffness by the same proportion under both constraints?</p>
+<div class="mx-bench">
+<div>
+<label for="mx-pick">Prolapse mesh · study code</label>
+<select id="mx-pick">
+<option>DMPRS</option><option>PE</option><option>Restorelle</option><option>UT</option>
+</select>
+<table>
+<caption>Measured stiffness · cycle 10 · N/mm</caption>
+<thead><tr><td></td><th scope="col">Dry</th><th scope="col">Embedded</th></tr></thead>
+<tbody>
+<tr><th scope="row">Free sides</th><td id="mx-a"></td><td id="mx-b"></td></tr>
+<tr><th scope="row">Restricted</th><td id="mx-c"></td><td id="mx-d"></td></tr>
+</tbody></table>
+<p>The shaded cell is the answer. Multiply the dry restricted value by the embedding ratio from the free sides row to get the raw estimate.</p>
+</div>
+<div>
+<b>Restricted and embedded · N/mm</b>
+<div id="mx-bars"></div>
+<p id="mx-result" aria-live="polite" aria-atomic="true"></p>
+</div></div>
+<p>We calibrated two rules on five hernia meshes. One rescales the raw estimate. The simpler rule uses only the dry restricted measurement and a common multiplier.</p>
+<p><b>The calibrated three-input rule lost on all four prolapse meshes.</b> Mean absolute error was 11.10 N/mm after calibration, 3.38 without it and 2.65 for the simpler rule.</p>
+<p><b>Why the shuffle can mislead.</b> Shuffling the embedding ratios lowered the calibrated error in 22 of 23 other assignments. Every assignment overestimated every measurement. The lowest average prediction therefore won, regardless of which targets were closest.</p>
+<p class="sp-rights">One testing machine and four held-out products. These measurements describe material behavior under fixed test conditions. They cannot guide implant selection.</p>
+<div class="refs"><a data-study="mesh-interaction">Check all assignments and controls</a><a href="https://doi.org/10.3390/ma8052794">Maurer et al. · Tables 2 and 3 · CC BY 4.0</a></div>
+</section>
 <section class="ur-side" aria-labelledby="ur-side-title">
 <div class="sp-kicker">Vaginal prolapse surgery · Cystoscopy</div>
 <h3 id="ur-side-title">Two jets can come from one side</h3>
