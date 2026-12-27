@@ -1,0 +1,207 @@
+{
+  "code_sha256": "166d625e62f8f15fa215d9c070d22d617bf0a0df7d96505fac863e348d2730a1",
+  "plan_sha256": "4448fdae78ba9a30f5334b91d1386defac164b13fe36c083dbb09fcb1c35b45b",
+  "results": {
+    "difference_seconds": 42.552886339,
+    "members": {
+      "VIDEO1.avi": {
+        "nominal_seconds": 118.680851064,
+        "playback_hz": 47.0
+      },
+      "vid_142050.avi": {
+        "beyond_one_step": true,
+        "delta_from_120_s": 65.933333333,
+        "nominal_seconds": 185.933333333,
+        "playback_hz": 30.0
+      },
+      "vid_142250.avi": {
+        "beyond_one_step": true,
+        "delta_from_120_s": 65.933333333,
+        "nominal_seconds": 185.933333333,
+        "playback_hz": 30.0
+      }
+    },
+    "plot_bin_ms": 666.666667,
+    "plot_seconds": 120.0,
+    "scaled_bin_ms": 430.261743,
+    "scaled_seconds": 77.447113661,
+    "shared_steps": 3600
+  },
+  "source": {
+    "catalogs": {
+      "10117609": {
+        "doi": "10.5281/zenodo.10117609",
+        "files": {
+          "Data description.pdf": {
+            "bytes": 144556,
+            "published_md5": "ea40e5a32c56830316507ba4453bda0b"
+          },
+          "Echo_VTI.xlsx": {
+            "bytes": 29172,
+            "published_md5": "0bb92043450e519c190793f12a409bb3"
+          },
+          "Echo_meanMax_velPG.xlsx": {
+            "bytes": 15821,
+            "published_md5": "69fea41e2a21c47afc320cd95bb6331c"
+          },
+          "Echo_opening_dist_area.xlsx": {
+            "bytes": 12511,
+            "published_md5": "2453335539829e92850d564fc3cdf47a"
+          },
+          "MRI_2D-PC_flow.xlsx": {
+            "bytes": 41774,
+            "published_md5": "472d5041d007f6d9d0053f727f525378"
+          },
+          "MRI_4D-PC_flow.xlsx": {
+            "bytes": 34850,
+            "published_md5": "f166b2573d9b5f4cbaab821e39611c2d"
+          },
+          "MRI_4D-PC_velProf_Y-dir.xlsx": {
+            "bytes": 32805,
+            "published_md5": "5f1035ae29d1b03fad791e5c61c3d730"
+          },
+          "MRI_4D-PC_velProf_Z-dir.xlsx": {
+            "bytes": 33541,
+            "published_md5": "d57a9f6d6c339927ec3311086cf545e6"
+          },
+          "MRI_cine_opening_dist.xlsx": {
+            "bytes": 11496,
+            "published_md5": "37c742fd7164903e6a4906ae0d77a726"
+          },
+          "phantom_CAD-geometry.zip": {
+            "bytes": 1694799,
+            "published_md5": "012b85a2c8e86dd3cbe4db0542b96377"
+          },
+          "pressure_atrium_ventricle.xlsx": {
+            "bytes": 407239,
+            "published_md5": "5af9eed15b42e5a46ea05594d8707c16"
+          }
+        },
+        "published": "2023-11-13",
+        "rights": "cc-by-4.0"
+      },
+      "10818883": {
+        "doi": "10.5281/zenodo.10818883",
+        "files": {
+          "Fig7_PPG_plot_HSV.m": {
+            "bytes": 7180,
+            "published_md5": "e3c41d63fe96103074043c22be1c096f"
+          },
+          "Fig8_Histogram_timeseries.m": {
+            "bytes": 6489,
+            "published_md5": "a71caa90dca6ebbf3883a1825cb3f183"
+          },
+          "Fig9-10_DRS_colour.m": {
+            "bytes": 4926,
+            "published_md5": "8e174c523fa680ddd3d91c4050b45eca"
+          },
+          "VIDEO1.avi": {
+            "bytes": 17464180,
+            "published_md5": "7a959e2deb73711ed43efd6efc896cb9"
+          },
+          "ciexyz31_1.csv": {
+            "bytes": 23548,
+            "published_md5": "6dfc8143bff1e445b2555a6a7df2df22"
+          },
+          "fct_spec2rgb.m": {
+            "bytes": 748,
+            "published_md5": "6b924f59c44ff4f41b9a60ef9f0d2890"
+          },
+          "occl_110917.csv": {
+            "bytes": 81894867,
+            "published_md5": "978f0aa15f8f2222c00bcd3612046b56"
+          },
+          "vid_142050.avi": {
+            "bytes": 1029346304,
+            "published_md5": "f6809fb729c478eeb14cc73bfc971243"
+          },
+          "vid_142250.avi": {
+            "bytes": 1029346304,
+            "published_md5": "166d875bf57b106597f13305e452180f"
+          }
+        },
+        "published": "2024-03-14",
+        "rights": "cc-by-4.0"
+      },
+      "17598453": {
+        "doi": "10.5281/zenodo.17598453",
+        "files": {
+          "DRENDS.zip": {
+            "bytes": 225527,
+            "published_md5": "f8b6e9472e71c1c6191787f8a8261d95"
+          },
+          "DRENDS_ExVivo_Sequences.zip": {
+            "bytes": 3805507338,
+            "published_md5": "b76d34ead73f49ffe2219b42c64bfa49"
+          },
+          "DRENDS_ExVivo_Videos_pt1.zip": {
+            "bytes": 34052115721,
+            "published_md5": "92e8598272ef6f0737178b97df289c56"
+          },
+          "DRENDS_ExVivo_Videos_pt2.zip": {
+            "bytes": 34646502340,
+            "published_md5": "a34415d7f4badd130c26f8e6fb4bcea2"
+          },
+          "DRENDS_Phantom_Sequences.zip": {
+            "bytes": 1466510334,
+            "published_md5": "e801091be046fbfffa16b8524c4e6a7f"
+          },
+          "DRENDS_Phantom_Videos_pt1.zip": {
+            "bytes": 25693604103,
+            "published_md5": "22776f5210e0cf412772a824b0b3a95b"
+          },
+          "DRENDS_Phantom_Videos_pt2.zip": {
+            "bytes": 17830220766,
+            "published_md5": "f6e63fa26f52c59a553d8cc8e5621103"
+          }
+        },
+        "published": "2025-11-13",
+        "rights": "cc-by-4.0"
+      }
+    },
+    "headers": {
+      "VIDEO1.avi": {
+        "bytes_beyond_riff": 0,
+        "height": 248,
+        "length": 5578,
+        "main_count": 5578,
+        "main_us": 21276,
+        "prefix_sha256": "9afa4a8375da5552270cea2c1c087eeecdea1fcf6ab74a0cdc20fee054c46bb6",
+        "rate": 47000000,
+        "riff_bytes": 17464180,
+        "scale": 1000000,
+        "width": 248
+      },
+      "vid_142050.avi": {
+        "bytes_beyond_riff": 392,
+        "height": 248,
+        "length": 5578,
+        "main_count": 4294967295,
+        "main_us": 33333,
+        "prefix_sha256": "d3562cedc8d40d255809df64390f720a06375dd0218903256993c2c3407b74c2",
+        "rate": 2147483640,
+        "riff_bytes": 1029345912,
+        "scale": 71582788,
+        "width": 248
+      },
+      "vid_142250.avi": {
+        "bytes_beyond_riff": 392,
+        "height": 248,
+        "length": 5578,
+        "main_count": 4294967295,
+        "main_us": 33333,
+        "prefix_sha256": "d3562cedc8d40d255809df64390f720a06375dd0218903256993c2c3407b74c2",
+        "rate": 2147483640,
+        "riff_bytes": 1029345912,
+        "scale": 71582788,
+        "width": 248
+      }
+    },
+    "scripts": {
+      "Fig7_PPG_plot_HSV.m": "0de36e947a28dcbcfec0cbbae4ddec1fa55c09d9aca04bd3fed1c451932b8184",
+      "Fig8_Histogram_timeseries.m": "34428cb00e0b39608d07322085d71c973305c4f04c537d1ff22715bd3e22f325",
+      "Fig9-10_DRS_colour.m": "c75c8058a9f288085bb8b3253530a92537767a11e20f0f7c4b2d1772dd3bdf6b"
+    }
+  },
+  "study": "ME1"
+}

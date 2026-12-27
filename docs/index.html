@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=12">
-<script defer src="specialties.js"></script>
+<link rel="stylesheet" href="specialties.css?v=13">
+<script defer src="specialties.js?v=2"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -174,6 +174,23 @@
 <p class="sp-rights">D045 · Nonpublic. A separate phase study split 38 videos by patient. We cannot verify which cases the two tasks share.</p>
 <div class="refs" data-refs="S159"></div></article>
 </div></div>
+<section class="sp-test me-clock" aria-labelledby="me-title">
+<div><div class="eyebrow">ME1 · Real camera · Porcine</div>
+<h2 id="me-title">How long is the same sequence?</h2>
+<p>Two analysis scripts use the same cardiac recording. One assigns 120 seconds to 5,578 frames. The other plots groups of frames at the file’s playback rate of 30 per second.</p>
+<p>We checked file headers and code only. Neither fixes the acquisition clock or identifies intervals without an event.</p></div>
+<div><div class="me-ruler">
+<label for="me-steps">Frame steps <b id="me-count">3,600</b></label>
+<input id="me-steps" type="range" min="0" max="3600" step="20" value="3600">
+<div id="me-times">
+<div>Playback scale <b id="me-play">120.00 s</b></div><i aria-hidden="true"></i>
+<div>120-second scale <b id="me-scale">77.45 s</b></div><i aria-hidden="true"></i>
+</div>
+<output id="me-delta" for="me-steps" aria-live="polite">Difference of 42.55 seconds</output>
+</div>
+<p>The bars compare elapsed time under each assumption. Actual drift remains unknown.</p>
+<div class="refs"><a href="https://zenodo.org/records/10818883">CC BY 4.0 release</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11729283/">Sørensen study</a><a data-study="motion-evidence">Clock audit and limits</a></div>
+</div></section>
 <div class="sp-test lr2"><div><div class="eyebrow">Synthetic study · LR2</div>
 <h2>What if it never returns?</h2>
 <p>One point disappears for good. Move a second point across its path and see how often the tracker mistakes something else for the missing target.</p>
@@ -250,6 +267,18 @@
 <div class="ur-sequence"><div><b>A → A</b>Two events, one opening</div><div><b>A → B</b>Two events, both openings</div></div>
 <p>After vaginal hysterectomy and apical suspension, Barba’s team compared 925 cases across two periods. An opening can move without a clear jet. The study counted postoperative injuries, so it cannot label individual events.</p>
 <p>In a separate pelvic reconstruction trial, Zhao’s team measured how often clinicians correctly identified jets on both sides. Rates were 97.4% and 90.8% among 117 and 119 completers (p = 0.051). Neither study evaluated AI.</p>
+<section class="me-ports" aria-labelledby="me-ports-title">
+<div class="sp-kicker">ME1 · Physical bladder phantom · Adjacent research</div>
+<h3 id="me-ports-title">Did the pulse actually arrive?</h3>
+<p>Mohammadi and colleagues built a silicone phantom with two independently controlled inlets. The thesis reports a 4.00 s programmed duration and a 3.8 s mean measured duration for one waveform. The difference cannot tell us the onset time of an individual pulse.</p>
+<ol>
+<li><b>Command</b> Which inlet received a signal?</li>
+<li><b>Measurement</b> Did flow occur at that inlet, and when?</li>
+<li><b>Visibility</b> Could an observer see it in the camera view?</li>
+</ol>
+<p>The work reports ultrasound and particle imaging. We could not verify an openly licensed cystoscopy recording synchronized to independent measurements at both inlets. The following studies use simulated pixels.</p>
+<div class="refs"><a href="https://espace2.etsmtl.ca/id/eprint/32022/1/200%20-%20Development%20of%20a%20bladder%20flow%20simu.pdf">Simulator abstract</a><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">ÉTS thesis record</a><a data-study="motion-evidence">Source and label audit</a></div>
+</section>
 <div class="be-inset">
 <div class="sp-kicker">BE1 · Optical simulation · 360 clips</div>
 <h3>What if the view turns in the dark?</h3>

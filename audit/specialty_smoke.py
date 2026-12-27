@@ -108,7 +108,7 @@ with sync_playwright() as runtime:
             assert page.is_hidden('#nav')
 
         navigate('cardiothoracic')
-        lr = page.inner_text('#cardiothoracic .sp-test:not(.lr2)')
+        lr = page.locator('#cardiothoracic .sp-test').filter(has_text='(LR1)').inner_text()
         assert all(s in lr for s in ('75%', 'cutoff', 'visibility labels', 'all 16'))
         for crossing, name in enumerate(('lr-far', 'lr-cross')):
             panel(name, '256 / 256')
@@ -122,6 +122,18 @@ with sync_playwright() as runtime:
                 fill = bars.nth(i).locator('i').evaluate("""e =>
                     parseFloat(getComputedStyle(e,'::after').width)/e.getBoundingClientRect().width""")
                 assert abs(fill - alarms/256) < .001
+        slider = page.locator('#me-steps')
+        assert page.inner_text('#me-delta') == 'Difference of 42.55 seconds'
+        slider.press('Home')
+        assert page.inner_text('#me-play') == page.inner_text('#me-scale') == '0.00 s'
+        slider.press('ArrowRight')
+        assert page.inner_text('#me-play') == '0.67 s'
+        assert page.inner_text('#me-scale') == '0.43 s'
+        slider.press('End')
+        assert page.inner_text('#me-scale') == '77.45 s'
+        assert page.inner_text('#me-play') == '120.00 s'
+        assert page.is_visible('.me-clock a[data-study="motion-evidence"]')
+        check_view()
         panel('ct-deposit', '86,241')
         panel('ct-paper', '2,400')
         panel('ct-adult', '14,500')
@@ -141,6 +153,9 @@ with sync_playwright() as runtime:
         assert page.is_visible('#ur-anatomy a[href="https://zenodo.org/records/10800787#rights"]')
         panel('ur-prolapse', '0.40')
         assert '97.4%' in page.inner_text('.ur-side')
+        assert '3.8 s' in page.inner_text('.me-ports')
+        assert page.locator('.me-ports li').count() == 3
+        assert page.is_visible('.me-ports a[data-study="motion-evidence"]')
         assert page.is_visible('.ur-side a[data-study="bilateral-events"]')
         assert 'two patients' in page.inner_text('#ur-prolapse')
         assert page.is_visible('.be-inset a[href="#models/bilateral"]')
