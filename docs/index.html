@@ -11,11 +11,11 @@
 <link rel="stylesheet" href="atlas.css">
 <script defer src="index-data.js?v=9"></script>
 <script defer src="atlas-data.js?v=12"></script>
-<script defer src="atlas.js?v=11"></script>
+<script defer src="atlas.js?v=12"></script>
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=15"></script>
+<script defer src="guide.js?v=16"></script>
 <link rel="stylesheet" href="specialties.css?v=27">
 <script defer src="specialties.js?v=17"></script>
 <link rel="stylesheet" href="phantom.css">
@@ -68,71 +68,70 @@
 <section id="overview" class="page">
 <div class="hero"><div class="wrap">
 <div class="intro">
-<div class="eyebrow">A beginner’s guide</div>
-<h1>Surgical AI,<br><em>explained.</em></h1>
-<p>AI can draw an outline around an organ on screen. A surgeon can steer a robotic arm. What would it take for the robot to make its own next move?</p>
+<h1>AI in surgery</h1>
+<p>A model can trace a moving heart in a video. In robotics studies, researchers also measure how often a surgeon needs to take over.</p>
 <div class="actions"><a class="primary" href="#basics">How AI works <svg class="down"><use href="#arrow"/></svg></a><a class="link" href="#research">Read the studies <svg><use href="#arrow"/></svg></a></div>
-<a class="im-entry" href="#imaging">Imaging lab ↗</a> <a class="pm-invite" href="#memory">Try the tracking lab <svg><use href="#arrow"/></svg></a>
+<a class="im-entry" href="#imaging">Imaging lab ↗</a> <a class="pm-invite" href="#memory">Tracking lab <svg><use href="#arrow"/></svg></a>
 </div>
 <div class="plate">
 <img src="assets/heart.webp" alt="Illustration of robotic forceps next to a human heart" width="1536" height="1024" fetchpriority="high">
 <button class="pin heart" data-topic="heart" aria-label="Explore the heart"><svg><use href="#plus"/></svg></button>
 <button class="pin tool" data-topic="tool" aria-label="Explore the surgical instrument"><svg><use href="#plus"/></svg></button>
 <button class="pin arm" data-topic="arm" aria-label="Explore the robotic arm"><svg><use href="#plus"/></svg></button>
-<span class="caption"><svg><use href="#plus"/></svg> Heart, forceps and robotic arm</span>
+<span class="caption"><svg><use href="#plus"/></svg> AI illustration of the heart and robotic forceps</span>
 </div></div></div>
 <div id="basics" class="wrap section" tabindex="-1">
-<div class="eyebrow">The basics</div>
-<h2>What can AI do in surgery?</h2>
+<h2>Uses of surgical AI</h2>
 <div class="cards">
-<button data-topic="see"><span class="number">01</span><span class="spot eye"></span><strong>See</strong><span>Find organs and tools in a surgical video.</span><svg><use href="#arrow"/></svg></button>
-<button data-topic="predict"><span class="number">02</span><span class="spot brain"></span><strong>Predict</strong><span>Estimate the chance of a complication.</span><svg><use href="#arrow"/></svg></button>
-<button data-topic="act"><span class="number">03</span><span class="spot hand"></span><strong>Act</strong><span>Guide a robot’s movements in a lab.</span><svg><use href="#arrow"/></svg></button>
+<button data-topic="see"><span class="spot eye"></span><strong>Image recognition</strong><span>Find organs and tools in a surgical video.</span><svg><use href="#arrow"/></svg></button>
+<button data-topic="predict"><span class="spot brain"></span><strong>Risk prediction</strong><span>Estimate the chance of a complication.</span><svg><use href="#arrow"/></svg></button>
+<button data-topic="act"><span class="spot hand"></span><strong>Robot control</strong><span>Guide a robot’s movements in a lab.</span><svg><use href="#arrow"/></svg></button>
 </div></div>
 <div class="tint"><div class="wrap section split">
-<div><div class="eyebrow">Reading the evidence</div><h2>Where did they test it?</h2><p>A robot can finish a simulated operation even after it breaks a safety rule. One developer recorded exactly that when two AI systems tried the same task.</p><a class="link" href="#research">Compare the studies <svg><use href="#arrow"/></svg></a></div>
+<div><h2>Testing a surgical robot</h2><p>In Veridien’s simulated hysterectomy, both systems removed the uterus but violated safety rules.</p><div class="cite"><a href="https://veridienlabs.com/benchmarks/#hysterectomy">Veridien hysterectomy scorecard</a></div><a class="link" href="#research">Compare the studies <svg><use href="#arrow"/></svg></a></div>
 <div class="steps">
-<details open><summary>In a simulation</summary><p>A computer can replay the same difficult moment a hundred times. Real tissue may stretch or tear differently.</p></details>
-<details><summary>In a lab</summary><p>Researchers can film a robot working on a practice model. How often does it drop an object? How often does a person have to take over?</p></details>
+<details open><summary>In a simulation</summary><p>A computer can replay the same difficult moment repeatedly. Real tissue may stretch or tear differently.</p></details>
+<details><summary>In a lab</summary><p>Researchers can film a robot working on a practice model. They count dropped objects and how often a person takes over.</p></details>
 <details><summary>In a hospital</summary><p>A recording can show when a warning appeared. To find out whether the warning prevented injuries, researchers need to compare patient outcomes with and without it.</p></details>
 </div></div></div>
 <div class="wrap highlights"><a href="#funding">Robotics investments <svg><use href="#arrow"/></svg></a><a href="#models">Compare models <svg><use href="#arrow"/></svg></a><a href="#experiments">Our model results <svg><use href="#arrow"/></svg></a></div>
-<div class="wrap section split"><div><div class="eyebrow">Quick check</div><h2>Who moves the instruments?</h2></div>
+<div class="wrap section split"><div><h2>Surgeon control and automation</h2></div>
 <div><p>A robot copies the surgeon’s hand movements at a control panel. Is AI performing the operation?</p>
 <div class="options quiz"><button>Yes</button><button>No</button></div><p id="feedback" role="status"></p></div></div>
 </section>
 <section id="research" class="page wrap inner" hidden>
-<div class="eyebrow">Research</div><h1>What the studies <em>show.</em></h1>
+<h1>Surgical AI studies</h1>
 <div class="suggest">Our tests <a href="#experiments/heart">Bypass outcomes</a><a href="#experiments/gyn">Hysterectomy phases</a><a href="#experiments/robot">Robot failures</a></div>
 <div class="options" id="studies"><button data-study="organs">Gynecology</button><button data-study="cardiac">Heart surgery</button><button data-study="robots">Robots</button><button data-study="simulation">Simulation</button></div>
 <article class="study" id="study" aria-live="polite"></article>
-<div id="experiment" tabindex="-1" class="section split"><div><div class="eyebrow">Our experiment</div><h2>How many test videos repeat?</h2>
+<div id="experiment" tabindex="-1" class="section split"><div><h2>Overlap between training and test videos</h2>
 <p>One hospital recording can turn up in several video collections. A model trained on one collection could then face a test on footage it has already seen.</p>
 <p>We checked 50 test videos against two other collections. Each blue dot marks a video that also appears in a list for training or checking the model during development.</p>
 <div class="refs" data-refs="S062 S124 S125"></div></div>
-<div class="experiment"><label for="rule">Which videos should we set aside?</label>
+<div class="experiment"><label for="rule">Video exclusion rule</label>
 <select id="rule"><option value="unadjusted">Keep the original lists</option><option selected value="fixed_exclusions">Remove the same videos each time</option><option value="fold_purge">Check for repeats before each test</option><option value="t50_only">Test on one collection only</option></select>
 <div id="dots" aria-hidden="true"></div><div id="finding" aria-live="polite"></div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/split-experiment.md">Overlap analysis</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/data/overlap_stress.csv">Counts by fold</a><a href="https://github.com/CAMMA-public/camma_dataset_overlaps/tree/8347b9f4cb02ebe739747903e6eada272ee9d25e/resources">CAMMA video lists</a><a href="https://github.com/CAMMA-public/cholect50/blob/354020eb217086a07be4b225d803c7fea7760b7a/dataloader_pth.py">CholecT50 splits</a></div>
 </div></div>
-<details><summary>How we calculated the overlap</summary><p>We used the published lists for Cholec80, CholecT50 and Endoscapes. In each of five rounds we set aside ten different CholecT50 videos for testing. We counted a match once even if the same recording appeared in both other collections.</p><p>We compared video IDs. We didn’t watch the footage or train a model. We can’t tell whether a model saw these videos, whether the overlap changed its score or whether the same patient appears under different IDs.</p></details>
-<div class="section split"><div><div class="eyebrow">Clinical research</div><h2>What are hospitals testing?</h2><p>Hospitals can publish a study plan in a public registry long before they report the results. These entries describe what the teams set out to measure.</p></div>
+<details><summary>How we calculated the overlap</summary><p>We used the published lists for Cholec80, CholecT50 and Endoscapes. In each of five rounds we set aside ten different CholecT50 videos for testing. We counted a match once even if the same recording appeared in both other collections.</p><p>We compared video IDs. We didn’t watch the footage or train a model. We can’t tell whether a model saw these videos, whether the overlap changed its score or whether the same patient appears under different IDs.</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/split-experiment.md">Split methods</a><a href="https://github.com/CAMMA-public/camma_dataset_overlaps/tree/8347b9f4cb02ebe739747903e6eada272ee9d25e/resources">CAMMA lists</a><a href="https://github.com/CAMMA-public/cholect50/blob/354020eb217086a07be4b225d803c7fea7760b7a/dataloader_pth.py">Split code</a></div></details>
+<div class="section split"><div><h2>Registered clinical studies</h2><p>Hospitals can publish a study plan in a public registry long before they report the results. These entries describe what the teams set out to measure.</p></div>
 <div class="steps">
-<details open><summary>Can surgeons get a clearer view?</summary><p>In Toronto, a trial of 64 people compared gallbladder surgery with and without AI guidance. Experts were to judge from video whether surgeons had a clear view of the structures they needed to identify. The trial had ended by December 2026. The registry listed no results.</p><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://clinicaltrials.gov/study/NCT07186803">Toronto trial</a></div></details>
-<details><summary>Do video instructions cut down on calls?</summary><p>Cedars-Sinai is testing instructions delivered by AI-generated videos for people having a heart valve repaired. Researchers plan to count unplanned calls, messages and visits after surgery.</p><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://clinicaltrials.gov/study/NCT07036926">Heart valve study</a></div></details>
-<details><summary>Do highlights prevent injuries?</summary><p>A Japanese team plans to compare serious urinary tract injuries in operations with AI highlights against injuries in earlier operations. The team aimed to enroll 2,600 people. The registry gave neither a final count nor results.</p><div class="refs" data-refs="S135 S136"></div></details>
+<details open><summary>Visibility during gallbladder surgery</summary><p>In Toronto, a trial of 64 people compared gallbladder surgery with and without AI guidance. Experts were to judge from video whether surgeons had a clear view of the structures they needed to identify. The trial had ended by December 2026. The registry listed no results.</p><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://clinicaltrials.gov/study/NCT07186803">Toronto trial</a></div></details>
+<details><summary>Patient calls after heart valve repair</summary><p>Cedars-Sinai is testing instructions delivered by AI-generated videos for people having a heart valve repaired. Researchers plan to count unplanned calls, messages and visits after surgery.</p><div class="refs"><a target="_blank" rel="noopener noreferrer" href="https://clinicaltrials.gov/study/NCT07036926">Heart valve study</a></div></details>
+<details><summary>Urinary tract injuries with AI highlighting</summary><p>A Japanese team plans to compare serious urinary tract injuries in operations with AI highlights against injuries in earlier operations. The team aimed to enroll 2,600 people. The registry gave neither a final count nor results.</p><div class="refs" data-refs="S135 S136"></div></details>
 </div></div>
 <a class="next" href="#experiments">Compare our model results</a>
 <a class="next" href="#organizations">See who funds the research <svg><use href="#arrow"/></svg></a>
 </section>
 <section id="imaging" class="page" hidden aria-labelledby="im-title">
 <div class="im-wrap">
-<div class="im-head"><h1 id="im-title">Imaging <em>lab</em></h1><span>Radiology × surgery<br>Geometric simulation</span></div>
+<div class="im-head"><h1 id="im-title">Imaging lab</h1><span>Simulated inputs</span></div>
 <div class="im-tabs" role="group" aria-label="Imaging labs">
 <a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/match">Match</a><a href="#imaging/inside">Inside</a><a href="#imaging/rings">Rings</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
 </div>
 <div id="im-rings" hidden>
-<h2>Two rings. One rotation.</h2>
-<p class="im-lead">Can one turn and direction align both synthetic rims?</p>
+<h2>Rotation of paired rims</h2>
+<p class="im-lead">Adjust the offset and scan direction for both synthetic rims.</p>
 <div class="rp-grid">
 <div class="rp-instrument">
 <div class="rp-line"><span id="rp-name"></span><button id="rp-map" aria-pressed="false">Features</button><button id="rp-next">Next pair →</button></div>
@@ -149,18 +148,20 @@
 <div class="rp-readers" role="group" aria-label="Reader">
 <button data-rp="learned" aria-pressed="true">Learned</button><button data-rp="known" aria-pressed="false">Inverse</button><button data-rp="phase" aria-pressed="false">Phase</button>
 </div>
-<div class="rp-line"><label for="rp-shift">Offset <output id="rp-value" for="rp-shift"></output></label><input id="rp-shift" type="range" min="-15" max="15" step="1" value="-6"></div>
+<div class="rp-line"><label for="rp-shift">Offset input <output id="rp-value" for="rp-shift"></output></label><input id="rp-shift" type="range" min="-15" max="15" step="1" value="-6"></div>
 <div class="rp-line"><button id="rp-flip" aria-pressed="false">Reverse</button>
 <select id="rp-case" aria-label="Match condition"><option value="ordinary">Same pair</option><option value="outside">Beyond range</option><option value="null">Unrelated</option><option value="mirror">Mirror twins</option><option value="erased">Identical echoes</option></select></div>
 <div id="rp-verdict" role="status" aria-atomic="true"><b id="rp-result"></b><div id="rp-detail"></div><div id="rp-note"></div></div>
 </div>
 </div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/ring-pose.md">RP1 alignment</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/ring-pose-receipt.json">Test results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/ring.js">Simulation code</a></div>
 <details><summary>How to read the rings</summary>
 <p>Each rim has 40 sectors and eight radial bins. Color shows measured intensity. Switch on Features to compare the reader’s channels before correlation. Bright bands show positive values and dark bands show negative values. Learned has four channels. Inverse and Phase share the same two. The inner ring stays still. Toggle alignment to move the outer echo from the supplied order into the leading fit. The labels name that proposed pairing, even if the reader abstains. Each bar shows the positive part of the best correlation for one offset over both pairings and directions. Equal peaks can also occur within a single bar.</p>
 <p>Learned fits two small projections. Inverse uses the known sensor equations. Phase uses the same inverse but normalizes frequency amplitudes. All search offsets from −8 to +8. The evidence score is the smaller of the best correlation and three times its lead over second place. Each reader has its own cutoff. This score is not a probability.</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/ring.js">Practice inputs and scoring code</a></div>
 <p>Try Phase on pair 7, then compare Learned. Switch to Unrelated to break correspondence entirely. Practice pairs are separate from the test. These are abstract circular patterns inspired by a valve rim.</p></details>
-<details id="eg-study"><summary>Can matching timestamps be wrong?</summary>
-<p>One echo arrives half a tick late. Switch from capture time to rounded-down ticks. Watch the third pair.</p>
+<details id="eg-study"><summary>Rounding errors in capture times</summary>
+<p>The third echo arrives half a tick late. Round the timestamps down to see which delay the check misses.</p>
 <div class="eg-grid">
 <div class="eg-sheet">
 <div class="eg-head"><b>Reference</b><button id="eg-freeze" aria-pressed="false">Hold pixels still</button></div>
@@ -168,7 +169,7 @@
 <div class="eg-head"><b>Echo</b><span>6 slots · time in ticks</span></div>
 </div>
 <div class="eg-tools">
-<label for="eg-case">Scene</label><select id="eg-case">
+<label for="eg-case">Input scene</label><select id="eg-case">
 <option value="half">Half a tick late</option><option value="valid">Shared gap</option><option value="slip">One tick late</option>
 <option value="pad">Echo repeats</option><option value="both">Both repeat</option><option value="tail">Dropped exposure</option><option value="donor">Different rim</option>
 </select>
@@ -177,9 +178,9 @@
 </div></div>
 <p>The marks check equal, increasing stamps. A missing stamp blocks the check. Each strip shows one channel of a synthetic practice rim. Hold the pixels still to remove every visual clue about time.</p>
 <p>On 288 valid movies, the learned rule with capture IDs answered 252 correctly. It caught all timing faults but accepted 29 unrelated rims. The limit was 14.</p>
-<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/exposure-gap.md">See RP4 controls and equal-coverage results ↗</a></details>
-<details id="rs-study"><summary>Can a moving rim reveal a delay?</summary>
-<p>Six frames, two sensors. Move the echo one tick late. Its average stays the same. Can a reader tell the timing changed?</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/exposure-gap.md">RP4 methods, code and results</a></div></details>
+<details id="rs-study"><summary>Detecting a one-tick delay</summary>
+<p>Delay the echo by one tick and compare the readers’ decisions. The average over six frames stays constant.</p>
 <div class="rs-panel">
 <div class="rs-toggle" role="group" aria-label="Practice timing">
 <button data-sync="sync" aria-pressed="true">In sync</button>
@@ -197,9 +198,10 @@
 </div>
 <p>Recorded decisions on a separate practice movie. Both rings were scored. One channel of one ring is shown in a common orientation. Frame numbers are for display only. Scores have separate cutoffs.</p>
 <p>With the original sensors, the analytical timing rule caught all 240 delays but accepted 13 pairs with one unrelated rim, one above the limit. A learned rule answered 235 of 240 valid pairs correctly and withheld the rest. It rejected all four kinds of mismatch. With stale sensor equations it withheld every valid pair.</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/ring-sync-receipt.json">RP3 results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/sync.js">Display code</a></div>
 <a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/ring-sync.md">See RP3 results and limits ↗</a></details>
-<details id="rr-study"><summary>What does saying “unknown” cost?</summary>
-<p>In a new synthetic test, a small network learned when to reject a proposed alignment. No reader met all the requirements. Explore the recorded counts below.</p>
+<details id="rr-study"><summary>Valid pairs lost to rejection</summary>
+<p>In a new synthetic test, a small network learned when to reject a proposed alignment. No reader met all the requirements.</p>
 <div class="rr-options">
 <label>Reader<select id="rr-method"><option value="learned">Trained rejection</option><option value="robust">Physics rule</option><option value="untrained">Untrained</option><option value="rp1">Original RP1</option></select></label>
 <label>Sensor<select id="rr-sensor"><option value="base">Original</option><option value="gain">Gain drift</option><option value="new">New · updated</option><option value="stale">New · stale</option></select></label>
@@ -219,16 +221,17 @@
 </div>
 <p id="rr-context"></p>
 <p>Each condition has 320 pairs. The targets were at least 70% valid coverage, at most 5% errors among valid answers and at most 5% false calls per negative group. Exact ties on mirror twins and identical echoes had to go unanswered.</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/ring-reject-receipt.json">RP2 results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/reject.js">Display code</a></div>
 <a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/ring-reject.md">See RP2 training and failures ↗</a>
 </details>
 <details><summary>Where confident answers failed</summary>
 <p>On 320 new pairs the learned reader made no errors in 315 calls. When each reader answered its highest-ranked 256, both Learned and Inverse made zero errors and Phase made ten.</p>
-<p>Learned withheld on every mirror and identical-echo pair, yet answered 146 of 320 unrelated pairs and 180 of 320 offsets outside its search range. A clear winner can still be wrong. No medical images or devices were tested.</p>
+<p>Learned withheld on every mirror and identical-echo pair, yet answered 146 of 320 unrelated pairs and 180 of 320 offsets outside its search range. No medical images or devices were tested.</p>
 <a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/ring-pose.md">See the protocol and results ↗</a></details>
 </div>
 <div id="im-inside" hidden>
-<h2>Same outline. Different interior.</h2>
-<p class="im-lead">Which echo matches the blue projection? Both candidates have the same width profile up to reversal. Can the interior tell them apart?</p>
+<h2>Internal echo patterns</h2>
+<p class="im-lead">The echoes have matching width profiles up to reversal. Compare their internal features.</p>
 <div class="ix-layout">
 <div>
 <div class="ix-view">
@@ -254,11 +257,12 @@
 </div>
 </div>
 </div>
-<details><summary>What do the colors and bars mean?</summary>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/internal-echo.md">EE2 matching</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/internal-echo-receipt.json">Test results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/internal.js">Simulation code</a></div>
+<details><summary>Feature colors and score gaps</summary>
 <p>The encoders turn each column into eight learned features. The feature view shows positive values in mint and negative values in rose. Each echo is shown in its better-scoring direction. Returning to pixels restores the supplied order.</p>
 <p>The bar shows the difference between the two match scores. The mark is the minimum gap for answering, set on separate shapes. A gap is not a probability. The width reader ties, so it withholds. Swap candidates to check for an answer-order shortcut.</p>
-<p>The eight practice sets are separate from the test. Mirror rivals replace one object with an exact reflection. Erasing replaces both echoes with their average. These controls are deliberately ambiguous.</p></details>
-<details><summary>What worked on the 320 test sets?</summary>
+<p>The eight practice sets are separate from the test. Mirror rivals replace one object with an exact reflection. Erasing replaces both echoes with their average. These controls are deliberately ambiguous.</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/internal.js">Feature display code</a></div></details>
+<details><summary>Results on 320 test sets</summary>
 <table><caption>All four presentations accepted and correct</caption>
 <thead><tr><th>Reader</th><th>Sets</th><th>Errors / calls</th></tr></thead>
 <tbody><tr><th>Both directions</th><td>268</td><td>0 / 1,152</td></tr>
@@ -270,8 +274,8 @@
 </details>
 </div>
 <div id="im-match" hidden>
-<h2>Which echo fits?</h2>
-<p class="im-lead">Two trained image encoders compare each strip of the blue projection with both amber echoes.</p>
+<h2>Projection and echo matching</h2>
+<p class="im-lead">Two encoders compare each blue projection strip with both amber echoes.</p>
 <div class="ee-grid">
 <div>
 <div class="ee-box">
@@ -301,9 +305,10 @@
 <p id="ee-valid" role="status"></p>
 </div>
 </div>
-<details><summary>What did the model learn?</summary>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/echo-encoder.md">EE1 training</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/echo-encoder-receipt.json">Test results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/echo.js">Simulation code</a></div>
+<details><summary>Encoder training and scoring</summary>
 <p>Each encoder turns a strip into six numbers. The bars show how much each position adds to the score difference. The reader withholds its choice when the gap is too small. A larger gap can still favor the wrong object.</p>
-<p>Training used 768 smooth shapes and their alternatives. These six practice sets come from different seeds than the 256 test sets. Colors and strip indicators are display aids. All images are geometric simulations.</p></details>
+<p>Training used 768 smooth shapes and their alternatives. These six practice sets come from different seeds than the 256 test sets. Colors and strip indicators are display aids. All images are geometric simulations.</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/echo-encoder.md">Encoder methods</a></div></details>
 <details><summary>Why the training test failed</summary>
 <table><caption>Both shapes and both orders correct, out of 256 sets</caption><thead><tr><th>Reader</th><th>Forced</th><th>All accepted</th></tr></thead>
 <tbody><tr><th>Paired encoders</th><td>254</td><td>104</td></tr>
@@ -314,15 +319,15 @@
 <a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/echo-encoder.md">Training report and limits ↗</a></details>
 </div>
 <div id="im-time">
-<h2>Same pixels. Different instant.</h2>
-<p class="im-lead">The slice adds depth. Does it match the time of the projection?</p>
+<h2>Slice timing and depth error</h2>
+<p class="im-lead">Change the delay between exposures to see when the clocks miss a stale slice.</p>
 <div class="im-layout">
 <div class="im-plate">
 <svg id="im-volume" viewBox="0 0 360 230" role="img" aria-labelledby="im-vol-label"></svg>
 <div class="im-labels"><span id="im-est"></span><span id="im-truth"></span><b id="im-err"></b></div>
 </div>
 <div>
-<div class="im-row"><label for="im-lag">Slice delay</label><output id="im-number" for="im-lag"></output></div>
+<div class="im-row"><label for="im-lag">Slice delay input</label><output id="im-number" for="im-lag"></output></div>
 <input type="range" id="im-lag" min="0" max="77" step="1" value="7">
 <div id="im-buttons" class="im-buttons" role="group" aria-label="Preset delay in ticks">
 <button>0</button><button>7</button><button>11</button><button>21</button><button>77</button>
@@ -333,7 +338,8 @@
 <div id="im-status" role="status" aria-atomic="true"><b id="im-call"></b><p id="im-note"></p></div>
 </div>
 </div>
-<details><summary>When does the second signal help?</summary>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/imaging-clock.md">Timing experiment</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/imaging-clock-receipt.json">Test results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/imaging-witness.js">Simulation code</a></div>
+<details><summary>Timing checks with one or two signals</summary>
 <p>Each dial repeats after 7 or 11 ticks. The reader checks both within 0.75 tick. Here the marks are noiseless. Any positive delay injects the opposite depth. The colored outlines show the fit and hidden truth, which the reader never sees.</p>
 <table><caption>Correct pair decisions out of 128 synthetic solids</caption>
 <thead><tr><th>Timing evidence</th><th>Ordinary</th><th>Stress</th></tr></thead>
@@ -342,12 +348,14 @@
 <tr><th>Both signals</th><td>110</td><td>22</td></tr>
 <tr><th>Arrival stamps</th><td>0</td><td>0</td></tr></tbody></table>
 <p>A pair succeeds only if the synchronized fit is accepted within two cells and the stale fit is withheld. With extra jitter and missing marks, two signals withheld 106 of 128 valid fits. In each setting the rule accepted two stale fits. Both were wrong.</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/imaging-clock-receipt.json">Timing results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/imaging.md">Simulation design</a></div>
 <a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging-clock.md">Experiment and controls ↗</a>
 </details>
 </div>
 <div id="im-depth" hidden>
 <iframe title="Original synthetic depth registration experiment" sandbox="allow-scripts" loading="lazy" src="depth.html"></iframe>
 <a href="depth.html">Open full depth simulator ↗</a>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/imaging.md#the-first-test">Depth pilot</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/imaging-pilot.json">Pilot results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/research/imaging-run.cjs">Scoring code</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/depth.html#L71">Display code</a></div>
 </div>
 <div id="im-special" hidden>
 <h2 id="im-question"></h2><p id="im-context" class="im-lead"></p>
@@ -357,68 +365,62 @@
 <input type="range" id="im-state" min="0" max="100" value="60">
 <p id="im-learning" role="status"></p>
 <div class="im-lesson"><b>Research question</b><p id="im-test"></p></div>
-<a id="im-source"></a></div></div>
+<div class="cite"><a id="im-source"></a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/imaging.js#L99">Schematic code</a></div></div></div>
 </div>
-<div class="im-foot"><a href="#imaging/inside">Test identical widths →</a><a href="#imaging/match">Try the trained model →</a><a href="#cardiothoracic/adult">Adult heart →</a><a href="#urogynecology/anatomy">Pelvic floor →</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging.md">Imaging review ↗</a></div>
+<div class="im-foot"><a href="#imaging/inside">Test identical widths →</a><a href="#imaging/match">Echo matching →</a><a href="#cardiothoracic/adult">Adult heart →</a><a href="#urogynecology/anatomy">Pelvic floor →</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging.md">Imaging review ↗</a></div>
 </div></section>
 
 <section id="cardiothoracic" class="page specialty ct" hidden>
 <div class="wrap">
 <div class="ct-intro">
-<div><div class="eyebrow">Cardiothoracic surgery</div>
-<h1>Heart <em>&amp; lung</em></h1>
-<p class="lead">Can a tracker find the same structure after it disappears? Start with the operations behind the frames.</p>
-<p class="sp-status">Real studies · No footage cleared for our benchmark</p><a class="link" href="#memory">Track a simulated rim mark →</a><a class="link" href="#imaging/heart">Heart imaging →</a></div>
+<div><h1>Cardiothoracic surgery</h1>
+<p class="lead">A tracker must recognize heart tissue when it reappears after an instrument blocks the camera.</p>
+<p class="sp-status">No study footage is cleared for our benchmark.</p><a class="link" href="#memory">Rim simulation →</a><a class="link" href="#imaging/heart">Heart imaging →</a></div>
 <div class="ct-panel">
-<div class="sp-kicker">Congenital heart · Two records</div>
+<h2>Congenital heart recordings</h2>
 <div class="sp-switch" role="group" aria-label="Compare cardiac records">
 <button aria-pressed="true" aria-controls="ct-paper">Paper holdout</button>
 <button aria-pressed="false" aria-controls="ct-deposit">Data deposit</button></div>
 <div aria-live="polite" aria-atomic="true">
 <div id="ct-paper">
 <dl class="ct-counts"><div><dt>Cases</dt><dd>3</dd></div><div><dt>Clips</dt><dd>6</dd></div><div><dt>Frames</dt><dd>2,400</dd></div></dl>
-<p>These are the tracking test cases. The full paper reports 72 clips and 27,461 frames. Multiple views of one heart still count as one operation.</p>
+<p>These are the tracking test cases in D035. The full paper reports 72 clips and 27,461 frames. Multiple views of one heart still count as one operation.</p>
 <div class="refs" data-refs="S141 S134"></div></div>
 <div id="ct-deposit" hidden>
 <dl class="ct-counts"><div><dt>Surgeries</dt><dd>37</dd></div><div><dt>Clips</dt><dd>194</dd></div><div><dt>Frames</dt><dd>86,241</dd></div></dl>
-<p>The restricted archive also lists 19,294 detector images. We cannot match its cases to the paper. Keep the two records separate.</p>
+<p>The restricted archive (D036) also lists 19,294 detector images. We cannot match its cases to the paper. Keep the two records separate.</p>
 <div class="refs" data-refs="S142"></div></div>
 </div></div></div>
 <div class="ct-study">
-<div><div class="eyebrow">Procedure index</div>
-<div class="sp-switch ct-rail" role="group" aria-label="Choose cardiothoracic evidence">
-<button aria-pressed="true" aria-controls="ct-congenital"><span>01</span> Congenital heart</button>
-<button aria-pressed="false" aria-controls="ct-adult"><span>02</span> Adult heart</button>
-<button aria-pressed="false" aria-controls="ct-thorax"><span>03</span> Thoracic VATS</button>
-<button aria-pressed="false" aria-controls="ct-robot"><span>04</span> Robotic thoracic</button>
+<div><div class="sp-switch ct-rail" role="group" aria-label="Choose cardiothoracic evidence">
+<button aria-pressed="true" aria-controls="ct-congenital">Congenital heart</button>
+<button aria-pressed="false" aria-controls="ct-adult">Adult heart</button>
+<button aria-pressed="false" aria-controls="ct-thorax">Thoracic VATS</button>
+<button aria-pressed="false" aria-controls="ct-robot">Robotic thoracic</button>
 </div></div>
 <div aria-live="polite">
-<article id="ct-congenital"><div class="sp-kicker">Anatomy tracking · D035 / D036</div>
-<h2>When the outline returns</h2>
+<article id="ct-congenital"><h2>Tracking heart anatomy in video</h2>
 <p>Overhead cameras record the aorta, right atrium and right ventricle. The study compared a YOLO detector with a SAM 2 tracker. An engineer extended masks across frames and corrected them with clinical input.</p>
-<p><b>Evidence limit.</b> Two people should independently label when a structure disappears, when it becomes visible again and whether it is the same structure. A corrected model outline can carry the tracker’s own errors.</p>
-<p class="sp-rights">Restricted deposit · The record says random IDs replace surgery dates. Full privacy checks and a case map to the paper remain unverified. Noncommercial research by request.</p>
+<p>Two people should independently label when a structure disappears, when it becomes visible again and whether it is the same structure. A corrected model outline can carry the tracker’s own errors.</p>
+<p class="sp-rights">The restricted deposit states that random IDs replace surgery dates. Full privacy checks and a case map to the paper remain unverified. Researchers may request access for noncommercial work.</p>
 <p><a class="path-link" href="#models/heart">Trace the training masks</a></p><div class="refs" data-refs="S141 S142"></div></article>
-<article id="ct-adult" hidden><div class="sp-kicker">Workflow and teams · D006</div>
-<h2>Valve, bypass and aorta</h2>
-<p><b>Mitral repair.</b> SurgFormer uses 57 thoracoscopic procedures for phase and instrument recognition and anticipation. The 30 training and 27 validation videos share a novice operator. The authors report 12 additional videos from three different surgeons. Hospital separation remains unknown.</p>
-<p><a class="path-link" href="#models/valve">Why better average overlap hid a drop for one leaflet</a></p><div class="refs" data-refs="S106 S083"></div>
+<article id="ct-adult" hidden><h2>Valve, bypass and aortic surgery</h2>
+<p><b>Mitral repair (D006).</b> SurgFormer uses 57 thoracoscopic procedures for phase and instrument recognition and anticipation. The 30 training and 27 validation videos share a novice operator. The authors report 12 additional videos from three different surgeons. Hospital separation remains unknown.</p>
+<p><a class="path-link" href="#models/valve">Separate study of leaflet overlap</a></p><div class="refs" data-refs="S106 S083"></div>
 <section class="ap-heart" aria-labelledby="ap-question">
-<div class="sp-kicker">Mitral annuloplasty · Point detection</div>
 <svg viewBox="0 0 180 98" aria-hidden="true" fill="none">
 <path d="M5 79 Q90 5 175 79" stroke="#99b5d8" stroke-width="10"/>
 <g stroke="#154e9d" stroke-width="1.5" stroke-dasharray="4 3"><circle cx="75" cy="43" r="36"/><circle cx="105" cy="43" r="36"/></g>
 <g fill="#154e9d"><circle cx="75" cy="43" r="5"/><circle cx="105" cy="43" r="5"/></g>
 <path d="M86 39l8 8m-8 0 8-8" stroke="#812753" stroke-width="3"/></svg>
-<h3 id="ap-question">One peak, two possible matches</h3>
+<h3 id="ap-question">Overlapping detection zones in mitral annuloplasty</h3>
 <p>At a five-pixel gap, a peak between two suture marks can fall inside both six-pixel circles. It can earn credit for only one.</p>
 <p>Sharan’s team reported point F1 of <b>0.4798</b> across four operations and <b>0.7734</b> across ten simulator sessions in cross-validation. AdaptOR shares these cases. Access requires a signed agreement and approval.</p>
 <a class="path-link" href="#models/annular">Compare two filters on simulated marks →</a>
-<div class="refs" data-refs="S170 S171 S172"></div></section>
+<div class="refs" data-refs="S170 S171 S172"></div><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/annular-points.md">AP1 geometry and scoring</a></div></section>
 <section id="mr-study" aria-labelledby="mr-title">
-<div class="sp-kicker">MR1 · Mitral valve phantom · Physical measurements</div>
-<h3 id="mr-title">Who supplied the answer?</h3>
-<p>Christierson’s team measured flow through a flexible valve. They calculated pressure differences from Doppler speed and also recorded pressure with two catheters. A speed formula can nearly reproduce its own source.</p>
+<h3 id="mr-title">Pressure estimates from Doppler and catheters</h3>
+<p>Christierson’s team measured flow through a flexible mitral valve replica. They calculated pressure differences from Doppler speed and also recorded pressure with two catheters. A speed formula can nearly reproduce its own source.</p>
 <p>We used the Medium valve to calibrate the formula and build a lookup by pump setting. Switch the reference to see how they compare on the Soft and Hard valves. Each reference has its own calibration.</p>
 <div class="mr-plot">
 <label for="mr-ref">Reference pressure difference</label>
@@ -434,16 +436,17 @@
 </div>
 <b>Absolute error · mmHg</b>
 <div id="mr-bars"></div>
+<div class="cite"><a href="https://zenodo.org/records/10117609">Christierson dataset</a><a href="https://doi.org/10.1007/s13239-024-00732-3">Pressure methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/mitral-reference.md">MR1 analysis</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/mitral-reference-receipt.json">Errors by setting</a></div>
 </div>
-<p>Across all three conditions the speed formula wins narrowly against the forward catheter peak. Remove Hard and the lookup wins. Reversing the subtraction selects a different peak. No same-cycle pairing was verified.</p>
-<p class="sp-rights">One shared bench. No patient data or clinical validation.</p>
-<a class="path-link" data-study="mitral-reference">Check the six assignments and source measurements →</a>
+<p>Across all three conditions the speed formula wins narrowly against the forward catheter peak. Remove Hard and the lookup wins. Reversing the subtraction selects a different peak. We could not verify that the measurements came from the same cycle.</p>
+<p class="sp-rights">Both measurements came from one bench setup, without patient data or clinical validation.</p>
+<a class="path-link" data-study="mitral-reference">MR1 · Check the six assignments and source measurements →</a>
 </section>
 <p><b>Coronary artery bypass grafting (CABG).</b> A three-hospital study rated teamwork in 14,500 segments from 1,000 source videos. The methods and results give conflicting durations. These ratings cannot label a vessel’s return.</p>
+<div class="cite"><a href="https://link.springer.com/article/10.1186/s13019-026-04233-3">Bypass teamwork study</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/cardiac-gyn-evidence-expansion.md">Duration comparison</a></div>
 <section id="cm-study" aria-labelledby="cm-title">
-<div class="sp-kicker">CM1 · Coronary imaging · Moving heart phantom</div>
-<h3 id="cm-title">Same averages, opposite verdicts</h3>
-<p>Risch and colleagues scanned a coronary insert at programmed motion rates. Could its apparent calcium volume tell us which of two scans came from the faster setting?</p>
+<h3 id="cm-title">Motion estimates from coronary calcium scans</h3>
+<p>Risch and colleagues scanned a coronary insert in a moving heart phantom at programmed rates. We tested whether apparent calcium volume identified the faster of two scans.</p>
 <p>We learned which way volume changed from rest to 60 beats per minute, then tested that direction at 80 versus 100. The paper gives group averages and spreads. It leaves the scan pairs unknown.</p>
 <div class="cm-lab">
 <label for="cm-mode">Image reconstruction</label>
@@ -458,15 +461,15 @@
 <table><caption>Possible volumes in mm³</caption>
 <thead><tr><th scope="col">80 bpm</th><th scope="col">100 bpm</th><th scope="col">Order</th></tr></thead>
 <tbody id="cm-pairs"></tbody></table>
+<div class="cite"><a href="https://doi.org/10.1007/s11547-024-01773-3">Risch, Tables 3–4</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/cardiac-motion-cues.md">CM1 bounds</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/cardiac-motion-cues-receipt.json">Pairing results</a></div>
 </div>
 </div>
-<p><b>The rule failed.</b> The conventional averages pointed the right way, but our bound guaranteed just one correct comparison out of nine. The calcium-preserving averages reversed direction. Neither reconstruction guaranteed a majority.</p>
+<p>The conventional averages pointed the right way, but our bound guaranteed just one correct comparison out of nine. The calcium-preserving averages reversed direction. Neither reconstruction guaranteed a majority.</p>
 <p class="sp-rights">Both reconstructions share acquisitions. The examples match the printed means and sample standard deviations. Actual pairings and scan-mode effects remain unknown. This bench test cannot establish clinical performance.</p>
-<div class="refs"><a data-study="cardiac-motion-cues">Check the bounds and background control</a><a href="https://doi.org/10.1007/s11547-024-01773-3">Risch et al. · Tables 3 and 4 · CC BY 4.0</a></div>
+<div class="refs"><a data-study="cardiac-motion-cues">CM1 · Check the bounds and background control</a><a href="https://doi.org/10.1007/s11547-024-01773-3">Risch et al. · Tables 3 and 4 · CC BY 4.0</a></div>
 </section>
 <section id="af-study" aria-labelledby="af-title">
-<div class="sp-kicker">AF1 · Aortic valve bench · Measured flow</div>
-<h3 id="af-title">Same score, different misses</h3>
+<h3 id="af-title">Early and late flow around an aortic valve</h3>
 <p>Hasler and Obrist used cameras to measure fluid motion around a replacement valve in silicone replicas. A separate pump trigger marked two moments we call early and late.</p>
 <p>We built two reference patterns on the medium root and tested three other shapes. The full flow field and speed alone each got <b>21 of 24</b> right. Switch shapes to see which moments they missed.</p>
 <fieldset id="af-root"><legend>Aortic root shape</legend>
@@ -491,29 +494,28 @@
 <div id="af-results"></div><p id="af-note"></p>
 </div>
 <p class="af-legend">Each square is one measurement. E and L show the predicted phase. Underlined letters mark errors. A dash means no call. Columns within each phase follow file order, not a continuous recording.</p>
+<div class="cite"><a href="https://zenodo.org/records/1163562">Aortic flow data</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/aortic-phase.md">AF1 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/aortic-phase-receipt.json">Predictions</a></div>
 </div>
 <p>The narrow two-component view missed the target of seven correct per eight in both sinus-bearing test roots. It called every small-root field early. The narrow view is a slice we calculated from the same measurements.</p>
-<p class="sp-rights">One physical setup and two pump offsets. These comparisons cannot establish valve opening times, patient outcomes or performance on surgery videos.</p>
-<div class="refs"><a href="https://zenodo.org/records/1163562">Hasler &amp; Obrist · CC BY 4.0</a><a href="https://doi.org/10.1371/journal.pone.0194384">Bench study</a><a data-study="aortic-phase">All results and source checks</a></div>
+<p class="sp-rights">The experiment used one physical setup and two pump offsets. These comparisons cannot establish valve opening times, patient outcomes or performance on surgery videos.</p>
+<div class="refs"><a href="https://zenodo.org/records/1163562">Hasler &amp; Obrist · CC BY 4.0</a><a href="https://doi.org/10.1371/journal.pone.0194384">Bench study</a><a data-study="aortic-phase">AF1 · All results and source checks</a></div>
 </section>
 <p><b>Aortic surgery.</b> An aorta mask in a congenital clip cannot establish performance in adult aortic operations. A separate cohort with time-linked landmarks is needed.</p>
-<p class="sp-rights">SurgFormer video terms unverified · Bypass data confidential · Adult aortic benchmark open question</p>
-<div class="refs" data-refs="S143 S141"></div></article>
-<article id="ct-thorax" hidden><div class="sp-kicker">Video-assisted thoracoscopic surgery · D037 / D038</div>
-<h2>Lobes and segments</h2>
-<p><b>LungSurg.</b> A lobectomy study used 222 videos from eight centers for segmentation and phase classification. Labels include the pulmonary artery, pulmonary vein and bronchus. Check whether the same branch can be followed through a gap.</p>
+<p class="sp-rights">SurgFormer video terms remain unverified. The bypass data are confidential, and a benchmark for adult aortic surgery remains an open question.</p>
+<div class="refs" data-refs="S141"></div></article>
+<article id="ct-thorax" hidden><h2>Video-assisted thoracoscopic surgery (VATS)</h2>
+<p><b>LungSurg (D037).</b> A lobectomy study used 222 videos from eight centers for segmentation and phase classification. Labels include the pulmonary artery, pulmonary vein and bronchus. Check whether the same branch can be followed through a gap.</p>
 <p class="sp-rights">The authors describe de-identified study videos, 165 for training and 57 for validation. They restrict sensitive raw recordings under a data use agreement. Terms for a partial validation release remain unverified.</p>
 <p><a class="path-link" href="#models/lung">Compare anatomy and phase training</a></p><div class="refs" data-refs="S144"></div>
-<p><b>LungRes80.</b> The segmentectomy collection lists 269,806 phase-labeled frames across 80 procedures. The split is 50 training, 15 validation and 15 test videos. Phase timing alone cannot identify an individual branch.</p>
-<p class="sp-rights">Academic application · CC BY-NC-ND 4.0 stated. The repository restricts redistribution and publication of derivatives.</p>
-<div class="refs" data-refs="S145"></div>
+<p><b>LungRes80 (D038).</b> The segmentectomy collection lists 269,806 phase-labeled frames across 80 procedures. The split is 50 training, 15 validation and 15 test videos. Phase timing alone cannot identify an individual branch.</p>
+<p class="sp-rights">The repository lists an academic application, states CC BY-NC-ND 4.0 and restricts redistribution and publication of derivatives.</p>
+<div class="refs" data-refs="S145"></div><div class="cite"><a href="https://doi.org/10.1016/j.media.2026.104237">LungRes80 paper</a></div>
 <section id="tb-study" aria-labelledby="tb-title">
-<div class="sp-kicker">TB1 · Synthetic phase labels · Segmentectomy scoring</div>
-<h3 id="tb-title">Can a missed phase get full credit?</h3>
-<p>LungReco predicts surgical phases as video arrives. Its public evaluator can forgive timing errors near a phase change. It allows five frames on each side of a change. What happens when those windows overlap?</p>
-<p>Try two invented predictions. Both skip phase B entirely. Move the switch from A to C in the first trace. The mirror switches the same distance from the other end of B.</p>
+<h3 id="tb-title">Overlapping phase boundaries in segmentectomy</h3>
+<p>LungReco predicts surgical phases as video arrives. Its public evaluator can forgive timing errors near a phase change. It allows five frames on each side of a change. The synthetic labels below show how overlapping windows affect the score.</p>
+<p>Both simulated predictions skip phase B entirely. Move the switch from A to C in the first trace. The mirror switches the same distance from the other end of B.</p>
 <div class="tb-controls">
-<label>Length of B <b id="tb-length"></b><input id="tb-width" type="range" min="1" max="12" value="4"></label>
+<label>Simulated length of B <b id="tb-length"></b><input id="tb-width" type="range" min="1" max="12" value="4"></label>
 <label>A frames inside B · first trace <b id="tb-count"></b><input id="tb-switch" type="range" min="0" max="4" value="0"></label>
 <div id="tb-preview"></div>
 </div>
@@ -529,15 +531,15 @@
 <div class="tb-strip" id="tb-reference"></div>
 <div id="tb-traces"></div>
 <p class="small">Each row shows the middle phase and one frame on either side. The other 11 frames on each side are always correct.</p>
+<div class="cite"><a href="https://github.com/RascalGdd/LungRes80/blob/8d534c52cc5f53fa4edd426377accb2ec3b4299d/evaluation_lungreco.py#L91-L111">LungReco scoring code</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/thoracic-boundaries.md">TB1 simulation</a></div>
 </div>
 <p id="tb-reading"></p>
 <p><b>In the synthetic grid</b>, the published five-frame rule gave different credit to <b>25 of 42</b> mirrored pairs. It gave a perfect frame score to <b>10 of 90</b> traces that skipped B.</p>
 <p class="sp-rights">We tested scoring code with invented letters. No LungRes80 recordings or model outputs were used. The frequency of these errors in real video is unknown.</p>
-<div class="refs"><a href="https://doi.org/10.1016/j.media.2026.104237">LungRes80 study</a><a href="https://github.com/RascalGdd/LungRes80/blob/8d534c52cc5f53fa4edd426377accb2ec3b4299d/evaluation_lungreco.py#L91-L111">Boundary rule</a><a data-study="thoracic-boundaries">All scores and controls</a></div>
+<div class="refs"><a href="https://doi.org/10.1016/j.media.2026.104237">LungRes80 study</a><a href="https://github.com/RascalGdd/LungRes80/blob/8d534c52cc5f53fa4edd426377accb2ec3b4299d/evaluation_lungreco.py#L91-L111">Boundary rule</a><a data-study="thoracic-boundaries">TB1 · All scores and controls</a></div>
 </section>
 <section id="bt-study" aria-labelledby="bt-title">
-<div class="sp-kicker">BT1 · Bronchoscopy · Physical lung phantom</div>
-<h3 id="bt-title">Does the part 0 winner transfer?</h3>
+<h3 id="bt-title">Bronchoscopy tracker selection on part 0</h3>
 <p>A bronchoscope moved through a lung replica while an electromagnetic sensor recorded its path. We used SIRG Lab’s published tracking errors to compare two ways to choose a camera tracker.</p>
 <p>For each series we picked the tracker with the lowest error on the part numbered zero. Our comparison used only the other six series to pick a tracker. We scored both choices on the remaining 16 parts. The labels do not establish recording order or independent runs.</p>
 <div class="bt-panel">
@@ -553,16 +555,16 @@
 <div class="bt-key">Mean excess error · mm · lower is better</div>
 <ul id="bt-rows" aria-label="Average error above the best tracker for each scoring part"></ul>
 <p class="bt-caption">Zero means matching the best available tracker on each scoring part. That tracker can still have tracking error. Each series counts once.</p>
+<div class="cite"><a href="https://github.com/SIRGLab/bronchoscopy-dataset-and-benchmark/tree/2a8b58b3e56ec025498beda8b5c0dfc648f8bb34">SIRG benchmark</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/bronchoscopy-transfer.md">BT1 analysis</a></div>
 </div>
 <p><b>With five methods, the part 0 choice lost five times, tied once and won once.</b> Reassigning choices within difficulty groups gave a worse result in only 74 of 144 arrangements. The test required at least 90%.</p>
 <p class="sp-rights">Both candidate pools use known tracking coverage across the full benchmark. We publish averages and counts only. Permission to redistribute the individual scores or differences is unverified.</p>
 <p class="sp-rights">The benchmark supplies each movement’s length from the sensor and aligns the estimated path to the reference. Failed steps keep the previous pose. This measures assisted tracking on a phantom. It cannot establish camera-only accuracy or clinical performance.</p>
-<div class="refs"><a data-study="bronchoscopy-transfer">See the split and all controls</a><a href="https://github.com/SIRGLab/bronchoscopy-dataset-and-benchmark/tree/2a8b58b3e56ec025498beda8b5c0dfc648f8bb34">SIRG Lab · Unified benchmark</a><a href="https://doi.org/10.1109/IROS55552.2023.10342034">Deng et al. · Phantom acquisition</a></div>
+<div class="refs"><a data-study="bronchoscopy-transfer">BT1 · See the split and all controls</a><a href="https://github.com/SIRGLab/bronchoscopy-dataset-and-benchmark/tree/2a8b58b3e56ec025498beda8b5c0dfc648f8bb34">SIRG Lab · Unified benchmark</a><a href="https://doi.org/10.1109/IROS55552.2023.10342034">Deng et al. · Phantom acquisition</a></div>
 </section>
 <section id="ra-study" aria-labelledby="ra-title">
-<div class="sp-kicker">RA1 · Thoracic drainage · Physical bench</div>
-<h3 id="ra-title">Same bubbles, two explanations</h3>
-<p>Antonicelli and colleagues observed reverse airflow in a chest drainage simulator. Bubbles could appear as a reservoir emptied or as the water surface bent. Can the recorded duration or vacuum level tell those mechanisms apart?</p>
+<h3 id="ra-title">Sources of bubbles in chest drainage</h3>
+<p>Antonicelli and colleagues observed reverse airflow in a chest drainage simulator. Bubbles could appear as a reservoir emptied or as the water surface bent. We compared duration and vacuum level as clues to the mechanism.</p>
 <p>We held out one manufacturer at a time. Duration matched 10 of 11 single-label rows. Vacuum level matched 9. Change what gets equal weight and the leader changes.</p>
 <div class="ra-board">
 <label for="ra-weight">Give equal weight to each</label>
@@ -575,33 +577,32 @@
 <div id="ra-scores"></div>
 <p id="ra-why"></p>
 </div>
+<div class="cite"><a href="https://doi.org/10.3390/jcm11185311">Antonicelli, Table 3</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/reverse-airflow.md">RA1 analysis</a></div>
 </div>
-<p><b>A shortcut matched duration.</b> Simply using the position of a row within its table block gave the same 11 answers. Reverse the order and only 3 match. Timing used no row positions, but these summaries cannot distinguish the two explanations for a high score.</p>
-<p><b>The full test failed.</b> A twelfth row listed both mechanisms. Neither measurement rule withheld its answer. The experiment checks labels on one bench. It cannot detect a true air leak or establish clinical performance.</p>
-<div class="refs"><a data-study="reverse-airflow">Inspect the six holdouts and label swaps</a>
+<p>Using a row’s position within its table block reproduced all 11 answers from the duration rule. Reverse the order and only 3 match. Timing used no row positions, but these summaries cannot distinguish the two explanations for a high score.</p>
+<p>Both rules failed the full test because neither withheld its answer on a twelfth row that listed both mechanisms. The experiment checks labels on one bench. It cannot detect a true air leak or establish clinical performance.</p>
+<div class="refs"><a data-study="reverse-airflow">RA1 · Inspect the six holdouts and label swaps</a>
 <a href="https://doi.org/10.3390/jcm11185311">Antonicelli et al. · Table 3 · CC BY 4.0</a></div>
 </section>
-<p><b>Pulmonary-AV · D043.</b> A sampled frame can show an artery. Which branch is it when the camera returns? The repository describes visible vessel masks and a split by video. Patient separation applies where linkage exists. The five image archives are storage units.</p>
-<p class="sp-rights">Private deposit according to the repository · License pending. No continuous branch labels verified.</p>
+<p><b>Pulmonary-AV · D043.</b> A frame can show an artery without identifying which branch reappears after a camera change. The repository describes visible vessel masks and a split by video. Patient separation applies where linkage exists. The five image archives are storage units.</p>
+<p class="sp-rights">The repository lists a private deposit with a pending license. We could not verify continuous branch labels.</p>
 <div class="refs" data-refs="S157"></div></article>
-<article id="ct-robot" hidden><div class="sp-kicker">Robotic workflow · Education</div>
-<h2>Five teaching videos</h2>
+<article id="ct-robot" hidden><h2>Five teaching videos of robotic lobectomy</h2>
 <p>A uniportal robotic lobectomy atlas covers each lung lobe. Its five selected examples illustrate a procedure. They provide no verified test split or continuous visibility labels for this study.</p>
 <p><b>Proposed test.</b> Group camera views by operation. Compare phase boundaries and time to find the same visible landmark across robotic and conventional thoracoscopic recordings. Analyze each approach separately.</p>
-<p class="sp-rights">Teaching material · No benchmark reuse permission established</p>
+<p class="sp-rights">We could not establish permission to reuse the teaching videos in a benchmark.</p>
 <div class="refs" data-refs="S146"></div>
-<h3>What changes when frames are handpicked?</h3>
+<h3>Frame selection in robotic esophagectomy</h3>
 <p>In robotic esophagectomy, a Utrecht team sampled 1,504 frames from 53 videos. They chose a quarter of the sample manually to include rarer structures. That helps study those structures, but the sample cannot show how often they naturally leave the view.</p>
-<p class="sp-rights">D045 · Nonpublic. A separate phase study split 38 videos by patient. We cannot verify which cases the two tasks share.</p>
+<p class="sp-rights">D045 is nonpublic. A separate phase study split 38 videos by patient. We cannot verify which cases the two tasks share.</p>
 <div class="refs" data-refs="S159"></div></article>
 </div></div>
 <section class="sp-test" id="vl-study" aria-labelledby="vl-title">
-<div><div class="eyebrow">VL1 · Physical mitral valve phantom</div>
-<h2 id="vl-title">Can the clock give away the answer?</h2>
+<div><h2 id="vl-title">Matching mitral valve scans by time</h2>
 <p>A lab measured flow through a replica heart with two MRI methods. Each setting pairs a valve stiffness with a nominal pump output in litres per minute. Only five of six settings have both flow records.</p>
 <p>We hid the setting names and tried to reunite each pair. The waveform got <b>2 of 5</b> right when each record could be used once. The clock alone got <b>3 of 5</b> and left two ties unresolved.</p>
-<p class="sp-rights">A clue in how the lab sampled the data can look like knowledge of flow. These are five comparisons on one bench setup. No patient scans or trained model.</p>
-<div class="refs"><a data-study="valve-linkage">Study and controls</a><a href="https://zenodo.org/records/10117609">Christierson et al. · CC BY 4.0</a></div>
+<p class="sp-rights">Sampling times can help match records independently of flow. These five comparisons used one bench setup without patient scans or a trained model.</p>
+<div class="refs"><a data-study="valve-linkage">VL1 · Study and controls</a><a href="https://zenodo.org/records/10117609">Christierson et al. · CC BY 4.0</a></div>
 </div>
 <div class="vl-lab">
 <div class="vl-inputs"><label>Evidence<select id="vl-reader">
@@ -617,19 +618,19 @@
 <div id="vl-map" aria-hidden="true"><div id="vl-left"></div>
 <svg viewBox="0 0 100 252" preserveAspectRatio="none" focusable="false"></svg><div id="vl-right"></div></div>
 <figcaption id="vl-caption">Solid lines match the setting. Dashed lines miss. Soft-4.4 has no 4D flow series, so it should stay unused.</figcaption>
+<div class="cite"><a href="https://zenodo.org/records/10117609">Valve data</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11582118/#Sec17">MRI methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/valve-linkage.md">VL1 pairings</a></div>
 </figure>
 <div role="status" aria-atomic="true"><div id="vl-score"></div><div id="vl-detail"></div></div>
-<details><summary>Read the five pairings</summary><ol id="vl-text"></ol></details>
+<details><summary>Read the five pairings</summary><ol id="vl-text"></ol><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/valve-linkage.md">Pairing analysis</a></div></details>
 </div></section>
 <section class="sp-test mt-study" aria-labelledby="mt-title">
-<div><div class="eyebrow">MT1 · Mitral repair · Published scores</div>
-<h2 id="mt-title">Which detector leads?</h2>
+<div><h2 id="mt-title">Mitral suture detection scores</h2>
 <p>Sharan’s team translated simulator images to look like operative images. They trained fresh detectors on a mix of translated and real images to locate suture points.</p>
 <p>Both variants checked landmarks after translation. Variant 1 also checked them after translating back. Variant 2 found more points on average, but a smaller share of its detections were correct.</p>
 </div>
 <div>
 <fieldset id="mt-weight">
-<legend>What counts more?</legend>
+<legend>Scoring priority</legend>
 <label><input type="radio" name="mt-score" value="F0.5"> Precision · F0.5</label>
 <label><input type="radio" name="mt-score" value="F1" checked> Equal · F1</label>
 <label><input type="radio" name="mt-score" value="F2"> Recall · F2</label>
@@ -640,31 +641,31 @@
 <div class="mt-axis" aria-hidden="true"><span>← Variant 1</span><span>Variant 2 →</span></div>
 <div id="mt-columns" role="list" aria-label="Variant 2 minus Variant 1 by training column"></div>
 <p class="small">Each bar shows Variant 2 minus Variant 1. Zero is in the middle. The scale runs from −0.08 to +0.08.</p>
+<div class="cite"><a href="https://arxiv.org/pdf/2107.06941v2#page=9">Sharan, Table IV</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/mitral-transfer.md">MT1 calculations</a></div>
 </div>
 <p>All four training columns share the same test set of <b>500 images from five operations</b>. Leaving out one column can reverse the F1 lead.</p>
-<p class="sp-rights">We analyzed published numbers only. F1 comes from the study. We calculated F0.5 and F2 from rounded precision and recall. No new video test or clinical assessment.</p>
-<div class="refs"><a href="https://arxiv.org/pdf/2107.06941v2#page=9">Study · Table IV</a><a data-study="mitral-transfer">Training stages and controls</a><a href="https://adaptor2021.github.io/registration/">Access terms</a></div>
+<p class="sp-rights">We analyzed published numbers only. F1 comes from the study. We calculated F0.5 and F2 from rounded precision and recall. We did not run a new video test or clinical assessment.</p>
+<div class="refs"><a href="https://arxiv.org/pdf/2107.06941v2#page=9">Study · Table IV</a><a data-study="mitral-transfer">MT1 · Training stages and controls</a><a href="https://adaptor2021.github.io/registration/">Access terms</a></div>
 </div></section>
 <section class="sp-test me-clock" aria-labelledby="me-title">
-<div><div class="eyebrow">ME1 · Real camera · Porcine</div>
-<h2 id="me-title">How long is the same sequence?</h2>
+<div><h2 id="me-title">Two time scales for porcine heart video</h2>
 <p>Two analysis scripts use the same cardiac recording. One assigns 120 seconds to 5,578 frames. The other plots groups of frames at the file’s playback rate of 30 per second.</p>
-<p>We checked file headers and code only. Neither fixes the acquisition clock or identifies intervals without an event.</p></div>
+<p>We checked file headers and code only. Neither fixes the acquisition clock or identifies intervals without an event.</p><div class="cite"><a href="https://zenodo.org/records/10818883/files/Fig7_PPG_plot_HSV.m?download=1">Fig. 7 script (.m)</a><a href="https://zenodo.org/records/10818883/files/Fig8_Histogram_timeseries.m?download=1">Fig. 8 script (.m)</a></div></div>
 <div><div class="me-ruler">
-<label for="me-steps">Frame steps <b id="me-count">3,600</b></label>
+<label for="me-steps">Frame step input <b id="me-count">3,600</b></label>
 <input id="me-steps" type="range" min="0" max="3600" step="20" value="3600">
 <div id="me-times">
 <div>Playback scale <b id="me-play">120.00 s</b></div><i aria-hidden="true"></i>
 <div>120-second scale <b id="me-scale">77.45 s</b></div><i aria-hidden="true"></i>
 </div>
 <output id="me-delta" for="me-steps" aria-live="polite">Difference of 42.55 seconds</output>
+<div class="cite"><a href="https://zenodo.org/records/10818883/files/Fig7_PPG_plot_HSV.m?download=1">Fig. 7 clock (.m)</a><a href="https://zenodo.org/records/10818883/files/Fig8_Histogram_timeseries.m?download=1">Fig. 8 clock (.m)</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/motion-evidence.md">ME1 comparison</a></div>
 </div>
 <p>The bars compare elapsed time under each assumption. Actual drift remains unknown.</p>
-<div class="refs"><a href="https://zenodo.org/records/10818883">CC BY 4.0 release</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11729283/">Sørensen study</a><a data-study="motion-evidence">Clock audit and limits</a></div>
+<div class="refs"><a href="https://zenodo.org/records/10818883">CC BY 4.0 release</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11729283/">Sørensen study</a><a data-study="motion-evidence">ME1 · Clock audit and limits</a></div>
 </div></section>
-<div class="sp-test lr2"><div><div class="eyebrow">Synthetic study · LR2</div>
-<h2>What if it never returns?</h2>
-<p>One point disappears for good. Move a second point across its path and see how often the tracker mistakes something else for the missing target.</p>
+<div class="sp-test lr2"><div><h2>False detections after permanent target loss</h2>
+<p>In this simulation, one point disappears permanently. Move a second point across its path and see how often the tracker mistakes something else for the missing target.</p>
 <p>The first rule looks near the starting position. The second corrects for camera motion. The third also requires a nearby point in the previous observation.</p>
 <div class="sp-switch" role="group" aria-label="Path of the competing point">
 <button aria-pressed="false" aria-controls="lr-far">Stays away</button>
@@ -674,34 +675,34 @@
 <p>Each bar counts trials with at least one false sighting in 16 observations. All three rules see the same 32 held-out point layouts and eight motion settings.</p>
 <div aria-live="polite" aria-atomic="true">
 <div id="lr-cross">
-<div class="sp-kicker">Crossing point · 256 trials</div>
+<strong>Crossing point · 256 trials</strong>
 <div class="lr-bar"><span>Fixed position</span><b>256 / 256</b><i aria-hidden="true" style="--calls:256"></i></div>
 <div class="lr-bar"><span>Camera stabilized</span><b>148 / 256</b><i aria-hidden="true" style="--calls:148"></i></div>
 <div class="lr-bar"><span>Two ticks</span><b>104 / 256</b><i aria-hidden="true" style="--calls:104"></i></div>
-<p>Even a wrong point can look convincing twice in a row.</p></div>
+<p>The tracker can select the wrong point on two consecutive ticks.</p></div>
 <div id="lr-far" hidden>
-<div class="sp-kicker">Distant point · 256 trials</div>
+<strong>Distant point · 256 trials</strong>
 <div class="lr-bar"><span>Fixed position</span><b>256 / 256</b><i aria-hidden="true" style="--calls:256"></i></div>
 <div class="lr-bar"><span>Camera stabilized</span><b>72 / 256</b><i aria-hidden="true" style="--calls:72"></i></div>
 <div class="lr-bar"><span>Two ticks</span><b>0 / 256</b><i aria-hidden="true" style="--calls:0"></i></div>
 <p>Random background points remain. At its separately calibrated cutoff, the two-tick rule made no false calls in these 256 trials.</p></div></div>
-<p><b>And when the target returns?</b> In separate trials with a crossing point, a clean recovery required silence during the gap and a correct first call within three visible ticks. The two-tick rule managed 304 of 512, compared with 302 for camera stabilization alone. The difference was inconclusive.</p>
-<p class="sp-rights">Simulated coordinates only · We fixed cutoffs using 24 other geometries. All three rules missed our goals of identifying the target on at least 70% of visible ticks and raising false alarms in at most 10% of no-return trials.</p>
-<div class="refs"><a data-study="landmark-calibration">See the test and actual coverage</a><a href="#models/tissue">Compare a tissue tracker</a><a href="#models/endpoint">Real camera · Porcine endpoints</a><a href="#models/drift">Porcine motion · Test and replication</a></div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/landmark-calibration.md">LR2 simulation</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/landmark-calibration-cells.csv">Trial counts</a></div>
+<p>In separate trials where the target returned with a crossing point, a clean recovery required silence during the gap and a correct first call within three visible ticks. The two-tick rule managed 304 of 512, compared with 302 for camera stabilization alone. The difference was inconclusive.</p>
+<p class="sp-rights">We used only simulated coordinates and fixed cutoffs using 24 other geometries. All three rules missed our goals of identifying the target on at least 70% of visible ticks and raising false alarms in at most 10% of no-return trials.</p>
+<div class="refs"><a data-study="landmark-calibration">LR2 · See the test and actual coverage</a><a href="#models/tissue">Compare a tissue tracker</a><a href="#models/endpoint">Real camera · Porcine endpoints</a><a href="#models/drift">Porcine motion · Test and replication</a></div>
 </div></div>
-<div class="sp-test"><div><div class="eyebrow">Synthetic experiment · MF1</div><h2>Which markers vanish?</h2></div>
+<div class="sp-test"><div><h2>Reference marker loss and tracking error</h2></div>
 <div><p>In a simulation, losing two neighboring references increased the outer ring’s error relative to the inner ring by 7.24 pixels. Losing two opposite references changed the gap by just 0.004 pixels.</p>
 <p>In the second simulation (LR1), we used visibility labels from the same trials to set each reader’s cutoff after the fact. Both readers made a call on 75% of visible ticks by design. This comparison tests what happens at equal coverage. It cannot predict how a preset cutoff would perform.</p>
 <p>With camera and local motion, camera correction raised recoveries within three visible ticks from 4 to 10 out of 16. The corrected reader also reported a target in all 16 trials where none returned.</p>
-<div class="refs"><a data-study="motion-factorial">Marker loss</a><a data-study="landmark-return">Return and false sightings</a><a data-study="specialty-video-design">Video benchmark plan</a></div></div></div>
+<div class="refs"><a data-study="motion-factorial">MF1 · Marker loss</a><a data-study="landmark-return">Return and false sightings</a><a data-study="specialty-video-design">Video benchmark plan</a></div></div></div>
 <a href="#urogynecology" class="next">Explore urogynecology <svg><use href="#arrow"/></svg></a>
 </div></section>
 
 <section id="urogynecology" class="page specialty ur" hidden>
 <div class="ur-top"><div class="wrap">
-<div class="eyebrow">Urogynecology and Reconstructive Pelvic Surgery · URPS</div>
-<h1>Pelvic <em>support</em></h1>
-<p class="lead">Explore prolapse videos, test how motion patterns repeat in a continence simulator, or examine the evidence for pelvic floor imaging.</p><a class="link" href="#memory/ports">Match two simulated flashes →</a><a class="link" href="#imaging/pelvis">Pelvic imaging →</a>
+<h1>Urogynecology</h1>
+<p class="lead">Compare prolapse video labels, simulated sling placement and pelvic floor ultrasound.</p><a class="link" href="#memory/ports">Port simulation →</a><a class="link" href="#imaging/pelvis">Pelvic imaging →</a>
 <div class="sp-switch ur-switch" role="group" aria-label="Pelvic research area">
 <button aria-controls="ur-prolapse" aria-pressed="true">Prolapse</button>
 <button aria-controls="ur-continence" aria-pressed="false">Continence</button>
@@ -710,32 +711,30 @@
 <div class="wrap">
 <div class="ur-body" aria-live="polite">
 <article id="ur-prolapse">
-<div class="ur-heading"><div><div class="sp-kicker">Operative research · Sacrocolpopexy</div>
-<h2>Two studies, different questions</h2></div>
-<p>The studies below use different surgical approaches and labels. Neither provides cleared footage for our benchmark.</p></div>
+<div class="ur-heading"><div><h2>Sacrocolpopexy video studies</h2></div>
+<p>These studies in urogynecology and reconstructive pelvic surgery (URPS) use different surgical approaches and labels. Neither provides cleared footage for our benchmark.</p></div>
 <div class="ur-entry">
 <div class="ur-stat"><span>14</span> complete videos</div>
-<div><h3>Can software mark phases?</h3>
+<div><h3>Surgical phase recognition</h3>
 <p>In a laparoscopic prolapse reconstruction study, researchers compared sequence models across seven folds. The same surgeon performed all 14 successful cases. Frame scores and event order can favor different models.</p>
-<p class="sp-rights">D039 · Published study · No verified reusable corpus or identity labels</p>
+<p class="sp-rights">For the published D039 study, we could not verify a reusable video collection or identity labels.</p>
 <p><a class="path-link" href="#models/pelvis">From gallbladder videos to prolapse phases</a></p><div class="refs" data-refs="S150"></div></div></div>
 <div class="ur-entry">
 <div class="ur-stat"><span>100</span> selected frames</div>
-<div><h3>Can software outline visible nerves?</h3>
+<div><h3>Nerve outlines in selected frames</h3>
 <p>A conference abstract used 20 robotic videos. Researchers selected frames with visible autonomic nerves and reported mean Dice of 0.40. Dice measures mask overlap. It tells us nothing about how often software invents an outline during absence.</p>
-<p class="sp-rights">D040 · Abstract only · Case separation and video rights unverified</p>
+<p class="sp-rights">We reviewed only the D040 abstract. Case separation and video rights remain unverified.</p>
 <div class="refs" data-refs="S151"></div></div></div>
 <div class="ur-entry">
 <div class="ur-stat"><span>1</span> teaching video</div>
-<div><h3>Where does one case end?</h3>
+<div><h3>Patient changes in edited footage</h3>
 <p>Mohr and colleagues combined footage from two patients in a narrated video about mesh revision after sacrocolpopexy. A cut to a different operation could look like a landmark disappearing and returning.</p>
 <p>Mark every edit and separate the operations first. If follow-up ends at a cut, the return time is unknown. Keep that case separate from a target that stayed hidden for the whole observation period.</p>
 <p class="sp-rights">D044 · The article reports publication consent and carries CC BY 4.0. We could not verify movie reuse, de-identification or time labels for a benchmark.</p>
 <div class="refs" data-refs="S158"></div></div></div>
 <section id="mx-study" aria-labelledby="mx-title">
-<div class="sp-kicker">MX1 · Pelvic support materials · Physical bench</div>
-<h3 id="mx-title">Can three tests predict the fourth?</h3>
-<p>Maurer and colleagues stretched dry mesh and mesh embedded in soft elastomer. They repeated the comparison while restricting sideways contraction. Does embedding change stiffness by the same proportion under both constraints?</p>
+<h3 id="mx-title">Mesh stiffness under four test conditions</h3>
+<p>Maurer and colleagues stretched dry mesh and mesh embedded in soft elastomer. They repeated the comparison while restricting sideways contraction. We tested whether the effect of embedding on stiffness was proportional under both constraints.</p>
 <div class="mx-bench">
 <div>
 <label for="mx-pick">Prolapse mesh · study code</label>
@@ -755,22 +754,23 @@
 <b>Restricted and embedded · N/mm</b>
 <div id="mx-bars"></div>
 <p id="mx-result" aria-live="polite" aria-atomic="true"></p>
+<div class="cite"><a href="https://doi.org/10.3390/ma8052794">Maurer, Tables 2–3</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/mesh-interaction.md">MX1 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/mesh-interaction-receipt.json">Test results</a></div>
 </div></div>
 <p>We calibrated two rules on five hernia meshes. One rescales the raw estimate. The simpler rule uses only the dry restricted measurement and a common multiplier.</p>
 <p><b>The calibrated three-input rule lost on all four prolapse meshes.</b> Mean absolute error was 11.10 N/mm after calibration, 3.38 without it and 2.65 for the simpler rule.</p>
-<p><b>Why the shuffle can mislead.</b> Shuffling the embedding ratios lowered the calibrated error in 22 of 23 other assignments. Every assignment overestimated every measurement. The lowest average prediction therefore won, regardless of which targets were closest.</p>
-<p class="sp-rights">One testing machine and four held-out products. These measurements describe material behavior under fixed test conditions. They cannot guide implant selection.</p>
-<div class="refs"><a data-study="mesh-interaction">Check all assignments and controls</a><a href="https://doi.org/10.3390/ma8052794">Maurer et al. · Tables 2 and 3 · CC BY 4.0</a></div>
+<p>Shuffling the embedding ratios lowered the calibrated error in 22 of 23 other assignments. Every assignment overestimated every measurement. The lowest average prediction therefore won, regardless of which targets were closest.</p>
+<p class="sp-rights">The test used one machine and four held-out products. These measurements describe material behavior under fixed test conditions. They cannot guide implant selection.</p>
+<div class="refs"><a data-study="mesh-interaction">MX1 · Check all assignments and controls</a><a href="https://doi.org/10.3390/ma8052794">Maurer et al. · Tables 2 and 3 · CC BY 4.0</a></div>
 </section>
 <section class="ur-side" aria-labelledby="ur-side-title">
-<div class="sp-kicker">Vaginal prolapse surgery · Cystoscopy</div>
-<h3 id="ur-side-title">Two jets can come from one side</h3>
+<h3 id="ur-side-title">Jet origin during cystoscopy in vaginal prolapse surgery</h3>
 <div class="ur-sequence"><div><b>A → A</b>Two events, one opening</div><div><b>A → B</b>Two events, both openings</div></div>
 <p>After vaginal hysterectomy and apical suspension, Barba’s team compared 925 cases across two periods. An opening can move without a clear jet. The study counted postoperative injuries, so it cannot label individual events.</p>
+<div class="cite"><a href="https://link.springer.com/article/10.1007/s00192-024-05745-z">Barba et al. · injury outcomes</a></div>
 <p>In a separate pelvic reconstruction trial, Zhao’s team measured how often clinicians correctly identified jets on both sides. Rates were 97.4% and 90.8% among 117 and 119 completers (p = 0.051). Neither study evaluated AI.</p>
+<div class="cite"><a href="https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.17363">Zhao et al. · jet identification</a></div>
 <section class="me-ports" aria-labelledby="me-ports-title">
-<div class="sp-kicker">ME1 · Physical bladder phantom · Adjacent research</div>
-<h3 id="me-ports-title">Did the pulse actually arrive?</h3>
+<h3 id="me-ports-title">Pulse timing in a bladder phantom</h3>
 <p>Mohammadi and colleagues built a silicone phantom with two independently controlled inlets. The thesis reports a 4.00 s programmed duration and a 3.8 s mean measured duration for one waveform. The difference cannot tell us the onset time of an individual pulse.</p>
 <ol>
 <li><b>Command</b> Which inlet received a signal?</li>
@@ -778,42 +778,41 @@
 <li><b>Visibility</b> Could an observer see it in the camera view?</li>
 </ol>
 <p>The work reports ultrasound and particle imaging. We could not verify an openly licensed cystoscopy recording synchronized to independent measurements at both inlets. The following studies use simulated pixels.</p>
-<div class="refs"><a href="https://espace2.etsmtl.ca/id/eprint/32022/1/200%20-%20Development%20of%20a%20bladder%20flow%20simu.pdf">Simulator abstract</a><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">ÉTS thesis record</a><a data-study="motion-evidence">Source and label audit</a></div>
+<div class="refs"><a href="https://espace2.etsmtl.ca/id/eprint/32022/1/200%20-%20Development%20of%20a%20bladder%20flow%20simu.pdf">Simulator abstract</a><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">ÉTS thesis record</a><a data-study="motion-evidence">ME1 · Source and label audit</a></div>
 </section>
 <div class="be-inset">
-<div class="sp-kicker">BE1 · Optical simulation · 360 clips</div>
-<h3>What if the view turns in the dark?</h3>
-<p>Two identical ports change places while hidden. In 24 clips with a pulse from each, a tracker assigned both sources correctly five times. In four of those five, the second call also fired at the same instant in a matched clip with no pulses. In the fifth clip, the second pulse was dim.</p>
+<h3>Tracking ports through a hidden turn</h3>
+<p>In an optical simulation of 360 clips, two identical ports change places while hidden. In 24 clips with a pulse from each, a tracker assigned both sources correctly five times. In four of those five, the second call also fired at the same instant in a matched clip with no pulses. In the fifth clip, the second pulse was dim.</p>
 <p>A more cautious rule withheld every answer after that gap. These are simulated signals. They cannot establish patency or diagnose injury.</p>
+<a class="path-link" data-study="bilateral-events">BE1 · Study results and matched controls</a><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/bilateral-events-receipt.json">BE1 counts by condition</a></div>
 <a class="path-link" href="#models/bilateral">Compare four rules through a hidden turn →</a>
 </div>
 <div class="pe-link">
-<div class="sp-kicker">BE2 · Follow-up simulation</div>
-<h3>Would the detector fire without the pulse?</h3>
-<p>We removed the pulse and kept the same moving light and noise. A detector that compares each port with its surroundings stayed quiet on all 40 clips with a broad band of light. A moving spot still fooled it in 14 of 40 clips.</p>
+<h3>False detections from moving light</h3>
+<p>In the BE2 simulation, we removed the pulse and kept the same moving light and noise. A detector that compares each port with its surroundings stayed quiet on all 40 clips with a broad band of light. A moving spot still fooled it in 14 of 40 clips.</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/pulse-evidence.md">BE2 optical simulation</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/pulse-evidence-receipt.json">Results by background</a></div>
 <a class="path-link" href="#models/pulse">Switch backgrounds and check the misses →</a>
 </div>
-<p class="sp-rights">Trial data by request. The adjacent 91-patient hysterectomy deposit describes timing data. No verified video with independent side and time labels.</p>
-<div class="refs" data-refs="S173 S174 S175"></div>
-<a class="path-link" data-study="bilateral-events">Study results and matched controls</a>
+<p class="sp-rights">Trial data are available by request. The adjacent 91-patient hysterectomy deposit describes timing data. We could not verify video with independent side and time labels.</p>
+<div class="refs" data-refs="S175"></div>
+
 </section>
-<details><summary>When a nerve does not light up, is it absent?</summary>
+<details><summary>Limits of nerve visibility</summary>
 <p>In a separate retrospective series, one surgeon’s team reported superior hypogastric nerve fluorescence in 11 of 15 robotic sacrocolpopexies. The other four cases show why a missing signal alone cannot prove absence. Record the camera mode and allow an uncertain label.</p>
 <p>The paper gives two counts for the middle sacral artery. Results and Discussion report 12 of 15. The abstract pairs 13 of 15 with 80%. We keep both readings unresolved. These are observations of visibility, with no AI accuracy test.</p>
 <div class="refs" data-refs="S163"></div></details>
-<details><summary>Which prolapse procedures are missing?</summary>
+<details><summary>Gaps in prolapse procedure coverage</summary>
 <p>Separate uterine-preserving hysteropexy, vaginal apical suspension and anterior or posterior repairs from sacrocolpopexy. Obliterative repairs such as colpocleisis form another category. Each needs its own visibility definitions and case labels. No eligible footage was verified here.</p>
-<div class="refs" data-refs="S148"></div></details>
+<div class="refs" data-refs="S148"></div><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/specialty-video-design.md">Procedure coverage</a></div></details>
 </article>
 <article id="ur-continence" hidden>
-<div class="ur-heading"><div><div class="sp-kicker">Simulation and open questions</div><h2>Continence surgery</h2></div>
-<p>Midurethral sling procedures for stress urinary incontinence need their own view and timing labels. A prolapse workflow score cannot answer that question.</p></div>
+<div class="ur-heading"><div><h2>Continence surgery</h2></div>
+<p>Midurethral sling procedures for stress urinary incontinence need their own view and timing labels. Prolapse studies do not establish those labels.</p></div>
 <section class="ur-entry" id="sc-study" aria-labelledby="sc-title">
-<div><div class="sp-kicker">SC1 · Retropubic midurethral sling</div>
-<h3 id="sc-title">Would the same patterns show up twice?</h3>
-<p>A virtual reality study reported cluster counts for hand motion, head motion and haptic force. The abstract does not say what the researchers assigned to each cluster or how many people contributed to it.</p>
+<div><h3 id="sc-title">Shared motion and force patterns in sling simulation</h3>
+<p>A virtual reality study of retropubic midurethral sling placement reported cluster counts for hand motion, head motion and haptic force. The abstract does not say what the researchers assigned to each cluster or how many people contributed to it.</p>
 <p>A pattern that shows up many times could come from just one person. More clusters can still mean fewer patterns shared across groups.</p>
-<div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/41627304/">Siff et al. · Study abstract</a><a data-study="sling-clusters">Split counts and limits</a></div>
+<div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/41627304/">Siff et al. · Study abstract</a><a data-study="sling-clusters">SC1 · Split counts and limits</a></div>
 </div>
 <div>
 <fieldset id="sc-signal"><legend>Choose a signal from the study</legend>
@@ -824,24 +823,23 @@
 <div><dt>16 novices</dt><dd id="sc-novice"></dd></div></dl>
 <p id="sc-floor"></p>
 <div class="sc-lab">
-<div class="sp-kicker">What if? · Hypothetical assignments</div>
-<p>Split the 16 novices into two groups of eight. A cluster counts as shared if at least one person in each half contributed to it.</p>
+<p>In this hypothetical split, each of two groups has eight of the 16 novices. A cluster counts as shared if at least one person in each half contributed to it.</p>
 <fieldset id="sc-budget"><legend>Assume each novice appears in</legend>
 <label><input type="radio" name="sc-budget" value="2" checked> 2 clusters</label>
 <label><input type="radio" name="sc-budget" value="3"> 3 clusters</label></fieldset>
 <p>Each tile is one cluster. Its number counts people. Compare two ways to distribute the same total memberships.</p>
 <div id="sc-pairs"></div>
 <p class="small" id="sc-reading"></p>
+<div class="cite"><a href="https://pubmed.ncbi.nlm.nih.gov/41627304/">Siff study abstract</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/sling-clusters.md">SC1 simulation</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/sling-clusters-receipt.json">Split counts</a></div>
 </div>
 <p class="sp-rights">Only the group totals come from the study. We tested possible assignments without individual recordings. These counts cannot rate surgical skill or establish real-world performance.</p>
 </div></section>
 <section class="ur-entry" id="bf-study" aria-labelledby="bf-title">
-<div><div class="sp-kicker">BF1 · Bladder ultrasound · Physical phantoms</div>
-<h3 id="bf-title">Does one multiplier explain the difference?</h3>
+<div><h3 id="bf-title">Volume estimates in bladder ultrasound</h3>
 <p>Cho and colleagues tested an AI system on bladder replicas with known volumes. The system measured three dimensions in two ultrasound views. A shape multiplier turned their product into a volume estimate.</p>
 <p>If only the multiplier changed between rows, it would cancel when we divide two estimates in the same row. All five dots would line up.</p>
-<p class="sp-rights">They never line up, even allowing for rounding. The paper does not say whether every row used identical inputs. This checks the published table only. The bench study did not test continence surgery or patients.</p>
-<div class="refs"><a href="https://doi.org/10.3390/bioengineering10050525">Cho et al. · Table 2 · CC BY 4.0</a><a data-study="bladder-factor">All 15 values and controls</a></div>
+<p class="sp-rights">The five ratios do not all agree, even allowing for rounding. The paper does not say whether every row used identical inputs. This checks the published table only. The bench study did not test continence surgery or patients.</p>
+<div class="refs"><a href="https://doi.org/10.3390/bioengineering10050525">Cho et al. · Table 2 · CC BY 4.0</a><a data-study="bladder-factor">BF1 · All 15 values and controls</a></div>
 </div>
 <div class="bf-lab">
 <fieldset id="bf-pair"><legend>Compare two nominal volumes in mL</legend>
@@ -854,18 +852,17 @@
 <p class="bf-key">Dots show the larger estimate divided by the smaller one. The scale expands to show each pair’s spread.</p>
 <div id="bf-readout" role="status" aria-atomic="true">
 <div id="bf-equation"></div><p id="bf-comparison"></p>
-</div></div></section>
+</div><div class="cite"><a href="https://doi.org/10.3390/bioengineering10050525">Cho, Table 2</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/bladder-factor.md">BF1 calculations</a></div></div></section>
 <section id="fp-study" class="ur-entry" aria-labelledby="fp-title">
-<div><div class="sp-kicker">FP1 · Water pump · Acoustic benchmark</div>
-<h3 id="fp-title">Can we match a phone recording to a watch?</h3>
-<p>Researchers recorded a stream of water with a phone and a watch at the same time. We used the pattern of sound energy to match each phone file to one of nine watch files.</p>
+<div><h3 id="fp-title">Matching phone and watch audio</h3>
+<p>Researchers recorded a stream of water from a pump with a phone and a watch at the same time. We used the pattern of sound energy to match each phone file to one of nine watch files.</p>
 <p>We found <b>8 of 9</b> intended pairs. Yet the best time offset changed by more than 20 milliseconds for <b>all nine</b>. The match does not establish synchronization.</p>
 <p>Keep simultaneous devices together when splitting benchmark data. Each pump setting appears only once per device here, so rate and recording identity remain tangled.</p>
-<p class="sp-rights">General urology bench study with a standing male proxy. No human recordings or evidence of transfer to urogynecology. No flow estimates.</p>
-<div class="refs"><a data-study="flow-pairing">Pairing audit and limits</a><a href="https://doi.org/10.6084/m9.figshare.27606642.v1">Alvarez et al. · CC BY 4.0</a><a href="https://doi.org/10.1038/s41597-025-05358-1">Study</a></div>
+<p class="sp-rights">This general urology bench study simulated a standing male subject. It provides no human recordings, flow estimates or evidence of transfer to urogynecology.</p>
+<div class="refs"><a data-study="flow-pairing">FP1 · Pairing audit and limits</a><a href="https://doi.org/10.6084/m9.figshare.27606642.v1">Alvarez et al. · CC BY 4.0</a><a href="https://doi.org/10.1038/s41597-025-05358-1">Study</a></div>
 </div>
 <div class="fp-board">
-<label for="fp-mode">How should the sounds be compared?</label>
+<label for="fp-mode">Audio comparison</label>
 <select id="fp-mode">
 <option value="carry">Keep the early offset</option>
 <option value="zero">No offset</option>
@@ -882,27 +879,28 @@
 <div class="fp-lags"><label for="fp-pair">Inspect a phone setting <output for="fp-pair" id="fp-setting"></output></label>
 <input id="fp-pair" type="range" min="0" max="8" value="8" step="1">
 <div id="fp-reading" role="status"></div></div>
-<details><summary>Read all nine matches</summary><ol id="fp-list"></ol></details>
+<div class="cite"><a href="https://doi.org/10.6084/m9.figshare.27606642.v1">Alvarez recordings</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/flow-pairing.md">FP1 analysis</a></div>
+<details><summary>Read all nine matches</summary><ol id="fp-list"></ol><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/flow-pairing.md">FP1 pairing results</a></div></details>
 </div></section>
-<div class="ur-entry"><div class="ur-stat">Proposed task</div><div><h3>Which view is on screen?</h3>
+<div class="ur-entry"><div class="ur-stat">Proposed task</div><div><h3>Operative and cystoscopic views</h3>
 <p>Distinguish operative and cystoscopic views, then test whether a reader can identify a previously visible landmark after a camera change. A different view can make the original target impossible to see.</p>
-<p class="sp-rights">Video task · No verified cohort with paired view labels and a reuse grant for this test</p>
-<div class="refs" data-refs="S149"></div></div></div>
-<div class="ur-entry"><div class="ur-stat">Reference check</div><div><h3>Keep an unknown identity unknown</h3>
-<p>Two reviewers independently record visible, absent or uncertain. Keep disagreements for adjudication. Measure false visibility while absent and examine cases where the target never returns separately.</p></div></div></article>
+<p class="sp-rights">We could not verify a cohort with paired view labels and permission to reuse the recordings for this test.</p>
+<div class="refs" data-refs="S149"></div><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/specialty-video-design.md">Proposed view labels</a></div></div></div>
+<div class="ur-entry"><div class="ur-stat">Reference check</div><div><h3>Uncertain landmark identity</h3>
+<p>In the proposed test, two reviewers independently record visible, absent or uncertain. Keep disagreements for adjudication. Measure false visibility while absent and examine cases where the target never returns separately.</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/specialty-video-design.md">Proposed review method</a></div></div></div></article>
 <article id="ur-anatomy" hidden>
-<div class="ur-heading"><div><div class="sp-kicker">Nonoperative proxy · D041</div><h2>Pelvic floor anatomy</h2></div>
-<p>PFUS1 uses dynamic transperineal ultrasound. The eight labels below come from a midsagittal view. They do not establish which structures are visible in an operation.</p></div>
+<div class="ur-heading"><div><h2>Pelvic floor ultrasound</h2></div>
+<p>PFUS1 (D041) uses nonoperative dynamic transperineal ultrasound. The eight labels below come from a midsagittal view. They do not establish which structures are visible in an operation.</p></div>
 <dl class="ur-map"><div><dt>Urinary tract</dt><dd>Bladder · Urethra</dd></div><div><dt>Reproductive tract</dt><dd>Uterus · Vagina</dd></div><div><dt>Posterior structures</dt><dd>Rectum · Anus</dd></div><div><dt>Support and reference</dt><dd>Levator ani · Pubis</dd></div></dl>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12765247/">PFUS1 study</a><a href="https://zenodo.org/records/10800787#rights">Label definitions</a></div>
 <p><b>Proposed comparison.</b> Compare segmentation at rest and during motion within the same examination. Group every frame from one participant before splitting.</p>
-<p><b>How many participants?</b> The paper reports 111 patients in the abstract, 101 in the description and 102 folders. Zenodo lists 110 patients and 110 folders. We have not reconciled these counts.</p>
+<p>The paper reports 111 patients in the abstract, 101 in the description and 102 folders. Zenodo lists 110 patients and 110 folders. We have not reconciled these counts.</p>
 <p class="sp-rights">PFUS1 v1 · Zenodo lists CC BY 4.0 for the ultrasound dataset. We still need to verify privacy safeguards and whether the proposed benchmark use is permitted. No images were reviewed.</p>
 <div class="refs" data-refs="S152 S156"></div>
 <section class="ur-entry" id="px-study" aria-labelledby="px-title">
 <div>
-<div class="sp-kicker">PX1 · Synthetic masks</div>
-<h3 id="px-title">Right height, wrong frame?</h3>
-<p>Pelvic floor imaging researchers measure distances from a reference line. An outline can overlap the reference mask almost perfectly while a few pixels move its lowest point.</p>
+<h3 id="px-title">Lowest point and frame selection</h3>
+<p>Pelvic floor imaging researchers measure distances from a reference line. In these synthetic masks, an outline can overlap the reference mask almost perfectly while a few pixels move its lowest point.</p>
 <p>Here a square sets the reference line. A thin tab appears on an oval at frame 3. Both are invented shapes.</p>
 <figure id="px-example">
 <svg viewBox="0 0 106 62" aria-hidden="true" shape-rendering="crispEdges">
@@ -916,14 +914,14 @@
 </svg>
 <figcaption>Frame 3 · The observed mask stays the same. The tab is one pixel wide and ten pixels long.</figcaption>
 </figure>
-<div class="refs"><a href="https://doi.org/10.1002/mp.16389">Measurement study</a><a data-study="pelvic-edge">Design and results</a></div>
+<div class="refs"><a href="https://doi.org/10.1002/mp.16389">Measurement study</a><a data-study="pelvic-edge">PX1 · Design and results</a></div>
 </div>
 <div>
-<fieldset id="px-truth"><legend>What caused the tab?</legend>
+<fieldset id="px-truth"><legend>Source of the tab</legend>
 <label><input type="radio" name="px-truth" value="bottom" checked> Extra pixels</label>
 <label><input type="radio" name="px-truth" value="genuine"> Real shape change</label>
 </fieldset>
-<fieldset id="px-filter"><legend>How should we read the lowest point?</legend>
+<fieldset id="px-filter"><legend>Lowest point measurement</legend>
 <label><input type="radio" name="px-filter" value="edge"> Raw edge</label>
 <label><input type="radio" name="px-filter" value="edge_median" checked> Three-frame median</label>
 </fieldset>
@@ -936,20 +934,21 @@
 <div id="px-sample"></div>
 </div>
 <p id="px-result"></p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/pelvic-edge.md">PX1 simulation</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/pelvic-edge-receipt.json">Frame results</a></div>
 <p class="small">The median takes the middle value of three consecutive readings. It uses the next frame and can move the apparent peak.</p>
 <p><b>Across 576 simulated sequences with extra pixels</b>, the median got the peak height right every time and missed the peak frame every time. When the tab was genuine, the raw edge found all 576 peaks.</p>
-<p class="sp-rights">A controlled geometry test. No ultrasound images, model predictions or clinical measurements were used. These counts describe the constructed sequences only.</p>
+<p class="sp-rights">This geometry test used no ultrasound images, model predictions or clinical measurements. These counts describe the constructed sequences only.</p>
 </div></section></article>
 </div>
-<div class="sp-test"><div><div class="eyebrow">Proxy evidence · Hysterectomy</div><h2>What can transfer?</h2></div>
-<div><p>AutoLaparo’s 21 hysterectomy videos motivate a camera-motion test. The paper and website disagree on split counts. We need verified timing, operation groups and academic access before testing.</p>
+<div class="sp-test"><div><h2>Hysterectomy as a proxy for camera motion</h2></div>
+<div><p>AutoLaparo’s 21 hysterectomy videos motivate a camera-motion test. The paper reports 170 training, 57 validation and 73 test clips for motion. The website prints those totals, but its rows add up to 175, 66 and 93. We need verified timing, operation groups and academic access before testing.</p>
 <p>A separate synthetic test shows why visible frames alone can mislead. Even with a two-tick check, a tracker made a false call in 104 of 512 trials where a point never returned. These were simulated points, with no surgical footage.</p>
-<div class="refs" data-refs="S026 S153"></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a href="#models/proxy">Check hysterectomy pretraining</a><a data-study="landmark-calibration">False sightings in simulation</a><a data-study="motion-factorial">Missing references</a><a href="#models/drift">Porcine motion · When shorter steps missed</a></div></div></div>
+<div class="refs" data-refs="S026 S153"></div><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/cardiac-gyn-evidence-expansion.md">Motion count comparison</a></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a href="#models/proxy">Check hysterectomy pretraining</a><a data-study="landmark-calibration">False sightings in simulation</a><a data-study="motion-factorial">Missing references</a><a href="#models/drift">Porcine motion · When shorter steps missed</a></div></div></div>
 <p class="small">In 2023 the specialty changed its name from Female Pelvic Medicine and Reconstructive Surgery (FPMRS) to URPS.</p><div class="refs" data-refs="S147"></div>
 <a class="next" href="#cardiothoracic">Explore cardiothoracic surgery <svg><use href="#arrow"/></svg></a>
 </div></section>
 <section id="organizations" class="page wrap inner" hidden>
-<div class="eyebrow">Field guide</div><h1>Who builds <em>what?</em></h1>
+<h1>Organizations, models and funding</h1>
 <div class="subnav" aria-label="Field guide views"><a href="#organizations">Connections</a><a href="#models">Models &amp; tools</a><a href="#funding">Investments</a><a href="#directory">Directory</a></div>
 <div id="connections">
 <div class="view-head"><h2>Research partners and funding</h2><select id="org-pick" aria-label="Organization on the map"></select></div>
@@ -959,37 +958,35 @@
 </div>
 <div id="models" hidden>
 <div class="pathway">
-<div class="eyebrow">Study methods · Research evidence</div>
-<h2 id="path-title" tabindex="-1">What did the model learn?</h2>
+<h2 id="path-title" tabindex="-1">Model training and validation</h2>
 <p id="path-intro">Pretraining gives a model a starting point. Task training can change just the output layer or the whole network. A separate post-training step would need its own evidence. To check calibration, compare stated confidence with observed correctness.</p>
-<div class="path-controls"><a class="path-index" href="#models/catalog">Browse all 42 models ↓</a><label>Compare studies by <select id="stage-pick"><option value="0">Pretraining</option><option value="1">Task training</option><option value="2" selected>Validation</option><option value="3">Return and abstention</option></select></label>
+<div class="path-controls"><a class="path-index" href="#models/catalog">Browse the model catalog ↓</a><label>Compare studies by <select id="stage-pick"><option value="0">Pretraining</option><option value="1">Task training</option><option value="2" selected>Validation</option><option value="3">Return and abstention</option></select></label>
 <a href="#models" id="path-back" hidden>← Compare all tasks</a></div>
 <section id="pulse" hidden aria-labelledby="pulse-title">
-<div class="eyebrow">BE2 · Optical simulation · One event per positive clip</div>
-<h3 id="pulse-title">A pulse or a moving reflection?</h3>
-<p>Count looks for bright pixels. Recut raises its threshold. Contrast subtracts the brightness around each port from the brightness at its center. Each rule sees only pixels.</p>
+<h3 id="pulse-title">Detecting pulses against moving reflections</h3>
+<p>Each positive clip in this optical simulation has one event. Count looks for bright pixels. Recut raises its threshold. Contrast subtracts the brightness around each port from the brightness at its center. Each rule sees only pixels.</p>
 <div class="be-controls">
 <label>Moving background<select id="pulse-field">
 <option value="all">All backgrounds</option><option value="band">Broad light band</option>
 <option value="stripes">Traveling stripes</option><option value="spot">Look-alike spot</option>
 </select></label>
-<label>Pulse transmission<select id="pulse-arm">
+<label>Simulated transmission<select id="pulse-arm">
 <option value="clear">Full · 100%</option><option value="weak">Weak · 30%</option><option value="zero">Masked · 0%</option>
 </select></label>
 </div>
 <p>Every test clip has a twin with the pulse removed. Any trigger in the twin counts as one false alarm for that clip. A strict hit needs one call at the right time and port, no extra calls, and a quiet twin during that window.</p>
 <div id="pulse-plot" role="group" aria-label="Calls by detector, with and without a pulse"></div>
 <p id="pulse-note" role="status" aria-atomic="true"></p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/pulse-evidence.md">BE2 simulation</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/pulse-evidence-receipt.json">Detector results</a></div>
 <p><b>All three missed the combined targets.</b> Across backgrounds, Contrast triggered on 23/120 motion-only clips (target ≤6) and recovered 81/120 full pulses (target ≥96). It recovered only 1/120 weak pulses.</p>
 <p>The same 40 held-out layouts recur across backgrounds. These simulated ports and light patterns cannot establish performance in real video.</p>
-<div class="refs"><a data-study="pulse-evidence">Failures and uncertainty</a><a data-study="pulse-evidence-plan">BE2 protocol</a><a href="#models/bilateral">Earlier two-source test</a></div>
+<div class="refs"><a data-study="pulse-evidence">BE2 · Failures and uncertainty</a><a data-study="pulse-evidence-plan">BE2 protocol</a><a href="#models/bilateral">Earlier two-source test</a></div>
 </section>
 <section id="bilateral" hidden aria-labelledby="be-title">
-<div class="eyebrow">BE1 · Urogynecology research · Simulated signals</div>
-<h3 id="be-title">Can you keep the two sources straight?</h3>
+<h3 id="be-title">Tracking two simulated pulse sources</h3>
 <p>Count assumes two pulses mean two sources. Screen trusts their starting positions. Track follows the ports over time. If two assignments tie, it skips that frame and tries again from the last clear match. Guard stops assigning identities permanently after a tie or more than three consecutive missing frames.</p>
 <div class="be-controls">
-<label>What happened<select id="be-truth">
+<label>Event<select id="be-truth">
 <option value="both">Two sources · AB or BA</option>
 <option value="repeat">One source · AA or BB</option>
 <option value="motion">Motion without pulses</option>
@@ -1012,15 +1009,15 @@
 </table>
 <p id="be-reading" role="status" aria-atomic="true"></p>
 </div>
-<p><b>Why a right answer can mislead.</b> In the hidden-turn subset, Track assigned both events correctly on 5/24 two-source clips. Four second calls also fired at the same tick on matched clips with no pulses. The fifth came during weak transmission. Guard abstained on all 24.</p>
-<p><b>What the pooled score hides.</b> Guard made 3/144 false bilateral calls on repeated-source clips and Track made 13/144. Both identified 48/48 clear two-source clips. Only Guard met both targets of at most 5% pooled false calls and at least 80% clear recall.</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/bilateral-events.md">BE1 simulation</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/bilateral-events-receipt.json">Tracking results</a></div>
+<p>In the hidden-turn subset, Track assigned both events correctly on 5/24 two-source clips. Four second calls also fired at the same tick on matched clips with no pulses. The fifth came during weak transmission. Guard abstained on all 24.</p>
+<p>Guard made 3/144 false bilateral calls on repeated-source clips and Track made 13/144. Both identified 48/48 clear two-source clips. Only Guard met both targets of at most 5% pooled false calls and at least 80% clear recall.</p>
 <p>On obscured repeated-source clips, Guard made 3/48 false bilateral calls. It abstained on 26 clips, so the rate among answered clips was 3/22. The shared detector also fired 41 false triggers across 36/72 motion-only clips. Guard called two of those clips bilateral.</p>
-<div class="refs"><a data-study="bilateral-events">Errors, delays and uncertainty</a><a data-study="bilateral-events-plan">BE1 protocol</a><a href="#urogynecology">Urogynecology guide</a></div>
+<div class="refs"><a data-study="bilateral-events">BE1 · Errors, delays and uncertainty</a><a data-study="bilateral-events-plan">BE1 protocol</a><a href="#urogynecology">Urogynecology guide</a></div>
 </section>
 <section id="annular" hidden aria-labelledby="ap-title">
-<div class="eyebrow">AP1 · Synthetic ring · Two pixel filters</div>
-<h3 id="ap-title">How close is too close?</h3>
-<p>Both filters look for green peaks. Each peak can match one mark less than six pixels away. Exact recovery requires every mark and no extra calls. The paired control removes one mark from the same scene.</p>
+<h3 id="ap-title">Pixel filters for nearby suture marks</h3>
+<p>Both AP1 filters look for green peaks on a synthetic ring. Each peak can match one mark less than six pixels away. Exact recovery requires every mark and no extra calls. The paired control removes one mark from the same scene.</p>
 <div class="ap-controls">
 <label>Measure<select id="ap-measure">
 <option value="exact">Exact pair</option><option value="merge">One shared peak</option>
@@ -1032,13 +1029,13 @@
 <div id="ap-chart" role="group" aria-label="Held-out image counts by gap and smoothing scale"></div>
 <p id="ap-note" role="status" aria-atomic="true"></p>
 <p><b>Across all settings</b> at 5 and 9 px, fine smoothing recovered 220/480 pairs and broad smoothing recovered 117/480. The advantage came entirely from 5 px. Neither filter reached 80% at both gaps.</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/annular-points.md">AP1 simulation</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/annular-points-receipt.json">Recovery results</a></div>
 <p>Each cutoff used 16 separate development layouts. The same 40 test layouts recur across settings. The paper below evaluates a learned detector with a different metric.</p>
 <div class="refs"><a data-study="annular-points">All failures and uncertainty</a><a data-study="annular-points-plan">AP1 protocol</a><a href="#cardiothoracic">Cardiothoracic guide</a></div>
 </section>
 <section id="drift" aria-labelledby="drift-title" hidden>
 <div class="drift-top">
-<div><div class="eyebrow">PE2 + PE3 · Porcine endoscopy · Real camera</div>
-<h3 id="drift-title">Did shorter steps help again?</h3></div>
+<div><h3 id="drift-title">Replicating the porcine tracking test</h3></div>
 <label>Clip <select id="drift-clip"><option value="11">11 · Replication</option><option value="04">04 · First test</option><option value="03">03 · Development</option></select></label>
 </div>
 <p>Adding up shifts every five frames reduced the error in session 04. In session 11 it increased the error. Holding still worked best on that clip.</p>
@@ -1055,6 +1052,7 @@
 </svg>
 <input type="range" id="drift-frame" min="0" value="0" aria-describedby="drift-limit">
 <div class="drift-top"><span id="drift-scale"></span><button type="button" id="drift-breach">First breach</button><button type="button" id="drift-peak">Largest gap</button></div>
+<div class="cite"><a href="https://zenodo.org/records/14803158">STIR release</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/porcine-drift.md">PE2 analysis</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/porcine-replication.md">PE3 replication</a></div>
 </div>
 <p id="drift-limit">The gap measures disagreement in pixels. It cannot tell us which estimate is closer during the clip.</p>
 <p id="drift-guard">A separate rule withheld the five-frame prediction if the gap ever exceeded the development limit. Session 11 crossed it at frame 15. Coverage was 0/1. The 12.65 px limit came from one development clip (03). It gives no probability of a correct answer.</p>
@@ -1062,32 +1060,31 @@
 <div id="drift-errors" aria-live="polite"></div>
 <p>The order control swaps pairs of interior frames while keeping the endpoints fixed. Bars rescale per clip. Smaller errors are better.</p>
 <p id="drift-outside">In session 11 the one-shift and reordered predictions fell outside the image. Both errors count in full. The ten-frame rule was a separate check on spacing.</p>
-<div class="refs"><a href="#models/phantom">Test the cutoff in simulation</a><a data-study="porcine-replication">Replication and limits</a><a data-study="porcine-drift">Original test</a><a href="#models/endpoint">Earlier STIR experiment</a></div>
+<div class="refs"><a href="#models/phantom">Test the cutoff in simulation</a><a data-study="porcine-replication">PE3 replication and limits</a><a data-study="porcine-drift">PE2 original test</a><a href="#models/endpoint">Earlier STIR experiment</a></div>
 </section>
 <section id="phantom" hidden aria-labelledby="ph-title">
-<div class="eyebrow">PE4 · Simulated textures · No camera footage</div>
-<h3 id="ph-title">One cutoff or two?</h3>
-<p>One estimate measures motion from the start. The other adds up short shifts. If the two drift too far apart, the rule stops reporting a position for the rest of the clip.</p>
+<h3 id="ph-title">Tracking cutoffs by duration</h3>
+<p>In this simulation without camera footage, one estimate measures motion from the start. The other adds up short shifts. If the two drift too far apart, the rule stops reporting a position for the rest of the clip.</p>
 <p>We set a single cutoff and a pair of length-specific cutoffs to answer 75% of development cases overall. We then held them fixed for 64 new layouts.</p>
 <div id="ph-verdict">
 <p><strong>Long-clip target passed.</strong> Matching by length raised coverage from 34 to 45 of 64 open endpoints, at a cost of 1.33 px more mean error on accepted calls. A single direct shift answered all 64 with lower mean error.</p>
 <p><strong>Visibility failed at both lengths.</strong> The matched rule reported a position at least once in every episode where the patch was hidden or left the image.</p>
 </div>
 <div class="ph-controls">
-<label>Clip length<select id="ph-length"><option value="528">21.12 s · 107 checks</option><option value="68">2.72 s · 15 checks</option></select></label>
+<label>Simulated clip length<select id="ph-length"><option value="528">21.12 s · 107 checks</option><option value="68">2.72 s · 15 checks</option></select></label>
 <label>Compare with matched<select id="ph-policy">
 <option value="pool">Pooled cutoff</option><option value="short">Short cutoff only</option><option value="PE3">PE3 cutoff</option>
 <option value="chain">Chain without cutoff</option><option value="direct">Direct shift</option><option value="fixed">Fixed start</option>
 </select></label>
 </div>
 <div id="ph-output" aria-live="polite" aria-atomic="true"></div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-duration-receipt.json">PE4 cutoff results</a></div>
 <p>Open clips have one endpoint each. The other bars count sampled instants behind a shutter or beyond the image boundary. Any reported position during absence counts as a false call.</p>
-<p id="ph-opportunity"><strong>Does checking more often matter?</strong> On the same 64 long tracks, the earlier PE3 cutoff accepted 17 endpoints with 15 checks and 11 with all 107. Six extra rejections came from checking more often. The tracker took exactly the same steps.</p>
-<div class="refs"><a href="#models/appearance">Test a local template</a><a data-study="phantom-duration">Results, uncertainty and controls</a><a data-study="phantom-duration-plan">Frozen protocol</a><a href="#models/drift">Earlier porcine comparison</a></div>
+<p id="ph-opportunity">On the same 64 long tracks, the earlier PE3 cutoff accepted 17 endpoints with 15 checks and 11 with all 107. Six extra rejections came from checking more often. The tracker took exactly the same steps.</p>
+<div class="refs"><a href="#models/appearance">Test a local template</a><a data-study="phantom-duration">Results, uncertainty and controls</a><a data-study="phantom-duration-plan">PE4 protocol</a><a href="#models/drift">Earlier porcine comparison</a></div>
 </section>
-<section id="appearance" hidden aria-labelledby="ap-title">
-<div class="eyebrow">PE5 · Simulated optical phantom · 64 test layouts</div>
-<h3 id="ap-title">Can the tracker spot a look-alike?</h3>
+<section id="appearance" hidden aria-labelledby="appearance-title">
+<h3 id="appearance-title">Template matching on 64 simulated layouts</h3>
 <p>A textured square moves against a shifting background. The local rule searches the whole image for its starting pattern. The hybrid looks only near the position predicted by background motion.</p>
 <p id="ap-finding">The hybrid passed the absence test but missed the 70% prompt return target. It returned promptly in 128 of 128 stable episodes and just 2 of 128 changing episodes. Its search radius excluded the look-alike by design.</p>
 <div class="ph-controls">
@@ -1097,12 +1094,12 @@
 </div>
 <p>Each rule answered 80% of open development samples. The two global motion estimates always agreed, so a fixed tie rule decided which calls to keep. Bars show false calls. The vertical line marks the 10% ceiling. Lower is better.</p>
 <div id="ap-output" aria-live="polite" aria-atomic="true"></div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-appearance-receipt.json">PE5 template results</a></div>
 <p>Visible error averages only answered samples. We count a call within 8 pixels of the other patch as near the distractor. A prompt return requires the first call to be within 8 pixels of the target in the first two samples after the shutter opens. A nearby position alone cannot prove identity.</p>
-<div class="refs"><a href="#models/radius">Move the look-alike closer</a><a data-study="phantom-appearance">Full results and uncertainty</a><a data-study="phantom-appearance-plan">Frozen protocol</a><a href="#models/phantom">Earlier duration study</a></div>
+<div class="refs"><a href="#models/radius">Move the look-alike closer</a><a data-study="phantom-appearance">Full results and uncertainty</a><a data-study="phantom-appearance-plan">PE5 protocol</a><a href="#models/phantom">Earlier duration study</a></div>
 </section>
-<section id="radius" hidden aria-labelledby="ra-title">
-<div class="eyebrow">PE6 · Simulated textures · 64 paired layouts</div>
-<h3 id="ra-title">What if both patches fit?</h3>
+<section id="radius" hidden aria-labelledby="radius-title">
+<h3 id="radius-title">Search radius on 64 paired synthetic layouts</h3>
 <p>The hybrid searches within 64 pixels of the position suggested by background motion. The local rule searches the full image. The global guard stops when two motion estimates disagree too much. Bring the look-alike closer or shift only the background. The target follows the same path in all four conditions.</p>
 <p id="ra-result">With the background aligned, moving the look-alike inside the search area raised hybrid false calls behind the shutter from 0% to 73.7%. Every false call landed near the look-alike.</p>
 <div class="ra-stage">
@@ -1121,12 +1118,12 @@
 </div></div>
 <p class="small">The diagram shows a target 28 px right of its starting point. Shifting the search area 44 px left puts this target outside the circle. The measurements below cover the complete trajectories.</p>
 <div id="ra-output" aria-live="polite" aria-atomic="true"></div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-radius-receipt.json">PE6 search results</a></div>
 <p>Each rule answered 80% of open development samples. Visible error averages only accepted calls. A call within 8 px of the look-alike counts as a possible mix-up. Prompt return means the first call landed within 8 px of the target in the first two samples after reopening.</p>
-<div class="refs"><a href="#models/margin">Compare competing matches</a><a data-study="phantom-radius">Full results and uncertainty</a><a data-study="phantom-radius-plan">Frozen protocol</a><a href="#models/appearance">Earlier template test</a></div>
+<div class="refs"><a href="#models/margin">Compare competing matches</a><a data-study="phantom-radius">Full results and uncertainty</a><a data-study="phantom-radius-plan">PE6 protocol</a><a href="#models/appearance">Earlier template test</a></div>
 </section>
 <section id="margin" hidden aria-labelledby="mg-title">
-<div class="eyebrow">PE7 · Simulated textures · 64 paired layouts</div>
-<h3 id="mg-title">Does a close second mean we should wait?</h3>
+<h3 id="mg-title">Score margins on 64 paired synthetic layouts</h3>
 <p>Two patches compete with the target. Local searches the whole image. Hybrid searches within 64 pixels of the position suggested by background motion. Margin checks how much the winner beats the runner-up. Temporal also checks the winner against the previous match.</p>
 <p id="mg-result">With nearby look-alikes, Temporal halved the number of visible samples answered. Mean error on those answers was 76.31 px versus 73.01 px for Hybrid. Prompt correct returns fell from 47 to 30 of 128 episodes.</p>
 <div class="ph-controls">
@@ -1147,30 +1144,32 @@
 <option value="prompt">Prompt return</option><option value="eventual">Eventual return</option>
 </select></label></div>
 <div id="mg-output" aria-live="polite" aria-atomic="true"></div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-margin-receipt.json">PE7 margin results</a></div>
 <p>Pooled combines aligned and shifted backgrounds. All four rules answered 80% of open development samples. Location checks use an 8-pixel tolerance. A location near a substitute is evidence of a possible mix-up. These simulated positions cannot establish identity.</p>
-<div class="refs"><a data-study="phantom-margin">Results and uncertainty</a><a data-study="phantom-margin-plan">Frozen design</a><a href="#models/radius">Earlier radius test</a></div>
+<div class="refs"><a data-study="phantom-margin">Results and uncertainty</a><a data-study="phantom-margin-plan">PE7 design</a><a href="#models/radius">Earlier radius test</a></div>
 </section>
 <div id="path-rows" aria-live="polite"></div>
 <p class="small">A study result gives no device clearance. IMDRF calls for representative cases, independent tests and suitable references. For DICOM’s Clean Pixel Data option, covering identifying text with an overlay leaves the underlying pixels intact.</p>
-<div class="refs" data-refs="S164 S165"></div><div class="refs"><a data-study="specialty-training">Training and validation notes</a><a data-study="porcine-endpoint">Porcine endpoint report</a></div>
+<div class="refs" data-refs="S164 S165"></div><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/regulation-and-assurance.md">Review of regulatory requirements</a></div><div class="refs"><a data-study="specialty-training">Training and validation notes</a><a data-study="porcine-endpoint">Porcine endpoint report</a></div>
 </div>
-<div class="view-head"><h2 id="model-index" tabindex="-1">Where did they test it?</h2><select id="task" aria-label="Filter models by task"><option value="">All tasks</option><option>Robotics</option><option>Video</option><option>Imaging</option><option>Risk &amp; planning</option></select></div>
-<p class="small">A study with people can measure whether a doctor changed an estimate. A study of past cases can use thousands of recordings. Neither tells us, on its own, whether patients recovered faster.</p>
+<div class="view-head"><h2 id="model-index" tabindex="-1">Model evaluation settings</h2><select id="task" aria-label="Filter models by task"><option value="">All tasks</option><option>Robotics</option><option>Video</option><option>Imaging</option><option>Risk &amp; planning</option></select></div>
+<p class="small">A study with people can measure whether a doctor changed an estimate. A retrospective study uses existing records. Neither tells us, on its own, whether patients recovered faster.</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/atlas-data.js">Model counts in this guide</a></div>
 <div id="matrix" aria-live="polite"></div>
 </div>
 <div id="funding" hidden>
-<div class="view-head"><h2>Who funded the work?</h2><select id="capital" aria-label="Type of funding"><option value="robots">Robot makers</option><option value="air">ARPA-H robotics awards</option><option value="video">Software &amp; training</option></select></div>
+<div class="view-head"><h2>Funding by recipient</h2><select id="capital" aria-label="Type of funding"><option value="robots">Robot makers</option><option value="air">ARPA-H robotics awards</option><option value="video">Software &amp; training</option></select></div>
 <div id="money" aria-live="polite"></div>
 </div>
 <div id="directory"><h2>Organization directory</h2>
 <div class="directory" data-collection="orgs"></div></div>
 </section>
 <section id="experiments" class="page wrap inner" hidden>
-<div class="eyebrow">Independent experiments</div><h1>What did the <em>model see?</em></h1>
+<h1>Model experiments</h1>
 <div class="subnav studies-nav" role="navigation" aria-label="Experiment results">
 <a href="#experiments">Video questions</a><a href="#experiments/heart">Heart surgery</a><a href="#experiments/gyn">Gynecology</a><a href="#experiments/motion">Motion</a><a href="#experiments/robot">Robot failures</a><a href="#experiments/checks">Test design</a>
 </div>
-<a class="link" href="screening.html">Could a second check catch a problem sooner? <svg><use href="#arrow"/></svg></a>
+<a class="link" href="screening.html">Checks for missed events <svg><use href="#arrow"/></svg></a>
 <div id="bench">
 <div class="view-head"><h2 id="result-title"></h2><select id="result-pick" aria-label="Comparison"></select></div>
 <div id="result-body" aria-live="polite"></div>
@@ -1182,13 +1181,12 @@
 <p>A prediction can be paired with the wrong recording even when the totals look right. Our Mac Mini review checked published counts and tested examples with deliberately swapped labels. We couldn’t verify individual recordings.</p>
 <div class="refs" id="mini-reports"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/cardiac-gyn-evidence-expansion.md">Heart and gynecology evidence</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/surgical-expansion-join-review.md">How we checked the joins</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/visual-evidence.md">Visual test and sampling results</a></div>
 <article class="split" id="beads">
-<div><div class="eyebrow">Synthetic motion · Practice</div>
-<h2>Can four frames reveal more than five?</h2>
+<div><h2>Frame timing in simulated motion</h2>
 <p>Follow the bead marked in gold. The top row moves two places clockwise. The bottom row moves two places counterclockwise. The beads look alike, so the two paths can give you exactly the same pictures.</p>
 <p>Switch the timing and compare the rows. This example tests what a camera could capture. We haven’t scored a model on it.</p></div>
 <div><div class="options" role="group" aria-label="Sampling schedule"><button type="button" aria-controls="bead-grid" aria-pressed="true">Five regular</button><button type="button" aria-controls="bead-grid" aria-pressed="false">Four uneven</button></div>
 <div id="bead-grid" role="group" aria-label="Compare the two paths, one tick at a time" style="display:grid;gap:3px;text-align:center;font-size:14px;margin:16px 0"></div>
-<p id="bead-note" aria-live="polite" aria-atomic="true"></p></div>
+<p id="bead-note" aria-live="polite" aria-atomic="true"></p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/index.html#L1193">Simulated frame times</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/visual-evidence.md">Sampling analysis</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/research/visual_holdout.py">Sampling code</a></div></div>
 </article>
 <script>
 {
@@ -1234,53 +1232,53 @@ if (location.protocol==='file:') {
 }
 </script>
 <article class="split">
-<div><div class="eyebrow">01 &nbsp; Surgical video</div><h2>Pick A every time.</h2>
-<p>That gets 185 of 205 questions right in the expert-reviewed SurgAtlas files. You don’t even have to read the question.</p>
+<div><h2>Answer position bias in SurgAtlas</h2>
+<p>Choosing A without reading the question gets 185 of 205 answers right in the expert-reviewed SurgAtlas files.</p>
 <p>We moved each answer through all four positions. Always picking A now scores 25%. Picking the longest answer still scores about 65%.</p>
 <p>Only 205 of the 2,892 questions offered four choices. The public code that asks the questions repeats the choices in the same order. We can’t tell how much that affected any published model score.</p>
 <div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/research-agenda.md">Method and next test</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/counterchecks.md">Check the scoring code</a></div></div>
-<div class="testbox"><label for="choices">Which questions?</label><select id="choices"><option value="pooled">All 205 multiple-choice questions</option><option value="mis">Minimally invasive surgery</option><option value="open">Open surgery</option></select>
-<div class="options" id="rotate"><button aria-pressed="true">Original order</button><button aria-pressed="false">Rotate all four ways</button></div><div id="choice-bars" class="scale" aria-live="polite"></div></div>
+<div class="testbox"><label for="choices">Question set</label><select id="choices"><option value="pooled">All 205 multiple-choice questions</option><option value="mis">Minimally invasive surgery</option><option value="open">Open surgery</option></select>
+<div class="options" id="rotate"><button aria-pressed="true">Original order</button><button aria-pressed="false">Rotate all four ways</button></div><div id="choice-bars" class="scale" aria-live="polite"></div><div class="cite"><a href="https://huggingface.co/datasets/filbel/SurgAtlas/tree/e1c06ef9005b39c8a4e1b650cc8b3bdee0cba25b">SurgAtlas data</a><a href="https://github.com/fil-mp/surgatlas/blob/2b3c5e50478cc6265df704d40ef14949d362c9b8/evaluation/README.md#L21-L51">Scoring guide</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/counterchecks.md#surgatlas">Position audit</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/data/choice_audit.csv">Counts</a></div></div>
 </article>
 <article class="split">
-<div><div class="eyebrow">02 &nbsp; Robotics</div><h2>Where are the failures?</h2>
+<div><h2>Robot failures by recording set</h2>
 <p>When a robot drops a practice peg, the operator can sometimes pick it up and finish. An alarm that interrupts every retry could make the task harder.</p>
 <p>Óbuda University’s 11 Open-H collections include 194 attempts labeled as failures. The team kept them in a separate group. The standard test includes 37 recoveries and zero failures.</p>
 <p>To test an alarm, include both. Count how often it misses a failure and how often it interrupts a successful retry.</p>
 <div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/peg-audit.md">Read the robotics audit</a><a href="#organizations/I074">Óbuda University</a></div></div>
-<div class="testbox"><label for="robot-split">Which recordings count?</label><select id="robot-split"><option value="test">Standard test</option><option value="outside">Separate failure group</option><option value="all">All 11 collections, all groups</option></select><div class="scale" id="robot-bars" aria-live="polite"></div></div>
+<div class="testbox"><label for="robot-split">Recording set</label><select id="robot-split"><option value="test">Standard test</option><option value="outside">Separate failure group</option><option value="all">All 11 collections, all groups</option></select><div class="scale" id="robot-bars" aria-live="polite"></div><div class="cite"><a href="https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Open-H-Embodiment/tree/cd240b2eeac221a9726246d72aa076de4182c214/Surgical/obuda">Óbuda data</a><a href="https://github.com/open-h/open-embodiment#splits">Split rules</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/peg-audit.md">Failure audit</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/data/peg_audit.csv">Counts</a></div></div>
 </article>
 <article class="split">
-<div><div class="eyebrow">03 &nbsp; Training data</div><h2>Can we keep more labels?</h2>
+<div><h2>Recovering training labels without overlap</h2>
 <p>The same recording can carry labels for tools in one collection and actions in another. If we train on one copy and test on the other, the model has seen the operation before.</p>
 <p>We kept the test lists fixed and swapped recordings between the training and tuning lists. Across five rounds we recovered 20 training slots from five distinct videos. We still need to test whether those extra labels help.</p>
 <div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/pilot.md">How the swaps work</a><a href="#experiment">Original overlap test</a></div></div>
-<div class="testbox"><label for="fold">CholecT50 training slots</label><select id="fold"><option value="0">All five rounds</option><option value="1">Round 1</option><option value="2">Round 2</option><option value="3">Round 3</option><option value="4">Round 4</option><option value="5">Round 5</option></select><div class="scale" id="slot-bars" aria-live="polite"></div></div>
+<div class="testbox"><label for="fold">CholecT50 training slots</label><select id="fold"><option value="0">All five rounds</option><option value="1">Round 1</option><option value="2">Round 2</option><option value="3">Round 3</option><option value="4">Round 4</option><option value="5">Round 5</option></select><div class="scale" id="slot-bars" aria-live="polite"></div><div class="cite"><a href="https://github.com/CAMMA-public/camma_dataset_overlaps/tree/8347b9f4cb02ebe739747903e6eada272ee9d25e/resources">CAMMA lists</a><a href="https://github.com/CAMMA-public/cholect50/blob/354020eb217086a07be4b225d803c7fea7760b7a/dataloader_pth.py">CholecT50 splits</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/pilot.md">Swap method</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/data/split_tradeoff.csv">Fold counts</a></div></div>
 </article>
 <article class="split">
-<div><div class="eyebrow">04 &nbsp; Motion</div><h2>Which shape moved first?</h2>
+<div><h2>Which shape moved first?</h2>
 <p>These two clips contain exactly the same pictures in a different order. A model has to get both answers right to score a point.</p>
 <p>We generated 40 pairs and tested each with four arrangements of the answer choices. A rule that tracks the first color to move got both clips right in all 160 trials with frames in order. With the frames shuffled it solved none, even though it still got half the individual clips right.</p>
 <p>We also gave two image models a sheet showing the frames in order.</p>
 <div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-controls.md">Run the test</a><a href="#experiments/motion">See the model scores</a></div></div>
 <div class="testbox"><label for="pair-order">Frame order</label><select id="pair-order"><option value="full">Original</option><option value="shuffled">Same shuffle for both clips</option></select>
 <div id="pair-panels"></div><label for="pair-frame">Frame <output id="pair-position" for="pair-frame"></output></label>
-<input id="pair-frame" type="range" min="0" max="16" value="4"><p id="pair-note" aria-live="polite"></p></div>
+<input id="pair-frame" type="range" min="0" max="16" value="4"><p id="pair-note" aria-live="polite"></p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/paired-controls.md">Paired trials</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/atlas.js#L148">Frame simulation</a></div></div>
 </article>
-<div class="section split"><div><div class="eyebrow">Next experiments</div><h2>Which tests are worth running?</h2>
+<div class="section split"><div><h2>Proposed experiments</h2>
 <div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/research-agenda.md">Research plan</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-controls.md">Test code and controls</a></div></div>
 <div class="steps">
-<details open><summary>Can a video model beat a still image?</summary><p>Run the same model twice. Give it the first and last images, then the full sequence in a fresh session. If the full sequence adds little, check for clues in the wording or background before filming more examples.</p></details>
-<details><summary>Can an alarm beat a timer?</summary><p>Replay recorded peg transfers. Compare an alarm that tracks gripper movement with one that uses elapsed time alone. Keep the false alarm rate fixed. Does the gripper signal catch failures sooner without interrupting more recoveries?</p></details>
-<details><summary>When should an overlay disappear?</summary><p>Draw two nearly identical branches on a computer. Hide a section and ask software to place an outline on the right branch. When two locations look equally plausible, does hiding the outline cut mistakes? Count how often the software also hides a correct outline.</p><div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/robotics-investment.md">Image guidance projects and proposed tests</a></div></details>
-<details><summary>Does highlighting beat a second look?</summary><p>With a hospital partner and study approval, give readers the same time to review a clip again, with or without a highlight. Count both corrections and right answers that turn into mistakes. If the second look alone explains the gain, the highlight adds little.</p></details>
+<details open><summary>Full video versus endpoint frames</summary><p>Run the same model twice. Give it the first and last images, then the full sequence in a fresh session. If the full sequence adds little, check for clues in the wording or background before filming more examples.</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/paired-controls.md">Paired controls</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/research-agenda.md">Video test plan</a></div></details>
+<details><summary>Gripper motion versus elapsed time</summary><p>Replay recorded peg transfers. Compare an alarm that tracks gripper movement with one that uses elapsed time alone. Keep the false alarm rate fixed. Does the gripper signal catch failures sooner without interrupting more recoveries?</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/robot-eval.md">Robot alarm experiment</a></div></details>
+<details><summary>Withholding uncertain outlines</summary><p>Draw two nearly identical branches on a computer. Hide a section and ask software to place an outline on the right branch. When two locations look equally plausible, does hiding the outline cut mistakes? Count how often the software also hides a correct outline.</p><div class="refs"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/robotics-investment.md">Image guidance projects and proposed tests</a></div></details>
+<details><summary>Repeat review with and without highlighting</summary><p>With a hospital partner and study approval, give readers the same time to review a clip again, with or without a highlight. Count both corrections and right answers that turn into mistakes. If the second look alone explains the gain, the highlight adds little.</p><div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13105684/">Takenaka reader study</a></div></details>
 </div></div>
 </div>
 </section>
 <section id="glimpse" class="page" hidden aria-labelledby="gl-title">
 <div class="gl-wrap">
 <div class="gl-top"><a href="#memory">← Tracking lab</a><span>PM2 · Optical simulation</span></div>
-<h1 id="gl-title">One <em>glimpse.</em></h1>
+<h1 id="gl-title">Frame selection</h1>
 <p class="gl-prompt">Follow the right bead. Will it finish above or below? Pick one frame while the disk turns.</p>
 <div class="gl-layout">
 <div>
@@ -1308,9 +1306,10 @@ if (location.protocol==='file:') {
 <button id="gl-next">New disk →</button>
 <button id="gl-twin" hidden>Other path</button>
 </div>
-<details><summary>What did the reader learn?</summary>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/one-glimpse.md">PM2 frame selection</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/one-glimpse-receipt.json">Test results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/glimpse.js">Simulation code</a></div>
+<details><summary>How the model selects a frame</summary>
 <p>Two moving signals predict the turn and the screen. The model learned when a view could separate both paths. The percentages estimate direction from image tilt using separate calibration scenes. The reader only answers at 95% or higher. A high estimate can still be wrong.</p>
-<p>The screen can arrive one beat early or late under glare. The forecast stays fixed. The gold ring, track and labels are drawing aids.</p></details>
+<p>The screen can arrive one beat early or late under glare. The forecast stays fixed. The gold ring, track and labels are drawing aids.</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/one-glimpse.md">Calibration method</a></div></details>
 <details><summary>Compare 384 held-out disks</summary>
 <table><caption>Pairs recovered out of 384</caption>
 <thead><tr><th>One view</th><th>Ordinary</th><th>Shift + glare</th></tr></thead>
@@ -1329,16 +1328,16 @@ if (location.protocol==='file:') {
 <section id="memory" class="page" hidden aria-labelledby="pm-title">
 <div class="pm-wrap">
 <div class="pm-top"><a href="#build">Build a model</a><span>PM1 · Simulation</span></div>
-<h1 id="pm-title">Which mark <em>came back?</em></h1>
+<h1 id="pm-title">Heart rim tracking</h1>
 <div class="pm-modes" aria-label="Tracking question" role="group"><a href="#memory">Heart rim</a><a href="#memory/ports">Paired ports</a></div>
 <p id="pm-task"></p>
 <div class="pm-lab">
 <div>
 <div class="pm-stage">
 <svg id="pm-film" viewBox="0 0 330 116" role="img" aria-labelledby="pm-alt"></svg>
-<div class="pm-captions"><span>01 · Start</span><span>02 · Turn</span><span>03 · Return</span></div>
+<div class="pm-captions"><span>Start</span><span>Turn</span><span>Return</span></div>
 </div>
-<div class="pm-dial"><label for="pm-angle">Mount</label><input type="range" id="pm-angle" min="-55" max="55" step="5" value="10"><output for="pm-angle" id="pm-deg"></output></div>
+<div class="pm-dial"><label for="pm-angle">Mount angle input</label><input type="range" id="pm-angle" min="-55" max="55" step="5" value="10"><output for="pm-angle" id="pm-deg"></output></div>
 <div class="pm-keys">
 <button id="pm-order" aria-pressed="false">Reverse order</button>
 <button id="pm-light" aria-pressed="false">Flip lamp</button>
@@ -1353,43 +1352,45 @@ if (location.protocol==='file:') {
 <div class="pm-line"><span>Actual path</span><b id="pm-truth"></b></div>
 <p id="pm-explain"></p>
 </div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-memory.md">PM1 tracking</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-memory-receipt.json">Test results</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/phantom.js">Simulation code</a></div>
 <details><summary>Compare training</summary>
 <div class="pm-line"><span>Biased lamp</span><b id="pm-bias"></b></div>
 <div class="pm-line"><span>Last view only</span><b id="pm-last"></b></div>
-<div id="pm-bars"></div><p id="pm-score"></p><p>One model saw a lamp that usually gave away the turn. Its twin saw each turn under both lamps. Flip the lamp to test the shortcut. The readers use white pixels and lamp position. Gold rings mark the question.</p></details>
-<details><summary>What failed on 256 test layouts?</summary>
+<div id="pm-bars"></div><p id="pm-score"></p><p>For one model, lamp position usually predicted the turn during training. The other saw each turn under both lamps. Flip the lamp to test that shortcut. The readers use white pixels and lamp position. Gold rings mark the question.</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-memory.md">Training protocol</a></div></details>
+<details><summary>Errors on 256 test layouts</summary>
 <p>With a misleading lamp, both temporal models scored 512/512 when forced. Under tilt plus glare, the paired model answered 0/1,024. Geometry got 976/1,024 right.</p>
-<p>Give each film two opposite hidden paths and even a confident tracker gets half wrong. These are abstract objects. No anatomy or surgical video was tested.</p>
+<p>Assigning two opposite hidden paths to each film makes half the predictions wrong. We tested abstract objects without anatomy or surgical footage.</p>
 <a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/phantom-memory.md">Read the experiment ↗</a></details>
-<a href="#glimpse">Next · Pick one extra frame →</a><br>
+<a href="#glimpse">Pick one extra frame →</a><br>
 <a id="pm-return" href="#cardiothoracic/adult"></a>
 </div>
 </div>
 </div>
 </section>
 <section id="build" class="page wrap inner" hidden>
-<div class="eyebrow">Build a model</div><h1>How does AI <em>spot scissors?</em></h1><a class="link" href="#memory">Try the tracking lab →</a><a class="link" href="#glimpse">Pick one extra frame →</a><a href="#imaging/match" class="link">Compare two image encoders →</a>
+<h1>Training a scissors detector</h1><a class="link" href="#memory">Tracking lab →</a><a class="link" href="#glimpse">Pick one extra frame →</a><a href="#imaging/match" class="link">Compare two image encoders →</a>
 <p class="lead">Suppose you photograph surgical scissors on a blue towel and every other instrument on a white one. An AI model could get every photo right just by checking the color of the towel.</p>
-<div class="section split"><div><h2>What happens if you swap the towels?</h2><p>Put the scissors on white and a pair of tweezers on blue. If the model now calls the tweezers “scissors,” it may be relying on the background.</p><p>You can run this experiment at home with a phone, a laptop and household tools.</p><a href="#experiment" class="link">Check for repeated videos <svg><use href="#arrow"/></svg></a></div>
+<div class="section split"><div><h2>Testing for background bias</h2><p>Put the scissors on white and a pair of tweezers on blue. If the model now calls the tweezers “scissors,” it may be relying on the background.</p><p>You can run this experiment at home with a phone, a laptop and household tools.</p><a href="#experiment" class="link">Check for repeated videos <svg><use href="#arrow"/></svg></a></div>
 <div class="steps">
-<details open><summary>01 &nbsp; How training works</summary><p>Label each photo “scissors” or “other.” The model predicts a label. Training software compares that prediction with yours and adjusts how much different clues count. Here, color alone can give the right answer.</p></details>
-<details><summary>02 &nbsp; Test with new photos</summary><p>Photograph each tool on both towels. Keep these photos out of training. Count how often the model misses scissors and how often it mistakes another tool for scissors. Compare the counts for each towel.</p></details>
-<details><summary>03 &nbsp; Try it in a practice lab</summary><p>In a surgical video, you might see only the tips of the scissors. Record a practice session with the blades partly hidden, then fully visible. How often does the model miss them in each view?</p></details>
-<details><summary>04 &nbsp; Work with a hospital</summary><p>A hospital team might want to find the first time scissors appear in each recording. How much footage would a reviewer still have to watch?</p><p>Arrange institutional review and permission to use the recordings first. Keep each patient’s clips together so the same patient never appears in both training and testing. Any live evaluation needs its own safety plan and approvals.</p><div class="refs" data-refs="S138 S069 S067"></div></details>
+<details open><summary>1. Train with labeled photos</summary><p>Label each photo “scissors” or “other.” The model predicts a label. Training software compares that prediction with yours and adjusts how much different clues count. Here, color alone can give the right answer.</p></details>
+<details><summary>2. Test with new photos</summary><p>Photograph each tool on both towels. Keep these photos out of training. Count how often the model misses scissors and how often it mistakes another tool for scissors. Compare the counts for each towel.</p></details>
+<details><summary>3. Test partially hidden instruments</summary><p>In a surgical video, you might see only the tips of the scissors. Record a practice session with the blades partly hidden, then fully visible. Compare how often the model misses them in each view.</p></details>
+<details><summary>4. Plan a hospital study</summary><p>A hospital team might want to find the first time scissors appear in each recording. Measure how much footage a reviewer still has to watch.</p><p>Arrange institutional review and permission to use the recordings first. Keep each patient’s clips together so the same patient never appears in both training and testing. Any live evaluation needs its own safety plan and approvals.</p><div class="refs" data-refs="S138 S069 S067"></div></details>
 </div></div>
-<div class="calculator split"><div><div class="eyebrow">Storage calculator</div><h2>How much space does video take?</h2><p>One camera recording at 8 megabits per second uses about 3.6 GB an hour. The bitrate tells you how much data the camera saves each second.</p><p class="small">Hours × megabits per second × 0.45 = gigabytes (GB). A terabyte (TB) is 1,000 GB.</p></div>
+<div class="calculator split"><div><h2>Video storage calculator</h2><p>At 8 megabits per second, one hour of video contains about 3.6 GB of data before file overhead. The bitrate tells you how much data the camera saves each second.</p><p class="small">Hours × megabits per second × 0.45 = gigabytes (GB). A terabyte (TB) is 1,000 GB.</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/guide.js#L144">Bitrate calculation</a></div></div>
 <div class="controls">
-<label for="hours">Hours of footage <output id="duration" for="hours"></output></label><input type="range" id="hours" min="1" max="2500" value="100">
-<label for="rate">Bitrate <output id="bitrate" for="rate"></output></label><input type="range" id="rate" min="1" max="30" value="8">
+<label for="hours">Hours of footage (input) <output id="duration" for="hours"></output></label><input type="range" id="hours" min="1" max="2500" value="100">
+<label for="rate">Bitrate (input) <output id="bitrate" for="rate"></output></label><input type="range" id="rate" min="1" max="30" value="8">
 <div>Estimated video storage<output id="amount" for="hours rate"></output></div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/guide.js#L144">Storage formula in code</a></div>
 </div></div>
-<div class="section split"><h2>How much storage for a whole project?</h2><div><p>Saving individual images from a video can take more space than the recording itself. These rough estimates include processed files and saved models. Allow extra room for backups.</p>
-<dl><dt>Small image experiment</dt><dd>10–50 GB</dd><dt>Recognizing stages of surgery</dt><dd>100–500 GB</dd><dt>Video model for one type of surgery</dt><dd>0.5–2 TB</dd><dt>Adapting a video and language model</dt><dd>1–5 TB</dd><dt>Large model trained from scratch</dt><dd>10–100+ TB</dd></dl></div></div>
+<div class="section split"><h2>Other storage needs</h2><p>Measure the space used by extracted frames, processed files and saved models in a sample run. Add those sizes and your backup copies to the video estimate.</p></div>
+
 </section>
 <section id="sources" class="page wrap inner" hidden>
-<div class="eyebrow">Sources</div><h1>Reading <em>list.</em></h1>
+<h1>Research sources</h1>
 <p class="lead">A paper, a trial record and a company announcement can all describe the same study. The index lists each source separately. Newer funding disclosures and test files appear alongside the charts and in the linked reports.</p>
-<details><summary>What we reviewed</summary><p>We selected public records available through December 26, 2026. For some papers we could read only a summary or a listing. We haven’t repeated the clinical studies.</p><p>Company announcements describe products and financing. Trial records describe what researchers planned and sometimes include results. Preprints are papers shared before peer review.</p><p>AI generated the illustrations. They may contain anatomical errors.</p></details>
+<details><summary>Review scope and limits</summary><p>The core review covers public records through December 26, 2026. Later updates are dated separately. For some papers we could read only a summary or a listing. We haven’t repeated the clinical studies.</p><p>Company announcements describe products and financing. Trial records describe what researchers planned and sometimes include results. Preprints are papers shared before peer review.</p><p>AI generated the illustrations. They may contain anatomical errors.</p><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/sources.md">Review methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/data/sources.jsonl">Source records</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/data/ecosystem_sources.jsonl">Organization records</a></div></details>
 <div class="directory" data-collection="sources"></div>
 </section>
 </main>

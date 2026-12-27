@@ -9,7 +9,7 @@ function modelButton(id){
   return '<button class="model" data-model="'+id+'">'+esc(models[id].name)+'</button>';
 }
 function orgNode(id,label,sources){
-  return '<div class="neighbor"><a href="#organizations/'+id+'"><small>'+esc(label)+'</small>'+orgName(id)+'</a><div class="refs">'+refs(sources,true)+'</div></div>';
+  return '<div class="neighbor"><a href="#organizations/'+id+'"><small>'+esc(label)+'</small>'+orgName(id)+'</a><div class="refs">'+refs(sources)+'</div></div>';
 }
 function wires(){
   const net=$('#network');
@@ -50,7 +50,7 @@ function network(id){
   const group=(name,nodes)=>'<div class="cluster">'+(nodes.length?'<b>'+name+'</b>'+nodes.join(''):'')+'</div>';
   $('#network').innerHTML='<svg aria-hidden="true"></svg>'+group('Funding links',left)+
     '<div class="hub"><small>'+esc(id==='I028'?'University & health system':type)+'</small><h3>'+orgName(id)+'</h3><p>'+esc(role)+'</p>'+
-    (project?'<p>'+esc(project)+'</p>':'')+'<div class="refs">'+refs(links,true)+'</div>'+
+    (project?'<p>'+esc(project)+'</p>':'')+'<div class="refs">'+refs(links)+'</div>'+
     (['I004','I005'].includes(id)?'<a class="cashlink" href="'+cmrClose+'">December alliance update ↗</a>':'')+
     (events.length?'<a class="cashlink" href="#funding/'+events[0]+'">View funding ↗</a>':'')+
     (!left.length&&!right.length?'<p>No further connections recorded.</p>':'')+'</div>'+group('Projects & partners',right);
@@ -68,16 +68,16 @@ document.addEventListener('click',e=>{
   const btn=e.target.closest('[data-model]');
   if(!btn)return;
   const m=models[btn.dataset.model];
-  showDialog('<div class="eyebrow">'+esc(m.task)+' · '+esc(m.kind)+'</div><h2 id="dialog-title">'+esc(m.name)+'</h2><p>'+esc(m.goal)+'</p><p>'+esc(m.limit)+'</p>'+
+  showDialog('<h2 id="dialog-title">'+esc(m.name)+'</h2><p class="small">'+esc(m.task)+' · '+esc(m.kind)+'</p><p>'+esc(m.goal)+'</p><p>'+esc(m.limit)+'</p>'+
     (m.groups.length?'<div class="suggest">Related organizations '+m.groups.map(orgLink).join('')+'</div>':'')+
-    '<div class="refs">'+refs(m.refs,true)+'</div>');
+    '<div class="refs">'+refs(m.refs)+(btn.dataset.model==='M001'?runTable:'')+'</div>');
 });
 const chartGroups={
   robots:{note:'Each bar shows one funding round in US dollars. Several investors can share a round.',items:{
     F012:'Series G · Dexter',F003:'Series D · Symani',F011:'Series B · eye surgery',F010:'Series D · then called Memic',F001:'Venture round · Maestro',F009:'Series C extension · MIRA'}},
-  air:{note:'ARPA-H announced up to $175.3M over five years. Its seven project limits add to $183.5M. The sources leave the $8.2M difference unexplained. Payments depend on milestones.',items:{
+  air:{note:'ARPA-H announced up to $175.3M over five years. The seven project ceilings total $183.5M. These limits do not measure spending. The sources leave the $8.2M difference unexplained. Payments depend on milestones.',items:{
     F026:'ARIES',F027:'A-RISE',F028:'Magnetic robots',F029:'Soft growing robot',F030:'TAIR testing platform',F031:'M3bot',F032:'FLEX-AIR'}},
-  video:{note:'Selected rounds for operating room software and virtual training. The Caresyntax bar covers the equity commitment. Its separate $100M credit line may never have been fully drawn.',items:{
+  video:{note:'Selected rounds for operating room software and virtual training. Caresyntax announced $80M in equity and up to $100M in credit. The bar shows equity only. The amount drawn on the credit line is unconfirmed.',items:{
     F004:'Equity commitment',F006:'Series C',F013:'Series C',F008:'Series A extension',F014:'Series B',F018:'Series A'}}
 };
 for(const d of atlasData.deals){
@@ -93,15 +93,19 @@ function money(focus){
   const rows=keys.map(k=>{
     const f=funds[k], year=f.date.slice(0,4)||'2026', d=f.extra;
     const name=d?esc(d.recipient):orgName(f.org);
-    const source=d?'<a href="'+esc(d.source)+'">Funding announcement</a>':'';
+    const source=d?'<a href="'+esc(d.source)+'">Funding announcement for '+name+'</a>':'';
     const part=k==='F003'?'The €17M co-investment is part of this round.':k==='F006'?'The $12.5M British Patient Capital contribution is part of this round.':k==='F012'?'Johnson &amp; Johnson announced a separate investment in 2026 without disclosing its size.':'';
     const links=[...new Set([...f.refs,...(k==='F012'?funds.F020.refs:[]),...(k==='F006'?funds.F007.refs:[])])];
-    return '<details '+(k===focus?'open':'')+'><summary><span>'+name+'<small>'+year+' · '+group.items[k]+'</small></span>'+
+    return '<div class="award"><details '+(k===focus?'open':'')+'><summary><span>'+name+'<small>'+year+' · '+group.items[k]+'</small></span>'+
       '<i style="--bar:'+f.amount/max*100+'%"></i><b>'+(key==='air'?'≤ ':'')+'$'+f.amount/1e6+'M</b></summary>'+
-      '<p>'+esc(d?d.purpose:org(f.org)[3])+' '+part+'</p><p>Named in the announcement · '+esc(f.names.join(', '))+'</p>'+(d?'':'<div class="suggest">'+orgLink(f.org)+'</div>')+'<div class="refs">'+source+refs(links,true)+'</div></details>';
+      '<p>'+esc(d?d.purpose:org(f.org)[3])+' '+part+'</p><p>Named in the announcement · '+esc(f.names.join(', '))+'</p>'+(d?'<div class="refs"><a href="'+esc(d.source)+'">Announcement and participants</a></div>':'<div class="suggest">'+orgLink(f.org)+'</div>')+ (links.length>f.refs.length?'<div class="refs">'+refs(links.slice(f.refs.length))+'</div>':'')+'</details>'+
+      '<div class="cite">'+(source||refs(f.refs))+'</div></div>';
   }).join('');
-  $('#money').innerHTML='<p class="small">'+group.note+'</p><div class="rounds">'+rows+'</div>'+
-    (key==='air'?'<div class="refs">'+refs(['S091'])+'</div>':key==='robots'?'<div class="deal"><h3>Strategic investments</h3><p>Medtronic reported paying about <b>$650M</b> for its investment in Cornerstone Robotics. The earlier announcement put it at about $700M. The filing doesn’t explain the difference.</p><div class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1613103/000162828026076741/R14.htm">Medtronic filing</a><a href="https://www.sec.gov/Archives/edgar/data/1613103/000162828026060473/R27.htm">Earlier estimate</a></div><p>Stryker agreed to invest about <b>$400M</b> in CMR Surgical. CMR confirmed in December that the alliance had taken effect. Stryker holds an option to buy the remaining shares.</p><div class="refs">'+refs(['E002'])+'<a href="'+cmrClose+'">Closing update</a></div></div>':'')+
+  const terms=key==='air'?refs(['S091'])+'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/frontier.md#funding-discrepancy">Reconciliation of seven awards</a>':
+    key==='video'?refs(['E004'])+'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/ecosystem.md">Financing breakdown</a>':'';
+  $('#money').innerHTML='<p class="small">'+group.note+'</p>'+
+    (terms?'<div class="cite">'+terms+'</div>':'')+'<div class="rounds">'+rows+'</div>'+
+    (key==='robots'?'<div class="deal"><h3>Strategic investments</h3><p>Medtronic reported paying about <b>$650M</b> for its investment in Cornerstone Robotics. The earlier announcement put it at about $700M. The filing doesn’t explain the difference.</p><div class="refs"><a href="https://www.sec.gov/Archives/edgar/data/1613103/000162828026076741/R14.htm">Medtronic filing</a><a href="https://www.sec.gov/Archives/edgar/data/1613103/000162828026060473/R27.htm">Earlier estimate</a></div><p>Stryker agreed to invest about <b>$400M</b> in CMR Surgical. CMR confirmed in December that the alliance had taken effect. Stryker holds an option to buy the remaining shares.</p><div class="refs">'+refs(['E002'])+'<a href="https://www.sec.gov/Archives/edgar/data/310764/000031076426000061/syk-20260930.htm">Stryker filing</a><a href="'+cmrClose+'">Closing update</a></div></div>':'')+
     '<a class="next" href="https://github.com/pranava0x0/surgerysi/blob/main/reports/robotics-investment.md">More deals and sources '+arrow+'</a>';
 }
 function showAtlas(view,key){
@@ -172,13 +176,25 @@ function pairedDemo(){
 
 // Read down a column across tasks, or open one study to inspect its full evidence chain.
 const stages = ['Pretraining','Task training','Validation','Return and abstention'];
+const pathwayEvidence={
+  pulse:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/pulse-evidence.md">BE2 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/pulse-evidence-receipt.json">Results</a>',
+  bilateral:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/bilateral-events.md">BE1 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/bilateral-events-receipt.json">Results</a>',
+  annular:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/annular-points.md">AP1 analysis</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/annular-points-receipt.json">Results</a>',
+  margin:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-margin.md">PE7 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-margin-receipt.json">Results</a>',
+  radius:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-radius.md">PE6 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-radius-receipt.json">Results</a>',
+  appearance:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-appearance.md">PE5 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-appearance-receipt.json">Results</a>',
+  phantom:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-duration.md">PE4 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/phantom-duration-receipt.json">Results</a>',
+  endpoint:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/porcine-endpoint.md">PE1 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/porcine-endpoint-receipt.json">Results</a>',
+  proxy:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/cardiac-gyn-evidence-expansion.md">Video overlap review</a>',
+  drift:'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/porcine-drift.md">PE2 methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/porcine-replication.md">PE3 replication</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/porcine-replication-receipt.json">Results</a>'
+};
 const pathways = {
-  pulse:['Pulse or reflection?', 'BE2 · Optical simulation · No learned model',['S173','S174'],
+  pulse:['Optical pulse detection', 'BE2 · Optical simulation · No learned model',['S173','S174'],
     'No training. The clinical studies motivate the question of visible evidence. All test pixels came from a simulation.',
     'One rule keeps the earlier brightness cutoff. Two rules use thresholds selected on 16 separate development layouts. The matched control is visible only to the scorer.',
     'Local contrast reduced false calls from 119/120 to 23/120 motion-only clips. It recovered 81/120 full pulses under the strict rule. All three detectors missed the combined targets.',
     'A silent rule avoids false alarms but can miss faint signals. Local contrast recovered only 1/120 weak pulses. Fully masked clips had identical pixels to their no-pulse controls.'],
-  bilateral:['Two events, one source?','BE1 · Simulated signals · No learned model',['S173','S174','S175'],
+  bilateral:['Port identification','BE1 · Simulated signals · No learned model',['S173','S174','S175'],
     'No pretraining. Zhao measured clinician detection of bilateral jets. Barba studied postoperative outcomes. Neither study supplied these simulated signals.',
     'A shared intensity threshold came from 12 development layouts. Only the initial port mapping and pixels reached the four rules.',
     'Guard made 3/144 false bilateral calls on repeated-source clips. All three came from the obscured subset, giving 3/48 overall there and 3/22 among answered clips. Clear two-source recall was 48/48.',
@@ -209,7 +225,7 @@ const pathways = {
     'They fine-tuned the 3D convolutional network and compared sequence models including LSTMs and Transformers.',
     'Seven folds used 14 complete successful cases from one surgeon. Frame accuracy can favor a different model than event order. Report omissions and fragmented phases.',
     'A separate 15-patient fluorescence study concerns visibility. Neither phase timing nor fluorescence alone identifies the same nerve after an obstruction.'],
-  proxy:['Hysterectomy','Camera proxy · SurgMotion v5 preprint · M037',['S160','S026'],
+  proxy:['Hysterectomy','Camera proxy · SurgMotion v5 preprint · M037',['S160','S026','S153'],
     'SurgMotion learned from 3,658 hours across 50 sources. It predicted hidden features, weighted motion, matched relationships across space and time and discouraged uniform features.',
     'The backbone stayed fixed. Researchers trained 16 attention probes with different settings and reported the best result. This adapts a readout without updating the encoder.',
     'AutoLaparo phase accuracy was 86.37% and F1 was 78.73%. The pretraining table lists 25 videos. The project lists 21. Resolve case overlap and how the best head was chosen.',
@@ -219,7 +235,7 @@ const pathways = {
     'A contrastive objective separates matching and competing templates. The tracker searches over several keyframes after losing the patch.',
     'On SurgT the tracker beat CoTracker3 on box overlap (0.721 vs 0.715), yet had larger center error (1.09% vs 0.64% of the frame diagonal). Long gaps were mainly synthetic.',
     'The similarity cutoff of 0.7 is a decision rule. To measure reliability, count alarms during absence and wrong identities on the first accepted return.'],
-  margin:['A close second match','PE7 · Simulated optical phantom · No learned model',[],
+  margin:['Competing matches','PE7 · Simulated optical phantom · No learned model',[],
     'The starting template and subsequent pixels supply the evidence. Two substitutes can resemble the target or have distinct patterns. We change their distance and background motion separately.',
     'All four cutoffs use the same 32 development layouts. The margin and temporal rules can withhold the hybrid candidate. Neither can change which position won.',
     'With nearby look-alikes, Temporal reduced mistaken locations from 60.6% to 25.5% of visible samples. It also withheld more correct locations. Neither new rule passed the prespecified test.',
@@ -229,17 +245,17 @@ const pathways = {
     'Global tracking follows image motion. Local matching checks the entire image. The hybrid searches for the original texture near the global estimate. We calibrate each cutoff on the same 32 development layouts.',
     'The hybrid passed all criteria only with a distant look-alike and an aligned background. With the look-alike nearby it reported a position in 330 of 448 hidden samples, even without a background shift.',
     'A rule can follow a convincing substitute while the target is absent. Check false reports behind the shutter and after departure separately, then test the first call after return.'],
-  appearance:['Which patch is the target?', 'PE5 · Simulated textures · No learned model',[],
+  appearance:['Texture tracking', 'PE5 · Simulated textures · No learned model',[],
     'The reader sees the starting location and pixels. It keeps a 15 × 15 patch from the first image. The simulator separately supplies the coordinates and visibility used for scoring.',
     'Global registration checks agreement between two motion estimates. Local matching searches the whole image for the starting texture. The hybrid searches near the direct motion estimate.',
     'The hybrid withheld every call during absence, but answered only 72.6% of visible samples. The simulator kept the look-alike outside the search radius. A changing target rarely triggered a prompt return.',
     'Withholding a location can reduce false calls while leaving visible targets unanswered. Check both, then ask how often the first answer after a shutter opens is close to the target.'],
-  phantom:['When should tracking stop?', 'PE4 · Simulated optical phantom · No model',[],
+  phantom:['Tracking duration', 'PE4 · Simulated optical phantom · No model',[],
     'A textured patch moves independently across a moving background. Simulator coordinates supply its position and visibility. The reader gets only the starting point and image intensities.',
     'Using 32 development layouts, we set a common cutoff or separate short and long cutoffs. The two rules each accepted 48 of 64 endpoints. No model weights changed.',
     'Matching cutoffs by duration raised long-clip coverage by 17.19 percentage points. On short clips coverage fell from 64 to 50 of 64. The matched rule failed both visibility tests.',
     'A tracker can follow background motion despite losing the patch. Test false calls during occlusion and departure separately. A call after reopening does not confirm identity.'],
-  drift:['Short shifts or one long shift?','PE2 + PE3 · Porcine video · Three sessions',['S168','S169'],
+  drift:['Accumulated tracking error','PE2 + PE3 · Porcine video · Three sessions',['S168','S169'],
     'We used three left-camera clips from the 2024 STIR challenge. This separate release shares the earlier study’s data family. No training or animal-level independence claim.',
     'Starting at the pooled mask center, add global shifts every five frames and include the last frame. Compare with one direct shift and with holding still.',
     'In session 04 the five-frame chain missed by 81.32 px versus 371.50 px for one shift. In session 11 it missed by 175.74 px versus 132.65 px. The advantage failed to replicate.',
@@ -269,7 +285,7 @@ function showPathway(key){
   if(key==='drift') showDrift();
   const selected = Object.hasOwn(pathways,key);
   const pick = $('#stage-pick');
-  $('#path-title').textContent = selected ? pathways[key][0] : 'What did the model learn?';
+  $('#path-title').textContent = selected ? pathways[key][0] : 'Model training and validation';
   $('#path-intro').hidden = selected;
   pick.parentElement.hidden = selected;
   $('#path-back').hidden = !selected;
@@ -281,7 +297,7 @@ function showPathway(key){
       const content = selected ? stages.map((label,k)=>'<dt>'+label+'</dt><dd>'+esc(body[k])+'</dd>').join('')
         : '<dt>'+title+'</dt><dd>'+esc(body[i])+'</dd>';
       const earlier = {margin:'radius',radius:'appearance',appearance:'phantom',phantom:'drift'}[slug];
-      const source = earlier ? '<a href="#models/'+earlier+'">'+esc(pathways[earlier][0])+'</a>' : refs(links);
+      const source = (pathwayEvidence[slug]||'')+refs(links)+(earlier ? '<a href="#models/'+earlier+'">'+esc(pathways[earlier][0])+'</a>' : '');
       return '<section><div><span>'+esc(kind)+'</span></div><dl>'+content+
         '</dl><div class="refs">'+source+'</div></section>';
     }).join('');

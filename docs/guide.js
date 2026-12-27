@@ -5,36 +5,39 @@ const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;'
 const arrow = '<svg><use href="#arrow"/></svg>';
 const {sources,orgs,experiment} = guideData;
 const shortTitles = {
+  S113:'Cardiothoracic risk review', S036:'FDA Versius decision', S037:'FDA Versius review',
+  S078:'FDA cardiac indications', S079:'FDA Maestro decision', S099:'FDA OTTAVA order',
+  E004:'Caresyntax financing terms', S091:'ARPA-H program announcement',
   S170:'Sharan · Tables 1–3', S171:'AdaptOR labels', S172:'Access terms',
   S173:'Barba cohort', S174:'Zhao trial', S175:'Galhotra timing data',
   S160:'SurgMotion v5', S161:'Mellert · Table 1', S162:'Inglezou · Table 1', S163:'Jun fluorescence study',
   S168:'STIR 2024 data', S169:'STIR 2024 paper',
   S164:'DICOM E.3.1', S165:'IMDRF principles', S166:'STIR release', S167:'Challenge paper',
   S157:'Pulmonary-AV repository', S158:'Mohr study and rights', S159:'Utrecht esophagectomy study',
-  S141:'Tracking paper', S142:'Zenodo record', S134:'Article record', S106:'Mitral study', S083:'SurgFormer code',
+  S141:'Stenmark tracking paper', S142:'Zenodo record', S134:'Full tracking study', S106:'Mitral study', S083:'SurgFormer code',
   S143:'Bypass study', S144:'LungSurg paper', S145:'LungRes80 access', S146:'Robotic atlas abstract',
   S147:'AUGS history', S148:'Prolapse terminology', S149:'Continence terminology', S150:'Zhang study',
   S151:'ESGE abstract · p. 79', S152:'PFUS1 paper', S156:'PFUS1 deposit and license', S026:'AutoLaparo site', S153:'AutoLaparo paper',
   S043:'FDA guide', S006:'Robotics study', S126:'SharpSurg preprint',
-  S135:'Trial plan', S140:'Reader study', S136:'Japanese device label', S003:'Simulation results',
+  S135:'Japan trial registry', S140:'Takenaka reader study', S136:'Japanese device label', S003:'Veridien benchmarks',
   S038:'Cardiac risk study', S039:'UK heart registry study', S062:'Video overlaps',
-  S124:'Source lists', S125:'Test groups', S138:'Human research rules', S069:'FDA oversight', S067:'Study reporting'
+  S124:'CAMMA video lists', S125:'CholecT50 splits', S138:'Human research rules', S069:'FDA oversight', S067:'Study reporting'
 };
-function refs(ids,brief=false){
+function refs(ids){
   return ids.map(id=>{
-    const [name,url,domain]=sources[id];
-    const label=brief ? domain.replace('www.','')+' · '+id : shortTitles[id]||name;
+    const [name,url]=sources[id];
+    const label=shortTitles[id] || name;
     return '<a href="'+esc(url)+'" title="'+esc(name)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
   }).join('');
 }
 all('[data-refs]').forEach(el=>el.innerHTML=refs(el.dataset.refs.split(' ')));
 const topics = {
-  see:['Lesson 1 of 3','Following an outline','In a video of heart surgery, software can draw an outline around part of the heart and update it as the tissue moves.','If an instrument blocks the camera, the outline can drift. Researchers compare it with the outline a person drew on the same image.',['S134'],'predict'],
-  predict:['Lesson 2 of 3','What does a 10% risk mean?','Suppose a model estimates the chance of a complication after surgery. It gives 100 patients the same estimate of 10%.','We’d expect about ten of those patients to have the complication. Comparing predictions with actual counts across groups tells us how well the model estimates risk. Researchers call this calibration.',['S038','S039'],'act'],
-  act:['Lesson 3 of 3','When does a surgeon take over?','Some robots follow a surgeon’s hand movements. In a lab, researchers tested a robot that could carry out a series of tasks on its own.','During three operations on pigs, the robot asked a surgeon to take over five times. The study tells us little about how often a surgeon would need to step in during an operation on a person.',['S043','S126']],
-  heart:['Anatomy','The heart','An instrument can briefly hide part of the heart from the camera. When the instrument moves away, can software pick up the same outline again?','One team tested tracking on six short clips from three operations. A video can contain thousands of images of the same heart.',['S134']],
-  tool:['Instruments','Forceps','Forceps grip tissue much like tweezers grip a small object. In the illustration, the robotic arm holds the forceps. The surgeon controls the arm from a console.','If the camera shows only the tips, a video model has fewer clues to tell forceps and scissors apart.',['S043']],
-  arm:['Robotics','The robotic arm','A surgeon can sit at a console and move the tips of the instruments by moving hand controls. The arm carries out those movements.','In experiments with more independent robots, researchers also count how often a person has to step in.',['S043','S126']]
+  see:['Following an outline','In a video of heart surgery, software can draw an outline around part of the heart and update it as the tissue moves.','If an instrument blocks the camera, the outline can drift. Researchers compare it with the outline a person drew on the same image.',['S141','S134'],'predict'],
+  predict:['Interpreting a 10% risk estimate','In this arithmetic example, a model assigns 100 patients a 10% risk of a complication after surgery.','We’d expect about ten of those patients to have the complication. Comparing predictions with actual counts across groups tells us how well the model estimates risk. Researchers call this calibration.',['S038','S039'],'act'],
+  act:['Surgeon intervention','Some robots follow a surgeon’s hand movements. In a lab, researchers tested a robot that could carry out a series of tasks on its own.','During three operations on pigs, the robot asked a surgeon to take over five times. The study tells us little about how often a surgeon would need to step in during an operation on a person.',['S043','S126']],
+  heart:['The heart','An instrument can briefly hide part of the heart from the camera. The tracker then has to find the outline again.','One team tested tracking on six short clips from three operations. A video can contain thousands of images of the same heart.',['S141','S134']],
+  tool:['Forceps','Forceps grip tissue much like tweezers grip a small object. In the illustration, the robotic arm holds the forceps. The surgeon controls the arm from a console.','If the camera shows only the tips, a video model has fewer clues to tell forceps and scissors apart.',['S043']],
+  arm:['The robotic arm','A surgeon can sit at a console and move the tips of the instruments by moving hand controls. The arm carries out those movements.','In experiments with more independent robots, researchers also count how often a person has to step in.',['S043','S126']]
 };
 const glossary = {
   'AI · Artificial intelligence':'Software that can recognize objects, make predictions or choose actions. A surgical video system might mark where it sees a tool.',
@@ -56,7 +59,7 @@ const glossary = {
   'Preprint':'A research paper shared before formal peer review. Its findings may change.',
   'Registry':'A record of studies or patients. A trial registry can describe a plan before results exist.',
   'Robot-assisted surgery':'An operation in which a surgeon uses a robotic system to control instruments.',
-  'Sensitivity':'The share of real cases a test finds. If scissors appear in ten images and a model spots them in eight, its sensitivity is 80%.',
+  'Sensitivity':'The share of real cases a test finds. For example, if scissors appear in ten images and a model spots them in eight, its sensitivity is 80%.',
   'SI · Surgical intelligence':'Using records of surgery to study how operations go. A team might review videos to find out when surgeons need to pause.',
   'Simulation':'A controlled imitation of a real situation, often on a computer.',
   'Training and testing':'During training, software adjusts a model based on its errors. During testing, the model stays fixed while researchers check its predictions on new examples.',
@@ -71,16 +74,18 @@ function showDialog(content){
   $('.close').focus({preventScroll:true});
 }
 function lesson(id){
-  const [label,title,example,caution,links,next]=topics[id];
-  showDialog('<div class="eyebrow">'+label+'</div><h2 id="dialog-title">'+title+'</h2><p>'+example+'</p><p>'+caution+'</p><div class="refs">'+refs(links)+'</div>'+
+  const [title,example,caution,links,next]=topics[id];
+  const step=['see','predict','act'].indexOf(id)+1;
+  const progress=step?'<p class="small">Lesson '+step+' of 3</p>':'';
+  showDialog('<h2 id="dialog-title">'+title+'</h2><p>'+example+'</p><p>'+caution+'</p><div class="refs">'+refs(links)+'</div>'+progress+
     (next ? '<button class="primary" data-topic="'+next+'">Next lesson '+arrow+'</button>' : '<a class="primary" href="#research">Read the studies '+arrow+'</a>'));
 }
 function dictionary(){
-  showDialog('<div class="eyebrow">Quick reference</div><h2 id="dialog-title">Glossary</h2><input aria-label="Find a term" id="word" type="search" placeholder="Search definitions"><div id="terms"></div>');
+  showDialog('<h2 id="dialog-title">Glossary</h2><input aria-label="Find a term" id="word" type="search" placeholder="Search definitions"><div id="terms"></div>');
   function filter(){
     const term=$('#word').value.toLowerCase().trim();
     const matches=Object.entries(glossary).filter(pair=>pair.join(' ').toLowerCase().includes(term));
-    $('#terms').innerHTML=matches.map(([word,meaning])=>'<details '+(term?'open':'')+'><summary>'+word+'</summary><p>'+meaning+'</p></details>').join('')||'<p>No definitions match. Try a shorter word.</p>';
+    $('#terms').innerHTML=matches.map(([word,meaning])=>'<details '+(term?'open':'')+'><summary>'+word+'</summary><p>'+meaning+'</p>'+(word==='Ureter'?'<div class="cite">'+refs(['S140'])+'</div>':'')+'</details>').join('')||'<p>No definitions match. Try a shorter word.</p>';
   }
   filter();
   $('#word').oninput=filter;
@@ -111,19 +116,26 @@ function bars(title,numbers){
   return '<h3>'+title+'</h3><div class="bars">'+numbers.map(([label,value])=>'<div>'+label+'<span>'+value+'%</span><i style="--n:'+value+'%"></i></div>').join('')+'</div>';
 }
 const studies={
-  organs:['Recorded video','Can a highlight help surgeons spot the ureter?','The ureter carries urine from a kidney to the bladder. Sixteen surgeons looked for it in half-second clips of operations to remove the uterus. The next day, they watched the same clips with AI highlights.','Surgeons spotted the ureter more often on day two. They may also have remembered the clips. The study didn’t measure injuries.',
-    bars('How often did surgeons spot a visible ureter?',[['Day one, unaided',43.5],['Day two, with AI',58.1]])+'<p>The difference was 14.6 percentage points. A separate study in Japan is tracking injuries.</p>',['S140','S135']],
-  cardiac:['Recorded video','Can AI keep an outline in place as the heart moves?','Researchers drew outlines on images from open-heart surgery. They compared those outlines with the ones software drew as the video played.','The final test included 2,400 images, all from six short clips of just three operations. How well would the software track a different patient’s heart?',
-    bars('Average overlap with the human outline',[['Before extra training',82.1],['After extra training',92.2]])+'<p>A perfect match would score 100%. The score measures how closely the outlines agree.</p>',['S134']],
-  robots:['Animal research','How often did the robot need help?','Researchers tested a robot called SharpSurg during gallbladder surgery on three pigs. They recorded 41 unexpected events.','The team says the robot recovered on its own 36 times. All 41 events came from just three animals, so the study can’t tell us how safe this would be in people.',
+  organs:['Ureter recognition in recorded video','The ureter carries urine from a kidney to the bladder. Sixteen surgeons looked for it in half-second clips of operations to remove the uterus. The next day, they watched the same clips with AI highlights.','Surgeons spotted the ureter more often on day two. They may also have remembered the clips. The study didn’t measure injuries.',
+    bars('Mean sensitivity for visible ureters',[['Day one, unaided',43.5],['Day two, with AI',58.1]])+'<p>The difference was 14.6 percentage points. A separate study in Japan is tracking injuries.</p>',['S140','S135']],
+  cardiac:['Tracking heart motion in recorded video','Researchers drew outlines on images from open-heart surgery. They compared those outlines with the ones software drew as the video played.','The final test included 2,400 images, all from six short clips of just three operations. Performance on other patients remains uncertain.',
+    bars('Mean overlap with human outlines (IoU)',[['Before extra training',82.1],['After extra training',92.2]])+'<p>A perfect match would score 100%. The score measures how closely the outlines agree.</p>',['S141','S134']],
+  robots:['Surgeon intervention in pig operations','Researchers tested a robot called SharpSurg during gallbladder surgery on three pigs. They recorded 41 unexpected events.','The team says the robot recovered on its own 36 times. All 41 events came from just three animals, so the study can’t tell us how safe this would be in people.',
     '<div class="stat">5 of 41</div><h3>events led the robot to ask a surgeon to take over.</h3><p>The researchers shared these results before peer review.</p>',['S126']],
-  simulation:['Computer simulation','Can AI finish a task and still fail the test?','Veridien asked two AI systems to remove a uterus in a simulator. Both removed it. Both broke safety rules. Even the developer’s scripted example broke a rule about how objects could move.','Veridien also reported problems with the simulator’s clock. Only three operations had a run from each system, so there’s little basis for ranking them.',
+  simulation:['Safety violations in simulated hysterectomy','Veridien asked two AI systems to remove a uterus in a simulator. Both removed the uterus and broke safety rules. Even the developer’s scripted example broke a rule about how objects could move.','Veridien also reported problems with the simulator’s clock. Only three operations had a run from each system, so there’s little basis for ranking them.',
     '<div class="stat">0 of 10</div><h3>attempts met all the developer’s requirements for a completed operation.</h3><p>GPT-6.3 Astra attempted seven simulated operations and Claude Opus 5.6 attempted three. We excluded a separate exercise moving objects between pegs.</p>',['S003']]
 };
+const runTable='<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/data/simulation_runs.csv">Operation runs</a>';
+const studyEvidence={
+  organs:()=>refs(['S140','S135'])+'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/screening/tissue-gyn.md">Reader study analysis</a>',
+  cardiac:()=>refs(['S141','S134'])+'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/cardiac-gyn-evidence-expansion.md">Test cases</a>',
+  robots:()=>refs(['S126']),
+  simulation:()=>refs(['S003'])+runTable+'<a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/screening/README.md">Grading notes</a>'
+};
 function study(btn){
-  const [kind,title,text,meaning,visual,links]=studies[btn.dataset.study];
+  const [title,text,meaning,visual,links]=studies[btn.dataset.study];
   press(btn);
-  $('#study').innerHTML='<div class="split"><div><div class="eyebrow">'+kind+'</div><h2>'+title+'</h2><p>'+text+'</p><p>'+meaning+'</p><div class="refs">'+refs(links)+'</div></div><aside>'+visual+'</aside></div>';
+  $('#study').innerHTML='<div class="split"><div><h2>'+title+'</h2><p>'+text+'</p><p>'+meaning+'</p><div class="refs">'+refs(links)+'</div></div><aside>'+visual+'<div class="cite">'+studyEvidence[btn.dataset.study]()+'</div></aside></div>';
 }
 all('#studies button').forEach(b=>b.onclick=()=>study(b));
 study($('#studies button'));
@@ -155,6 +167,7 @@ function directory(box){
   const groups=Array.from(new Set(items.map(row=>row[1]))).sort();
   const title=organizations?'organizations':'sources';
   box.innerHTML='<div class="filters"><input type="search" aria-label="Search '+title+'" placeholder="'+(organizations?'Search by name, place or project':'Search by title, website or reference ID')+'"><select aria-label="Filter '+title+'"><option value="">All '+title+'</option>'+groups.map(x=>'<option>'+esc(x)+'</option>').join('')+'</select></div><p class="small" role="status"></p><div class="rows"></div><button class="primary more">Show more '+arrow+'</button>';
+  box.querySelector('[role=status]').insertAdjacentHTML('afterend','<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/main/docs/index-data.js">Guide index used for these counts</a></div>');
   const search=box.querySelector('input'),filter=box.querySelector('select'),more=box.querySelector('.more');
   let limit=12;
   function render(){
@@ -163,7 +176,7 @@ function directory(box){
     box.querySelector('[role=status]').textContent=results.length?'Showing '+Math.min(limit,results.length)+' of '+results.length+' '+(results.length===1?title.slice(0,-1):title):'No matches. Try fewer words or clear the filter.';
     box.querySelector('.rows').innerHTML=results.slice(0,limit).map(row=>{
       const [name,type,where,role,project]=row.map(esc);
-      if(organizations)return '<article class="row"><div><h3><a href="#organizations/'+atlasData.ids[orgs.indexOf(row)]+'">'+name+'</a></h3><span>'+type+(where?' · '+where:'')+'</span></div><div>'+role+(project?'<p>'+project+'</p>':'')+'<div class="refs">'+refs(row[5],true)+'</div></div></article>';
+      if(organizations)return '<article class="row"><div><h3><a href="#organizations/'+atlasData.ids[orgs.indexOf(row)]+'">'+name+'</a></h3><span>'+type+(where?' · '+where:'')+'</span></div><div>'+role+(project?'<p>'+project+'</p>':'')+'<div class="refs">'+refs(row[5])+'</div></div></article>';
       const warning=/inaccessible|fail|shell|index|challenge|metadata_only/.test(row[6])&&!row[6].startsWith('read_direct')?' · Limited access at review':'';
       return '<article class="row"><a class="source-title" target="_blank" rel="noopener noreferrer" href="'+esc(row[5])+'">'+name+'</a><div>'+where+'<br><span>'+project+(role?' · '+role:'')+warning+'</span></div></article>';
     }).join('');
@@ -212,7 +225,7 @@ function route(){
   if(atlas) showAtlas(view,key);
   if(view==='experiments') showResults(key);
   all('nav a').forEach(a=>a.hash==='#'+(lab?'build':target.id)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  document.title=view==='glimpse'?'One glimpse · surgerysi':lab?'Tracking lab · surgerysi':target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
+  document.title=view==='glimpse'?'Frame selection · surgerysi':lab?'Tracking lab · surgerysi':target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
   if(panel){
     selectPanel(panel);
     panel.focus({preventScroll:true});

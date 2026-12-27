@@ -43,7 +43,7 @@
     const z=lag?s.z:-s.z
     const err=Math.hypot(fit.B.x-s.x,fit.B.z-z)
     const contour=(x,y,color,w)=>`<path d="${outline}" fill="none" stroke="${color}" stroke-width="${w}" transform="translate(${x} ${y})"/>`
-    at('volume').innerHTML=`<title id="im-vol-label">Same projected ring and side section. Fit depth ${fit.B.z}, true depth ${z}. Error ${err} cells.</title>
+    at('volume').innerHTML=`<title id="im-vol-label">Projection and side section of a simulated ring. Fit depth ${fit.B.z}, true depth ${z}. Error ${err} cells.</title>
       ${grid}
       <defs><clipPath id="im-crop"><rect x="8" y="10" width="47" height="43" rx=".8"/></clipPath></defs>
       <g transform="matrix(2.68 1.13 -1.08 2.28 46 -4)">
@@ -57,7 +57,7 @@
         <image href="${u}" width="64" height="64" clip-path="url(#im-crop)" style="mix-blend-mode:screen"/>
         ${contour(s.x,z,coral,.95)}${contour(fit.B.x,fit.B.z,mint,.47)}
       </g>
-      ${text(14,19,'01 / Projection')}${text(166,217,'02 / Side section','#ffdab0')}
+      ${text(14,19,'Projection')}${text(166,217,'Side section','#ffdab0')}
       ${line('M16 178v28h26')}${text(11,174,'Y')}${text(47,210,'X')}
       ${line('M333 141v38')}${text(329,192,'Z',coral)}`
     write('est','Fit '+sign(fit.B.z))
@@ -89,12 +89,12 @@
     at('buttons').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',Number(b.textContent)===lag))
     write('call',pass?(lag?'Accepted in error':'Accepted · synchronized'):'Withheld')
     at('status').dataset.bad=String(pass&&!!lag)
-    write('note',mode==='missing'?'The rule needs both signals. One is missing.':
+    write('note',mode==='missing'?'The reader withholds the fit because one signal is missing.':
       mode==='receipt'?'Arrival stamps agree even if capture times differ.':
       lag===77?'Both dials have wrapped. The same readings can hide a 77-tick delay.':
-      !lag?'Same moment. Try a delay of 7 ticks.':
+      !lag?'Both exposures are synchronized. A 7-tick delay tests the shorter clock.':
       lag%7===0?'Only the 11-tick dial catches this delay.':
-      'The fit still looks sharp. A timing disagreement stops the reader.')
+      'The reader withholds the fit because the timing signals disagree.')
   }
   function specialty(heart){
     const k=Number(at('state').value)/100
@@ -120,8 +120,8 @@
         ${line('M34 '+(48+9*offset)+'h84',coral)}`
     }
     at('schematic').innerHTML=`<title id="im-description">${explain}</title>${scene}`
-    write('question',heart?'Can a fixed probe see a moving target?':'Which slice should a model outline?')
-    write('context',heart?'Cardiac imaging · A probe can stay aligned while a rim changes shape.':'Urogynecology · Finding a plane and tracing a boundary are separate tasks.')
+    write('question',heart?'Cardiac motion under a fixed probe':'Pelvic ultrasound plane selection')
+    write('context',heart?'Move through the cardiac cycle to compare the changing rim with the fixed reference.':'Select the narrowest section before tracing its boundary.')
     write('control',heart?'Cycle angle':'Section')
     write('level',heart?angle+'°':(offset+1)+' / 15')
     at('state').setAttribute('aria-valuetext',at('level').textContent)

@@ -7,7 +7,7 @@
 .readout h3,.result-note h3{margin:0 0 16px;font-size:clamp(26px,2.25vw,36px)}
 .readout>div:first-child{padding-top:12px}
 .readout .refs{margin:9px 0}
-.result-plot{background:#edf2fc;border:1px solid #d5dff2;border-radius:15px;margin:0;padding:clamp(18px,2.6vw,36px);font-variant-numeric:tabular-nums}
+.result-plot{background:#edf2fc;border-top:2px solid var(--teal);margin:0;padding:clamp(18px,2.6vw,36px);font-variant-numeric:tabular-nums}
 .result-plot figcaption,table caption{font-size:18px;font-weight:680;line-height:1.35}
 .measure,.order-row{margin-top:20px}
 .measure>div:first-child,.order-bar{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
@@ -42,7 +42,8 @@
 .readout>div:first-child{padding-top:0}
 }
 @media(max-width:490px){
-.studies-nav{display:grid;grid-template-columns:1fr 1fr;gap:2px 6px}
+.studies-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 5px;font-size:13px}
+.studies-nav a{display:grid;align-items:center;min-height:44px;line-height:1.2}
 #experiments h1{font-size:clamp(42px,11vw,52px)}
 #bench table{font-size:13px}
 #bench th,#bench td{padding-inline:3px}

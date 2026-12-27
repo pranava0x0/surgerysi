@@ -79,17 +79,17 @@
     at('answer').dataset.margin=margin
     at('answer').dataset.result=accepted&&!correct?'wrong':'normal'
     at('fill').style.width=Math.min(100,50*gap/cut)+'%'
-    write('note',!accepted?'Leans toward '+best+', but the gap is too small to call.':
-      !correct?'The model made a strong match to the wrong object.': 'The model matched this shape. Try reversing the echo axis.')
+    write('note',!accepted?'The model favors '+best+', but the gap is too small to call.':
+      !correct?'The score gap favored the wrong echo by enough for the model to answer.': 'Reverse the echo axis to test whether the match holds.')
     write('next','Set '+(set+1)+'/6 →')
     at('next').setAttribute('aria-label','Next practice set, currently '+(set+1)+' of 6')
     const tag=at('tag').value
     const reason={
-      clean:'Matching IDs. Only the image score decides.',
+      clean:'With matching IDs, the image score determines the result.',
       stale77:'Index rejects this stale pair. Both periodic clocks repeat at 77 ticks.',
-      missing:'No index. Withhold the pair even if the images match.',
+      missing:'A missing index blocks the pair even when the images match.',
       receiptCopy:'Copied IDs agree, hiding a stale view.',
-      signError:'Same capture time. A coordinate error slips past the index.'
+      signError:'Matching capture times cannot detect a coordinate error.'
     }[tag]
     const valid=accepted&&!['missing','stale77'].includes(tag)
     write('valid',(valid?(tag==='clean'?'Retained':'Invalid pair retained'):'Withheld')+' · '+reason)

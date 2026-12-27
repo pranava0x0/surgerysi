@@ -107,16 +107,16 @@
     el('response').textContent=t ? (!accepts?'Unsure':guess===truth?'Correct':'Wrong')+' · Finished '+truth.toLowerCase()
       : 'Equal odds · Disk '+(index+1)+' of '+layouts.length;
     el('hint').textContent=!t ? forecast+' Aim for the turn, outside the stripes.'
-      : blocked ? 'The screen hid both marks. No evidence changed the odds.'
-      : !accepts ? 'The signal stayed below the 95% cutoff. The reader skipped this one.'
-      : guess!==truth ? 'Confident and wrong. Glare can tilt the image in the wrong direction.'
-      : 'Correct on this path. Try the opposite path at the same time.';
+      : blocked ? 'The screen hid both marks, so the odds stayed equal.'
+      : !accepts ? 'The reader withheld its answer below the 95% cutoff.'
+      : guess!==truth ? 'Glare can reverse the apparent tilt even when confidence is high.'
+      : 'Compare the opposite path at this observation time.';
     buttons.forEach((b,i) => {
       b.setAttribute('aria-pressed',String(i+1===t));
       b.setAttribute('aria-disabled',String(!!t));
     });
     el('ask').setAttribute('aria-disabled',String(!!t));
-    el('ask').textContent=t?'View spent · '+t:'Let the model pick';
+    el('ask').textContent=t?'Selected frame'+t:'Let the model pick';
     el('reset').textContent=t?'Try again':'Reset';
     el('twin').hidden=!t;
     el('shift').setAttribute('aria-pressed',String(hard));
