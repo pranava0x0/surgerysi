@@ -138,7 +138,8 @@
     const special=key==='heart'||key==='pelvis'
     at('special').hidden=!special
     at('match').hidden=key!=='match'
-    at('time').hidden=special||key==='depth'||key==='match'
+    at('inside').hidden=key!=='inside'
+    at('time').hidden=special||key==='depth'||key==='match'||key==='inside'
     at('depth').hidden=key!=='depth'
     document.querySelectorAll('.im-tabs a').forEach(a=>{
       if (a.hash===location.hash)a.setAttribute('aria-current','page')
