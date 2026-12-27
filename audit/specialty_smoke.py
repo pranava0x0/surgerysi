@@ -11,6 +11,8 @@ url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
 valve = json.loads((root / 'reports/valve-linkage-receipt.json').read_text())
+with (root / 'reports/bladder-factor-input.csv').open(newline='') as f:
+    phantom = list(csv.reader(f))[1:]
 edge = json.loads((root / 'reports/pelvic-edge-receipt.json').read_text())['cine']
 boundary = json.loads((root / 'reports/thoracic-boundaries-receipt.json').read_text())['results']['5']
 sling = json.loads((root / 'reports/sling-clusters-receipt.json').read_text())['signals']
@@ -299,6 +301,40 @@ with sync_playwright() as runtime:
                     shown = f"{record['mean_shared']:.4f}".rstrip('0').rstrip('.')
                     assert row.locator('strong').inner_text() == f'{shown} shared on average'
                 check_view()
+        assert page.is_visible('#bf-study a[data-study="bladder-factor"]')
+        assert page.is_visible('#bf-study a[href="https://doi.org/10.3390/bioengineering10050525"]')
+        selected = page.locator('#bf-pair input:checked')
+        reference = page.locator('#bf-rows input:checked')
+        assert selected.input_value() == '1,2' and reference.input_value() == '0'
+        if width <= 390:
+            page.locator('#bf-pair label').first.tap()
+            assert selected.input_value() == '0,1'
+            page.locator('#bf-pair label').last.tap()
+        for a, b in ((0, 1), (0, 2), (1, 2)):
+            selected.press('ArrowRight')
+            assert selected.input_value() == f'{a},{b}'
+            volume_ratios = [float(row[b+2])/float(row[a+2]) for row in phantom]
+            positions = [.06+.88*(x-min(volume_ratios))/(max(volume_ratios)-min(volume_ratios)) for x in volume_ratios]
+            for i, row in enumerate(phantom):
+                if i:
+                    reference.press('ArrowRight')
+                assert reference.input_value() == str(i)
+                assert page.locator('#bf-rows b').all_text_contents() == [f'{x:.4f}×' for x in volume_ratios]
+                assert page.inner_text('#bf-equation') == f'{row[b+2]} ÷ {row[a+2]} = {volume_ratios[i]:.4f}×'
+                far = max(range(5), key=lambda k: abs(volume_ratios[k]-volume_ratios[i]))
+                other = phantom[far]
+                prediction = float(other[a+2])*volume_ratios[i]
+                reading = page.inner_text('#bf-comparison')
+                assert all(x in reading for x in (row[0], other[0], f'{prediction:.2f}', other[b+2]))
+                shown = page.locator('#bf-rows i').evaluate_all('''items => items.map(e => {
+                    const w = e.getBoundingClientRect().width;
+                    return [w, ...['::before','::after'].map(p => parseFloat(getComputedStyle(e,p).left)/w)];
+                })''')
+                assert len(shown) == 5
+                for k, (w, mark, point) in enumerate(shown):
+                    assert w >= 90 and abs(mark-positions[i]) < .001 and abs(point-positions[k]) < .001
+                check_view()
+            reference.press('ArrowRight')
         panel('ur-anatomy', 'Levator ani')
         assert page.is_visible('#px-study a[data-study="pelvic-edge"]')
         assert page.locator('#px-chart').bounding_box()['height'] >= 116

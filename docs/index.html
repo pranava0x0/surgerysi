@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=18">
-<script defer src="specialties.js?v=8"></script>
+<link rel="stylesheet" href="specialties.css?v=19">
+<script defer src="specialties.js?v=9"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -412,6 +412,26 @@
 </div>
 <p class="sp-rights">Only the group totals come from the study. We tested possible assignments without individual recordings. These counts cannot rate surgical skill or establish real-world performance.</p>
 </div></section>
+<section class="ur-entry" id="bf-study" aria-labelledby="bf-title">
+<div><div class="sp-kicker">BF1 · Bladder ultrasound · Physical phantoms</div>
+<h3 id="bf-title">Does one multiplier explain the difference?</h3>
+<p>Cho and colleagues tested an AI system on bladder replicas with known volumes. The system measured three dimensions in two ultrasound views. A shape multiplier turned their product into a volume estimate.</p>
+<p>If only the multiplier changed between rows, it would cancel when we divide two estimates in the same row. All five dots would line up.</p>
+<p class="sp-rights">They never line up, even allowing for rounding. The paper does not say whether every row used identical inputs. This checks the published table only. The bench study did not test continence surgery or patients.</p>
+<div class="refs"><a href="https://doi.org/10.3390/bioengineering10050525">Cho et al. · Table 2 · CC BY 4.0</a><a data-study="bladder-factor">All 15 values and controls</a></div>
+</div>
+<div class="bf-lab">
+<fieldset id="bf-pair"><legend>Compare two nominal volumes in mL</legend>
+<label><input type="radio" name="bf-pair" value="0,1">50 → 150</label>
+<label><input type="radio" name="bf-pair" value="0,2">50 → 300</label>
+<label><input type="radio" name="bf-pair" value="1,2" checked>150 → 300</label>
+</fieldset>
+<fieldset id="bf-chart"><legend>Choose a row to move the reference mark</legend>
+<div id="bf-rows"></div></fieldset>
+<p class="bf-key">Dots show the larger estimate divided by the smaller one. The scale expands to show each pair’s spread.</p>
+<div id="bf-readout" role="status" aria-atomic="true">
+<div id="bf-equation"></div><p id="bf-comparison"></p>
+</div></div></section>
 <div class="ur-entry"><div class="ur-stat">Proposed task</div><div><h3>Which view is on screen?</h3>
 <p>Distinguish operative and cystoscopic views, then test whether a reader can identify a previously visible landmark after a camera change. A different view can make the original target impossible to see.</p>
 <p class="sp-rights">Video task · No verified cohort with paired view labels and a reuse grant for this test</p>

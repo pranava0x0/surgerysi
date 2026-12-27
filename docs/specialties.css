@@ -461,3 +461,33 @@
 #vl-score{font:500 clamp(24px,2.3vw,36px)/1.18 var(--serif)}
 #vl-text{font-size:15px;padding-left:24px}
 .vl-lab summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600;color:#154e9d}
+
+/* BF1 · Within-row volume ratios and a movable reference. */
+#bf-title{font:500 clamp(32px,3.6vw,47px)/1.08 var(--serif);margin:12px 0}
+.bf-lab{padding:clamp(12px,2vw,26px);background:#f6eaf0;border-radius:4px 28px 4px 4px;color:#46203c}
+.bf-lab fieldset{min-width:0;margin:0;border:none;padding:0}
+.bf-lab legend{padding:0;margin:0 0 10px;line-height:1.4;font-size:16px;font-weight:650}
+.bf-lab label{cursor:pointer;min-height:44px;font-size:16px;line-height:1.25}
+.bf-lab input{accent-color:#78214e;margin:0 7px 0 0;width:17px;height:17px;flex-shrink:0}
+.bf-lab label:focus-within{outline:3px solid #76204c;outline-offset:2px;scroll-margin-top:115px}
+#bf-pair{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+#bf-pair label{display:flex;align-items:center;padding:6px 12px;border:1px solid #874365;border-radius:25px}
+#bf-pair label:has(:checked){background:white;border-color:#742150;box-shadow:inset 0 0 0 1px #742150}
+#bf-rows label{display:grid;grid-template-columns:155px minmax(0,1fr) 79px;align-items:stretch;gap:8px;padding:0 8px}
+#bf-rows label:has(:checked){background:white;color:#701645;border-radius:4px}
+#bf-rows span,#bf-rows b{display:flex;align-items:center}
+#bf-rows b{justify-content:end;font-size:16px;font-variant-numeric:tabular-nums}
+#bf-rows i{display:block;position:relative;background:linear-gradient(#92728a,#92728a) left center/100% 1px no-repeat}
+#bf-rows i:before,#bf-rows i:after{content:"";position:absolute;transform:translateX(-50%)}
+#bf-rows i:before{height:100%;width:2px;left:var(--reference);background:#76204c}
+#bf-rows i:after{height:12px;width:12px;border-radius:50%;top:calc(50% - 6px);left:var(--point);background:#056663}
+#bf-rows label:has(:checked) i:after{background:#76204c;border-radius:1px}
+.bf-lab .bf-key,#bf-comparison{font-size:15px;line-height:1.46;margin:14px 0}
+#bf-readout{background:#fff;border-left:4px solid #76204c;padding:14px}
+#bf-equation{font:500 clamp(21px,2.4vw,32px)/1.2 var(--serif);color:#681543}
+#bf-comparison{margin-bottom:0}
+@media(max-width:600px){
+  #bf-rows label{grid-template-columns:minmax(0,1fr) 77px;gap:0 5px;padding:6px}
+  #bf-rows i{grid-column:1/-1;grid-row:2;height:23px}
+  #bf-rows span{font-size:15px}
+}
