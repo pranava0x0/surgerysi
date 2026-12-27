@@ -1,0 +1,2221 @@
+{
+  "calibration": {
+    "controls": {},
+    "gates": {
+      "blind": false,
+      "consistency": true,
+      "learned": true,
+      "paired": false,
+      "shuffled": false
+    },
+    "paired": {
+      "consistency-blind": {
+        "delay": [
+          -0.025,
+          -0.05,
+          -0.00625
+        ],
+        "valid": [
+          0.8625,
+          0.80625,
+          0.9125
+        ]
+      },
+      "consistency-paired": {
+        "delay": [
+          -0.025,
+          -0.05,
+          -0.00625
+        ],
+        "valid": [
+          0.675,
+          0.6,
+          0.74375
+        ]
+      },
+      "learned-consistency": {
+        "delay": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "valid": [
+          0.0125,
+          -0.043750000000000004,
+          0.06875
+        ]
+      }
+    },
+    "policies": {
+      "blind": {
+        "delay": {
+          "calls": 4,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.25294689176951946,
+          "n": 160,
+          "risk": 1.0,
+          "withheld": 156,
+          "wrong": 4
+        },
+        "outside": {
+          "boundary": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.304233064437053,
+            "n": 76,
+            "risk": null,
+            "withheld": 76,
+            "wrong": 0
+          },
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": -0.5675695903994324,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "partial": {
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.019605145097290944,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "unrelated": {
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": -0.0633889862469021,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "valid": {
+          "boundary": {
+            "calls": 3,
+            "exact": 3,
+            "forced": 69,
+            "median": 0.2180737281696583,
+            "n": 69,
+            "risk": 0.0,
+            "withheld": 66,
+            "wrong": 0
+          },
+          "calls": 4,
+          "exact": 4,
+          "forced": 160,
+          "median": 0.25294689176951946,
+          "n": 160,
+          "risk": 0.0,
+          "withheld": 156,
+          "wrong": 0
+        }
+      },
+      "consistency": {
+        "delay": {
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": -0.573242953033977,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "outside": {
+          "boundary": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.26248812773258434,
+            "n": 76,
+            "risk": null,
+            "withheld": 76,
+            "wrong": 0
+          },
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": -0.48849414647918765,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "partial": {
+          "calls": 4,
+          "exact": 0,
+          "forced": 0,
+          "median": -0.036315791289672855,
+          "n": 160,
+          "risk": 1.0,
+          "withheld": 156,
+          "wrong": 4
+        },
+        "unrelated": {
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": -0.1138441364975774,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "valid": {
+          "boundary": {
+            "calls": 60,
+            "exact": 60,
+            "forced": 69,
+            "median": 0.1895533788253636,
+            "n": 69,
+            "risk": 0.0,
+            "withheld": 9,
+            "wrong": 0
+          },
+          "calls": 142,
+          "exact": 142,
+          "forced": 160,
+          "median": 0.21215928640408555,
+          "n": 160,
+          "risk": 0.0,
+          "withheld": 18,
+          "wrong": 0
+        }
+      },
+      "learned": {
+        "delay": {
+          "brier": 0.0024034297002663257,
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.039503813748967456,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "outside": {
+          "boundary": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.11534392832224294,
+            "n": 76,
+            "risk": null,
+            "withheld": 76,
+            "wrong": 0
+          },
+          "brier": 0.054619466182407074,
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.011533209517065827,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "partial": {
+          "brier": 0.007056874944458729,
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.03931663806462655,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "unrelated": {
+          "brier": 0.0007229276721465557,
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.007277367661333106,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "valid": {
+          "boundary": {
+            "calls": 61,
+            "exact": 61,
+            "forced": 69,
+            "median": 0.9691603684041756,
+            "n": 69,
+            "risk": 0.0,
+            "withheld": 8,
+            "wrong": 0
+          },
+          "brier": 0.0017714500185502767,
+          "calls": 144,
+          "exact": 144,
+          "forced": 160,
+          "median": 0.9691489975028291,
+          "n": 160,
+          "risk": 0.0,
+          "withheld": 16,
+          "wrong": 0
+        }
+      },
+      "paired": {
+        "delay": {
+          "calls": 4,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.1467747923143614,
+          "n": 160,
+          "risk": 1.0,
+          "withheld": 156,
+          "wrong": 4
+        },
+        "outside": {
+          "boundary": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.26248812773258434,
+            "n": 76,
+            "risk": null,
+            "withheld": 76,
+            "wrong": 0
+          },
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": -0.48849414647918765,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "partial": {
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.004920717727231851,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "unrelated": {
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": -0.04853601391161361,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "valid": {
+          "boundary": {
+            "calls": 13,
+            "exact": 13,
+            "forced": 69,
+            "median": 0.1895533788253636,
+            "n": 69,
+            "risk": 0.0,
+            "withheld": 56,
+            "wrong": 0
+          },
+          "calls": 34,
+          "exact": 34,
+          "forced": 160,
+          "median": 0.21215928640408555,
+          "n": 160,
+          "risk": 0.0,
+          "withheld": 126,
+          "wrong": 0
+        }
+      },
+      "shuffled": {
+        "delay": {
+          "brier": 0.22478705988018985,
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.4716808934307206,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "outside": {
+          "boundary": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5126735091706778,
+            "n": 76,
+            "risk": null,
+            "withheld": 76,
+            "wrong": 0
+          },
+          "brier": 0.29060752922531813,
+          "calls": 4,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.5311342531495227,
+          "n": 160,
+          "risk": 1.0,
+          "withheld": 156,
+          "wrong": 4
+        },
+        "partial": {
+          "brier": 0.19587308341583382,
+          "calls": 0,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.43580160462809286,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "unrelated": {
+          "brier": 0.30838276330560255,
+          "calls": 4,
+          "exact": 0,
+          "forced": 0,
+          "median": 0.5567039594723449,
+          "n": 160,
+          "risk": 1.0,
+          "withheld": 156,
+          "wrong": 4
+        },
+        "valid": {
+          "boundary": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 69,
+            "median": 0.4757525885747947,
+            "n": 69,
+            "risk": null,
+            "withheld": 69,
+            "wrong": 0
+          },
+          "brier": 0.27441177003095557,
+          "calls": 0,
+          "exact": 0,
+          "forced": 160,
+          "median": 0.4757327891103903,
+          "n": 160,
+          "risk": null,
+          "withheld": 160,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "cuts": {
+    "blind": 0.5440444050833075,
+    "consistency": 0.10437173819120894,
+    "learned": 0.94083164752406,
+    "paired": 0.32362078471319294,
+    "shuffled": 0.6076456838169343
+  },
+  "dependencies": {
+    "ring-weights.js": "e103cb566d21d2cd442780998a49ae11145d656fe3afae301268867713f65c5f",
+    "ring_pose.py": "a31a12406ff89b41c44ddc14fadc275932ee23076ac694816bc45582b7fa6e56",
+    "ring_reject.py": "0c4571042073c290987ac6fa53edb0adf6751621c8f326672ca8eb28cd27a1ea"
+  },
+  "features": [
+    "peak",
+    "weaker",
+    "spatial_lead",
+    "pose_gap",
+    "motion_mean",
+    "motion_min",
+    "time_lead",
+    "ring_lead",
+    "joint_spread"
+  ],
+  "hashes": {
+    "cal/base/delay": "805a686a7e7b66c42140ba7b28cf8227ff9912306ae2d9030becd35c90a90e62",
+    "cal/base/outside": "9ce7b0562bdd6b47747106eadac2445fdeb504a76ca5cd99819ddf6fabeca563",
+    "cal/base/partial": "8e7eddccf44545bd2f13d2c833ca27f53d7d941c86e7df111334a97fac937dd6",
+    "cal/base/unrelated": "3387cec2e6543999a8aae35bfedb76c345ce4fb9a1a0ea0ae7746a75679e4446",
+    "cal/base/valid": "b9a9252c541d97c9ff17030b777d8168d9214ed04fb29b4378a8068e0fcda4d6",
+    "fit/base/delay": "4a3929814d5e9b62014d8e98217f04bf887a122b5c40157c5cde8b2842c44bbf",
+    "fit/base/outside": "907d8fff5b738ae71bb514d4c92ce3e6415393ad4352ab7f80f42e523b9f7bf8",
+    "fit/base/partial": "0e85f15a8a6650945f997a23b257cc2efbd3309d46ec25756aa23fd68d135fe7",
+    "fit/base/unrelated": "0d28c1830d1dcef9e66068938bcae40af1ba0365fe63fd1ef887d7de9c0491cf",
+    "fit/base/valid": "1759abb5f643d82302152b6b3c81afec881333baf6ed046d4120469f78d0ef00",
+    "test/base/delay": "1700d452a0124a3150833dc7375c33c23f979a2f613717af113074538535aace",
+    "test/base/joint": "60fb5256e37bcc457f3597e497cd83cfa079d633aa98d9278af147ae00dab130",
+    "test/base/outside": "0ac4a2cf80968e127c2ef520367ab067b8b3852afbadb902bba9071a1abf556f",
+    "test/base/partial": "315c5d736f76ef591563011a220a4c97b1c5dddfbe99ecac34c02700a4e067e4",
+    "test/base/still": "8028902d3719b96f91085019392ef9fd7689a21b3f1a34a12559446f23d0ad92",
+    "test/base/unrelated": "e6e1c1d86e0221d32dbc2f239cefb7484ae13854b31383506ce1dc7b94ce71cb",
+    "test/base/valid": "1d788e04e47a724060c8bf89f2132a5d494d88de751f4d8583d167c66153fddb",
+    "test/stale/delay": "751cb6cb73035103670e00b9be321702aabdefdd009fbdd7d2a4262baeaa4268",
+    "test/stale/joint": "a9457f71b04d13f4068de6d4e4f2fdab048be9f981300dbaa2c29997595b5e23",
+    "test/stale/outside": "b507a2c77eb88e629e0bac6a0a4270e207b732bdf7ee09e874bdf9fed536b8fd",
+    "test/stale/partial": "8f7df98bc160bf672f8456a58e866e1b6c401f8f492bd219ff45dfc2df18c1f3",
+    "test/stale/still": "bd00a5fb4d4aeff6d94c16449a463b87b23daf4dad800b1326696906dbe48973",
+    "test/stale/unrelated": "74c76f539778b93ab7b6dfd0f98cfc04bd156b5251d884aeae560c29a341b86a",
+    "test/stale/valid": "c8a1337fb16be45d1704a25f0496e41312a5d09e15bfec220246446ce2f75aa0",
+    "test/updated/delay": "751cb6cb73035103670e00b9be321702aabdefdd009fbdd7d2a4262baeaa4268",
+    "test/updated/joint": "a9457f71b04d13f4068de6d4e4f2fdab048be9f981300dbaa2c29997595b5e23",
+    "test/updated/outside": "b507a2c77eb88e629e0bac6a0a4270e207b732bdf7ee09e874bdf9fed536b8fd",
+    "test/updated/partial": "8f7df98bc160bf672f8456a58e866e1b6c401f8f492bd219ff45dfc2df18c1f3",
+    "test/updated/still": "bd00a5fb4d4aeff6d94c16449a463b87b23daf4dad800b1326696906dbe48973",
+    "test/updated/unrelated": "74c76f539778b93ab7b6dfd0f98cfc04bd156b5251d884aeae560c29a341b86a",
+    "test/updated/valid": "c8a1337fb16be45d1704a25f0496e41312a5d09e15bfec220246446ce2f75aa0"
+  },
+  "mean": [
+    0.49795458791523073,
+    0.3960126062293004,
+    -0.009615207970684683,
+    0.060848460022786766,
+    0.343612181802614,
+    0.25588006490598525,
+    0.05273948743972606,
+    -0.03522169739684202,
+    0.14261134530604427
+  ],
+  "numpy": "2.3.5",
+  "plan": "b1c952016daa3cf38669fcd2e3deb08d134e8aa38ffb177194df8f8eb3780931",
+  "primary": false,
+  "python": "3.12.16",
+  "quantiles": {
+    "blind": {
+      "delay": 0.5440444050833075,
+      "outside": -0.15799600600082284,
+      "partial": 0.17830331746330633,
+      "unrelated": 0.0983062897440034,
+      "valid": 0.11730961487980088
+    },
+    "consistency": {
+      "delay": -0.4443518053458528,
+      "outside": -0.1041467023283868,
+      "partial": 0.10437173819120894,
+      "unrelated": 0.04521012597035381,
+      "valid": 0.10209506916589013
+    },
+    "learned": {
+      "delay": 0.08931981828236338,
+      "outside": 0.7133518959335751,
+      "partial": 0.24625743941622683,
+      "unrelated": 0.060448822054973234,
+      "valid": 0.94083164752406
+    },
+    "paired": {
+      "delay": 0.32362078471319294,
+      "outside": -0.1041467023283868,
+      "partial": 0.13976655337729962,
+      "unrelated": 0.07760966695238604,
+      "valid": 0.10209506916589013
+    },
+    "shuffled": {
+      "delay": 0.5044885448447465,
+      "outside": 0.6076456838169343,
+      "partial": 0.5037668898348296,
+      "unrelated": 0.6047643501471588,
+      "valid": 0.45868146241810676
+    }
+  },
+  "script": "81de29769752bcfb12dad92d81a7d0f64005c2e46ce3c0537b07b6795450eb28",
+  "sd": [
+    0.20906981760785226,
+    0.2948157133449007,
+    0.0839577982345651,
+    0.058976453583081165,
+    0.18888457291621902,
+    0.2384929623017872,
+    0.20574342086963004,
+    0.22756991371610025,
+    0.04354166968989354
+  ],
+  "test": {
+    "base": {
+      "controls": {
+        "blind": {
+          "joint_changes": 0,
+          "still_delay_calls": 103,
+          "valid_accepted_delay_rejected": 0
+        },
+        "consistency": {
+          "joint_changes": 0,
+          "still_delay_calls": 0,
+          "valid_accepted_delay_rejected": 239
+        },
+        "learned": {
+          "joint_changes": 0,
+          "still_delay_calls": 0,
+          "valid_accepted_delay_rejected": 235
+        },
+        "paired": {
+          "joint_changes": 0,
+          "still_delay_calls": 130,
+          "valid_accepted_delay_rejected": 7
+        },
+        "shuffled": {
+          "joint_changes": 0,
+          "still_delay_calls": 174,
+          "valid_accepted_delay_rejected": 0
+        }
+      },
+      "gates": {
+        "blind": false,
+        "consistency": false,
+        "learned": true,
+        "paired": false,
+        "shuffled": false
+      },
+      "paired": {
+        "consistency-blind": {
+          "delay": [
+            -0.49583333333333335,
+            -0.5083333333333333,
+            -0.48322916666666627
+          ],
+          "valid": [
+            0.5,
+            0.48333333333333334,
+            0.5166666666666667
+          ]
+        },
+        "consistency-paired": {
+          "delay": [
+            -0.49166666666666664,
+            -0.5,
+            -0.4791666666666667
+          ],
+          "valid": [
+            0.475,
+            0.45416666666666666,
+            0.49166666666666664
+          ]
+        },
+        "learned-consistency": {
+          "delay": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "valid": [
+            -0.016666666666666666,
+            -0.0375,
+            0.0
+          ]
+        }
+      },
+      "policies": {
+        "blind": {
+          "delay": {
+            "calls": 119,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5362542215747026,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 121,
+            "wrong": 119
+          },
+          "joint": {
+            "calls": 119,
+            "exact": 119,
+            "forced": 240,
+            "median": 0.5362542215747026,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 121,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": -0.45756917694776744,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.9731858297606475,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.01885936847161468,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "calls": 103,
+            "exact": 103,
+            "forced": 238,
+            "median": 0.39061191272076057,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 137,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.04501991977823605,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 58,
+              "exact": 58,
+              "forced": 113,
+              "median": 0.6685788014140286,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 55,
+              "wrong": 0
+            },
+            "calls": 119,
+            "exact": 119,
+            "forced": 240,
+            "median": 0.5362542215747026,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 121,
+            "wrong": 0
+          }
+        },
+        "consistency": {
+          "delay": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.6049138513035599,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "calls": 239,
+            "exact": 239,
+            "forced": 240,
+            "median": 0.40319987646993616,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 1,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": -0.36201251726489225,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.8499800886408533,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "calls": 13,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.04963227011070896,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 227,
+            "wrong": 13
+          },
+          "still": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 238,
+            "median": -6.212279628615467e-10,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 2,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.14708266510836918,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 238,
+            "wrong": 2
+          },
+          "valid": {
+            "boundary": {
+              "calls": 112,
+              "exact": 112,
+              "forced": 113,
+              "median": 0.4612648929167218,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 1,
+              "wrong": 0
+            },
+            "calls": 239,
+            "exact": 239,
+            "forced": 240,
+            "median": 0.40319987646993605,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 1,
+            "wrong": 0
+          }
+        },
+        "learned": {
+          "delay": {
+            "brier": 0.006302457823557059,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.06066734189977535,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "brier": 0.0005402062017747625,
+            "calls": 235,
+            "exact": 235,
+            "forced": 240,
+            "median": 0.9862557943800905,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 5,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": 0.024112105573879605,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "brier": 0.010546717051365848,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.0007390254248818565,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "brier": 0.014034263727900809,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.03762351830246727,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "brier": 0.6388837212194258,
+            "calls": 0,
+            "exact": 0,
+            "forced": 238,
+            "median": 0.17297744067414778,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "unrelated": {
+            "brier": 0.000429047926899997,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.005011147029244798,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 111,
+              "exact": 111,
+              "forced": 113,
+              "median": 0.98463157852914,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 2,
+              "wrong": 0
+            },
+            "brier": 0.0005402062017747622,
+            "calls": 235,
+            "exact": 235,
+            "forced": 240,
+            "median": 0.9862557943800905,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 5,
+            "wrong": 0
+          }
+        },
+        "paired": {
+          "delay": {
+            "calls": 118,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.31156840382238515,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 122,
+            "wrong": 118
+          },
+          "joint": {
+            "calls": 125,
+            "exact": 125,
+            "forced": 240,
+            "median": 0.43899985595435087,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 115,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": -0.36201251726489225,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.8499800886408533,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.0037583645844255133,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "calls": 130,
+            "exact": 130,
+            "forced": 238,
+            "median": 0.3906119127207608,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 110,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.04983170613752458,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 60,
+              "exact": 60,
+              "forced": 113,
+              "median": 0.6466452073370803,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 53,
+              "wrong": 0
+            },
+            "calls": 125,
+            "exact": 125,
+            "forced": 240,
+            "median": 0.43899985595435087,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 115,
+            "wrong": 0
+          }
+        },
+        "shuffled": {
+          "delay": {
+            "brier": 0.20006353173793118,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.44797939248742946,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "brier": 0.30837405489370795,
+            "calls": 0,
+            "exact": 0,
+            "forced": 240,
+            "median": 0.446167362106649,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": 0.5204775529784523,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "brier": 0.30664318919109873,
+            "calls": 42,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5450021970363512,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 198,
+            "wrong": 42
+          },
+          "partial": {
+            "brier": 0.1739532485703411,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.4176966013177563,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "brier": 0.14346639132634476,
+            "calls": 174,
+            "exact": 172,
+            "forced": 238,
+            "median": 0.6251242578972271,
+            "n": 240,
+            "risk": 0.011494252873563218,
+            "withheld": 66,
+            "wrong": 2
+          },
+          "unrelated": {
+            "brier": 0.30938936535214717,
+            "calls": 2,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5544214488389234,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 238,
+            "wrong": 2
+          },
+          "valid": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 113,
+              "median": 0.4413098483471524,
+              "n": 113,
+              "risk": null,
+              "withheld": 113,
+              "wrong": 0
+            },
+            "brier": 0.30837405489370795,
+            "calls": 0,
+            "exact": 0,
+            "forced": 240,
+            "median": 0.446167362106649,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "stale": {
+      "controls": {
+        "blind": {
+          "joint_changes": 0,
+          "still_delay_calls": 0,
+          "valid_accepted_delay_rejected": 0
+        },
+        "consistency": {
+          "joint_changes": 0,
+          "still_delay_calls": 0,
+          "valid_accepted_delay_rejected": 81
+        },
+        "learned": {
+          "joint_changes": 0,
+          "still_delay_calls": 0,
+          "valid_accepted_delay_rejected": 0
+        },
+        "paired": {
+          "joint_changes": 0,
+          "still_delay_calls": 5,
+          "valid_accepted_delay_rejected": 2
+        },
+        "shuffled": {
+          "joint_changes": 0,
+          "still_delay_calls": 48,
+          "valid_accepted_delay_rejected": 0
+        }
+      },
+      "gates": {
+        "blind": false,
+        "consistency": false,
+        "learned": false,
+        "paired": false,
+        "shuffled": false
+      },
+      "paired": {
+        "consistency-blind": {
+          "delay": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "valid": [
+            0.3375,
+            0.2875,
+            0.3875
+          ]
+        },
+        "consistency-paired": {
+          "delay": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "valid": [
+            0.32916666666666666,
+            0.2791666666666667,
+            0.3791666666666667
+          ]
+        },
+        "learned-consistency": {
+          "delay": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "valid": [
+            -0.3375,
+            -0.3875,
+            -0.2875
+          ]
+        }
+      },
+      "policies": {
+        "blind": {
+          "delay": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.1250069076253747,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 192,
+            "median": 0.1250069076253747,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": -0.24828558075415463,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.34758289391042435,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.01660118170738148,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 158,
+            "median": 0.09062144316641424,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.05408543086271156,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 98,
+              "median": 0.1390591590039978,
+              "n": 113,
+              "risk": null,
+              "withheld": 113,
+              "wrong": 0
+            },
+            "calls": 0,
+            "exact": 0,
+            "forced": 192,
+            "median": 0.1250069076253747,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          }
+        },
+        "consistency": {
+          "delay": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.16059786666755294,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "calls": 83,
+            "exact": 81,
+            "forced": 197,
+            "median": 0.07381384187908799,
+            "n": 240,
+            "risk": 0.024096385542168676,
+            "withheld": 157,
+            "wrong": 2
+          },
+          "outside": {
+            "boundary": {
+              "calls": 1,
+              "exact": 0,
+              "forced": 0,
+              "median": -0.19157197854738106,
+              "n": 131,
+              "risk": 1.0,
+              "withheld": 130,
+              "wrong": 1
+            },
+            "calls": 1,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.2681123414810014,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 239,
+            "wrong": 1
+          },
+          "partial": {
+            "calls": 1,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.025453048244534093,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 239,
+            "wrong": 1
+          },
+          "still": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 158,
+            "median": -4.4373425918681914e-10,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.07595068695183937,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 34,
+              "exact": 34,
+              "forced": 97,
+              "median": 0.06647810936470155,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 79,
+              "wrong": 0
+            },
+            "calls": 83,
+            "exact": 81,
+            "forced": 197,
+            "median": 0.073813841879088,
+            "n": 240,
+            "risk": 0.024096385542168676,
+            "withheld": 157,
+            "wrong": 2
+          }
+        },
+        "learned": {
+          "delay": {
+            "brier": 0.0007376554627025673,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.017005231570595206,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "brier": 0.6313856520219073,
+            "calls": 0,
+            "exact": 0,
+            "forced": 197,
+            "median": 0.10799393325615386,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": 0.00717303613243557,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "brier": 0.00022143501335845906,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.0037698200861926395,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "brier": 0.000632596881936051,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.01601545657751713,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "brier": 0.6225661260795092,
+            "calls": 0,
+            "exact": 0,
+            "forced": 158,
+            "median": 0.024264561142548158,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "unrelated": {
+            "brier": 0.0002816954311006657,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.008660797500391886,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 97,
+              "median": 0.09171338292985551,
+              "n": 113,
+              "risk": null,
+              "withheld": 113,
+              "wrong": 0
+            },
+            "brier": 0.6313856520219073,
+            "calls": 0,
+            "exact": 0,
+            "forced": 197,
+            "median": 0.10799393325615385,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          }
+        },
+        "paired": {
+          "delay": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.08566693550007431,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "calls": 2,
+            "exact": 2,
+            "forced": 197,
+            "median": 0.11595312106022526,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 238,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": -0.19157197854738106,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.2681123414810014,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.007459530906944178,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "calls": 5,
+            "exact": 5,
+            "forced": 158,
+            "median": 0.09062144316641435,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 235,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.03226283670501348,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 1,
+              "exact": 1,
+              "forced": 97,
+              "median": 0.11147217585845315,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 112,
+              "wrong": 0
+            },
+            "calls": 2,
+            "exact": 2,
+            "forced": 197,
+            "median": 0.1159531210602252,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 238,
+            "wrong": 0
+          }
+        },
+        "shuffled": {
+          "delay": {
+            "brier": 0.2800577974594901,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5291987215477996,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "brier": 0.23841145534800604,
+            "calls": 0,
+            "exact": 0,
+            "forced": 197,
+            "median": 0.5240049697247067,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": 0.5467476218096612,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "brier": 0.31352549600159807,
+            "calls": 1,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5576405671945559,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 239,
+            "wrong": 1
+          },
+          "partial": {
+            "brier": 0.28411290415445756,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5306645353889777,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "brier": 0.23053447221422255,
+            "calls": 48,
+            "exact": 27,
+            "forced": 158,
+            "median": 0.5980574298142043,
+            "n": 240,
+            "risk": 0.4375,
+            "withheld": 192,
+            "wrong": 21
+          },
+          "unrelated": {
+            "brier": 0.31113359018310444,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5587491432927592,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 97,
+              "median": 0.5242636854225744,
+              "n": 113,
+              "risk": null,
+              "withheld": 113,
+              "wrong": 0
+            },
+            "brier": 0.23841145534800604,
+            "calls": 0,
+            "exact": 0,
+            "forced": 197,
+            "median": 0.5240049697247067,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "updated": {
+      "controls": {
+        "blind": {
+          "joint_changes": 0,
+          "still_delay_calls": 119,
+          "valid_accepted_delay_rejected": 0
+        },
+        "consistency": {
+          "joint_changes": 0,
+          "still_delay_calls": 0,
+          "valid_accepted_delay_rejected": 240
+        },
+        "learned": {
+          "joint_changes": 0,
+          "still_delay_calls": 0,
+          "valid_accepted_delay_rejected": 240
+        },
+        "paired": {
+          "joint_changes": 0,
+          "still_delay_calls": 148,
+          "valid_accepted_delay_rejected": 29
+        },
+        "shuffled": {
+          "joint_changes": 0,
+          "still_delay_calls": 182,
+          "valid_accepted_delay_rejected": 0
+        }
+      },
+      "gates": {
+        "blind": false,
+        "consistency": false,
+        "learned": true,
+        "paired": false,
+        "shuffled": false
+      },
+      "paired": {
+        "consistency-blind": {
+          "delay": [
+            -0.5041666666666667,
+            -0.5125,
+            -0.5
+          ],
+          "valid": [
+            0.49583333333333335,
+            0.4875,
+            0.5
+          ]
+        },
+        "consistency-paired": {
+          "delay": [
+            -0.5125,
+            -0.5291666666666667,
+            -0.5
+          ],
+          "valid": [
+            0.36666666666666664,
+            0.325,
+            0.4041666666666667
+          ]
+        },
+        "learned-consistency": {
+          "delay": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "valid": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "policies": {
+        "blind": {
+          "delay": {
+            "calls": 121,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5742052749242734,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 119,
+            "wrong": 121
+          },
+          "joint": {
+            "calls": 121,
+            "exact": 121,
+            "forced": 240,
+            "median": 0.5742052749242734,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 119,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": -0.49224560175017285,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -1.0388144388475027,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.017631180477879704,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "calls": 119,
+            "exact": 119,
+            "forced": 240,
+            "median": 0.5133580373582676,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 121,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.04179333135918034,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 59,
+              "exact": 59,
+              "forced": 113,
+              "median": 0.7571047345617372,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 54,
+              "wrong": 0
+            },
+            "calls": 121,
+            "exact": 121,
+            "forced": 240,
+            "median": 0.5742052749242734,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 119,
+            "wrong": 0
+          }
+        },
+        "consistency": {
+          "delay": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.7906645568616879,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "calls": 240,
+            "exact": 240,
+            "forced": 240,
+            "median": 0.5670750866892479,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": -0.4053775883181041,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.97138599863419,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "calls": 16,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.05036884742387257,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 224,
+            "wrong": 16
+          },
+          "still": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 240,
+            "median": -5.435744675038533e-10,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 2,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.1589231156926975,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 238,
+            "wrong": 2
+          },
+          "valid": {
+            "boundary": {
+              "calls": 113,
+              "exact": 113,
+              "forced": 113,
+              "median": 0.7008119997278535,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 0,
+              "wrong": 0
+            },
+            "calls": 240,
+            "exact": 240,
+            "forced": 240,
+            "median": 0.5670750866892483,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "learned": {
+          "delay": {
+            "brier": 0.009160783426798495,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.07183264508787762,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "brier": 3.866817644460909e-06,
+            "calls": 240,
+            "exact": 240,
+            "forced": 240,
+            "median": 0.9986948574745635,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": 0.06999327043714977,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "brier": 0.04223626378894105,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.0008047090753612274,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "brier": 0.03299032723076232,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.05363396447748833,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "brier": 0.46918079540229984,
+            "calls": 0,
+            "exact": 0,
+            "forced": 240,
+            "median": 0.3001163272397927,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "unrelated": {
+            "brier": 0.0004832437435393737,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.004047303253758443,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 113,
+              "exact": 113,
+              "forced": 113,
+              "median": 0.9986770894240333,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 0,
+              "wrong": 0
+            },
+            "brier": 3.8668176444609e-06,
+            "calls": 240,
+            "exact": 240,
+            "forced": 240,
+            "median": 0.9986948574745635,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "paired": {
+          "delay": {
+            "calls": 123,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.4485932531898713,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 117,
+            "wrong": 123
+          },
+          "joint": {
+            "calls": 152,
+            "exact": 152,
+            "forced": 240,
+            "median": 0.5690278218202665,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 88,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": -0.4053775883181041,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.97138599863419,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "partial": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.00378949227533376,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "calls": 148,
+            "exact": 148,
+            "forced": 240,
+            "median": 0.5133580373582678,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 92,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": -0.0491306646316354,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "valid": {
+            "boundary": {
+              "calls": 73,
+              "exact": 73,
+              "forced": 113,
+              "median": 0.7901740622926994,
+              "n": 113,
+              "risk": 0.0,
+              "withheld": 40,
+              "wrong": 0
+            },
+            "calls": 152,
+            "exact": 152,
+            "forced": 240,
+            "median": 0.5690278218202669,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 88,
+            "wrong": 0
+          }
+        },
+        "shuffled": {
+          "delay": {
+            "brier": 0.170004444896463,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.41277839594616694,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "joint": {
+            "brier": 0.3480785968110963,
+            "calls": 0,
+            "exact": 0,
+            "forced": 240,
+            "median": 0.41573377492354424,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "outside": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 0,
+              "median": 0.5006719953993802,
+              "n": 131,
+              "risk": null,
+              "withheld": 131,
+              "wrong": 0
+            },
+            "brier": 0.29106224038288436,
+            "calls": 33,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5306278532336635,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 207,
+            "wrong": 33
+          },
+          "partial": {
+            "brier": 0.1425281040873375,
+            "calls": 0,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.3768936149660773,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          },
+          "still": {
+            "brier": 0.13558435595370646,
+            "calls": 182,
+            "exact": 182,
+            "forced": 240,
+            "median": 0.6373240586427344,
+            "n": 240,
+            "risk": 0.0,
+            "withheld": 58,
+            "wrong": 0
+          },
+          "unrelated": {
+            "brier": 0.304380385723679,
+            "calls": 3,
+            "exact": 0,
+            "forced": 0,
+            "median": 0.5507972224080975,
+            "n": 240,
+            "risk": 1.0,
+            "withheld": 237,
+            "wrong": 3
+          },
+          "valid": {
+            "boundary": {
+              "calls": 0,
+              "exact": 0,
+              "forced": 113,
+              "median": 0.400603851421384,
+              "n": 113,
+              "risk": null,
+              "withheld": 113,
+              "wrong": 0
+            },
+            "brier": 0.34807859681109626,
+            "calls": 0,
+            "exact": 0,
+            "forced": 240,
+            "median": 0.41573377492354424,
+            "n": 240,
+            "risk": null,
+            "withheld": 240,
+            "wrong": 0
+          }
+        }
+      }
+    }
+  },
+  "unique_base_movies": 3936,
+  "weights": {
+    "learned": [
+      0.6069430713662286,
+      0.8803763199845406,
+      1.8551836631497776,
+      -1.0987844172781882,
+      0.4642382977272328,
+      0.6406820972960541,
+      0.8894872275523289,
+      0.8538529230551963,
+      -0.45309686986097475,
+      -2.6845286991177084
+    ],
+    "shuffled": [
+      -0.06506760114507276,
+      0.1250196202235464,
+      -0.07216121581576479,
+      -0.001402150200221294,
+      -0.33157332825160823,
+      0.09018800943215327,
+      0.022553589574279092,
+      0.12625196080433188,
+      0.06926215250668193,
+      -0.020336060861137116
+    ]
+  }
+}

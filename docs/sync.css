@@ -1,0 +1,18 @@
+.rs-panel{max-width:680px;padding:16px 20px;border-radius:18px;background:linear-gradient(115deg,#163b50,#0a1831 82%);color:#f5faff;font-size:16px}
+.rs-toggle{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-radius:11px;background:#08182e;padding:4px}
+#rs-study .rs-toggle button{font-size:15px;border-radius:8px;color:#e3f1ff;transition:none}
+#rs-study .rs-toggle button[aria-pressed=true]{color:#0d273c;background:#95f7e9}
+.rs-strip{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px 14px;margin:14px 0 10px;color:#9efced;font-weight:630}
+.rs-strip div:last-of-type{color:#ffd39e}
+.rs-strip canvas{width:100%;height:auto}
+#rs-status{font-variant-numeric:tabular-nums}
+#rs-note{line-height:1.4;padding:8px 0 12px;color:#d9e9ff}
+#rs-answers div{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 19% 30%;border-top:1px solid #476078;padding:6px 0}
+#rs-answers b,#rs-answers span+span{text-align:right}
+#rs-answers b{color:#ffce94}
+#rs-answers b[data-call=true]{color:#8affeb}
+@media(max-width:520px){
+ .rs-panel{font-size:14px;padding:10px}
+ .rs-strip{gap:4px 6px;font-size:13px}
+ #rs-study .rs-toggle button{font-size:14px}
+}
