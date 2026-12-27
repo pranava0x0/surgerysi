@@ -56,6 +56,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [RA1 reverse-airflow study](reports/reverse-airflow.md) compares two signals on a physical thoracic drainage bench. Switch between equal weighting by mechanism and by manufacturer in [Thoracic VATS](https://pranava0x0.github.io/surgerysi/#cardiothoracic/thorax) to see the comparison reverse.
 
+[BT1 bronchoscopy study](reports/bronchoscopy-transfer.md) compares tracker selection rules across seven numbered lung phantom series. Toggle hindsight in [Thoracic VATS](https://pranava0x0.github.io/surgerysi/#cardiothoracic/thorax) to see how access to scoring answers changes the average error. Only aggregate results are published. Full replay reads the pinned upstream summary in memory.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)

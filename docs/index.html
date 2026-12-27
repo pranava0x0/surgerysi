@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=12"></script>
-<link rel="stylesheet" href="specialties.css?v=24">
-<script defer src="specialties.js?v=14"></script>
+<link rel="stylesheet" href="specialties.css?v=26">
+<script defer src="specialties.js?v=16"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -243,6 +243,30 @@
 <p><b>In the synthetic grid</b>, the published five-frame rule gave different credit to <b>25 of 42</b> mirrored pairs. It gave a perfect frame score to <b>10 of 90</b> traces that skipped B.</p>
 <p class="sp-rights">We tested scoring code with invented letters. No LungRes80 recordings or model outputs were used. The frequency of these errors in real video is unknown.</p>
 <div class="refs"><a href="https://doi.org/10.1016/j.media.2026.104237">LungRes80 study</a><a href="https://github.com/RascalGdd/LungRes80/blob/8d534c52cc5f53fa4edd426377accb2ec3b4299d/evaluation_lungreco.py#L91-L111">Boundary rule</a><a data-study="thoracic-boundaries">All scores and controls</a></div>
+</section>
+<section id="bt-study" aria-labelledby="bt-title">
+<div class="sp-kicker">BT1 · Bronchoscopy · Physical lung phantom</div>
+<h3 id="bt-title">Does the part 0 winner transfer?</h3>
+<p>A bronchoscope moved through a lung replica while an electromagnetic sensor recorded its path. We used SIRG Lab’s published tracking errors to compare two ways to choose a camera tracker.</p>
+<p>For each series we picked the tracker with the lowest error on the part numbered zero. Our comparison used only the other six series to pick a tracker. We scored both choices on the remaining 16 parts. The labels do not establish recording order or independent runs.</p>
+<div class="bt-panel">
+<label for="bt-pool">Trackers in the comparison</label>
+<select id="bt-pool">
+<option value="primary">Five methods</option>
+<option value="restricted">LoFTR and Shi-Tomasi</option>
+</select>
+<label class="bt-toggle"><input type="checkbox" id="bt-peek"> Use the scoring parts to choose</label>
+<div aria-live="polite" aria-atomic="true">
+<b id="bt-summary"></b><p id="bt-warning"></p>
+</div>
+<div class="bt-key">Mean excess error · mm · lower is better</div>
+<ul id="bt-rows" aria-label="Average error above the best tracker for each scoring part"></ul>
+<p class="bt-caption">Zero means matching the best available tracker on each scoring part. That tracker can still have tracking error. Each series counts once.</p>
+</div>
+<p><b>With five methods, the part 0 choice lost five times, tied once and won once.</b> Reassigning choices within difficulty groups gave a worse result in only 74 of 144 arrangements. The test required at least 90%.</p>
+<p class="sp-rights">Both candidate pools use known tracking coverage across the full benchmark. We publish averages and counts only. Permission to redistribute the individual scores or differences is unverified.</p>
+<p class="sp-rights">The benchmark supplies each movement’s length from the sensor and aligns the estimated path to the reference. Failed steps keep the previous pose. This measures assisted tracking on a phantom. It cannot establish camera-only accuracy or clinical performance.</p>
+<div class="refs"><a data-study="bronchoscopy-transfer">See the split and all controls</a><a href="https://github.com/SIRGLab/bronchoscopy-dataset-and-benchmark/tree/2a8b58b3e56ec025498beda8b5c0dfc648f8bb34">SIRG Lab · Unified benchmark</a><a href="https://doi.org/10.1109/IROS55552.2023.10342034">Deng et al. · Phantom acquisition</a></div>
 </section>
 <section id="ra-study" aria-labelledby="ra-title">
 <div class="sp-kicker">RA1 · Thoracic drainage · Physical bench</div>
