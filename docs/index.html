@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=20">
-<script defer src="specialties.js?v=10"></script>
+<link rel="stylesheet" href="specialties.css?v=21">
+<script defer src="specialties.js?v=11"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -464,6 +464,35 @@
 <div id="bf-readout" role="status" aria-atomic="true">
 <div id="bf-equation"></div><p id="bf-comparison"></p>
 </div></div></section>
+<section id="fp-study" class="ur-entry" aria-labelledby="fp-title">
+<div><div class="sp-kicker">FP1 · Water pump · Acoustic benchmark</div>
+<h3 id="fp-title">Can we match a phone recording to a watch?</h3>
+<p>Researchers recorded a stream of water with a phone and a watch at the same time. We used the pattern of sound energy to match each phone file to one of nine watch files.</p>
+<p>We found <b>8 of 9</b> intended pairs. Yet the best time offset changed by more than 20 milliseconds for <b>all nine</b>. The match does not establish synchronization.</p>
+<p>Keep simultaneous devices together when splitting benchmark data. Each pump setting appears only once per device here, so rate and recording identity remain tangled.</p>
+<p class="sp-rights">General urology bench study with a standing male proxy. No human recordings or evidence of transfer to urogynecology. No flow estimates.</p>
+<div class="refs"><a data-study="flow-pairing">Pairing audit and limits</a><a href="https://doi.org/10.6084/m9.figshare.27606642.v1">Alvarez et al. · CC BY 4.0</a><a href="https://doi.org/10.1038/s41597-025-05358-1">Study</a></div>
+</div>
+<div class="fp-board">
+<label for="fp-mode">How should the sounds be compared?</label>
+<select id="fp-mode">
+<option value="carry">Keep the early offset</option>
+<option value="zero">No offset</option>
+<option value="reverse">Reverse the watch signal</option>
+<option value="shift">Shift by half a second</option>
+<option value="sorted">Remove time order</option>
+<option value="initial">Early window only</option>
+<option value="retuned">Search the later window</option>
+</select>
+<div id="fp-score" role="status"></div><p id="fp-rule"></p>
+<div class="fp-axis">Watch setting in mL/s →</div>
+<div id="fp-matrix" aria-hidden="true"></div>
+<p>Each row is a phone setting. A ring marks the intended watch file. A dot marks the chosen file. Look for dots outside the rings.</p>
+<div class="fp-lags"><label for="fp-pair">Inspect a phone setting <output for="fp-pair" id="fp-setting"></output></label>
+<input id="fp-pair" type="range" min="0" max="8" value="8" step="1">
+<div id="fp-reading" role="status"></div></div>
+<details><summary>Read all nine matches</summary><ol id="fp-list"></ol></details>
+</div></section>
 <div class="ur-entry"><div class="ur-stat">Proposed task</div><div><h3>Which view is on screen?</h3>
 <p>Distinguish operative and cystoscopic views, then test whether a reader can identify a previously visible landmark after a camera change. A different view can make the original target impossible to see.</p>
 <p class="sp-rights">Video task · No verified cohort with paired view labels and a reuse grant for this test</p>
