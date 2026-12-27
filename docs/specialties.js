@@ -300,3 +300,45 @@ function showValveLinks() {
 vlReader.addEventListener('change', showValveLinks);
 vlRule.addEventListener('change', showValveLinks);
 showValveLinks();
+
+// BF1 · Cho et al., Table 2 (CC BY 4.0). Nominal columns 50, 150, 300 mL.
+const bfTable = [
+  ['Unknown', 50.89, 157.45, 317.34],
+  ['Triangular prism', 46.57, 141.86, 289.66],
+  ['Cylinder', 56.85, 171.06, 350.57],
+  ['Cuboid', 61.69, 184.34, 402.86],
+  ['Spherical', 37.84, 112.29, 233.06]
+];
+const bfRows = document.querySelector('#bf-rows');
+bfTable.forEach(([name], i) => {
+  const label = document.createElement('label');
+  label.innerHTML = '<span><input type="radio" name="bf-reference" value="'+i+'">'+name+
+    '</span><i aria-hidden="true"></i><b></b>';
+  bfRows.append(label);
+});
+bfRows.querySelector('input').checked = true;
+
+function updateBladderComparison() {
+  const [a, b] = document.querySelector('#bf-pair :checked').value.split(',').map(Number);
+  const k = Number(bfRows.querySelector(':checked').value);
+  const ratios = bfTable.map(row => row[b+1] / row[a+1]);
+  const min = Math.min(...ratios), max = Math.max(...ratios);
+  const position = x => (6 + 88 * (x-min) / (max-min))+'%';
+  bfRows.style.setProperty('--reference', position(ratios[k]));
+  Array.from(bfRows.children).forEach((label, i) => {
+    label.style.setProperty('--point', position(ratios[i]));
+    label.querySelector('b').textContent = ratios[i].toFixed(4)+'×';
+  });
+  const row = bfTable[k];
+  document.querySelector('#bf-equation').textContent =
+    row[b+1].toFixed(2)+' ÷ '+row[a+1].toFixed(2)+' = '+ratios[k].toFixed(4)+'×';
+  const other = ratios.indexOf(max-ratios[k] > ratios[k]-min ? max : min);
+  const example = bfTable[other];
+  const prediction = example[a+1]*ratios[k];
+  document.querySelector('#bf-comparison').textContent =
+    'Using the '+row[0]+' ratio for the '+example[0]+' row gives '+prediction.toFixed(2)+
+    ' mL at the larger target. The table reports '+example[b+1].toFixed(2)+' mL. '+
+    'This is the row whose ratio differs most from the one selected.';
+}
+document.querySelector('#bf-study').addEventListener('change', updateBladderComparison);
+updateBladderComparison();
