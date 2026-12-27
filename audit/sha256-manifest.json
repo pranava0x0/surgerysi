@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20527,
-      "sha256": "0d562ff176c5cec28978984f73db3d3b2d71e4863c7eb37daab9e83bc5ec260b"
+      "bytes": 20821,
+      "sha256": "a4350665cf87cdf87f4739d5f2b1fd5b007f12a96c3a13a60d1b4a2e02a5e44d"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 32004,
-      "sha256": "c3bb0438edbff7a19938dee34560c4c0b4c643bd8e58aef058ae7e4dd4c7a441"
+      "bytes": 33297,
+      "sha256": "764accfc4ce62f73a2c1f5fd110fe5e072376f8cee2040ac995fe294626e7cf0"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -365,12 +365,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "3591c0842c3ee7ba08756dc39ee3a31209cfc199a31a696d2b725d33e31f58d6"
+      "sha256": "b04baba0402f5dc7409b28fcd4024d7926a2636600944b31d1c15d174a150fb3"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "83b9c44baea4ae8aa8303cfc0cd060619f83dd20355647cf02c8535e30abc024"
+      "sha256": "9f4d38d843a004667d405229ccf71fbc03629224bad09a233423223b7c5c97ba"
     },
     {
       "path": "data/README.md",
@@ -614,8 +614,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 93595,
-      "sha256": "79c934ebf1b6c1eee4e2ff748d6b94657ab016123b01db1f8686d10a0d0dd744"
+      "bytes": 95237,
+      "sha256": "5ace0672d62e3cb13379b62dabd30a48dd376a939baabf61a1f118ff708d16e6"
     },
     {
       "path": "docs/results-data.js",
@@ -654,13 +654,13 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 39693,
-      "sha256": "2a4e47b4b8a6b37f4dcf317b0011683a97ecb923a3dfc61699d31c5066986c22"
+      "bytes": 40845,
+      "sha256": "909d694f555036bd07d399fe168d666f7b5c0d322b26bff21ee5b343f23fa8ea"
     },
     {
       "path": "docs/specialties.js",
-      "bytes": 27067,
-      "sha256": "af0118ec21c37577e3ef75e8c019e15fc35bcce5052f6a21479b35547526016b"
+      "bytes": 28894,
+      "sha256": "696cecb9953c3e997a00393229b10165d9aecfb060ec15d809e0cfb07c3d5fe8"
     },
     {
       "path": "docs/style.css",
@@ -1163,6 +1163,26 @@
       "sha256": "eb328d822308da5b882598f3bffae609b86f2ce0127c922f226dea82b570c07a"
     },
     {
+      "path": "reports/reverse-airflow-input.json",
+      "bytes": 1496,
+      "sha256": "fd3bf6acaf77fcb832d2f3f04c74cf604ac60c4810419f615605db09fc0bb91e"
+    },
+    {
+      "path": "reports/reverse-airflow-plan.md",
+      "bytes": 3414,
+      "sha256": "f0114fc0530aaac4604d77ac44d8c48b9f2034c90160a4c57809db6f2a52d4ec"
+    },
+    {
+      "path": "reports/reverse-airflow-receipt.json",
+      "bytes": 8048,
+      "sha256": "119a290699eb3e7be8dbd26c3f74d6763b8aa3c45d227f9a25613af676e1e6af"
+    },
+    {
+      "path": "reports/reverse-airflow.md",
+      "bytes": 8917,
+      "sha256": "e04f99778293f92c727e18f766740375990b97d870eb2423bcad7d23a2669d09"
+    },
+    {
       "path": "reports/robot-eval.md",
       "bytes": 5011,
       "sha256": "e00ffe3b4305eff6d1e1d4e65e5477d4b0d4af847c9d3f4c4ebf31b63cb0308e"
@@ -1643,6 +1663,11 @@
       "sha256": "4330291f228efd1318dd6ad07edd7b12b4385794caedad2e01bd185899c7756d"
     },
     {
+      "path": "research/reverse_airflow.py",
+      "bytes": 8527,
+      "sha256": "de50d77522f6796ac0be30dbf3530357632762ddd7508dedbc7710062b731c94"
+    },
+    {
       "path": "research/robot_eval.py",
       "bytes": 9248,
       "sha256": "47616663fa6d369f0ceef55a5504c2bb014e3516db043e780339665e960f855a"
@@ -1731,6 +1756,11 @@
       "path": "research/test_pelvic_edge.py",
       "bytes": 5432,
       "sha256": "10f327144e3fd7ce381944dfbcb692b588bb86e865dcca70233e72740ade35a8"
+    },
+    {
+      "path": "research/test_reverse_airflow.py",
+      "bytes": 5671,
+      "sha256": "8c7d54b583d8b2d8c3ec231f89e2660fd5244aba8d23f366e66d90513061bca6"
     },
     {
       "path": "research/test_sling_clusters.py",

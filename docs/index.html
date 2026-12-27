@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=12"></script>
-<link rel="stylesheet" href="specialties.css?v=23">
-<script defer src="specialties.js?v=13"></script>
+<link rel="stylesheet" href="specialties.css?v=24">
+<script defer src="specialties.js?v=14"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -243,6 +243,28 @@
 <p><b>In the synthetic grid</b>, the published five-frame rule gave different credit to <b>25 of 42</b> mirrored pairs. It gave a perfect frame score to <b>10 of 90</b> traces that skipped B.</p>
 <p class="sp-rights">We tested scoring code with invented letters. No LungRes80 recordings or model outputs were used. The frequency of these errors in real video is unknown.</p>
 <div class="refs"><a href="https://doi.org/10.1016/j.media.2026.104237">LungRes80 study</a><a href="https://github.com/RascalGdd/LungRes80/blob/8d534c52cc5f53fa4edd426377accb2ec3b4299d/evaluation_lungreco.py#L91-L111">Boundary rule</a><a data-study="thoracic-boundaries">All scores and controls</a></div>
+</section>
+<section id="ra-study" aria-labelledby="ra-title">
+<div class="sp-kicker">RA1 · Thoracic drainage · Physical bench</div>
+<h3 id="ra-title">Same bubbles, two explanations</h3>
+<p>Antonicelli and colleagues observed reverse airflow in a chest drainage simulator. Bubbles could appear as a reservoir emptied or as the water surface bent. Can the recorded duration or vacuum level tell those mechanisms apart?</p>
+<p>We held out one manufacturer at a time. Duration matched 10 of 11 single-label rows. Vacuum level matched 9. Change what gets equal weight and the leader changes.</p>
+<div class="ra-board">
+<label for="ra-weight">Give equal weight to each</label>
+<select id="ra-weight">
+<option value="balanced">Mechanism · 2 types</option>
+<option value="macro">Manufacturer · 6 groups</option>
+</select>
+<div aria-live="polite" aria-atomic="true">
+<p id="ra-winner"></p>
+<div id="ra-scores"></div>
+<p id="ra-why"></p>
+</div>
+</div>
+<p><b>A shortcut matched duration.</b> Simply using the position of a row within its table block gave the same 11 answers. Reverse the order and only 3 match. Timing used no row positions, but these summaries cannot distinguish the two explanations for a high score.</p>
+<p><b>The full test failed.</b> A twelfth row listed both mechanisms. Neither measurement rule withheld its answer. The experiment checks labels on one bench. It cannot detect a true air leak or establish clinical performance.</p>
+<div class="refs"><a data-study="reverse-airflow">Inspect the six holdouts and label swaps</a>
+<a href="https://doi.org/10.3390/jcm11185311">Antonicelli et al. · Table 3 · CC BY 4.0</a></div>
 </section>
 <p><b>Pulmonary-AV · D043.</b> A sampled frame can show an artery. Which branch is it when the camera returns? The repository describes visible vessel masks and a split by video. Patient separation applies where linkage exists. The five image archives are storage units.</p>
 <p class="sp-rights">Private deposit according to the repository · License pending. No continuous branch labels verified.</p>
