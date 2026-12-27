@@ -239,3 +239,64 @@ for (const group of ['px-truth','px-filter']) {
 }
 pxFrame.addEventListener('input', renderPelvicPeak);
 renderPelvicPeak();
+
+// VL1 · indices into the 2D gallery, null where optimal pairings disagree.
+const vlCases = ['Soft-2.9', 'Medium-2.9', 'Soft-4.4', 'Medium-4.4', 'Hard-4.4', 'Medium-5.4'];
+const vlQueries = [0, 1, 3, 4, 5];
+const vlLinks = {
+  clock: {"joint": [0, 1, null, null, 5], "nearest": [0, 1, 4, 4, 5], "restricted": [0, 1, null, null, 5]},
+  ordered: {"joint": [2, 0, 3, 4, 1], "nearest": [1, 1, 1, 0, 1], "restricted": [1, 0, 2, 4, 5]},
+  shape: {"joint": [2, 5, 4, 0, 1], "nearest": [2, 2, 1, 1, 1], "restricted": [0, 1, 4, 3, 5]},
+  sorted: {"joint": [0, 1, 2, 5, 4], "nearest": [1, 1, 1, 5, 2], "restricted": [0, 1, 2, 4, 5]},
+};
+const vlReader = document.querySelector('#vl-reader');
+const vlRule = document.querySelector('#vl-rule');
+const vlHint = {
+  ordered: 'Compare 40 points in cycle order at each of three locations.',
+  sorted: 'Sort the same samples by value at each location, removing timing.',
+  clock: 'Use only the estimated cycle lengths. Both 4.4 queries have identical clocks.',
+  shape: 'Center and scale each series to compare shape without its level or size.'
+};
+function showValveLinks() {
+  const links = vlLinks[vlReader.value][vlRule.value];
+  const ties = links.filter(x => x === null).length;
+  const exact = links.filter((v, i) => v === vlQueries[i]).length;
+  const map = document.querySelector('#vl-map svg');
+  map.replaceChildren();
+  document.querySelector('#vl-hint').textContent = vlHint[vlReader.value] +
+    (vlRule.value === 'restricted' ? ' This control also reveals the output number.' : '');
+  document.querySelector('#vl-left').replaceChildren(...vlQueries.map((q, i) => {
+    const row = document.createElement('span');
+    row.textContent = vlCases[q];
+    const j = links[i];
+    if (j === null) {
+      row.className = 'tie';
+      row.textContent += ' ?';
+    } else {
+      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      const y = 42 * (i + 1), z = 42 * j + 21;
+      path.setAttribute('d', 'M0 '+y+' C45 '+y+' 55 '+z+' 100 '+z);
+      if (q !== j) path.classList.add('miss');
+      map.append(path);
+    }
+    return row;
+  }));
+  document.querySelector('#vl-right').replaceChildren(...vlCases.map(name => {
+    const row = document.createElement('span');
+    row.textContent = name;
+    return row;
+  }));
+  document.querySelector('#vl-text').replaceChildren(...links.map((v, i) => {
+    const row = document.createElement('li');
+    row.textContent = vlCases[vlQueries[i]] + (v === null ? ' unresolved' : ' paired with '+vlCases[v]);
+    return row;
+  }));
+  document.querySelector('#vl-score').textContent =
+    exact+' correct · '+(5-exact-ties)+' wrong · '+ties+' unresolved';
+  document.querySelector('#vl-detail').textContent = ties ?
+    'The two optimal pairings disagree on the ? links. Both use Soft-4.4 and leave Medium-4.4 unused.' :
+    'Unused 2D settings — '+vlCases.filter((_, j) => !links.includes(j)).join(', ')+'.';
+}
+vlReader.addEventListener('change', showValveLinks);
+vlRule.addEventListener('change', showValveLinks);
+showValveLinks();
