@@ -10,6 +10,7 @@ root = Path(__file__).resolve().parents[1]
 url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
+flow = json.loads((root / 'reports/flow-pairing-receipt.json').read_text())['test']
 aortic = json.loads((root / 'reports/aortic-phase-receipt.json').read_text())['results']
 valve = json.loads((root / 'reports/valve-linkage-receipt.json').read_text())
 with (root / 'reports/bladder-factor-input.csv').open(newline='') as f:
@@ -372,6 +373,43 @@ with sync_playwright() as runtime:
                     assert w >= 90 and abs(mark-positions[i]) < .001 and abs(point-positions[k]) < .001
                 check_view()
             reference.press('ArrowRight')
+        assert page.is_visible('#fp-study a[data-study="flow-pairing"]')
+        assert page.is_visible('#fp-study a[href="https://doi.org/10.6084/m9.figshare.27606642.v1"]')
+        selector, slider = page.locator('#fp-mode'), page.locator('#fp-pair')
+        assert selector.input_value() == 'carry'
+        assert slider.input_value() == '8'
+        page.locator('#fp-study summary').press('Space')
+        assert page.is_visible('#fp-list')
+        if width <= 390:
+            slider.tap()
+            assert slider.input_value() != '8'
+        for mode, record in flow['methods'].items():
+            selector.select_option(mode)
+            assert page.inner_text('#fp-score') == f"{record['correct']} of 9 matched"
+            assert selector.evaluate('''s => {
+                const ctx = document.createElement("canvas").getContext("2d");
+                ctx.font = getComputedStyle(s).font;
+                return ctx.measureText(s.selectedOptions[0].text).width + 34 <= s.clientWidth;
+            }''')
+            marks = page.locator('#fp-matrix .fp-line').evaluate_all('''rows => rows.map(r =>
+                ['.fp-pick','.fp-true'].map(q => Array.from(r.children).indexOf(r.querySelector(q))*5))''')
+            assert marks == [[j, 5*(i+1)] for i, j in enumerate(record['choices'])]
+            assert page.locator('#fp-matrix .fp-true.fp-pick').count() == record['correct']
+            lines = page.locator('#fp-list li').all_text_contents()
+            assert lines == [f"Phone {i*5} picked watch {j} · "+('match' if i*5 == j else 'miss')
+                             for i, j in enumerate(record['choices'], 1)]
+            check_view()
+        slider.press('Home')
+        selector.select_option('carry')
+        for i, d in enumerate(flow['diagonal']):
+            if i:
+                slider.press('ArrowRight')
+            assert slider.get_attribute('aria-valuetext') == f"{(i+1)*5} mL/s"
+            assert page.inner_text('#fp-matrix .fp-selected span') == str(5*(i+1))
+            note = page.inner_text('#fp-reading')
+            assert all(str(d[k]*10)+' ms' in note for k in ('lag','late'))
+            assert f"picked watch {flow['methods']['carry']['choices'][i]}." in note
+        check_view()
         panel('ur-anatomy', 'Levator ani')
         assert page.is_visible('#px-study a[data-study="pelvic-edge"]')
         assert page.locator('#px-chart').bounding_box()['height'] >= 116
