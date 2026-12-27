@@ -46,6 +46,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [BF1 bladder phantom audit](reports/bladder-factor.md) tests whether changing a single shape multiplier can reproduce 15 published ultrasound estimates. Open [Urogynecology](https://pranava0x0.github.io/surgerysi/#urogynecology) and choose **Continence** to compare ratios across replicas.
 
+[AF1 aortic flow benchmark](reports/aortic-phase.md) tests whether a narrow view preserves pump-phase information across physical aortic roots. In [Cardiothoracic](https://pranava0x0.github.io/surgerysi/#cardiothoracic), choose **Adult heart** to compare individual measurements against the pump trigger.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
