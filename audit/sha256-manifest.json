@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21523,
-      "sha256": "ddb8d8dd203cdd2e2506a40fd46b37eacb5067c21df84eace0d52f4b1fd48bec"
+      "bytes": 22011,
+      "sha256": "edb9efd056483979e531c3f51a34dae33a18ed1072a46c88239b0cf9fdca0956"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 37027,
-      "sha256": "f1f418fa6734cfb061d2539cbfa9b0aaa0bc422bdaedd3ed764a6eb03f8162e4"
+      "bytes": 39305,
+      "sha256": "6e14b52efc3cb92288ff129cca1d26a6767f0cd77e9ee81adf4b71093410ba86"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -365,12 +365,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "302fd86ad1771cddabcacb026523a5910921620c441cf6d4ce2f54ee47692940"
+      "sha256": "eaab5b4bad4e45cda54e9860a9545ab4964b9517bae28b7aec1dadb67ec38e97"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "86d38ac24c6daec93a06316aae89ca1536c4eb7b87801fbf2d87a3a2671670d4"
+      "sha256": "d16ed0370a262d14b95288fcc963e6506ee612bc9df398fbdc80286182bb4190"
     },
     {
       "path": "data/README.md",
@@ -604,8 +604,8 @@
     },
     {
       "path": "docs/guide.js",
-      "bytes": 19134,
-      "sha256": "be8c014ed86175c314f22e7519abeba20aa744dad44391412a570a0936ea149b"
+      "bytes": 19226,
+      "sha256": "b745648f47b5de7359d147e39a7624479cd968573b57924b46407d66f296aecd"
     },
     {
       "path": "docs/index-data.js",
@@ -614,8 +614,23 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 99825,
-      "sha256": "497c2811fa264af12e269eef0ab36afd9a6f6079ae82722208f0c5bd4b9cc8c4"
+      "bytes": 102753,
+      "sha256": "ce50bcb283b8ab3c8d978ed467fb6b2ef041889e46a2322ff55ba4b80bed083a"
+    },
+    {
+      "path": "docs/phantom-weights.js",
+      "bytes": 3934,
+      "sha256": "32a7b94e5b5f5f9a5842611b8e5b6775412e047d42379b0a0458592bddce94bf"
+    },
+    {
+      "path": "docs/phantom.css",
+      "bytes": 2965,
+      "sha256": "0f246f33dff1a7939418f9a5289306881ebf819054f8577ae80c745f405faaef"
+    },
+    {
+      "path": "docs/phantom.js",
+      "bytes": 5663,
+      "sha256": "d4dc6cb382073a29608fd8a0cbb0537ecec4505f1e81e3a8b0bbc5ad3a874b36"
     },
     {
       "path": "docs/results-data.js",
@@ -1096,6 +1111,26 @@
       "path": "reports/phantom-margin.md",
       "bytes": 18437,
       "sha256": "70702a84c3095a7af351def79eb944951a46dd8962a20bdf046bb1e4b2459f73"
+    },
+    {
+      "path": "reports/phantom-memory-plan.md",
+      "bytes": 4310,
+      "sha256": "0ff280f2a50727683f42ef8c1fe87ed8f5ed25aaa76312bfb363e6915b4c5fb2"
+    },
+    {
+      "path": "reports/phantom-memory-receipt.json",
+      "bytes": 9106,
+      "sha256": "ad17ba72ef07cd923fe91eb432aaa5bf334de17d13031955c58531d96b79cefe"
+    },
+    {
+      "path": "reports/phantom-memory.md",
+      "bytes": 8576,
+      "sha256": "f1d963e94dfcd670bc429b96c08f06546897c2da32845e6f496a284f05b3ed4a"
+    },
+    {
+      "path": "reports/phantom-platforms.md",
+      "bytes": 9328,
+      "sha256": "78dbe651a4260e853aac5b6550bfb607a31361c8c61681dae78da75cfe6b80b7"
     },
     {
       "path": "reports/phantom-radius-plan.md",
@@ -1663,6 +1698,16 @@
       "sha256": "a83b84b9e2ac81fdb2aef97bdcdffb50ec8d1dd3da2580fd58d56a05fede8d9f"
     },
     {
+      "path": "research/phantom_memory.py",
+      "bytes": 8914,
+      "sha256": "d7b16d22ca679336efcdc715d8c74d97416ab5d4633c504b308a0c2b90d859a6"
+    },
+    {
+      "path": "research/phantom_probe.py",
+      "bytes": 2690,
+      "sha256": "3ad52c390bcdfded8f45fdd265c1a7d4779076d3c23a29d09ef511cb032a6abf"
+    },
+    {
       "path": "research/phantom_radius.py",
       "bytes": 11651,
       "sha256": "ff22b07986a6a5f9a91a29172ae3895276bf9e58d762ccc28f0cb9fdf04d4ac0"
@@ -1811,6 +1856,11 @@
       "path": "research/test_pelvic_edge.py",
       "bytes": 5432,
       "sha256": "10f327144e3fd7ce381944dfbcb692b588bb86e865dcca70233e72740ade35a8"
+    },
+    {
+      "path": "research/test_phantom_memory.py",
+      "bytes": 4720,
+      "sha256": "3a0c186f5e670f5bff23aa90bd8368f40d08e21ebc530af4e108d56e5e49d781"
     },
     {
       "path": "research/test_reverse_airflow.py",
