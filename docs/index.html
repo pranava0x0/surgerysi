@@ -43,6 +43,9 @@
 <link rel="stylesheet" href="sync.css">
 <script defer src="sync-data.js"></script>
 <script defer src="sync.js"></script>
+<link rel="stylesheet" href="exposure.css">
+<script defer src="exposure-data.js"></script>
+<script defer src="exposure.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -156,6 +159,25 @@
 <p>Each rim has 40 sectors and eight radial bins. Color shows measured intensity. Switch on Features to compare the reader’s channels before correlation. Bright bands show positive values and dark bands show negative values. Learned has four channels. Inverse and Phase share the same two. The inner ring stays still. Toggle alignment to move the outer echo from the supplied order into the leading fit. The labels name that proposed pairing, even if the reader abstains. Each bar shows the positive part of the best correlation for one offset over both pairings and directions. Equal peaks can also occur within a single bar.</p>
 <p>Learned fits two small projections. Inverse uses the known sensor equations. Phase uses the same inverse but normalizes frequency amplitudes. All search offsets from −8 to +8. The evidence score is the smaller of the best correlation and three times its lead over second place. Each reader has its own cutoff. This score is not a probability.</p>
 <p>Try Phase on pair 7, then compare Learned. Switch to Unrelated to break correspondence entirely. Practice pairs are separate from the test. These are abstract circular patterns inspired by a valve rim.</p></details>
+<details id="eg-study"><summary>Can matching timestamps be wrong?</summary>
+<p>One echo arrives half a tick late. Switch from capture time to rounded-down ticks. Watch the third pair.</p>
+<div class="eg-grid">
+<div class="eg-sheet">
+<div class="eg-head"><b>Reference</b><button id="eg-freeze" aria-pressed="false">Hold pixels still</button></div>
+<div id="eg-film"></div>
+<div class="eg-head"><b>Echo</b><span>6 slots · time in ticks</span></div>
+</div>
+<div class="eg-tools">
+<label for="eg-case">Scene</label><select id="eg-case">
+<option value="half">Half a tick late</option><option value="valid">Shared gap</option><option value="slip">One tick late</option>
+<option value="pad">Echo repeats</option><option value="both">Both repeat</option><option value="tail">Dropped exposure</option><option value="donor">Different rim</option>
+</select>
+<label for="eg-clock">Stamp</label><select id="eg-clock"><option value="fine">Capture time</option><option value="coarse">Rounded down</option><option value="missing">One missing</option><option value="arrival">Arrival order</option></select>
+<div id="eg-status" role="status" aria-atomic="true"><b id="eg-call"></b><div id="eg-reason"></div></div>
+</div></div>
+<p>The marks check equal, increasing stamps. A missing stamp blocks the check. Each strip shows one channel of a synthetic practice rim. Hold the pixels still to remove every visual clue about time.</p>
+<p>On 288 valid movies, the learned rule with capture IDs answered 252 correctly. It caught all timing faults but accepted 29 unrelated rims. The limit was 14.</p>
+<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/exposure-gap.md">See RP4 controls and equal-coverage results ↗</a></details>
 <details id="rs-study"><summary>Can a moving rim reveal a delay?</summary>
 <p>Six frames, two sensors. Move the echo one tick late. Its average stays the same. Can a reader tell the timing changed?</p>
 <div class="rs-panel">
