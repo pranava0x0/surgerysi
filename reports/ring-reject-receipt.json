@@ -1,0 +1,2653 @@
+{
+  "calibration": {
+    "paired": {
+      "ordinary": [
+        0.4010416666666667,
+        0.3333333333333333,
+        0.46875
+      ],
+      "outside": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "partial": [
+        -0.052083333333333336,
+        -0.08333333333333334,
+        -0.020833333333333332
+      ],
+      "unrelated": [
+        -0.026041666666666668,
+        -0.05208333333333333,
+        -0.005208333333333333
+      ]
+    },
+    "policies": {
+      "learned": {
+        "passed": false,
+        "rows": {
+          "ordinary": {
+            "brier": 0.1341170238267437,
+            "calls": 153,
+            "correct": 131,
+            "correct_withheld": 22,
+            "coverage": 0.796875,
+            "forced": 153,
+            "mean_score": 0.8210878610300417,
+            "median": 0.9282881956060642,
+            "misses": 61,
+            "n": 192,
+            "passed": false,
+            "risk": 0.1437908496732026,
+            "ties": 0,
+            "top80_boundary": 0.6568289159863401,
+            "top80_calls": 153,
+            "top80_wrong": 22,
+            "withheld": 39,
+            "wrong": 22
+          },
+          "outside": {
+            "brier": 0.001922681181310262,
+            "calls": 0,
+            "mean_score": 0.006356056015843507,
+            "median": 0.0001314785340623179,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 0,
+            "withheld": 192
+          },
+          "partial": {
+            "brier": 0.003300570334595012,
+            "calls": 0,
+            "mean_score": 0.011016737664892447,
+            "median": 0.00014502527795107125,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 0,
+            "withheld": 192
+          },
+          "unrelated": {
+            "brier": 3.448414178903623e-05,
+            "calls": 0,
+            "mean_score": 0.0015202411666005626,
+            "median": 6.706101144326234e-05,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 0,
+            "withheld": 192
+          }
+        }
+      },
+      "local": {
+        "passed": false,
+        "rows": {
+          "ordinary": {
+            "calls": 17,
+            "correct": 16,
+            "correct_withheld": 137,
+            "coverage": 0.08854166666666667,
+            "forced": 153,
+            "median": 0.09333422672282787,
+            "misses": 176,
+            "n": 192,
+            "passed": false,
+            "risk": 0.058823529411764705,
+            "ties": 0,
+            "top80_boundary": 0.03493868083813734,
+            "top80_calls": 153,
+            "top80_wrong": 20,
+            "withheld": 175,
+            "wrong": 1
+          },
+          "outside": {
+            "calls": 10,
+            "median": 0.05207124507769434,
+            "n": 192,
+            "passed": false,
+            "ties": 0,
+            "top80_calls": 118,
+            "withheld": 182
+          },
+          "partial": {
+            "calls": 2,
+            "median": 0.037474860997779635,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 101,
+            "withheld": 190
+          },
+          "unrelated": {
+            "calls": 4,
+            "median": 0.03856339122317626,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 101,
+            "withheld": 188
+          }
+        }
+      },
+      "margin": {
+        "passed": false,
+        "rows": {
+          "ordinary": {
+            "calls": 5,
+            "correct": 5,
+            "correct_withheld": 148,
+            "coverage": 0.026041666666666668,
+            "forced": 153,
+            "median": 0.0700006700421209,
+            "misses": 187,
+            "n": 192,
+            "passed": false,
+            "risk": 0.0,
+            "ties": 0,
+            "top80_boundary": 0.026204010628603003,
+            "top80_calls": 153,
+            "top80_wrong": 20,
+            "withheld": 187,
+            "wrong": 0
+          },
+          "outside": {
+            "calls": 10,
+            "median": 0.042027963760459586,
+            "n": 192,
+            "passed": false,
+            "ties": 0,
+            "top80_calls": 125,
+            "withheld": 182
+          },
+          "partial": {
+            "calls": 2,
+            "median": 0.04811094706879315,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 132,
+            "withheld": 190
+          },
+          "unrelated": {
+            "calls": 3,
+            "median": 0.03754817875125771,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 112,
+            "withheld": 189
+          }
+        }
+      },
+      "robust": {
+        "passed": false,
+        "rows": {
+          "ordinary": {
+            "calls": 56,
+            "correct": 54,
+            "correct_withheld": 99,
+            "coverage": 0.2916666666666667,
+            "forced": 153,
+            "median": 0.084915534075793,
+            "misses": 138,
+            "n": 192,
+            "passed": false,
+            "risk": 0.03571428571428571,
+            "ties": 0,
+            "top80_boundary": 0.03493868083813734,
+            "top80_calls": 153,
+            "top80_wrong": 20,
+            "withheld": 136,
+            "wrong": 2
+          },
+          "outside": {
+            "calls": 0,
+            "median": -1.5826735933904297,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 0,
+            "withheld": 192
+          },
+          "partial": {
+            "calls": 10,
+            "median": 0.024238425656641804,
+            "n": 192,
+            "passed": false,
+            "ties": 0,
+            "top80_calls": 79,
+            "withheld": 182
+          },
+          "unrelated": {
+            "calls": 5,
+            "median": -0.04452669812314547,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 47,
+            "withheld": 187
+          }
+        }
+      },
+      "rp1": {
+        "passed": false,
+        "rows": {
+          "ordinary": {
+            "calls": 147,
+            "correct": 143,
+            "correct_withheld": 29,
+            "coverage": 0.765625,
+            "forced": 172,
+            "median": 0.10078437976397059,
+            "misses": 49,
+            "n": 192,
+            "passed": true,
+            "risk": 0.027210884353741496,
+            "ties": 0,
+            "top80_boundary": 0.04756475703862417,
+            "top80_calls": 153,
+            "top80_wrong": 4,
+            "withheld": 45,
+            "wrong": 4
+          },
+          "outside": {
+            "calls": 77,
+            "median": 0.040664001031498156,
+            "n": 192,
+            "passed": false,
+            "ties": 0,
+            "top80_calls": 82,
+            "withheld": 115
+          },
+          "partial": {
+            "calls": 66,
+            "median": 0.04085189946430151,
+            "n": 192,
+            "passed": false,
+            "ties": 0,
+            "top80_calls": 78,
+            "withheld": 126
+          },
+          "unrelated": {
+            "calls": 71,
+            "median": 0.04162493379559362,
+            "n": 192,
+            "passed": false,
+            "ties": 0,
+            "top80_calls": 81,
+            "withheld": 121
+          }
+        }
+      },
+      "shuffled": {
+        "passed": false,
+        "rows": {
+          "ordinary": {
+            "brier": 0.2983628331865682,
+            "calls": 0,
+            "correct": 0,
+            "correct_withheld": 153,
+            "coverage": 0.0,
+            "forced": 153,
+            "mean_score": 0.4222629840381329,
+            "median": 0.4244744876391824,
+            "misses": 192,
+            "n": 192,
+            "passed": false,
+            "risk": null,
+            "ties": 0,
+            "top80_boundary": 0.35495717692039536,
+            "top80_calls": 153,
+            "top80_wrong": 27,
+            "withheld": 192,
+            "wrong": 0
+          },
+          "outside": {
+            "brier": 0.1805228250447406,
+            "calls": 7,
+            "mean_score": 0.41596387329100254,
+            "median": 0.399991859079351,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 138,
+            "withheld": 185
+          },
+          "partial": {
+            "brier": 0.1989168998998271,
+            "calls": 10,
+            "mean_score": 0.43829200903972015,
+            "median": 0.4274930925519673,
+            "n": 192,
+            "passed": false,
+            "ties": 0,
+            "top80_calls": 160,
+            "withheld": 182
+          },
+          "unrelated": {
+            "brier": 0.18455545848104307,
+            "calls": 8,
+            "mean_score": 0.4221367513406437,
+            "median": 0.4094284309673065,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 155,
+            "withheld": 184
+          }
+        }
+      },
+      "untrained": {
+        "passed": false,
+        "rows": {
+          "ordinary": {
+            "brier": 0.38854022666179344,
+            "calls": 0,
+            "correct": 0,
+            "correct_withheld": 153,
+            "coverage": 0.0,
+            "forced": 153,
+            "mean_score": 0.34572257426749314,
+            "median": 0.34735462332833855,
+            "misses": 192,
+            "n": 192,
+            "passed": false,
+            "risk": null,
+            "ties": 0,
+            "top80_boundary": 0.26993819248801526,
+            "top80_calls": 153,
+            "top80_wrong": 37,
+            "withheld": 192,
+            "wrong": 0
+          },
+          "outside": {
+            "brier": 0.48663837898625023,
+            "calls": 10,
+            "mean_score": 0.6921863381991509,
+            "median": 0.6973949499744221,
+            "n": 192,
+            "passed": false,
+            "ties": 0,
+            "top80_calls": 192,
+            "withheld": 182
+          },
+          "partial": {
+            "brier": 0.2502573617377594,
+            "calls": 0,
+            "mean_score": 0.4912109683548665,
+            "median": 0.49210214962817383,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 189,
+            "withheld": 192
+          },
+          "unrelated": {
+            "brier": 0.23811710672427022,
+            "calls": 0,
+            "mean_score": 0.4789179396835154,
+            "median": 0.4683653783164612,
+            "n": 192,
+            "passed": true,
+            "ties": 0,
+            "top80_calls": 191,
+            "withheld": 192
+          }
+        }
+      }
+    }
+  },
+  "cuts": {
+    "learned": 0.6521833270163268,
+    "local": 0.24299670093678297,
+    "margin": 0.23485036903413584,
+    "robust": 0.13888883190773357,
+    "rp1": 0.052497839517061134,
+    "shuffled": 0.5898367254737263,
+    "untrained": 0.811753497547752
+  },
+  "dependencies": {
+    "ring-weights.js": "e103cb566d21d2cd442780998a49ae11145d656fe3afae301268867713f65c5f",
+    "ring_pose.py": "a31a12406ff89b41c44ddc14fadc275932ee23076ac694816bc45582b7fa6e56"
+  },
+  "export": "c4ad33aa26782461fecf641ae7e36d238a311c49680fc3274df9796532db7a3b",
+  "features": [
+    "peak",
+    "weak",
+    "gap",
+    "outside",
+    "guard_gap",
+    "other_order",
+    "regret_low",
+    "regret_high",
+    "spread",
+    "imbalance"
+  ],
+  "hashes": {
+    "cal/base/ordinary": "5283ad598b3134a704053fef7bdbcd273ddf792ba5c55298a945ea1d166232a0",
+    "cal/base/outside": "4120446de665dec57127237ce0e10c6853c416878f64edfede18e01686783d21",
+    "cal/base/partial": "4a4964e0e06995743e2ab5767bc225376ff1d4871555a6604b45632dc68e0b8d",
+    "cal/base/unrelated": "054387bb9b4c47184c92519320cedea47b6c5ad9bc541c5b603e9ea792162ee1",
+    "test/base/ordinary": "90a6cf03919f953057da11b37fa6ab23a7883094094f0414373686d736ccfd20",
+    "test/base/outside": "c7b17ee607cf34947121498672b632b931051c78e600d01fe04b270a426f36d1",
+    "test/base/partial": "8bcabad8edd4819ccd74b0186c4e5bfae80f17310537ee718a0a9326aa342a16",
+    "test/base/unrelated": "7ffde4c0b502f292004605d171ca3c151a93e0f87006ee31c2f7560613e000d3",
+    "test/gain/ordinary": "342c109d3c42e8b62abba698851c267c38f7ac44619a14ec3aa817791c889433",
+    "test/gain/outside": "4a0214d124b2158df45c8284ee224ca84d888a96a3bdec716fb3c34ba4ebeff4",
+    "test/gain/partial": "f0a5d73469bf4459f4dfbc74d40011047dcd68c0406df8c0e933d6b3f59a0e3e",
+    "test/gain/unrelated": "1d21d7d91f42059d669622f411a04c88615e2e90760be872afc9dd3c1cc5e9bd",
+    "test/new/ordinary": "eef74c2549e797d5d29c05521d4bb54d0ad6985458af6ae3180dc035574f16f2",
+    "test/new/outside": "e559f757deaecd2abc4d8459fcae55a52d29613558ca38df6d09a39d8437383d",
+    "test/new/partial": "ed6d6562e4046906500fb593076b217d7866c2aa8ab9a082a4868bad06cb023f",
+    "test/new/unrelated": "4871ffd43d0fcb4a260411371ed2905e2705eae97012ec743ccba4d03ab9e4c3",
+    "test/stale/ordinary": "eef74c2549e797d5d29c05521d4bb54d0ad6985458af6ae3180dc035574f16f2",
+    "test/stale/outside": "e559f757deaecd2abc4d8459fcae55a52d29613558ca38df6d09a39d8437383d",
+    "test/stale/partial": "ed6d6562e4046906500fb593076b217d7866c2aa8ab9a082a4868bad06cb023f",
+    "test/stale/unrelated": "4871ffd43d0fcb4a260411371ed2905e2705eae97012ec743ccba4d03ab9e4c3",
+    "train/base/ordinary": "3bc7efa0ffcdfb429821a46fad236f0abe39e1c2adb5f757b943ce81eefb5856",
+    "train/base/outside": "efed5aacb8fc400e2ce5904d6124bd7a4b281e6f12b9f6d7bc7e88131f87bba9",
+    "train/base/partial": "db7e45cf90bc2e0d32f7ad781d6fc8365cea40bae7db1c4f924b65ee194df0b1",
+    "train/base/unrelated": "fce7766ce7d151e1dfaa009090064da833d324cbb9f42c52114e41be97b98bc2"
+  },
+  "numpy": "2.3.5",
+  "plan": "758383319959a39d3f1d83c9c1b8a683c37afa477745e66c4924987f7ccbbe35",
+  "python": "3.12.16",
+  "quantiles": {
+    "learned": {
+      "ordinary": 0.6521833270163268,
+      "outside": 0.017040955107901688,
+      "partial": 0.038017980063273796,
+      "unrelated": 0.01091381594296975
+    },
+    "local": {
+      "ordinary": 0.034614921979311396,
+      "outside": 0.24299670093678297,
+      "partial": 0.17256086326290723,
+      "unrelated": 0.16944998965816463
+    },
+    "margin": {
+      "ordinary": 0.02596119148448355,
+      "outside": 0.23485036903413584,
+      "partial": 0.15446086128279285,
+      "unrelated": 0.13144594128517123
+    },
+    "robust": {
+      "ordinary": 0.034614921979311396,
+      "outside": -0.7292444482760699,
+      "partial": 0.13888883190773357,
+      "unrelated": 0.12544374292954474
+    },
+    "shuffled": {
+      "ordinary": 0.3533194730565531,
+      "outside": 0.5687207128213899,
+      "partial": 0.5898367254737263,
+      "unrelated": 0.569934923956268
+    },
+    "untrained": {
+      "ordinary": 0.2696472308004626,
+      "outside": 0.811753497547752,
+      "partial": 0.6397429664036296,
+      "unrelated": 0.6405384429569366
+    }
+  },
+  "results": {
+    "base": {
+      "paired": {
+        "ordinary": [
+          -0.378125,
+          -0.428125,
+          -0.328125
+        ],
+        "outside": [
+          0.0125,
+          -0.003125,
+          0.028125
+        ],
+        "partial": [
+          -0.171875,
+          -0.21250000000000002,
+          -0.13125
+        ],
+        "unrelated": [
+          -0.0875,
+          -0.11875000000000001,
+          -0.059375
+        ]
+      },
+      "policies": {
+        "learned": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.005118102855950461,
+              "calls": 0,
+              "mean_score": 0.0312250460542307,
+              "median": 0.004581181572203423,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.34359979597008894,
+              "calls": 0,
+              "mean_score": 0.5251782576087326,
+              "median": 0.5444113193418805,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.30172316331077254,
+              "calls": 164,
+              "correct": 162,
+              "correct_withheld": 151,
+              "coverage": 0.5125,
+              "forced": 313,
+              "mean_score": 0.5860321892331063,
+              "median": 0.6690357005610224,
+              "misses": 158,
+              "n": 320,
+              "passed": false,
+              "risk": 0.012195121951219513,
+              "ties": 0,
+              "top80_boundary": 0.14564628719303024,
+              "top80_calls": 256,
+              "top80_wrong": 7,
+              "withheld": 156,
+              "wrong": 2
+            },
+            "outside": {
+              "brier": 0.03168272487111571,
+              "calls": 5,
+              "mean_score": 0.12325001387296164,
+              "median": 0.13085174967768004,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 132,
+              "withheld": 315
+            },
+            "partial": {
+              "brier": 0.0009510640611087419,
+              "calls": 0,
+              "mean_score": 0.015615650494878513,
+              "median": 0.00043001850937309026,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 1,
+              "withheld": 320
+            },
+            "unrelated": {
+              "brier": 2.6609274004509693e-05,
+              "calls": 0,
+              "mean_score": 0.0012351450925692131,
+              "median": 7.918641542885948e-05,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 0,
+              "withheld": 320
+            }
+          }
+        },
+        "local": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 244,
+              "correct": 244,
+              "correct_withheld": 69,
+              "coverage": 0.7625,
+              "forced": 313,
+              "median": 0.4372532091303787,
+              "misses": 76,
+              "n": 320,
+              "passed": true,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.2205199925457073,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 76,
+              "wrong": 0
+            },
+            "outside": {
+              "calls": 252,
+              "median": 0.420193451080912,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 261,
+              "withheld": 68
+            },
+            "partial": {
+              "calls": 11,
+              "median": 0.024965829978631365,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 17,
+              "withheld": 309
+            },
+            "unrelated": {
+              "calls": 5,
+              "median": 0.059580174183530954,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 10,
+              "withheld": 315
+            }
+          }
+        },
+        "margin": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 201,
+              "correct": 201,
+              "correct_withheld": 112,
+              "coverage": 0.628125,
+              "forced": 313,
+              "median": 0.327939906847784,
+              "misses": 119,
+              "n": 320,
+              "passed": false,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.16538999440928048,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 119,
+              "wrong": 0
+            },
+            "outside": {
+              "calls": 254,
+              "median": 0.41728459050949734,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 267,
+              "withheld": 66
+            },
+            "partial": {
+              "calls": 61,
+              "median": 0.10435946256953481,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 101,
+              "withheld": 259
+            },
+            "unrelated": {
+              "calls": 4,
+              "median": 0.05161757933824615,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 17,
+              "withheld": 316
+            }
+          }
+        },
+        "robust": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 283,
+              "correct": 283,
+              "correct_withheld": 30,
+              "coverage": 0.884375,
+              "forced": 313,
+              "median": 0.4259913267452149,
+              "misses": 37,
+              "n": 320,
+              "passed": true,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.21212852780930458,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 37,
+              "wrong": 0
+            },
+            "outside": {
+              "calls": 1,
+              "median": -0.909459053242903,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 0,
+              "withheld": 319
+            },
+            "partial": {
+              "calls": 55,
+              "median": 0.01754303507527255,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 14,
+              "withheld": 265
+            },
+            "unrelated": {
+              "calls": 28,
+              "median": -0.047427715071763576,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 9,
+              "withheld": 292
+            }
+          }
+        },
+        "rp1": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 318,
+              "correct": 318,
+              "correct_withheld": 2,
+              "coverage": 0.99375,
+              "forced": 320,
+              "median": 0.38786986733201245,
+              "misses": 2,
+              "n": 320,
+              "passed": true,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.20494433509150345,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 2,
+              "wrong": 0
+            },
+            "outside": {
+              "calls": 289,
+              "median": 0.44499924748407615,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 248,
+              "withheld": 31
+            },
+            "partial": {
+              "calls": 228,
+              "median": 0.0965658199867089,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 80,
+              "withheld": 92
+            },
+            "unrelated": {
+              "calls": 158,
+              "median": 0.05112433671158517,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 16,
+              "withheld": 162
+            }
+          }
+        },
+        "shuffled": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.1699094435703025,
+              "calls": 0,
+              "mean_score": 0.40884446357579735,
+              "median": 0.4140705011456768,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.13648859167793223,
+              "calls": 0,
+              "mean_score": 0.36497885048541434,
+              "median": 0.34610973010222473,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.46229037196232914,
+              "calls": 3,
+              "correct": 2,
+              "correct_withheld": 311,
+              "coverage": 0.009375,
+              "forced": 313,
+              "mean_score": 0.33310675548549157,
+              "median": 0.340721504314647,
+              "misses": 318,
+              "n": 320,
+              "passed": false,
+              "risk": 0.3333333333333333,
+              "ties": 0,
+              "top80_boundary": 0.17481610009801862,
+              "top80_calls": 256,
+              "top80_wrong": 7,
+              "withheld": 317,
+              "wrong": 1
+            },
+            "outside": {
+              "brier": 0.07768613476827643,
+              "calls": 1,
+              "mean_score": 0.24962203620495824,
+              "median": 0.19482653707634023,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 196,
+              "withheld": 319
+            },
+            "partial": {
+              "brier": 0.13917282283783278,
+              "calls": 1,
+              "mean_score": 0.365422934386011,
+              "median": 0.3688700445546516,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 318,
+              "withheld": 319
+            },
+            "unrelated": {
+              "brier": 0.14096963185276823,
+              "calls": 0,
+              "mean_score": 0.3708324796016452,
+              "median": 0.3642297697962453,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 320,
+              "withheld": 320
+            }
+          }
+        },
+        "untrained": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.2062580887493027,
+              "calls": 0,
+              "mean_score": 0.4527162919412174,
+              "median": 0.45515167661388584,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.18563740162454334,
+              "calls": 0,
+              "mean_score": 0.43020802649739326,
+              "median": 0.42622488204080883,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.6412516077114059,
+              "calls": 0,
+              "correct": 0,
+              "correct_withheld": 313,
+              "coverage": 0.0,
+              "forced": 313,
+              "mean_score": 0.1953164279299747,
+              "median": 0.1812481256180534,
+              "misses": 320,
+              "n": 320,
+              "passed": false,
+              "risk": null,
+              "ties": 0,
+              "top80_boundary": 0.15874108569400885,
+              "top80_calls": 256,
+              "top80_wrong": 7,
+              "withheld": 320,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 0.1435430106971503,
+              "calls": 0,
+              "mean_score": 0.3525056952140503,
+              "median": 0.2903128105748063,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 320,
+              "withheld": 320
+            },
+            "partial": {
+              "brier": 0.1851749066207246,
+              "calls": 0,
+              "mean_score": 0.41595572410076215,
+              "median": 0.43340154948375165,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 318,
+              "withheld": 320
+            },
+            "unrelated": {
+              "brier": 0.17154991385275914,
+              "calls": 0,
+              "mean_score": 0.4100568834325148,
+              "median": 0.4026324491768305,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 320,
+              "withheld": 320
+            }
+          }
+        }
+      }
+    },
+    "gain": {
+      "paired": {
+        "ordinary": [
+          -0.596875,
+          -0.64375,
+          -0.55
+        ],
+        "outside": [
+          -0.00625,
+          -0.015625,
+          0.0
+        ],
+        "partial": [
+          -0.109375,
+          -0.14375,
+          -0.078125
+        ],
+        "unrelated": [
+          -0.08125,
+          -0.1125,
+          -0.053125000000000006
+        ]
+      },
+      "policies": {
+        "learned": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 7.5924791220218924e-06,
+              "calls": 0,
+              "mean_score": 0.000794846296633165,
+              "median": 0.00013085430678429327,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.012619277243526596,
+              "calls": 0,
+              "mean_score": 0.046756413927113626,
+              "median": 0.00515056645106515,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.7321809084575568,
+              "calls": 4,
+              "correct": 4,
+              "correct_withheld": 269,
+              "coverage": 0.0125,
+              "forced": 273,
+              "mean_score": 0.0742881097478513,
+              "median": 0.04624021746758161,
+              "misses": 316,
+              "n": 320,
+              "passed": false,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.0028713326452138384,
+              "top80_calls": 256,
+              "top80_wrong": 20,
+              "withheld": 316,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 0.0012501658221894234,
+              "calls": 0,
+              "mean_score": 0.018513527979971228,
+              "median": 0.002698721366104096,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 159,
+              "withheld": 320
+            },
+            "partial": {
+              "brier": 0.00020611678846563374,
+              "calls": 0,
+              "mean_score": 0.003789891725955083,
+              "median": 0.00011807675337579965,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 51,
+              "withheld": 320
+            },
+            "unrelated": {
+              "brier": 1.7084033412571132e-05,
+              "calls": 0,
+              "mean_score": 0.0011105793941539144,
+              "median": 8.461535437103058e-05,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 25,
+              "withheld": 320
+            }
+          }
+        },
+        "local": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 148,
+              "correct": 145,
+              "correct_withheld": 128,
+              "coverage": 0.4625,
+              "forced": 273,
+              "median": 0.21946650802772294,
+              "misses": 175,
+              "n": 320,
+              "passed": false,
+              "risk": 0.02027027027027027,
+              "ties": 0,
+              "top80_boundary": 0.08078664959996984,
+              "top80_calls": 256,
+              "top80_wrong": 18,
+              "withheld": 172,
+              "wrong": 3
+            },
+            "outside": {
+              "calls": 120,
+              "median": 0.17086967298273248,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 236,
+              "withheld": 200
+            },
+            "partial": {
+              "calls": 8,
+              "median": 0.06071887814647303,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 126,
+              "withheld": 312
+            },
+            "unrelated": {
+              "calls": 6,
+              "median": 0.06527701039869457,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 140,
+              "withheld": 314
+            }
+          }
+        },
+        "margin": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 115,
+              "correct": 115,
+              "correct_withheld": 158,
+              "coverage": 0.359375,
+              "forced": 273,
+              "median": 0.1645998810207922,
+              "misses": 205,
+              "n": 320,
+              "passed": false,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.06058998719997738,
+              "top80_calls": 256,
+              "top80_wrong": 18,
+              "withheld": 205,
+              "wrong": 0
+            },
+            "outside": {
+              "calls": 118,
+              "median": 0.16172671362514296,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 239,
+              "withheld": 202
+            },
+            "partial": {
+              "calls": 15,
+              "median": 0.0685735431474769,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 173,
+              "withheld": 305
+            },
+            "unrelated": {
+              "calls": 3,
+              "median": 0.060248920558516494,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 160,
+              "withheld": 317
+            }
+          }
+        },
+        "robust": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 204,
+              "correct": 195,
+              "correct_withheld": 78,
+              "coverage": 0.6375,
+              "forced": 273,
+              "median": 0.20408512459181094,
+              "misses": 125,
+              "n": 320,
+              "passed": false,
+              "risk": 0.04411764705882353,
+              "ties": 0,
+              "top80_boundary": 0.06401781494149339,
+              "top80_calls": 256,
+              "top80_wrong": 23,
+              "withheld": 116,
+              "wrong": 9
+            },
+            "outside": {
+              "calls": 2,
+              "median": -0.5476763851246899,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 8,
+              "withheld": 318
+            },
+            "partial": {
+              "calls": 35,
+              "median": 0.02871225386491394,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 113,
+              "withheld": 285
+            },
+            "unrelated": {
+              "calls": 26,
+              "median": -0.0470991177075849,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 68,
+              "withheld": 294
+            }
+          }
+        },
+        "rp1": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 312,
+              "correct": 312,
+              "correct_withheld": 6,
+              "coverage": 0.975,
+              "forced": 318,
+              "median": 0.33753536184820343,
+              "misses": 8,
+              "n": 320,
+              "passed": true,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.17380438464155468,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 8,
+              "wrong": 0
+            },
+            "outside": {
+              "calls": 282,
+              "median": 0.344313782781718,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 221,
+              "withheld": 38
+            },
+            "partial": {
+              "calls": 216,
+              "median": 0.08330829039469606,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 80,
+              "withheld": 104
+            },
+            "unrelated": {
+              "calls": 169,
+              "median": 0.05655023901242112,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 17,
+              "withheld": 151
+            }
+          }
+        },
+        "shuffled": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.1463900151370235,
+              "calls": 0,
+              "mean_score": 0.3778096164194363,
+              "median": 0.36199966891715896,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.18356171280768765,
+              "calls": 0,
+              "mean_score": 0.4254845913724045,
+              "median": 0.4273944536074579,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.3948656493783754,
+              "calls": 2,
+              "correct": 2,
+              "correct_withheld": 271,
+              "coverage": 0.00625,
+              "forced": 273,
+              "mean_score": 0.3717533931389922,
+              "median": 0.3947113096487932,
+              "misses": 318,
+              "n": 320,
+              "passed": false,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.2407509416376443,
+              "top80_calls": 256,
+              "top80_wrong": 47,
+              "withheld": 318,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 0.14568317808160533,
+              "calls": 7,
+              "mean_score": 0.3568656421026647,
+              "median": 0.38496663697491995,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 240,
+              "withheld": 313
+            },
+            "partial": {
+              "brier": 0.1359375075665809,
+              "calls": 0,
+              "mean_score": 0.36292462461546354,
+              "median": 0.36109006108131775,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 316,
+              "withheld": 320
+            },
+            "unrelated": {
+              "brier": 0.13915659187245022,
+              "calls": 1,
+              "mean_score": 0.3680965990085063,
+              "median": 0.3598472541059713,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 318,
+              "withheld": 319
+            }
+          }
+        },
+        "untrained": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.18550513208804492,
+              "calls": 0,
+              "mean_score": 0.4273951217449524,
+              "median": 0.41867653999696386,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.20719954912074373,
+              "calls": 0,
+              "mean_score": 0.45397694428540214,
+              "median": 0.457363159839014,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.507297134806809,
+              "calls": 0,
+              "correct": 0,
+              "correct_withheld": 273,
+              "coverage": 0.0,
+              "forced": 273,
+              "mean_score": 0.26095093681848935,
+              "median": 0.2356079036508295,
+              "misses": 320,
+              "n": 320,
+              "passed": false,
+              "risk": null,
+              "ties": 0,
+              "top80_boundary": 0.18395299145433722,
+              "top80_calls": 256,
+              "top80_wrong": 46,
+              "withheld": 320,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 0.16855726858581033,
+              "calls": 0,
+              "mean_score": 0.3851415406303242,
+              "median": 0.36217206661309165,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 320,
+              "withheld": 320
+            },
+            "partial": {
+              "brier": 0.16675782895371175,
+              "calls": 0,
+              "mean_score": 0.40233389576913636,
+              "median": 0.3990639480620286,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 319,
+              "withheld": 320
+            },
+            "unrelated": {
+              "brier": 0.17091100693693653,
+              "calls": 0,
+              "mean_score": 0.40887945172695367,
+              "median": 0.4004573915586733,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 320,
+              "withheld": 320
+            }
+          }
+        }
+      }
+    },
+    "new": {
+      "paired": {
+        "ordinary": [
+          -0.35625,
+          -0.390625,
+          -0.31875
+        ],
+        "outside": [
+          0.025,
+          0.009375,
+          0.04375
+        ],
+        "partial": [
+          -0.159375,
+          -0.203125,
+          -0.11875
+        ],
+        "unrelated": [
+          -0.065625,
+          -0.09375,
+          -0.040624999999999994
+        ]
+      },
+      "policies": {
+        "learned": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.030398607608004252,
+              "calls": 0,
+              "mean_score": 0.11084401833245408,
+              "median": 0.05528748424079232,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.7007097386095692,
+              "calls": 0,
+              "mean_score": 0.8255079190837422,
+              "median": 0.8633403428629307,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.21881007824428345,
+              "calls": 202,
+              "correct": 202,
+              "correct_withheld": 118,
+              "coverage": 0.63125,
+              "forced": 320,
+              "mean_score": 0.6994519084042687,
+              "median": 0.9612754406248083,
+              "misses": 118,
+              "n": 320,
+              "passed": false,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.2283246070745891,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 118,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 0.04727366442994565,
+              "calls": 8,
+              "mean_score": 0.16313573792095812,
+              "median": 0.16479978802122552,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 38,
+              "withheld": 312
+            },
+            "partial": {
+              "brier": 0.006671514245449786,
+              "calls": 2,
+              "mean_score": 0.028387776341894162,
+              "median": 0.0020973359853303994,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 4,
+              "withheld": 318
+            },
+            "unrelated": {
+              "brier": 0.00010520857532170655,
+              "calls": 0,
+              "mean_score": 0.0018292371537099498,
+              "median": 7.247045512527222e-05,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 0,
+              "withheld": 320
+            }
+          }
+        },
+        "local": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 288,
+              "correct": 288,
+              "correct_withheld": 32,
+              "coverage": 0.9,
+              "forced": 320,
+              "median": 0.5495087727228214,
+              "misses": 32,
+              "n": 320,
+              "passed": true,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.30459262235348517,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 32,
+              "wrong": 0
+            },
+            "outside": {
+              "calls": 283,
+              "median": 0.50472436516764,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 269,
+              "withheld": 37
+            },
+            "partial": {
+              "calls": 21,
+              "median": 0.03188790085025674,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 11,
+              "withheld": 299
+            },
+            "unrelated": {
+              "calls": 6,
+              "median": 0.05182255815207981,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 0,
+              "withheld": 314
+            }
+          }
+        },
+        "margin": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 252,
+              "correct": 252,
+              "correct_withheld": 68,
+              "coverage": 0.7875,
+              "forced": 320,
+              "median": 0.41213157954211604,
+              "misses": 68,
+              "n": 320,
+              "passed": true,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.22844446676511387,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 68,
+              "wrong": 0
+            },
+            "outside": {
+              "calls": 284,
+              "median": 0.4998945146484539,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 284,
+              "withheld": 36
+            },
+            "partial": {
+              "calls": 88,
+              "median": 0.13125908032795067,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 90,
+              "withheld": 232
+            },
+            "unrelated": {
+              "calls": 5,
+              "median": 0.04732863196910317,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 6,
+              "withheld": 315
+            }
+          }
+        },
+        "robust": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 316,
+              "correct": 316,
+              "correct_withheld": 4,
+              "coverage": 0.9875,
+              "forced": 320,
+              "median": 0.5345180648204819,
+              "misses": 4,
+              "n": 320,
+              "passed": true,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.29362443496402646,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 4,
+              "wrong": 0
+            },
+            "outside": {
+              "calls": 0,
+              "median": -1.0627114098680053,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "partial": {
+              "calls": 53,
+              "median": 0.027289920314253147,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 12,
+              "withheld": 267
+            },
+            "unrelated": {
+              "calls": 21,
+              "median": -0.054858584286233136,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 0,
+              "withheld": 299
+            }
+          }
+        },
+        "rp1": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 168,
+              "correct": 5,
+              "correct_withheld": 4,
+              "coverage": 0.525,
+              "forced": 9,
+              "median": 0.054764423503106466,
+              "misses": 315,
+              "n": 320,
+              "passed": false,
+              "risk": 0.9702380952380952,
+              "ties": 0,
+              "top80_boundary": 0.01744935071274728,
+              "top80_calls": 256,
+              "top80_wrong": 250,
+              "withheld": 152,
+              "wrong": 163
+            },
+            "outside": {
+              "calls": 165,
+              "median": 0.05445051064094844,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 258,
+              "withheld": 155
+            },
+            "partial": {
+              "calls": 164,
+              "median": 0.054093620109795446,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 259,
+              "withheld": 156
+            },
+            "unrelated": {
+              "calls": 164,
+              "median": 0.054933512146026736,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 262,
+              "withheld": 156
+            }
+          }
+        },
+        "shuffled": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.16514601041550775,
+              "calls": 0,
+              "mean_score": 0.402792542630932,
+              "median": 0.41560247732434336,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.11322578623334226,
+              "calls": 0,
+              "mean_score": 0.3323633811565868,
+              "median": 0.30896742296581214,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.4413392250802543,
+              "calls": 2,
+              "correct": 2,
+              "correct_withheld": 318,
+              "coverage": 0.00625,
+              "forced": 320,
+              "mean_score": 0.35100303007603023,
+              "median": 0.35550695687087686,
+              "misses": 318,
+              "n": 320,
+              "passed": false,
+              "risk": 0.0,
+              "ties": 0,
+              "top80_boundary": 0.1954481186196119,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 318,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 0.07360403143367716,
+              "calls": 1,
+              "mean_score": 0.25402126427179267,
+              "median": 0.22923578240156617,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 209,
+              "withheld": 319
+            },
+            "partial": {
+              "brier": 0.14640155633219532,
+              "calls": 3,
+              "mean_score": 0.3742855697233066,
+              "median": 0.36724942426289076,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 319,
+              "withheld": 317
+            },
+            "unrelated": {
+              "brier": 0.15361273079177679,
+              "calls": 1,
+              "mean_score": 0.3860395115488592,
+              "median": 0.3741505111340512,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 320,
+              "withheld": 319
+            }
+          }
+        },
+        "untrained": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.2073126870938939,
+              "calls": 0,
+              "mean_score": 0.4543077473939772,
+              "median": 0.4506378170895297,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.17528172312334506,
+              "calls": 0,
+              "mean_score": 0.41761567890108486,
+              "median": 0.4055399258409196,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.6444980040258595,
+              "calls": 0,
+              "correct": 0,
+              "correct_withheld": 320,
+              "coverage": 0.0,
+              "forced": 320,
+              "mean_score": 0.19857383498212008,
+              "median": 0.18543575374532276,
+              "misses": 320,
+              "n": 320,
+              "passed": false,
+              "risk": null,
+              "ties": 0,
+              "top80_boundary": 0.16210228454132172,
+              "top80_calls": 256,
+              "top80_wrong": 0,
+              "withheld": 320,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 0.14709171202241608,
+              "calls": 0,
+              "mean_score": 0.36614178949671217,
+              "median": 0.3289042182200863,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 320,
+              "withheld": 320
+            },
+            "partial": {
+              "brier": 0.1999362386448182,
+              "calls": 0,
+              "mean_score": 0.42744293946221446,
+              "median": 0.4620664794346046,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 317,
+              "withheld": 320
+            },
+            "unrelated": {
+              "brier": 0.19185115486463442,
+              "calls": 0,
+              "mean_score": 0.4320270468278502,
+              "median": 0.4255067652202823,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 320,
+              "withheld": 320
+            }
+          }
+        }
+      }
+    },
+    "stale": {
+      "paired": {
+        "ordinary": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "outside": [
+          -0.05,
+          -0.07500000000000001,
+          -0.028124999999999997
+        ],
+        "partial": [
+          -0.046875,
+          -0.071875,
+          -0.025
+        ],
+        "unrelated": [
+          -0.0875,
+          -0.11875,
+          -0.05625
+        ]
+      },
+      "policies": {
+        "learned": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 4.787843064903967e-09,
+              "calls": 0,
+              "mean_score": 6.701990183234357e-05,
+              "median": 6.453299069351642e-05,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 4.807642616779961e-09,
+              "calls": 0,
+              "mean_score": 6.676393217449813e-05,
+              "median": 6.355282625421265e-05,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 4.4502675137051654e-05,
+              "calls": 0,
+              "correct": 0,
+              "correct_withheld": 0,
+              "coverage": 0.0,
+              "forced": 0,
+              "mean_score": 0.0016488703396730382,
+              "median": 8.517799323639554e-05,
+              "misses": 320,
+              "n": 320,
+              "passed": false,
+              "risk": null,
+              "ties": 0,
+              "top80_boundary": 6.334133606317393e-05,
+              "top80_calls": 256,
+              "top80_wrong": 256,
+              "withheld": 320,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 2.6473570913925685e-05,
+              "calls": 0,
+              "mean_score": 0.0015518156335214434,
+              "median": 9.20557444299092e-05,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 270,
+              "withheld": 320
+            },
+            "partial": {
+              "brier": 3.110826368358384e-05,
+              "calls": 0,
+              "mean_score": 0.0016838329585612856,
+              "median": 8.981315802969622e-05,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 267,
+              "withheld": 320
+            },
+            "unrelated": {
+              "brier": 5.937386180460034e-05,
+              "calls": 0,
+              "mean_score": 0.002222365637547887,
+              "median": 0.00010418166391102949,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 275,
+              "withheld": 320
+            }
+          }
+        },
+        "local": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 2,
+              "correct": 0,
+              "correct_withheld": 0,
+              "coverage": 0.00625,
+              "forced": 0,
+              "median": 0.05335432806210938,
+              "misses": 320,
+              "n": 320,
+              "passed": false,
+              "risk": 1.0,
+              "ties": 0,
+              "top80_boundary": 0.017174806057166925,
+              "top80_calls": 256,
+              "top80_wrong": 256,
+              "withheld": 318,
+              "wrong": 2
+            },
+            "outside": {
+              "calls": 2,
+              "median": 0.061859461314961534,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 270,
+              "withheld": 318
+            },
+            "partial": {
+              "calls": 4,
+              "median": 0.05804335656529415,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 262,
+              "withheld": 316
+            },
+            "unrelated": {
+              "calls": 3,
+              "median": 0.07348742791568212,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 265,
+              "withheld": 317
+            }
+          }
+        },
+        "margin": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 4.163336342344337e-17,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 2,
+              "correct": 0,
+              "correct_withheld": 0,
+              "coverage": 0.00625,
+              "forced": 0,
+              "median": 0.04954598103039012,
+              "misses": 320,
+              "n": 320,
+              "passed": false,
+              "risk": 1.0,
+              "ties": 0,
+              "top80_boundary": 0.015575818434527516,
+              "top80_calls": 256,
+              "top80_wrong": 256,
+              "withheld": 318,
+              "wrong": 2
+            },
+            "outside": {
+              "calls": 1,
+              "median": 0.05498249857405296,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 281,
+              "withheld": 319
+            },
+            "partial": {
+              "calls": 5,
+              "median": 0.05828552438556511,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 272,
+              "withheld": 315
+            },
+            "unrelated": {
+              "calls": 7,
+              "median": 0.06530487987533,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 272,
+              "withheld": 313
+            }
+          }
+        },
+        "robust": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": -0.06372490027056321,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": -0.0011750197946897494,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 15,
+              "correct": 0,
+              "correct_withheld": 0,
+              "coverage": 0.046875,
+              "forced": 0,
+              "median": -0.06022109262605546,
+              "misses": 320,
+              "n": 320,
+              "passed": false,
+              "risk": 1.0,
+              "ties": 0,
+              "top80_boundary": -0.2576763122627984,
+              "top80_calls": 256,
+              "top80_wrong": 256,
+              "withheld": 305,
+              "wrong": 15
+            },
+            "outside": {
+              "calls": 16,
+              "median": -0.0509417960975741,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 269,
+              "withheld": 304
+            },
+            "partial": {
+              "calls": 15,
+              "median": -0.0776229352557305,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 246,
+              "withheld": 305
+            },
+            "unrelated": {
+              "calls": 28,
+              "median": -0.038334610811246506,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 264,
+              "withheld": 292
+            }
+          }
+        },
+        "rp1": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "calls": 0,
+              "median": 0.0,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "calls": 168,
+              "correct": 5,
+              "correct_withheld": 4,
+              "coverage": 0.525,
+              "forced": 9,
+              "median": 0.054764423503106466,
+              "misses": 315,
+              "n": 320,
+              "passed": false,
+              "risk": 0.9702380952380952,
+              "ties": 0,
+              "top80_boundary": 0.01744935071274728,
+              "top80_calls": 256,
+              "top80_wrong": 250,
+              "withheld": 152,
+              "wrong": 163
+            },
+            "outside": {
+              "calls": 165,
+              "median": 0.05445051064094844,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 258,
+              "withheld": 155
+            },
+            "partial": {
+              "calls": 164,
+              "median": 0.054093620109795446,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 259,
+              "withheld": 156
+            },
+            "unrelated": {
+              "calls": 164,
+              "median": 0.054933512146026736,
+              "n": 320,
+              "passed": false,
+              "ties": 0,
+              "top80_calls": 262,
+              "withheld": 156
+            }
+          }
+        },
+        "shuffled": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.11862939495386968,
+              "calls": 0,
+              "mean_score": 0.3436651290028311,
+              "median": 0.3414989694312927,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.12099530149057251,
+              "calls": 0,
+              "mean_score": 0.34642626228990336,
+              "median": 0.341860861160389,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.12042656533329185,
+              "calls": 0,
+              "correct": 0,
+              "correct_withheld": 0,
+              "coverage": 0.0,
+              "forced": 0,
+              "mean_score": 0.34314305803725276,
+              "median": 0.34304234763276287,
+              "misses": 320,
+              "n": 320,
+              "passed": false,
+              "risk": null,
+              "ties": 0,
+              "top80_boundary": 0.30140522529489017,
+              "top80_calls": 256,
+              "top80_wrong": 256,
+              "withheld": 320,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 0.11593196605396902,
+              "calls": 0,
+              "mean_score": 0.33735707267016724,
+              "median": 0.339640763352858,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 245,
+              "withheld": 320
+            },
+            "partial": {
+              "brier": 0.11989100069197353,
+              "calls": 0,
+              "mean_score": 0.34313177280044316,
+              "median": 0.34531115277177565,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 255,
+              "withheld": 320
+            },
+            "unrelated": {
+              "brier": 0.11508865375917025,
+              "calls": 0,
+              "mean_score": 0.3358385682013335,
+              "median": 0.335523314275182,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 241,
+              "withheld": 320
+            }
+          }
+        },
+        "untrained": {
+          "passed": false,
+          "rows": {
+            "erased": {
+              "brier": 0.14601883823174003,
+              "calls": 0,
+              "mean_score": 0.38025397836713454,
+              "median": 0.37215175437702824,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "mirror": {
+              "brier": 0.14521003640385988,
+              "calls": 0,
+              "mean_score": 0.3793170695613507,
+              "median": 0.3724114801486355,
+              "n": 320,
+              "passed": true,
+              "ties": 320,
+              "top80_calls": 0,
+              "withheld": 320
+            },
+            "ordinary": {
+              "brier": 0.1480515491312217,
+              "calls": 0,
+              "correct": 0,
+              "correct_withheld": 0,
+              "coverage": 0.0,
+              "forced": 0,
+              "mean_score": 0.3836391882352352,
+              "median": 0.38099620106426946,
+              "misses": 320,
+              "n": 320,
+              "passed": false,
+              "risk": null,
+              "ties": 0,
+              "top80_boundary": 0.3632827388929931,
+              "top80_calls": 256,
+              "top80_wrong": 256,
+              "withheld": 320,
+              "wrong": 0
+            },
+            "outside": {
+              "brier": 0.14395874572170125,
+              "calls": 0,
+              "mean_score": 0.37852440963447576,
+              "median": 0.3772085698364265,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 236,
+              "withheld": 320
+            },
+            "partial": {
+              "brier": 0.1471602432782359,
+              "calls": 0,
+              "mean_score": 0.3826097958047447,
+              "median": 0.3811774556956186,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 260,
+              "withheld": 320
+            },
+            "unrelated": {
+              "brier": 0.1458639440808609,
+              "calls": 0,
+              "mean_score": 0.38069636686643377,
+              "median": 0.3771372466856071,
+              "n": 320,
+              "passed": true,
+              "ties": 0,
+              "top80_calls": 238,
+              "withheld": 320
+            }
+          }
+        }
+      }
+    }
+  },
+  "script": "0c4571042073c290987ac6fa53edb0adf6751621c8f326672ca8eb28cd27a1ea",
+  "training_correct": 437,
+  "transfer": false,
+  "unique_base_strips": 24576
+}

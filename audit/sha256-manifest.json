@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 23933,
-      "sha256": "21505c987957a2e4cb8952f8f874e933aa5ad78bfc665102a9d9a88fa73e9de3"
+      "bytes": 24158,
+      "sha256": "eb25635d9a27e6f32f139b71f7f703b65679bce20bf65da8cf5a83eb99915856"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -358,6 +358,11 @@
       "sha256": "73867a6f7b692458d836f59f0bf3ec4117de16a7002b0158849264f24ee9d4e7"
     },
     {
+      "path": "audit/ring_reject_smoke.py",
+      "bytes": 2743,
+      "sha256": "668581872bf80cbf0c046b8cff89cc21e07d97ab1dc2115234aa01656859d2ee"
+    },
+    {
       "path": "audit/screening_smoke.py",
       "bytes": 3916,
       "sha256": "de45189c59ac8caeb4aeeeb34d5697e0d7bea558b78223975a81640c18337779"
@@ -390,12 +395,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "40be4c72ffccf39a975dd5c28ad16cfd45e85a48a8e6ba8963e74b6be6e4d135"
+      "sha256": "fbe0123ab45dd3e98cdecd7f113777a95db078e3b8a3acb506d3d205049d1447"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "dfa1817e17b4018ee8d87cbaa00a09d1856f22ded6987df23b34967dca8a497a"
+      "sha256": "684f663793646197c256b405bcfb12edaa8915c50a3a09778d90af8965cd164c"
     },
     {
       "path": "data/README.md",
@@ -699,8 +704,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 120955,
-      "sha256": "25a89ca8bce1573c4802e0c164f8e9e06baa7b3e9a7b49c6139490dfa66c5a26"
+      "bytes": 122748,
+      "sha256": "793ea37903eef88aca1210a8699ae7acd0367996abbb89d7b0bbc53d0269a569"
     },
     {
       "path": "docs/internal-weights.js",
@@ -731,6 +736,21 @@
       "path": "docs/phantom.js",
       "bytes": 5663,
       "sha256": "d4dc6cb382073a29608fd8a0cbb0537ecec4505f1e81e3a8b0bbc5ad3a874b36"
+    },
+    {
+      "path": "docs/reject-data.js",
+      "bytes": 795,
+      "sha256": "686896448b7222d0e8a036dffa1dee8d92997b07de8afa36c7cd318721599962"
+    },
+    {
+      "path": "docs/reject.css",
+      "bytes": 2024,
+      "sha256": "909e297b66e96e04a47723587d33da7bdfecd8059d98a9c3fbc9a4fd8fa399e6"
+    },
+    {
+      "path": "docs/reject.js",
+      "bytes": 2301,
+      "sha256": "02f5e89128f0a5bb141efa66d119f5838eadd0d0462fcabca889eed818ce1e0e"
     },
     {
       "path": "docs/results-data.js",
@@ -1478,6 +1498,26 @@
       "sha256": "9ea4bfacb0da231ef9d84656ec9b6696b1c46ca456f190c87be734d5be2cb795"
     },
     {
+      "path": "reports/ring-reject-plan.md",
+      "bytes": 4642,
+      "sha256": "758383319959a39d3f1d83c9c1b8a683c37afa477745e66c4924987f7ccbbe35"
+    },
+    {
+      "path": "reports/ring-reject-receipt.json",
+      "bytes": 76913,
+      "sha256": "e97b7fdc6826318498cc7bb49bef27ba0320d63e1bfb9d4db8483d9c9c78dada"
+    },
+    {
+      "path": "reports/ring-reject-weights.js",
+      "bytes": 3170,
+      "sha256": "c4ad33aa26782461fecf641ae7e36d238a311c49680fc3274df9796532db7a3b"
+    },
+    {
+      "path": "reports/ring-reject.md",
+      "bytes": 9782,
+      "sha256": "7a38635c627a56d8c42ce28a7130d8b7f92371702422ae1a9c8e492fa9a500d8"
+    },
+    {
       "path": "reports/robot-eval.md",
       "bytes": 5011,
       "sha256": "e00ffe3b4305eff6d1e1d4e65e5477d4b0d4af847c9d3f4c4ebf31b63cb0308e"
@@ -2033,6 +2073,11 @@
       "sha256": "a31a12406ff89b41c44ddc14fadc275932ee23076ac694816bc45582b7fa6e56"
     },
     {
+      "path": "research/ring_reject.py",
+      "bytes": 12420,
+      "sha256": "0c4571042073c290987ac6fa53edb0adf6751621c8f326672ca8eb28cd27a1ea"
+    },
+    {
       "path": "research/robot_eval.py",
       "bytes": 9248,
       "sha256": "47616663fa6d369f0ceef55a5504c2bb014e3516db043e780339665e960f855a"
@@ -2161,6 +2206,11 @@
       "path": "research/test_ring_pose.py",
       "bytes": 3172,
       "sha256": "43afd4aadccfcaf0b8ac445a7c3167b4950388314ac738cc61fa7283aed7cdb0"
+    },
+    {
+      "path": "research/test_ring_reject.py",
+      "bytes": 4209,
+      "sha256": "1c253e8804208b3d0d70dca35a5070763a9bdc4683e4aa811731f057fabf6ef8"
     },
     {
       "path": "research/test_sling_clusters.py",
