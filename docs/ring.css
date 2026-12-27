@@ -1,0 +1,44 @@
+#imaging .im-tabs{grid-template-columns:repeat(7,minmax(0,1fr))}
+.rp-grid{display:grid;grid-template-columns:1.14fr 1fr;gap:4%;align-items:center;font-size:16px;font-variant-numeric:tabular-nums}
+.rp-instrument{background:radial-gradient(ellipse at 48% 22%,#203d53,#091630 77%);border-radius:20px;color:#e7f4ff;padding:3px 5% 14px}
+.rp-line,.rp-legend,.rp-discs,.rp-readers{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.rp-discs canvas{width:50%;min-width:0}
+.rp-legend{justify-content:center;gap:6%;font-size:14px;color:#8aefee;margin:3px 0 8px}
+.rp-legend span+span{color:#ffca86}
+.rp-instrument button{color:#a8feef}
+#im-rings button,#rp-case{font-weight:630;min-height:44px;font-size:15px}
+#rp-map:before,#rp-align:before,#rp-flip:before{content:"○ ";font-weight:800}
+#rp-map[aria-pressed=true]:before,#rp-align[aria-pressed=true]:before,#rp-flip[aria-pressed=true]:before{content:"✓ "}
+#rp-bars{display:grid;grid-template-columns:repeat(17,1fr);align-items:end;gap:4px;height:54px;border-bottom:1px solid #758493}
+#rp-bars i{background:#84adca;border-radius:4px 4px 0 0;min-height:2px}
+#rp-bars i.best{background:#ffba64}
+.rp-scale{font-size:14px;padding-top:4px}
+.rp-readers{background:#e6eaf3;padding:4px;border-radius:12px}
+.rp-readers button{flex:1;border-radius:9px}
+.rp-readers button[aria-pressed=true],#rp-flip[aria-pressed=true]{background:#2048c8;color:white}
+#rp-shift{width:64%;height:44px;accent-color:#234bc9}
+#rp-value{font-weight:700;color:var(--blue)}
+#rp-flip,#rp-case{border:1px solid #92a1b8;border-radius:9px;padding:0 10px}
+#rp-flip{width:36%}
+#rp-case{width:61%;color:var(--ink);background:var(--paper)}
+#rp-verdict{background:#e1f3ee;color:#164947;border-radius:14px;padding:16px;margin-top:16px;line-height:1.4}
+#rp-verdict[data-state=wrong]{background:#ffebde;color:#82280d}
+#rp-verdict[data-state=skip]{background:#e4ebfc;color:#193a83}
+#rp-result{font-size:20px}
+#rp-note{font-size:15px;margin-top:6px}
+@media(max-width:760px){
+ .rp-grid{display:block;max-width:460px;margin:auto;font-size:15px}
+ .rp-instrument{margin-bottom:8px;padding:0 4% 8px;font-size:14px}
+ .rp-discs{max-width:330px;margin:auto}
+ #rp-bars{height:31px;gap:3px}
+ .rp-legend{margin:2px 0 0;font-size:13px}
+ #im-rings button,#rp-case{font-size:14px}
+ #rp-verdict{padding:9px 12px;margin-top:8px}
+ #rp-result{font-size:17px}
+ #rp-note{font-size:14px;margin-top:3px}
+}
+@media(max-width:485px){
+ #imaging .im-tabs{display:flex;justify-content:space-between;gap:0}
+ #imaging .im-tabs a{font-size:clamp(12px,3.3vw,15px);letter-spacing:-.02em}
+}
+@media(max-width:360px){#rp-name,#im-rings .rp-instrument button{font-size:12px}}

@@ -52,7 +52,7 @@ with sync_playwright() as runtime:
         page.locator('#im-lag').press('ArrowLeft')
         page.select_option('#im-stamp','receipt')
         assert page.inner_text('#im-call')=='Accepted in error'
-        page.click('#imaging summary')
+        page.click('#im-time summary')
         fits()
         visit('/depth')
         frame=page.frame_locator('#im-depth iframe')
