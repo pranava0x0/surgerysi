@@ -556,3 +556,22 @@
 #mr-bars div+div i{background:#822e55}
 #mr-bars .mr-value{color:#132f51;text-align:right;font-variant-numeric:tabular-nums}
 @media(max-width:420px){#mr-ref{font-size:13px;padding:2px}.mr-drop{font-size:14px}}
+
+/* MX1: match the measured corner of a two-by-two test to the prediction scale. */
+#mx-study{padding:32px 0;border-block:1px solid #bda8b2;margin-bottom:26px}
+.mx-bench{display:grid;grid-template-columns:5fr 6fr;gap:clamp(18px,4vw,56px);margin:24px 0;background:#f5eaf0;color:#401631;padding:clamp(12px,3vw,34px);font-size:16px}
+.mx-bench label,.mx-bench caption{font-weight:650}
+#mx-pick{display:block;width:100%;font:inherit;background:white;color:inherit;border:1px solid #83506c;min-height:44px;margin:8px 0 20px;padding:6px;scroll-margin-top:110px}
+.mx-bench table{border-collapse:collapse;font-size:15px;width:100%;font-variant-numeric:tabular-nums}
+.mx-bench caption{text-align:left;margin-bottom:6px}
+.mx-bench :is(td,th){padding:10px 5px;text-align:center;border-bottom:1px solid #bb9aaa}
+.mx-bench th[scope=row]{text-align:left}
+#mx-d{background:#752548;color:white;font-weight:700}
+#mx-study .mx-bench p{font-size:16px;line-height:1.5;margin:16px 0 0;color:inherit}
+#mx-bars{margin-top:14px}
+#mx-bars>div{display:grid;grid-template-columns:1fr auto;gap:6px;padding:6px 0;font-size:15px;font-variant-numeric:tabular-nums}
+#mx-bars span{grid-column:1/-1;background:#e0cbd5}
+#mx-bars i{display:block;background:#30496d;height:10px}
+#mx-bars>div:first-child i{background:#752548}
+@media(max-width:760px){.mx-bench{grid-template-columns:1fr}}
+@media(max-width:420px){.mx-bench table{font-size:13px}.mx-bench :is(td,th){padding:10px 3px}}
