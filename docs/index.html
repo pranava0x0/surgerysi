@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=14">
-<script defer src="specialties.js?v=3"></script>
+<link rel="stylesheet" href="specialties.css?v=15">
+<script defer src="specialties.js?v=5"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -254,7 +254,7 @@
 <div class="ur-top"><div class="wrap">
 <div class="eyebrow">Urogynecology and Reconstructive Pelvic Surgery · URPS</div>
 <h1>Pelvic <em>support</em></h1>
-<p class="lead">A video can tell us when a phase begins. Can it tell us when a landmark is hidden? Explore the evidence for prolapse, continence and pelvic floor anatomy.</p>
+<p class="lead">Explore prolapse videos, test how motion patterns repeat in a continence simulator, or examine the evidence for pelvic floor imaging.</p>
 <div class="sp-switch ur-switch" role="group" aria-label="Pelvic research area">
 <button aria-controls="ur-prolapse" aria-pressed="true">Prolapse</button>
 <button aria-controls="ur-continence" aria-pressed="false">Continence</button>
@@ -329,11 +329,38 @@
 <div class="refs" data-refs="S148"></div></details>
 </article>
 <article id="ur-continence" hidden>
-<div class="ur-heading"><div><div class="sp-kicker">Procedure-specific evidence gap</div><h2>Continence surgery</h2></div>
+<div class="ur-heading"><div><div class="sp-kicker">Simulation and open questions</div><h2>Continence surgery</h2></div>
 <p>Midurethral sling procedures for stress urinary incontinence need their own view and timing labels. A prolapse workflow score cannot answer that question.</p></div>
+<section class="ur-entry" id="sc-study" aria-labelledby="sc-title">
+<div><div class="sp-kicker">SC1 · Retropubic midurethral sling</div>
+<h3 id="sc-title">Would the same patterns show up twice?</h3>
+<p>A virtual reality study reported cluster counts for hand motion, head motion and haptic force. The abstract does not say what the researchers assigned to each cluster or how many people contributed to it.</p>
+<p>A pattern that shows up many times could come from just one person. More clusters can still mean fewer patterns shared across groups.</p>
+<div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/41627304/">Siff et al. · Study abstract</a><a data-study="sling-clusters">Split counts and limits</a></div>
+</div>
+<div>
+<fieldset id="sc-signal"><legend>Choose a signal from the study</legend>
+<label><input type="radio" name="sc-signal" value="hand" checked> Hand motion</label>
+<label><input type="radio" name="sc-signal" value="head"> Head motion</label>
+<label><input type="radio" name="sc-signal" value="force"> Haptic force</label></fieldset>
+<dl id="sc-totals"><div><dt>8 experts</dt><dd id="sc-expert"></dd></div>
+<div><dt>16 novices</dt><dd id="sc-novice"></dd></div></dl>
+<p id="sc-floor"></p>
+<div class="sc-lab">
+<div class="sp-kicker">What if? · Hypothetical assignments</div>
+<p>Split the 16 novices into two groups of eight. A cluster counts as shared if at least one person in each half contributed to it.</p>
+<fieldset id="sc-budget"><legend>Assume each novice appears in</legend>
+<label><input type="radio" name="sc-budget" value="2" checked> 2 clusters</label>
+<label><input type="radio" name="sc-budget" value="3"> 3 clusters</label></fieldset>
+<p>Each tile is one cluster. Its number counts people. Compare two ways to distribute the same total memberships.</p>
+<div id="sc-pairs"></div>
+<p class="small" id="sc-reading"></p>
+</div>
+<p class="sp-rights">Only the group totals come from the study. We tested possible assignments without individual recordings. These counts cannot rate surgical skill or establish real-world performance.</p>
+</div></section>
 <div class="ur-entry"><div class="ur-stat">Proposed task</div><div><h3>Which view is on screen?</h3>
 <p>Distinguish operative and cystoscopic views, then test whether a reader can identify a previously visible landmark after a camera change. A different view can make the original target impossible to see.</p>
-<p class="sp-rights">Terminology only · No verified cohort, paired view labels or reuse grant in this review</p>
+<p class="sp-rights">Video task · No verified cohort with paired view labels and a reuse grant for this test</p>
 <div class="refs" data-refs="S149"></div></div></div>
 <div class="ur-entry"><div class="ur-stat">Reference check</div><div><h3>Keep an unknown identity unknown</h3>
 <p>Two reviewers independently record visible, absent or uncertain. Keep disagreements for adjudication. Measure false visibility while absent and examine cases where the target never returns separately.</p></div></div></article>
