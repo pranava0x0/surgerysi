@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=14"></script>
+<script defer src="guide.js?v=15"></script>
 <link rel="stylesheet" href="specialties.css?v=27">
 <script defer src="specialties.js?v=17"></script>
 <link rel="stylesheet" href="phantom.css">
@@ -24,6 +24,10 @@
 <link rel="stylesheet" href="glimpse.css">
 <script defer src="glimpse-data.js"></script>
 <script defer src="glimpse.js"></script>
+<link rel="stylesheet" href="imaging.css">
+<script defer src="imaging-phantom.js"></script>
+<script defer src="imaging-witness.js"></script>
+<script defer src="imaging.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -36,7 +40,7 @@
 <header><div class="wrap bar">
 <a class="brand" href="#overview"><img src="assets/mark.svg" width="36" height="36" alt="">surgery<span>si</span></a>
 <nav id="nav" aria-label="Main">
-<a href="#overview" aria-current="page">Overview</a><a href="#research">Research</a><a href="#cardiothoracic">Cardiothoracic</a><a href="#urogynecology">Urogynecology</a><a href="#organizations">Field guide</a><a href="#experiments">Experiments</a><a href="#build">Build a model</a><a href="#sources">Sources</a>
+<a href="#overview" aria-current="page">Overview</a><a href="#research">Research</a><a href="#cardiothoracic">Cardiothoracic</a><a href="#urogynecology">Urogynecology</a><a href="#imaging">Imaging</a><a href="#organizations">Field guide</a><a href="#experiments">Experiments</a><a href="#build">Build a model</a><a href="#sources">Sources</a>
 </nav>
 <button class="glossary" data-glossary><svg><use href="#book"/></svg>Glossary</button>
 <button id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
@@ -50,7 +54,7 @@
 <h1>Surgical AI,<br><em>explained.</em></h1>
 <p>AI can draw an outline around an organ on screen. A surgeon can steer a robotic arm. What would it take for the robot to make its own next move?</p>
 <div class="actions"><a class="primary" href="#basics">How AI works <svg class="down"><use href="#arrow"/></svg></a><a class="link" href="#research">Read the studies <svg><use href="#arrow"/></svg></a></div>
-<a class="pm-invite" href="#memory">Try the tracking lab <svg><use href="#arrow"/></svg></a>
+<a class="im-entry" href="#imaging">Imaging lab ↗</a> <a class="pm-invite" href="#memory">Try the tracking lab <svg><use href="#arrow"/></svg></a>
 </div>
 <div class="plate">
 <img src="assets/heart.webp" alt="Illustration of robotic forceps next to a human heart" width="1536" height="1024" fetchpriority="high">
@@ -102,13 +106,68 @@
 <a class="next" href="#experiments">Compare our model results</a>
 <a class="next" href="#organizations">See who funds the research <svg><use href="#arrow"/></svg></a>
 </section>
+<section id="imaging" class="page" hidden aria-labelledby="im-title">
+<div class="im-wrap">
+<div class="im-head"><h1 id="im-title">Imaging <em>lab</em></h1><span>Radiology × surgery<br>Geometric simulation</span></div>
+<div class="im-tabs" role="group" aria-label="Imaging labs">
+<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+</div>
+<div id="im-time">
+<h2>Same pixels. Different instant.</h2>
+<p class="im-lead">The slice adds depth. Does it match the time of the projection?</p>
+<div class="im-layout">
+<div class="im-plate">
+<svg id="im-volume" viewBox="0 0 360 230" role="img" aria-labelledby="im-vol-label"></svg>
+<div class="im-labels"><span id="im-est"></span><span id="im-truth"></span><b id="im-err"></b></div>
+</div>
+<div>
+<div class="im-row"><label for="im-lag">Slice delay</label><output id="im-number" for="im-lag"></output></div>
+<input type="range" id="im-lag" min="0" max="77" step="1" value="7">
+<div id="im-buttons" class="im-buttons" role="group" aria-label="Preset delay in ticks">
+<button>0</button><button>7</button><button>11</button><button>21</button><button>77</button>
+</div>
+<div id="im-clocks"></div>
+<div class="im-row"><label for="im-stamp">Signals</label>
+<select id="im-stamp"><option value="capture">At exposure</option><option value="receipt">On arrival</option><option value="missing">Second missing</option></select></div>
+<div id="im-status" role="status" aria-atomic="true"><b id="im-call"></b><p id="im-note"></p></div>
+</div>
+</div>
+<details><summary>When does the second signal help?</summary>
+<p>Each dial repeats after 7 or 11 ticks. The reader checks both within 0.75 tick. Here the marks are noiseless. Any positive delay injects the opposite depth. The colored outlines show the fit and hidden truth, which the reader never sees.</p>
+<table><caption>Correct pair decisions out of 128 synthetic solids</caption>
+<thead><tr><th>Timing evidence</th><th>Ordinary</th><th>Stress</th></tr></thead>
+<tbody><tr><th>Images alone</th><td>0</td><td>0</td></tr>
+<tr><th>Seven-tick signal</th><td>93</td><td>36</td></tr>
+<tr><th>Both signals</th><td>110</td><td>22</td></tr>
+<tr><th>Arrival stamps</th><td>0</td><td>0</td></tr></tbody></table>
+<p>A pair succeeds only if the synchronized fit is accepted within two cells and the stale fit is withheld. With extra jitter and missing marks, two signals withheld 106 of 128 valid fits. In each setting the rule accepted two stale fits. Both were wrong.</p>
+<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging-clock.md">Experiment and controls ↗</a>
+</details>
+</div>
+<div id="im-depth" hidden>
+<iframe title="Original synthetic depth registration experiment" sandbox="allow-scripts" loading="lazy" src="depth.html"></iframe>
+<a href="depth.html">Open full depth simulator ↗</a>
+</div>
+<div id="im-special" hidden>
+<h2 id="im-question"></h2><p id="im-context" class="im-lead"></p>
+<div class="im-layout">
+<div class="im-plate"><svg id="im-schematic" role="img" aria-labelledby="im-description" viewBox="0 0 360 218"></svg></div>
+<div><div class="im-row"><label id="im-control" for="im-state"></label><output id="im-level" for="im-state"></output></div>
+<input type="range" id="im-state" min="0" max="100" value="60">
+<p id="im-learning" role="status"></p>
+<div class="im-lesson"><b>Research question</b><p id="im-test"></p></div>
+<a id="im-source"></a></div></div>
+</div>
+<div class="im-foot"><a href="#cardiothoracic/adult">Adult heart →</a><a href="#urogynecology/anatomy">Pelvic floor →</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging.md">Imaging review ↗</a></div>
+</div></section>
+
 <section id="cardiothoracic" class="page specialty ct" hidden>
 <div class="wrap">
 <div class="ct-intro">
 <div><div class="eyebrow">Cardiothoracic surgery</div>
 <h1>Heart <em>&amp; lung</em></h1>
 <p class="lead">Can a tracker find the same structure after it disappears? Start with the operations behind the frames.</p>
-<p class="sp-status">Real studies · No footage cleared for our benchmark</p><a class="link" href="#memory">Track a simulated rim mark →</a></div>
+<p class="sp-status">Real studies · No footage cleared for our benchmark</p><a class="link" href="#memory">Track a simulated rim mark →</a><a class="link" href="#imaging/heart">Heart imaging →</a></div>
 <div class="ct-panel">
 <div class="sp-kicker">Congenital heart · Two records</div>
 <div class="sp-switch" role="group" aria-label="Compare cardiac records">
@@ -441,7 +500,7 @@
 <div class="ur-top"><div class="wrap">
 <div class="eyebrow">Urogynecology and Reconstructive Pelvic Surgery · URPS</div>
 <h1>Pelvic <em>support</em></h1>
-<p class="lead">Explore prolapse videos, test how motion patterns repeat in a continence simulator, or examine the evidence for pelvic floor imaging.</p><a class="link" href="#memory/ports">Match two simulated flashes →</a>
+<p class="lead">Explore prolapse videos, test how motion patterns repeat in a continence simulator, or examine the evidence for pelvic floor imaging.</p><a class="link" href="#memory/ports">Match two simulated flashes →</a><a class="link" href="#imaging/pelvis">Pelvic imaging →</a>
 <div class="sp-switch ur-switch" role="group" aria-label="Pelvic research area">
 <button aria-controls="ur-prolapse" aria-pressed="true">Prolapse</button>
 <button aria-controls="ur-continence" aria-pressed="false">Continence</button>

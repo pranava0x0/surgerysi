@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 22325,
-      "sha256": "a1104d392d84a79e20fe22aeccd5a2ddc20814796e4b5151a25aa32b4653c0c9"
+      "bytes": 22949,
+      "sha256": "d33dcbaf4c31b241b11c473c93a5eb1c1b32714b7f594f955eaefd0cb5f76efc"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -106,6 +106,11 @@
       "path": "audit/guide_smoke.py",
       "bytes": 20096,
       "sha256": "2f3501062d521082596de4efdd01fc5d4b502b8cc4bf74afc1330804dd9c2d5b"
+    },
+    {
+      "path": "audit/imaging_smoke.py",
+      "bytes": 4102,
+      "sha256": "ee85c423afce6964c347f851bcc8cd16bffec372cbad8e2a2bca21ed30b64a13"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -370,12 +375,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "872c8da5cce6af56567d9ad1d7f99c886efb420770de8331d381dcd968106598"
+      "sha256": "2212132e57c206ab04e7c9b2a821e4baa86eac435ef9f3510ee6acbc0e332bb5"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "44c45ba080bdb0fad831cb8f81aa94b9626b3067a2bfc553b01ea3b74ecc5a5c"
+      "sha256": "4536dd1dace988b08665e50dea375b8ed0ee5f1825542fb1a3cb260bd0cac10c"
     },
     {
       "path": "data/README.md",
@@ -608,6 +613,16 @@
       "sha256": "8f337e8665899ad32384362b76d12ad6afdb14a8c5226f66aa61801480351186"
     },
     {
+      "path": "docs/depth.html",
+      "bytes": 59520,
+      "sha256": "e249f660d0d29614f5b4df0ebad14d2b1aed7d41e6be2690fd687b5e590bd9bd"
+    },
+    {
+      "path": "docs/depth.svg",
+      "bytes": 21527,
+      "sha256": "9f510d7ef7b76072194add4761a1acc6bab008689ade5806be57237d335bbb4e"
+    },
+    {
       "path": "docs/glimpse-data.js",
       "bytes": 1346,
       "sha256": "9ed94e3ea911a8ead98781d828f6ef8b938d3c63d13700bf0b787b00467862ff"
@@ -624,8 +639,28 @@
     },
     {
       "path": "docs/guide.js",
-      "bytes": 19289,
-      "sha256": "dde1ca35140683a52aca8e227183913d16186f5dd002ffb566f03c100b49ba7a"
+      "bytes": 19309,
+      "sha256": "7a9fb2acee205204d4b9635e1f9c960faed702418a82f26b688af3634945346e"
+    },
+    {
+      "path": "docs/imaging-phantom.js",
+      "bytes": 3974,
+      "sha256": "7f3c7e34dfafa40b8e79e9eb9dd296f9d1f68fca2c1bb2e13f52990250afbeb7"
+    },
+    {
+      "path": "docs/imaging-witness.js",
+      "bytes": 1050,
+      "sha256": "2547679da361ac871db6fc4a5622363c637ca14061d0c0a9cb7ae4912cf25797"
+    },
+    {
+      "path": "docs/imaging.css",
+      "bytes": 4680,
+      "sha256": "759af90d07206d0d07b221d2b039aa67bd511782226c6a73e8421b344c21a38b"
+    },
+    {
+      "path": "docs/imaging.js",
+      "bytes": 8769,
+      "sha256": "4771cf0671d4fc89569018a9682ca8e609a65b0c6b9833441abcf03caf9c2c92"
     },
     {
       "path": "docs/index-data.js",
@@ -634,8 +669,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 105818,
-      "sha256": "85f8e1238df2a02bad12382884d8612117f7c7d8a0635141c1879dbd1715a00b"
+      "bytes": 109924,
+      "sha256": "98312253f91284772c13349723c814d6e8377a7d969331298311616a9aed7a27"
     },
     {
       "path": "docs/phantom-weights.js",
@@ -911,6 +946,46 @@
       "path": "reports/gynecology.md",
       "bytes": 21905,
       "sha256": "235b160df43f489cfea4d751a46fd951d5034c306ca05b1b00d65eb8e61001ae"
+    },
+    {
+      "path": "reports/imaging-clock-plan.md",
+      "bytes": 3065,
+      "sha256": "1038883d5c3d0eb2ee8905e89754c2200e61deb21c9d88477827e48648e95790"
+    },
+    {
+      "path": "reports/imaging-clock-receipt.json",
+      "bytes": 10696,
+      "sha256": "dff48dd33a61044b1a691837893427e1c1182f8aaa53a6ac301e24d3fb6af678"
+    },
+    {
+      "path": "reports/imaging-clock.md",
+      "bytes": 7873,
+      "sha256": "9939bc1851c5a5ad91c0052b8c738ad02680285b03bb53eb56a4705cf9b56b0a"
+    },
+    {
+      "path": "reports/imaging-pilot.json",
+      "bytes": 1671,
+      "sha256": "cde917b9f1c229b6e66356d52f2bc2c577b7b21fd0c29dc9663ae30d61144edf"
+    },
+    {
+      "path": "reports/imaging-plan.md",
+      "bytes": 1503,
+      "sha256": "c5578abc4c6e056a929cbf7ae2de8623f2698b348851aad3f1260f81deb6d302"
+    },
+    {
+      "path": "reports/imaging-poses.csv",
+      "bytes": 53736,
+      "sha256": "6aa1e1bb7453a6885b08153643f65e65debdddd1b6f8173c598d918b2fbbf2a6"
+    },
+    {
+      "path": "reports/imaging-sources.jsonl",
+      "bytes": 23027,
+      "sha256": "e77c8929b7ae60334c211adaf22799d7878fa6c3369bdb3bcbd02bf61ba3f37c"
+    },
+    {
+      "path": "reports/imaging.md",
+      "bytes": 27566,
+      "sha256": "7051da2b8669285b7c157fcdb11f625b55ce3470cfd8a937cbb7291f6edcfa5f"
     },
     {
       "path": "reports/landmark-calibration-cells.csv",
@@ -1641,6 +1716,31 @@
       "path": "research/gyn_refresh.py",
       "bytes": 4361,
       "sha256": "1f83548b3ff989ac80ac0066599f8febaff81b36a0b8be622edd547ae8391785"
+    },
+    {
+      "path": "research/imaging-build.cjs",
+      "bytes": 3255,
+      "sha256": "32644433219909888fe6f7f7c4f6ab0fd519db9e4448c6e6beed28b180cf8aab"
+    },
+    {
+      "path": "research/imaging-clock.cjs",
+      "bytes": 3934,
+      "sha256": "7b95615f667ab8f2621ad74b06b9520b5b560a46e34641c5762091fc4a1f9e8d"
+    },
+    {
+      "path": "research/imaging-exhibit.html",
+      "bytes": 8193,
+      "sha256": "3dafc12a1db210191edd3c25a3a6cf5a89ef29ad42961c612ddff93011713561"
+    },
+    {
+      "path": "research/imaging-replay.cjs",
+      "bytes": 3632,
+      "sha256": "e9d293def3d4c50afffaf3ad2d67c9c1fcdd34143fe47868589274bc2987e9d7"
+    },
+    {
+      "path": "research/imaging-run.cjs",
+      "bytes": 2240,
+      "sha256": "222e9112cfbe9a57596c6938cdf858ee8841f12902383b31b8bf4bd9b46883ca"
     },
     {
       "path": "research/landmark_calibration.py",
