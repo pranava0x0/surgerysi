@@ -10,6 +10,7 @@ root = Path(__file__).resolve().parents[1]
 url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
+boundary = json.loads((root / 'reports/thoracic-boundaries-receipt.json').read_text())['results']['5']
 sling = json.loads((root / 'reports/sling-clusters-receipt.json').read_text())['signals']
 transfer = json.loads((root / "reports/mitral-transfer-receipt.json").read_text())["metrics"]
 # Computed solid backgrounds and foregrounds. Inspect artwork and focus separately.
@@ -169,6 +170,48 @@ with sync_playwright() as runtime:
         assert page.is_visible('.ap-heart a[href="#models/annular"]')
         panel('ct-thorax', '269,806')
         assert 'Pulmonary-AV' in page.inner_text('#ct-thorax')
+        assert page.is_visible('#tb-study a[data-study="thoracic-boundaries"]')
+        assert 'First 4/4 · Mirror 0/4' in page.inner_text('#tb-preview')
+        length = page.locator('#tb-width')
+        switch = page.locator('#tb-switch')
+        rule = page.locator('#tb-rule input:checked')
+        switch.press('End')
+        assert 'First 0/4 · Mirror 4/4' in page.inner_text('#tb-preview')
+        length.press('Home')
+        assert switch.input_value() == '1'
+        length.press('End')
+        assert switch.get_attribute('max') == '12'
+        for mode in ('ordered','union','anchored','strict'):
+            if mode != 'ordered':
+                rule.press('ArrowRight')
+            assert rule.input_value() == mode
+            check_view()
+            # Exercise the actual input listeners over all 90 omissions per rule.
+            grid = page.evaluate("""() => {
+              const set = (id, value) => {
+                const node = document.getElementById(id);
+                node.value = value;
+                node.dispatchEvent(new Event('input'));
+              };
+              const rows = [];
+              for (let w=1; w<=12; w++) {
+                set('tb-width',w);
+                for (let q=0; q<=w; q++) {
+                  set('tb-switch',q);
+                  const strips = [...document.querySelectorAll('#tb-study .tb-strip')];
+                  rows.push([w,q,...strips.map(s=>s.textContent),document.getElementById('tb-preview').textContent]);
+                }
+              }
+              return rows;
+            }""")
+            assert len(grid) == 90
+            for w,q,ref,a,sa,b,sb,preview in grid:
+                assert ref == 'A'+'B'*w+'C'
+                assert (a,b) == ('A'*(1+q)+'C'*(1+w-q),'A'*(1+w-q)+'C'*(1+q))
+                expected = boundary[mode]['credited_by_width_then_q'][str(w)]
+                assert (sa.count('B'),sb.count('B')) == (expected[q],expected[w-q])
+                assert f'First {expected[q]}/{w} · Mirror {expected[w-q]}/{w}' in preview
+            check_view()
         panel('ct-robot', 'Five teaching videos')
         assert '1,504 frames' in page.inner_text('#ct-robot')
         panel('ct-congenital', 'right ventricle')
