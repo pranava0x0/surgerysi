@@ -36,19 +36,21 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [MT1 mitral transfer audit](reports/mitral-transfer.md) reanalyzes four published training comparisons on one shared test set. [Change the weight of precision and recall](https://pranava0x0.github.io/surgerysi/#cardiothoracic) to see when the ranking changes.
 
-[SC1 sling simulator audit](reports/sling-clusters.md) asks whether a motion pattern recurs across people. Open [Urogynecology](https://pranava0x0.github.io/surgerysi/#urogynecology) and choose **Continence** to test different ways the same published cluster totals could arise.
+[SC1 sling simulator audit](reports/sling-clusters.md) asks whether a motion pattern recurs across people. Open [Urogynecology → Continence](https://pranava0x0.github.io/surgerysi/#urogynecology/continence) to test different ways the same published cluster totals could arise.
 
-[TB1 thoracic phase audit](reports/thoracic-boundaries.md) checks whether a scoring rule can credit a phase missing from a prediction. Open [Cardiothoracic](https://pranava0x0.github.io/surgerysi/#cardiothoracic) and choose **Thoracic VATS** to compare two mirrored omissions.
+[TB1 thoracic phase audit](reports/thoracic-boundaries.md) checks whether a scoring rule can credit a phase missing from a prediction. Open [Cardiothoracic → Thoracic VATS](https://pranava0x0.github.io/surgerysi/#cardiothoracic/thorax) to compare two mirrored omissions.
 
-[PX1 pelvic floor measurement audit](reports/pelvic-edge.md) tests whether a filter can recover peak height while missing its timing. Open [Urogynecology](https://pranava0x0.github.io/surgerysi/#urogynecology) and choose **Anatomy** to compare two explanations for the same geometric mask.
+[PX1 pelvic floor measurement audit](reports/pelvic-edge.md) tests whether a filter can recover peak height while missing its timing. Open [Urogynecology → Anatomy](https://pranava0x0.github.io/surgerysi/#urogynecology/anatomy) to compare two explanations for the same geometric mask.
 
 [VL1 phantom record linkage](reports/valve-linkage.md) asks whether timing alone can match physical mitral phantom settings across MRI acquisitions. Try all four readers and three pairing rules in [Cardiothoracic](https://pranava0x0.github.io/surgerysi/#cardiothoracic).
 
-[BF1 bladder phantom audit](reports/bladder-factor.md) tests whether changing a single shape multiplier can reproduce 15 published ultrasound estimates. Open [Urogynecology](https://pranava0x0.github.io/surgerysi/#urogynecology) and choose **Continence** to compare ratios across replicas.
+[BF1 bladder phantom audit](reports/bladder-factor.md) tests whether changing a single shape multiplier can reproduce 15 published ultrasound estimates. Open [Urogynecology → Continence](https://pranava0x0.github.io/surgerysi/#urogynecology/continence) to compare ratios across replicas.
 
-[AF1 aortic flow benchmark](reports/aortic-phase.md) tests whether a narrow view preserves pump-phase information across physical aortic roots. In [Cardiothoracic](https://pranava0x0.github.io/surgerysi/#cardiothoracic), choose **Adult heart** to compare individual measurements against the pump trigger.
+[AF1 aortic flow benchmark](reports/aortic-phase.md) tests whether a narrow view preserves pump-phase information across physical aortic roots. Open [Cardiothoracic → Adult heart](https://pranava0x0.github.io/surgerysi/#cardiothoracic/adult) to compare individual measurements against the pump trigger.
 
-[FP1 cross-device pairing](reports/flow-pairing.md) asks whether a phone and watch recording of the same water pump can be linked by sound. Compare timing controls under [Urogynecology → Continence](https://pranava0x0.github.io/surgerysi/#urogynecology). This is an adjacent urology bench test.
+[MR1 mitral reference audit](reports/mitral-reference.md) tests how much a Doppler estimate gains when its benchmark uses the same signal. Switch references and omit the only Hard valve case in [Adult heart](https://pranava0x0.github.io/surgerysi/#cardiothoracic/adult).
+
+[FP1 cross-device pairing](reports/flow-pairing.md) asks whether a phone and watch recording of the same water pump can be linked by sound. Compare timing controls under [Urogynecology → Continence](https://pranava0x0.github.io/surgerysi/#urogynecology/continence). This is an adjacent urology bench test.
 
 ## Illustrated guide
 

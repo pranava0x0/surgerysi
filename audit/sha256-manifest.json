@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 19950,
-      "sha256": "535acc23dec03b6e2fb481547b793f3bb9239654607f2e6a5f6e6ccdd8654f46"
+      "bytes": 20226,
+      "sha256": "e31261cf2d0986e3f2c82b888ad9bb51e8120b8ad3262a1dc13331890cf74620"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 28400,
-      "sha256": "5dfe276f1832afa0de9dc67b1b5402c9db9157f86a186a5e24f4f1a27df1c90d"
+      "bytes": 30552,
+      "sha256": "9ea0913f1046cb903995691ca1c461207a78dd420616d439c7aae5e0803aa782"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -365,12 +365,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "a0be336b6b1ebde6958b61ea626da1eae9e60c9af2e5eca6262669bd87dc4816"
+      "sha256": "38a750653ab30c38ea8ba7f4cd87472bb0d95a3ac1824ca8fa2722b26669487b"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "07ff9dea771e4b9ea1e85688b2b27c73a53ea3d02d31965159f5ad8eef61e666"
+      "sha256": "937c27cd2632600ce54bc72cb91b12e216858a06f8ed00b43f1195b4281c2b77"
     },
     {
       "path": "data/README.md",
@@ -604,8 +604,8 @@
     },
     {
       "path": "docs/guide.js",
-      "bytes": 18114,
-      "sha256": "9728390da19b9e0f07beee4cc1f6d31bf3e8b3ca243ebc974241c528a5b7e159"
+      "bytes": 19134,
+      "sha256": "be8c014ed86175c314f22e7519abeba20aa744dad44391412a570a0936ea149b"
     },
     {
       "path": "docs/index-data.js",
@@ -614,8 +614,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 89727,
-      "sha256": "c188ebddffe4bca31e78204e93aa15b024316582ed8587f365d1fa7b0433c8a6"
+      "bytes": 91332,
+      "sha256": "165547f187458b267e38e17e0b24c1fa46960c973d7269e3f8f0bbb56eccb404"
     },
     {
       "path": "docs/results-data.js",
@@ -654,13 +654,13 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 36965,
-      "sha256": "1dd3a4e24af0f4ee12206927abd0a55fc3b366d08a04d2c68f1c5404b256e1f1"
+      "bytes": 38248,
+      "sha256": "4d003b1388347000ce1150f4fc8e4e015c986b42935285d1dbaa4a275d90f0c6"
     },
     {
       "path": "docs/specialties.js",
-      "bytes": 23760,
-      "sha256": "451e7defdaae88151d3f026416ebbe1799bda80f1a13152f6583e7de32637fe7"
+      "bytes": 25516,
+      "sha256": "0d5969f3cfd197cf7a26ff2c25a402af162ee9c4214a1bd70c8e4b989447b8c1"
     },
     {
       "path": "docs/style.css",
@@ -876,6 +876,31 @@
       "path": "reports/language-eval.md",
       "bytes": 6148,
       "sha256": "b8604754dd5e22f3d2b890abe2eab9a7cfca34a6d50af434956b90c589f10299"
+    },
+    {
+      "path": "reports/mitral-reference-development.json",
+      "bytes": 3877,
+      "sha256": "cc414694d1e65082d21ef589553fc5b5a29dd09d44394fb087561ced29159109"
+    },
+    {
+      "path": "reports/mitral-reference-input.json",
+      "bytes": 1235,
+      "sha256": "71a6598a869f96a946cced8b76b8ff1da9dd8d7c9f0d83f0e28667cf3dee41c3"
+    },
+    {
+      "path": "reports/mitral-reference-plan.md",
+      "bytes": 3593,
+      "sha256": "bace193e011966514d01230c2a1280baa26d528efcbf3ae43919d6f46d3829a2"
+    },
+    {
+      "path": "reports/mitral-reference-receipt.json",
+      "bytes": 13120,
+      "sha256": "f1dfd850f0517ec47ffa27d5d27fe3c24b54ebd981e241077b9c014f2dcab5ed"
+    },
+    {
+      "path": "reports/mitral-reference.md",
+      "bytes": 8753,
+      "sha256": "cddb78406c20acc29003dbab68f9cafe344a2ed52fab15ab397559c3df128807"
     },
     {
       "path": "reports/mitral-transfer-input.csv",
@@ -1478,6 +1503,11 @@
       "sha256": "cbd9bf1b7abcb7232615e37732e3b4ac389b0eaeab32dba4c6347f4fec0db7b5"
     },
     {
+      "path": "research/mitral_reference.py",
+      "bytes": 7721,
+      "sha256": "b13fbde7b6da5a93a137119ac7a6c9930be4349c04d26f4d9ae9f8185b6017f4"
+    },
+    {
       "path": "research/mitral_transfer.py",
       "bytes": 3165,
       "sha256": "46deb8f3a919ca3af2474fae16f322d17e5071d2a3fe945926400a92ad088470"
@@ -1641,6 +1671,11 @@
       "path": "research/test_landmark_return.py",
       "bytes": 2511,
       "sha256": "a6456700bda5b2bdc174ae2a5c0f595c5ea8ed5bdd63f7d8942e97ed7a3df4c6"
+    },
+    {
+      "path": "research/test_mitral_reference.py",
+      "bytes": 4032,
+      "sha256": "c9f70c8f0b9c763fe30622f5ad65bfb3858b2749f963f1b6acdb81ee293d6602"
     },
     {
       "path": "research/test_mitral_transfer.py",
