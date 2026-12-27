@@ -1,0 +1,47 @@
+{
+  "cuts": {
+    "learnedOuter": 17.66464949807071,
+    "width": 0.12210179327414587,
+    "widthOuter": 0.1346910936690508
+  },
+  "plan": "6d210443f9e0c15d3d549660a098369f64300d64172a39e857493ebc235c4ea1",
+  "scores": {
+    "learnedOuter": {
+      "calls": 566,
+      "complete": 255,
+      "complete_accepted": 112,
+      "coverage": 0.552734,
+      "error": 0.0,
+      "gate": false,
+      "hits": 1022,
+      "n": 1024,
+      "withheld": 458,
+      "wrong": 0
+    },
+    "width": {
+      "calls": 574,
+      "complete": 250,
+      "complete_accepted": 120,
+      "coverage": 0.560547,
+      "error": 0.0,
+      "gate": false,
+      "hits": 1012,
+      "n": 1024,
+      "withheld": 450,
+      "wrong": 0
+    },
+    "widthOuter": {
+      "calls": 618,
+      "complete": 251,
+      "complete_accepted": 134,
+      "coverage": 0.603516,
+      "error": 0.0,
+      "gate": false,
+      "hits": 1014,
+      "n": 1024,
+      "withheld": 406,
+      "wrong": 0
+    }
+  },
+  "script": "72821af6e7b50fe0c19ef138189620bcc2fbc1f9f87f6fd35eed8b7da60771c3"
+}

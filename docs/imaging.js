@@ -137,14 +137,15 @@
     if(page!=='imaging')return
     const special=key==='heart'||key==='pelvis'
     at('special').hidden=!special
-    at('time').hidden=special||key==='depth'
+    at('match').hidden=key!=='match'
+    at('time').hidden=special||key==='depth'||key==='match'
     at('depth').hidden=key!=='depth'
     document.querySelectorAll('.im-tabs a').forEach(a=>{
       if (a.hash===location.hash)a.setAttribute('aria-current','page')
       else a.removeAttribute('aria-current')
     })
     if(special)specialty(key==='heart')
-    else if(key!=='depth')timing()
+    else if(!at('time').hidden)timing()
   }
   at('buttons').onclick=e=>{
     if(e.target.tagName==='BUTTON'){at('lag').value=e.target.textContent;timing()}
