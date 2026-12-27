@@ -8,6 +8,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 ## Tracking lab
 
+[Spend one extra view](https://pranava0x0.github.io/surgerysi/#glimpse). Choose when to look between two identical endpoints. [PM2](reports/one-glimpse.md) recovered both paths on 317 of 384 synthetic disks with learned timing, versus 256 at the predicted peak. Under glare and shifted timing the order reversed.
+
 [Track a rim mark](https://pranava0x0.github.io/surgerysi/#memory) or [match two flashes](https://pranava0x0.github.io/surgerysi/#memory/ports). Flip the hidden path and the right answer changes while every observed pixel stays fixed. [PM1](reports/phantom-memory.md) compares two locally trained readers with a geometric rule on synthetic images. [Model and simulator review](reports/phantom-platforms.md) separates that experiment from proposed vision-language tests.
 
 ## Specialty views

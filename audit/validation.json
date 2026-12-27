@@ -1,6 +1,6 @@
 {
   "latest_source_access_utc": "2026-12-26",
-  "tracked_paths": 389,
+  "tracked_paths": 398,
   "scope": "Document integrity, references, limited secret/privacy heuristics; not clinical validation or scientific replication",
   "source_records": 236,
   "frozen_snapshot_files_verified": 29,
@@ -67,7 +67,7 @@
   "phase2_access_records": 21,
   "distinct_cited_sources_in_markdown": 188,
   "critical_claim_checks": 59,
-  "local_markdown_links_checked": 690,
+  "local_markdown_links_checked": 699,
   "url_probes": 102,
   "url_probe_results": {
     "reader_inaccessible": 14,

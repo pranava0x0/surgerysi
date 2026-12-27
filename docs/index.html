@@ -15,12 +15,15 @@
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=13"></script>
+<script defer src="guide.js?v=14"></script>
 <link rel="stylesheet" href="specialties.css?v=27">
 <script defer src="specialties.js?v=17"></script>
 <link rel="stylesheet" href="phantom.css">
 <script defer src="phantom-weights.js"></script>
 <script defer src="phantom.js"></script>
+<link rel="stylesheet" href="glimpse.css">
+<script defer src="glimpse-data.js"></script>
+<script defer src="glimpse.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -1014,6 +1017,55 @@ if (location.protocol==='file:') {
 </div></div>
 </div>
 </section>
+<section id="glimpse" class="page" hidden aria-labelledby="gl-title">
+<div class="gl-wrap">
+<div class="gl-top"><a href="#memory">← Tracking lab</a><span>PM2 · Optical simulation</span></div>
+<h1 id="gl-title">One <em>glimpse.</em></h1>
+<p class="gl-prompt">Follow the right bead. Will it finish above or below? Pick one frame while the disk turns.</p>
+<div class="gl-layout">
+<div>
+<div class="gl-scope">
+<div class="gl-caption"><span>Start</span><span id="gl-capture">Your view</span><span>End</span></div>
+<svg id="gl-picture" viewBox="0 0 336 126" role="img" aria-labelledby="gl-alt"></svg>
+<div class="gl-caption gl-key"><span>● Turn peak</span><span>▧ Screen</span><span>Forecast</span></div>
+<svg id="gl-strip" viewBox="0 0 336 42" role="img" aria-labelledby="gl-forecast"></svg>
+<div id="gl-times" role="group" aria-label="Choose one observation time"></div>
+</div>
+<div class="gl-row">
+<button id="gl-ask">Let the model pick</button>
+<button id="gl-reset">Try again</button>
+</div>
+</div>
+<div>
+<div class="gl-answer" role="status" aria-live="polite" aria-atomic="true">
+<div class="gl-prob"><span id="gl-above"></span><span id="gl-below"></span></div>
+<div class="gl-meter"><div id="gl-fill"></div></div>
+<b id="gl-response"></b>
+<p id="gl-hint"></p>
+</div>
+<div class="gl-row">
+<button id="gl-shift" aria-pressed="false">Shift + glare</button>
+<button id="gl-next">New disk →</button>
+<button id="gl-twin" hidden>Other path</button>
+</div>
+<details><summary>What did the reader learn?</summary>
+<p>Two moving signals predict the turn and the screen. The model learned when a view could separate both paths. The percentages estimate direction from image tilt using separate calibration scenes. The reader only answers at 95% or higher. A high estimate can still be wrong.</p>
+<p>The screen can arrive one beat early or late under glare. The forecast stays fixed. The gold ring, track and labels are drawing aids.</p></details>
+<details><summary>Compare 384 held-out disks</summary>
+<table><caption>Pairs recovered out of 384</caption>
+<thead><tr><th>One view</th><th>Ordinary</th><th>Shift + glare</th></tr></thead>
+<tbody><tr><th>Learned</th><td>317</td><td>28</td></tr>
+<tr><th>Turn peak</th><td>256</td><td>35</td></tr>
+<tr><th>Middle</th><td>153</td><td>13</td></tr>
+<tr><th>Random</th><td>91</td><td>7</td></tr>
+<tr><th>Best in hindsight</th><td>358</td><td>42</td></tr>
+<tr><th>No image</th><td>0</td><td>0</td></tr></tbody></table>
+<p>With glare and shifted timing the learned selector lost its lead. Its reader answered 289 of 768 times and missed 10 of those answers. Six separate practice disks run here. This is a simulation only.</p>
+<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/one-glimpse.md">Study and limits ↗</a></details>
+</div>
+</div>
+</div>
+</section>
 <section id="memory" class="page" hidden aria-labelledby="pm-title">
 <div class="pm-wrap">
 <div class="pm-top"><a href="#build">Build a model</a><span>PM1 · Simulation</span></div>
@@ -1049,13 +1101,14 @@ if (location.protocol==='file:') {
 <p>With a misleading lamp, both temporal models scored 512/512 when forced. Under tilt plus glare, the paired model answered 0/1,024. Geometry got 976/1,024 right.</p>
 <p>Give each film two opposite hidden paths and even a confident tracker gets half wrong. These are abstract objects. No anatomy or surgical video was tested.</p>
 <a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/phantom-memory.md">Read the experiment ↗</a></details>
+<a href="#glimpse">Next · Pick one extra frame →</a><br>
 <a id="pm-return" href="#cardiothoracic/adult"></a>
 </div>
 </div>
 </div>
 </section>
 <section id="build" class="page wrap inner" hidden>
-<div class="eyebrow">Build a model</div><h1>How does AI <em>spot scissors?</em></h1><a class="link" href="#memory">Try the tracking lab →</a>
+<div class="eyebrow">Build a model</div><h1>How does AI <em>spot scissors?</em></h1><a class="link" href="#memory">Try the tracking lab →</a><a class="link" href="#glimpse">Pick one extra frame →</a>
 <p class="lead">Suppose you photograph surgical scissors on a blue towel and every other instrument on a white one. An AI model could get every photo right just by checking the color of the towel.</p>
 <div class="section split"><div><h2>What happens if you swap the towels?</h2><p>Put the scissors on white and a pair of tweezers on blue. If the model now calls the tweezers “scissors,” it may be relying on the background.</p><p>You can run this experiment at home with a phone, a laptop and household tools.</p><a href="#experiment" class="link">Check for repeated videos <svg><use href="#arrow"/></svg></a></div>
 <div class="steps">
