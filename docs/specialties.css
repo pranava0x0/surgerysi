@@ -491,3 +491,28 @@
   #bf-rows i{grid-column:1/-1;grid-row:2;height:23px}
   #bf-rows span{font-size:15px}
 }
+
+/* AF1 · Each paired strip follows the same eight measured fields. */
+#af-study{margin:28px 0;border-block:1px solid #95aeca;padding:26px 0}
+#af-title{font:500 clamp(30px,3.3vw,46px)/1.08 var(--serif);margin:12px 0}
+#af-root{display:flex;flex-wrap:wrap;border:0;padding:0;gap:7px;margin:18px 0;min-width:0}
+#af-root legend{padding:0;margin-bottom:8px;font-size:16px;font-weight:650}
+#af-root label{display:flex;align-items:center;border:1px solid #355b87;border-radius:23px;color:#123e72;font-size:16px;padding:6px 13px;min-height:44px;cursor:pointer}
+#af-root label:has(:checked){background:#deedf9;box-shadow:inset 0 0 0 1px #123e72}
+#af-root input{width:17px;height:17px;accent-color:#154e9d;margin:0 6px 0 0}
+#af-root label:focus-within,#af-method:focus-visible{outline:3px solid #154e9d;outline-offset:2px}
+#af-study :is(input,select){scroll-margin-top:115px}
+.af-board{background:#102c4c;padding:clamp(13px,2vw,24px);border-radius:4px 28px 4px 4px;color:white}
+.af-board label{display:block;font-weight:600;font-size:16px}
+#af-method{display:block;margin-top:8px;background:white;border:1px solid white;color:#102c4c;width:100%;min-height:46px;padding:6px 8px;font:inherit;font-size:16px;border-radius:5px}
+#af-method:focus-visible{outline-color:#80e8dc}
+#af-study .af-board p{font-size:15px;color:#eff5ff;line-height:1.48;margin:13px 0}
+#af-study p.af-legend{margin-bottom:0;border-top:1px solid #6485a7;padding-top:12px}
+.af-head{display:grid;grid-template-columns:1fr 1fr;font-size:clamp(13px,1.4vw,16px);color:#a0ecdf;text-align:center;gap:12px;padding-top:12px;border-top:1px solid #6485a7}
+#af-results b{display:block;font-size:15px;margin:10px 0 5px}
+.af-strip{display:grid;grid-template-columns:repeat(4,1fr) 6px repeat(4,1fr);gap:clamp(3px,.4vw,6px)}
+.af-strip span{display:grid;place-items:center;border-radius:3px;min-height:40px;font-size:18px;font-weight:700}
+.af-strip span:nth-child(5){grid-column:6}
+.af-hit{background:#a9efe0;color:#073731}
+.af-miss{background:#ffcdad;color:#692405;text-decoration:underline 2px;text-underline-offset:3px}
+.af-tie{background:#d4e1f0;color:#102c4c}

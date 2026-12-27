@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=19">
-<script defer src="specialties.js?v=9"></script>
+<link rel="stylesheet" href="specialties.css?v=20">
+<script defer src="specialties.js?v=10"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -149,6 +149,38 @@
 <a class="path-link" href="#models/annular">Compare two filters on simulated marks →</a>
 <div class="refs" data-refs="S170 S171 S172"></div></section>
 <p><b>Coronary artery bypass grafting (CABG).</b> A three-hospital study rated teamwork in 14,500 segments from 1,000 source videos. The methods and results give conflicting durations. These ratings cannot label a vessel’s return.</p>
+<section id="af-study" aria-labelledby="af-title">
+<div class="sp-kicker">AF1 · Aortic valve bench · Measured flow</div>
+<h3 id="af-title">Same score, different misses</h3>
+<p>Hasler and Obrist used cameras to measure fluid motion around a replacement valve in silicone replicas. A separate pump trigger marked two moments we call early and late.</p>
+<p>We built two reference patterns on the medium root and tested three other shapes. The full flow field and speed alone each got <b>21 of 24</b> right. Switch shapes to see which moments they missed.</p>
+<fieldset id="af-root"><legend>Aortic root shape</legend>
+<label><input type="radio" name="af-root" value="S" checked>Small</label>
+<label><input type="radio" name="af-root" value="L">Large</label>
+<label><input type="radio" name="af-root" value="NS">No sinuses</label>
+</fieldset>
+<div class="af-board">
+<label for="af-method">Compare the full field with</label>
+<select id="af-method">
+<option value="speed">Speed alone</option>
+<option value="slab">Narrow · 2 components</option>
+<option value="projected">Full · 2 components</option>
+<option value="narrow">Narrow · 3 components</option>
+<option value="pooled">One average vector</option>
+<option value="rotated">Narrow · turned 180°</option>
+<option value="support">Coverage only</option>
+</select>
+<p id="af-explain"></p>
+<div id="af-panel" role="status" aria-atomic="true">
+<div class="af-head"><span>Early · 120 ms</span><span>Late · 270 ms</span></div>
+<div id="af-results"></div><p id="af-note"></p>
+</div>
+<p class="af-legend">Each square is one measurement. E and L show the predicted phase. Underlined letters mark errors. A dash means no call. Columns within each phase follow file order, not a continuous recording.</p>
+</div>
+<p>The narrow two-component view missed the target of seven correct per eight in both sinus-bearing test roots. It called every small-root field early. The narrow view is a slice we calculated from the same measurements.</p>
+<p class="sp-rights">One physical setup and two pump offsets. These comparisons cannot establish valve opening times, patient outcomes or performance on surgery videos.</p>
+<div class="refs"><a href="https://zenodo.org/records/1163562">Hasler &amp; Obrist · CC BY 4.0</a><a href="https://doi.org/10.1371/journal.pone.0194384">Bench study</a><a data-study="aortic-phase">All results and source checks</a></div>
+</section>
 <p><b>Aortic surgery.</b> An aorta mask in a congenital clip cannot establish performance in adult aortic operations. A separate cohort with time-linked landmarks is needed.</p>
 <p class="sp-rights">SurgFormer video terms unverified · Bypass data confidential · Adult aortic benchmark open question</p>
 <div class="refs" data-refs="S143 S141"></div></article>

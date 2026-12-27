@@ -1,0 +1,1614 @@
+{
+  "development": "39516dfe5df30bf1e471679637caa1837af744b9e23229598db0e1dc45829f2c",
+  "inputs": "bdd016dcce9e306c32e96d16e74f0710333803c7fe7bc994d2960a4104b12699",
+  "omit_correct_of_16": {
+    "narrow": {
+      "L": 12,
+      "NS": 11,
+      "S": 13
+    },
+    "pooled": {
+      "L": 11,
+      "NS": 11,
+      "S": 14
+    },
+    "projected": {
+      "L": 11,
+      "NS": 11,
+      "S": 14
+    },
+    "rotated": {
+      "L": 13,
+      "NS": 9,
+      "S": 12
+    },
+    "slab": {
+      "L": 11,
+      "NS": 9,
+      "S": 12
+    },
+    "speed": {
+      "L": 14,
+      "NS": 14,
+      "S": 14
+    },
+    "support": {
+      "L": 0,
+      "NS": 0,
+      "S": 0
+    },
+    "volume": {
+      "L": 13,
+      "NS": 13,
+      "S": 16
+    }
+  },
+  "primary": false,
+  "results": {
+    "L": {
+      "pairs": {
+        "V-": 3,
+        "VS": 5
+      },
+      "passed": false,
+      "readers": {
+        "narrow": {
+          "correct": 6,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": 0.1296881229,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": 0.0792475145,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.1596153856,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.8209513316,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.4008635372,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.2565974176,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.8834019275,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.5992544503,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            2,
+            4
+          ],
+          "mean_signed_margin": [
+            0.19290777,
+            0.5350293331
+          ],
+          "swapped_correct": 2,
+          "withheld": 0,
+          "wrong": 2
+        },
+        "pooled": {
+          "correct": 7,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": 0.0884645663,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.6889356893,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.0530673088,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.6829676077,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.6953212539,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.6434022923,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.7564611401,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.6317240782,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            3,
+            4
+          ],
+          "mean_signed_margin": [
+            0.3341265099,
+            0.6817271911
+          ],
+          "swapped_correct": 1,
+          "withheld": 0,
+          "wrong": 1
+        },
+        "projected": {
+          "correct": 7,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.1056864481,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.006959352,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": 0.1626413261,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.6471864497,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.8576076654,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.1637344373,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 1.0323967152,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.4913141737,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            3,
+            4
+          ],
+          "mean_signed_margin": [
+            0.1492977309,
+            0.6362632479
+          ],
+          "swapped_correct": 1,
+          "withheld": 0,
+          "wrong": 1
+        },
+        "rotated": {
+          "correct": 4,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.1936776077,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": 0.5984949539,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": 0.4705690701,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": 0.1849471879,
+              "prediction": 1
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.0007177935,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": -0.3835647893,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.0686990418,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.1397324866,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            1,
+            3
+          ],
+          "mean_signed_margin": [
+            -0.265083401,
+            -0.0436038668
+          ],
+          "swapped_correct": 4,
+          "withheld": 0,
+          "wrong": 4
+        },
+        "slab": {
+          "correct": 5,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": 0.2851736805,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": 0.3844917211,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": 0.1279307802,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.755192884,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.5321223314,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.4914430492,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 1.1019738436,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.803897267,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            1,
+            4
+          ],
+          "mean_signed_margin": [
+            -0.0106008244,
+            0.7323591228
+          ],
+          "swapped_correct": 3,
+          "withheld": 0,
+          "wrong": 3
+        },
+        "speed": {
+          "correct": 7,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": 0.0063103207,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.0234117197,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.0262055107,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.0287131135,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.0008387669,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.0287131135,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.0287131135,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.0001364113,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            3,
+            4
+          ],
+          "mean_signed_margin": [
+            0.0180050058,
+            0.0146003513
+          ],
+          "swapped_correct": 1,
+          "withheld": 0,
+          "wrong": 1
+        },
+        "support": {
+          "correct": 0,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            }
+          ],
+          "hits": [
+            0,
+            0
+          ],
+          "mean_signed_margin": [
+            0.0,
+            0.0
+          ],
+          "swapped_correct": 0,
+          "withheld": 8,
+          "wrong": 0
+        },
+        "volume": {
+          "correct": 8,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.1903166999,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.1722670106,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.0751647002,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.7010067796,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.5580014111,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.1173950479,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.5952364634,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.3144376911,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            4,
+            4
+          ],
+          "mean_signed_margin": [
+            0.2846887976,
+            0.3962676534
+          ],
+          "swapped_correct": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "NS": {
+      "pairs": {
+        "V-": 1,
+        "VS": 7
+      },
+      "passed": true,
+      "readers": {
+        "narrow": {
+          "correct": 7,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.4249042907,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.5337169216,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.7215605347,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.4524781991,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": -0.1459585969,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.6757727873,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.5543855451,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.2540621408,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            4,
+            3
+          ],
+          "mean_signed_margin": [
+            0.5331649865,
+            0.3345654691
+          ],
+          "swapped_correct": 1,
+          "withheld": 0,
+          "wrong": 1
+        },
+        "pooled": {
+          "correct": 7,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": 0.3245989724,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.1561541574,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.3232608521,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.307473057,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.3077407405,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.5441846706,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.5375911394,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.2479058862,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            3,
+            4
+          ],
+          "mean_signed_margin": [
+            0.1155722735,
+            0.4093556092
+          ],
+          "swapped_correct": 1,
+          "withheld": 0,
+          "wrong": 1
+        },
+        "projected": {
+          "correct": 7,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.6144878933,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.7087197632,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.8460901281,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.6193306171,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": -0.4722506319,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.6822049852,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.9549825878,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.1028894344,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            4,
+            3
+          ],
+          "mean_signed_margin": [
+            0.6971571004,
+            0.3169565939
+          ],
+          "swapped_correct": 1,
+          "withheld": 0,
+          "wrong": 1
+        },
+        "rotated": {
+          "correct": 8,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.2929128154,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.2876927307,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.1265450015,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.0899112959,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.0332082954,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.2363868522,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.0913927123,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.1044944738,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            4,
+            4
+          ],
+          "mean_signed_margin": [
+            0.1992654609,
+            0.1163705834
+          ],
+          "swapped_correct": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "slab": {
+          "correct": 7,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.4329839217,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.507778106,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.5841285607,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.2472253836,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": -0.6938290295,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.9204480384,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.7873394756,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.3809169448,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            4,
+            3
+          ],
+          "mean_signed_margin": [
+            0.443028993,
+            0.3487188573
+          ],
+          "swapped_correct": 1,
+          "withheld": 0,
+          "wrong": 1
+        },
+        "speed": {
+          "correct": 7,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": 6.57101e-05,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.0252920733,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.0287131135,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.0271241171,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.0287131135,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.0287131135,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.0287131135,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.0287131135,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            3,
+            4
+          ],
+          "mean_signed_margin": [
+            0.0202658985,
+            0.0287131135
+          ],
+          "swapped_correct": 1,
+          "withheld": 0,
+          "wrong": 1
+        },
+        "support": {
+          "correct": 0,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            }
+          ],
+          "hits": [
+            0,
+            0
+          ],
+          "mean_signed_margin": [
+            0.0,
+            0.0
+          ],
+          "swapped_correct": 0,
+          "withheld": 8,
+          "wrong": 0
+        },
+        "volume": {
+          "correct": 8,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.5643368253,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.6370561802,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.7977880245,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.6843084838,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.0977219072,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.4112316835,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.5292395594,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.1884957434,
+              "prediction": 1
+            }
+          ],
+          "hits": [
+            4,
+            4
+          ],
+          "mean_signed_margin": [
+            0.6708723784,
+            0.3066722234
+          ],
+          "swapped_correct": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "S": {
+      "pairs": {
+        "--": 3,
+        "V-": 1,
+        "VS": 4
+      },
+      "passed": false,
+      "readers": {
+        "narrow": {
+          "correct": 5,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.5169144732,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.7793881863,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.4269953364,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.3165274161,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": -0.1321900482,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.0068097078,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": -0.3449105086,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": -0.492738598,
+              "prediction": 0
+            }
+          ],
+          "hits": [
+            4,
+            1
+          ],
+          "mean_signed_margin": [
+            0.509956353,
+            -0.2407573618
+          ],
+          "swapped_correct": 3,
+          "withheld": 0,
+          "wrong": 3
+        },
+        "pooled": {
+          "correct": 4,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.4572662904,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.5081380822,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.0832920542,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": 0.0418237051,
+              "prediction": 1
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": -0.1522716988,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.2440985932,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": -0.1175547897,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": -0.5632733719,
+              "prediction": 0
+            }
+          ],
+          "hits": [
+            3,
+            1
+          ],
+          "mean_signed_margin": [
+            0.2517181804,
+            -0.1472503168
+          ],
+          "swapped_correct": 4,
+          "withheld": 0,
+          "wrong": 4
+        },
+        "projected": {
+          "correct": 4,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.5608254178,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.7391071888,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.1403951779,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.3285171882,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": -0.4000247568,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": -0.3168431899,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": -0.9364704448,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": -0.8789411251,
+              "prediction": 0
+            }
+          ],
+          "hits": [
+            4,
+            0
+          ],
+          "mean_signed_margin": [
+            0.4422112432,
+            -0.6330698791
+          ],
+          "swapped_correct": 4,
+          "withheld": 0,
+          "wrong": 4
+        },
+        "rotated": {
+          "correct": 5,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.3539474215,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.0356861737,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.5087312852,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.3002892503,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": -0.0051359162,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.076542858,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": -0.1069397711,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": -0.1437787868,
+              "prediction": 0
+            }
+          ],
+          "hits": [
+            4,
+            1
+          ],
+          "mean_signed_margin": [
+            0.2996635327,
+            -0.044827904
+          ],
+          "swapped_correct": 3,
+          "withheld": 0,
+          "wrong": 3
+        },
+        "slab": {
+          "correct": 4,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.4526766724,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.751418836,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.5894211027,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.3249816606,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": -0.2876886641,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": -0.232031247,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": -0.618548811,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": -0.6550664158,
+              "prediction": 0
+            }
+          ],
+          "hits": [
+            4,
+            0
+          ],
+          "mean_signed_margin": [
+            0.5296245679,
+            -0.4483337845
+          ],
+          "swapped_correct": 4,
+          "withheld": 0,
+          "wrong": 4
+        },
+        "speed": {
+          "correct": 7,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.0287131135,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.0287131135,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.0287131135,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.0287131135,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.0216839363,
+              "prediction": 1
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.0197767753,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.0197812673,
+              "prediction": 1
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": -0.0249575549,
+              "prediction": 0
+            }
+          ],
+          "hits": [
+            4,
+            3
+          ],
+          "mean_signed_margin": [
+            0.0287131135,
+            0.009071106
+          ],
+          "swapped_correct": 1,
+          "withheld": 0,
+          "wrong": 1
+        },
+        "support": {
+          "correct": 0,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": 0.0,
+              "prediction": null
+            }
+          ],
+          "hits": [
+            0,
+            0
+          ],
+          "mean_signed_margin": [
+            0.0,
+            0.0
+          ],
+          "swapped_correct": 0,
+          "withheld": 8,
+          "wrong": 0
+        },
+        "volume": {
+          "correct": 5,
+          "decisions": [
+            {
+              "index": 1,
+              "label": 0,
+              "late_minus_early": -0.6636262952,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 0,
+              "late_minus_early": -0.7784922842,
+              "prediction": 0
+            },
+            {
+              "index": 11,
+              "label": 0,
+              "late_minus_early": -0.1508470821,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 0,
+              "late_minus_early": -0.3162264963,
+              "prediction": 0
+            },
+            {
+              "index": 1,
+              "label": 1,
+              "late_minus_early": -0.076088581,
+              "prediction": 0
+            },
+            {
+              "index": 6,
+              "label": 1,
+              "late_minus_early": 0.0714483621,
+              "prediction": 1
+            },
+            {
+              "index": 11,
+              "label": 1,
+              "late_minus_early": -0.3414198636,
+              "prediction": 0
+            },
+            {
+              "index": 16,
+              "label": 1,
+              "late_minus_early": -0.4500654663,
+              "prediction": 0
+            }
+          ],
+          "hits": [
+            4,
+            1
+          ],
+          "mean_signed_margin": [
+            0.4772980394,
+            -0.1990313872
+          ],
+          "swapped_correct": 3,
+          "withheld": 0,
+          "wrong": 3
+        }
+      }
+    }
+  },
+  "stress": true
+}
