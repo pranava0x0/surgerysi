@@ -1,0 +1,585 @@
+{
+  "calibration": [
+    [
+      531,
+      1884
+    ],
+    [
+      435,
+      718
+    ],
+    [
+      225,
+      228
+    ],
+    [
+      230,
+      230
+    ],
+    [
+      250,
+      250
+    ],
+    [
+      189,
+      189
+    ],
+    [
+      85,
+      85
+    ]
+  ],
+  "collisions": {
+    "cal": {
+      "earlier_movies": 0,
+      "earlier_previews": 3,
+      "unique_movies": 512,
+      "unique_previews": 256
+    },
+    "hard": {
+      "earlier_movies": 0,
+      "earlier_previews": 382,
+      "unique_movies": 768,
+      "unique_previews": 382
+    },
+    "test": {
+      "earlier_movies": 0,
+      "earlier_previews": 8,
+      "unique_movies": 768,
+      "unique_previews": 382
+    },
+    "train": {
+      "earlier_movies": 0,
+      "earlier_previews": 0,
+      "unique_movies": 1024,
+      "unique_previews": 507
+    }
+  },
+  "contrasts": {
+    "hard": {
+      "active_only": 1,
+      "coverage_error_pass": false,
+      "gains": {
+        "fixed": 15,
+        "oracle": -14,
+        "random": 21,
+        "timing": -7
+      },
+      "interval_pairs": [
+        -13,
+        -2
+      ],
+      "timing_only": 8
+    },
+    "test": {
+      "active_only": 63,
+      "coverage_error_pass": true,
+      "gains": {
+        "fixed": 164,
+        "oracle": -41,
+        "random": 226,
+        "timing": 61
+      },
+      "interval_pairs": [
+        47,
+        76
+      ],
+      "posthoc_novel_preview": {
+        "n": 376,
+        "pairs": {
+          "active": 309,
+          "blackout": 0,
+          "endpoint": 0,
+          "fixed": 149,
+          "mismatch": 122,
+          "oracle": 350,
+          "random": 90,
+          "timing": 249,
+          "withheld": 0
+        }
+      },
+      "timing_only": 2
+    }
+  },
+  "inputs": {
+    "cal": "16b15de0a3d474127151759fd1b0243f5ed85a58574fe7fa6ca2dc087e936a26",
+    "hard": "8321039b154b8c6a22bf6384dd1cfacd6abeff85e0e5d808e8d4ff9928b4b3e8",
+    "test": "3c3170daf06e4b33bcea49dfaadadfaebe8b824b4545e5b272240f5876982ea5",
+    "train": "d1a7b7734a4f52369b7c183cb9b12c73f2c8aa446dc2e3f2305da9c6e017126b"
+  },
+  "n_parents": {
+    "cal": 256,
+    "test": 384,
+    "train": 512
+  },
+  "plan": "d7281a23cd82c9f76bb7341aa248ed30a5512e167f4b7b265d7a6e26d68bc3d7",
+  "primary": true,
+  "results": {
+    "hard": {
+      "active": {
+        "brier": 0.1678184,
+        "calls": 289,
+        "coverage": 0.376302,
+        "error": 0.034602,
+        "hits": 279,
+        "identical": 131,
+        "identical_calls": 0,
+        "recovered": 28,
+        "times": [
+          3,
+          48,
+          102,
+          92,
+          83,
+          49,
+          7
+        ],
+        "withheld": 479,
+        "wrong": 10
+      },
+      "blackout": {
+        "brier": 0.25,
+        "calls": 0,
+        "coverage": 0.0,
+        "error": null,
+        "hits": 0,
+        "identical": 384,
+        "identical_calls": 0,
+        "recovered": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "withheld": 768,
+        "wrong": 0
+      },
+      "endpoint": {
+        "brier": 0.4013107,
+        "calls": 476,
+        "coverage": 0.619792,
+        "error": 0.5,
+        "hits": 238,
+        "identical": 384,
+        "identical_calls": 476,
+        "recovered": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "withheld": 292,
+        "wrong": 238
+      },
+      "fixed": {
+        "brier": 0.2146262,
+        "calls": 314,
+        "coverage": 0.408854,
+        "error": 0.165605,
+        "hits": 262,
+        "identical": 106,
+        "identical_calls": 0,
+        "recovered": 13,
+        "times": [
+          0,
+          0,
+          0,
+          384,
+          0,
+          0,
+          0
+        ],
+        "withheld": 454,
+        "wrong": 52
+      },
+      "mismatch": {
+        "brier": 0.263285,
+        "calls": 349,
+        "coverage": 0.454427,
+        "error": 0.277937,
+        "hits": 252,
+        "identical": 186,
+        "identical_calls": 118,
+        "recovered": 10,
+        "times": [
+          3,
+          48,
+          102,
+          92,
+          83,
+          49,
+          7
+        ],
+        "withheld": 419,
+        "wrong": 97
+      },
+      "oracle": {
+        "brier": 0.148927,
+        "calls": 449,
+        "coverage": 0.584635,
+        "error": 0.053452,
+        "hits": 425,
+        "identical": 17,
+        "identical_calls": 32,
+        "recovered": 42,
+        "times": [
+          60,
+          75,
+          92,
+          71,
+          65,
+          19,
+          2
+        ],
+        "withheld": 319,
+        "wrong": 24
+      },
+      "random": {
+        "brier": 0.2900472,
+        "calls": 359,
+        "coverage": 0.467448,
+        "error": 0.337047,
+        "hits": 238,
+        "identical": 221,
+        "identical_calls": 176,
+        "recovered": 7,
+        "times": [
+          55,
+          59,
+          55,
+          73,
+          52,
+          47,
+          43
+        ],
+        "withheld": 409,
+        "wrong": 121
+      },
+      "timing": {
+        "brier": 0.1592223,
+        "calls": 309,
+        "coverage": 0.402344,
+        "error": 0.02589,
+        "hits": 301,
+        "identical": 118,
+        "identical_calls": 0,
+        "recovered": 35,
+        "times": [
+          0,
+          60,
+          86,
+          103,
+          86,
+          46,
+          3
+        ],
+        "withheld": 459,
+        "wrong": 8
+      },
+      "withheld": {
+        "brier": 0.25,
+        "calls": 0,
+        "coverage": 0.0,
+        "error": null,
+        "hits": 0,
+        "identical": 384,
+        "identical_calls": 0,
+        "recovered": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "withheld": 768,
+        "wrong": 0
+      }
+    },
+    "test": {
+      "active": {
+        "brier": 0.0362029,
+        "calls": 651,
+        "coverage": 0.847656,
+        "error": 0.0,
+        "hits": 651,
+        "identical": 45,
+        "identical_calls": 0,
+        "recovered": 317,
+        "times": [
+          3,
+          48,
+          102,
+          92,
+          83,
+          49,
+          7
+        ],
+        "withheld": 117,
+        "wrong": 0
+      },
+      "blackout": {
+        "brier": 0.25,
+        "calls": 0,
+        "coverage": 0.0,
+        "error": null,
+        "hits": 0,
+        "identical": 384,
+        "identical_calls": 0,
+        "recovered": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "withheld": 768,
+        "wrong": 0
+      },
+      "endpoint": {
+        "brier": 0.2569236,
+        "calls": 8,
+        "coverage": 0.010417,
+        "error": 0.5,
+        "hits": 4,
+        "identical": 384,
+        "identical_calls": 8,
+        "recovered": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "withheld": 760,
+        "wrong": 4
+      },
+      "fixed": {
+        "brier": 0.1236835,
+        "calls": 365,
+        "coverage": 0.47526,
+        "error": 0.0,
+        "hits": 365,
+        "identical": 126,
+        "identical_calls": 0,
+        "recovered": 153,
+        "times": [
+          0,
+          0,
+          0,
+          384,
+          0,
+          0,
+          0
+        ],
+        "withheld": 403,
+        "wrong": 0
+      },
+      "mismatch": {
+        "brier": 0.1559026,
+        "calls": 286,
+        "coverage": 0.372396,
+        "error": 0.003497,
+        "hits": 285,
+        "identical": 196,
+        "identical_calls": 2,
+        "recovered": 124,
+        "times": [
+          3,
+          48,
+          102,
+          92,
+          83,
+          49,
+          7
+        ],
+        "withheld": 482,
+        "wrong": 1
+      },
+      "oracle": {
+        "brier": 0.0068212,
+        "calls": 742,
+        "coverage": 0.966146,
+        "error": 0.0,
+        "hits": 742,
+        "identical": 0,
+        "identical_calls": 0,
+        "recovered": 358,
+        "times": [
+          24,
+          73,
+          95,
+          93,
+          71,
+          22,
+          6
+        ],
+        "withheld": 26,
+        "wrong": 0
+      },
+      "random": {
+        "brier": 0.1745534,
+        "calls": 225,
+        "coverage": 0.292969,
+        "error": 0.004444,
+        "hits": 224,
+        "identical": 223,
+        "identical_calls": 2,
+        "recovered": 91,
+        "times": [
+          55,
+          59,
+          55,
+          73,
+          52,
+          47,
+          43
+        ],
+        "withheld": 543,
+        "wrong": 1
+      },
+      "timing": {
+        "brier": 0.0824756,
+        "calls": 514,
+        "coverage": 0.669271,
+        "error": 0.0,
+        "hits": 514,
+        "identical": 126,
+        "identical_calls": 0,
+        "recovered": 256,
+        "times": [
+          0,
+          60,
+          86,
+          103,
+          86,
+          46,
+          3
+        ],
+        "withheld": 254,
+        "wrong": 0
+      },
+      "withheld": {
+        "brier": 0.25,
+        "calls": 0,
+        "coverage": 0.0,
+        "error": null,
+        "hits": 0,
+        "identical": 384,
+        "identical_calls": 0,
+        "recovered": 0,
+        "times": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "withheld": 768,
+        "wrong": 0
+      }
+    }
+  },
+  "script": "15b008d1a583bfd830fa3bd58623e7fe8392cc0dfe9ab489d7b97e54cab98fee",
+  "stress": false,
+  "training": [
+    [
+      4,
+      81
+    ],
+    [
+      23,
+      86
+    ],
+    [
+      85,
+      101
+    ],
+    [
+      180,
+      205
+    ],
+    [
+      4,
+      88
+    ],
+    [
+      22,
+      91
+    ],
+    [
+      53,
+      96
+    ],
+    [
+      133,
+      200
+    ],
+    [
+      0,
+      101
+    ],
+    [
+      9,
+      89
+    ],
+    [
+      26,
+      93
+    ],
+    [
+      53,
+      263
+    ],
+    [
+      2,
+      89
+    ],
+    [
+      1,
+      71
+    ],
+    [
+      2,
+      61
+    ],
+    [
+      7,
+      237
+    ],
+    [
+      0,
+      88
+    ],
+    [
+      0,
+      89
+    ],
+    [
+      0,
+      155
+    ],
+    [
+      0,
+      1300
+    ]
+  ]
+}

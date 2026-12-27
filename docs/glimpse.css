@@ -1,0 +1,53 @@
+#glimpse{padding:clamp(12px,3vw,44px) 0 40px;min-height:85vh}
+.gl-wrap{width:min(93%,1060px);margin:auto}
+.gl-top,.gl-prob,.gl-caption,.gl-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.gl-top{color:var(--body);font-size:14px}
+#glimpse a{color:var(--blue);font-weight:650;text-underline-offset:4px;text-decoration:underline}
+#glimpse h1{font-size:clamp(44px,7vw,78px);margin:18px 0 6px}
+.gl-prompt{font-size:clamp(15px,2vw,19px);line-height:1.4;margin:0 0 15px;color:var(--body)}
+.gl-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(18px,4vw,50px)}
+.gl-scope{background:#0c1c31;border-radius:19px;padding:4% 3%;color:#e3edf9}
+.gl-caption{font-weight:600;font-size:clamp(12px,1.45vw,16px);padding:0 3%}
+.gl-scope svg{display:block;width:100%;height:auto;stroke:none}
+.gl-key{border-top:1px solid #35465b;padding-top:8px}
+.gl-key span:first-child{color:#7df1d8}
+.gl-key span:nth-child(2){color:#ffd49a}
+#gl-times{display:grid;grid-template-columns:repeat(7,1fr)}
+#glimpse button{min-height:44px;border-radius:8px;transition:none;font-weight:650;font-size:clamp(14px,1.5vw,16px)}
+#gl-times button{margin:0 2px;background:#233d5b;color:white;font-variant-numeric:tabular-nums}
+#gl-times button[aria-pressed=true]{color:#0c1c31;background:#7df1d8}
+#gl-times button:not([aria-disabled=true]):hover{background:#406082}
+#gl-times button[aria-disabled=true]{cursor:default}
+.gl-row{margin-top:10px}
+.gl-row button{flex:1;border:1px solid #9eaac2;background:var(--paper);color:var(--ink);padding:6px 4px}
+#gl-ask{flex:1.55;background:var(--blue);color:white;border-color:var(--blue)}
+#gl-ask[aria-disabled=true]{background:#435574;cursor:default;border-color:#435574}
+.gl-row button[aria-pressed=true]{background:var(--ink);color:white}
+.gl-answer{border-bottom:1px solid var(--rule);padding-bottom:10px}
+.gl-prob{font-size:clamp(16px,2vw,22px);font-weight:650;font-variant-numeric:tabular-nums}
+#gl-above{color:var(--blue)}
+#gl-below{color:#8b3c1c}
+.gl-meter{position:relative;background:#a64c25;border-radius:6px;height:11px;margin:10px 0 14px;overflow:hidden}
+.gl-meter:after{content:"";display:block;position:absolute;left:50%;inset-block:0;width:2px;background:var(--paper)}
+#gl-fill{background:var(--blue);height:100%;border-right:2px solid var(--paper);transition:width .24s ease}
+#gl-response{font-size:clamp(16px,1.8vw,20px)}
+#glimpse :is(#gl-hint,details p){margin:6px 0;color:var(--body);font-size:15px;line-height:1.4}
+#glimpse details{border-bottom:1px solid var(--rule);padding:0}
+#glimpse details:first-of-type{margin-top:12px}
+#glimpse summary{font:650 15px/1.4 DM,Arial,sans-serif;letter-spacing:0;padding:12px 25px 12px 0}
+#glimpse summary:after{top:6px}
+#glimpse table{width:100%;font-size:14px;text-align:right;border-collapse:collapse}
+#glimpse th:first-child{text-align:left}
+#glimpse th,#glimpse td{padding:5px 0;border-top:1px solid var(--rule)}
+#glimpse caption{text-align:left;color:var(--body);padding-bottom:6px}
+#glimpse details a{display:inline-block;padding:10px 0}
+@media(max-width:740px){
+ .gl-wrap{max-width:500px}
+ .gl-layout{grid-template-columns:1fr;gap:14px}
+ #glimpse h1{margin:12px 0 4px}
+ .gl-prompt{margin-bottom:10px}
+ .gl-scope{padding:3% 2%}
+ .gl-row{margin-top:7px}
+ .gl-meter{margin:6px 0 8px}
+}
+@media(prefers-reduced-motion:reduce){#gl-fill{transition:none}}
