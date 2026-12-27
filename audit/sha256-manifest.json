@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21215,
-      "sha256": "ef2c92d505a6b840cd361a68c057c8f9d8fe49a293833bfca8b88eccac6815bb"
+      "bytes": 21523,
+      "sha256": "ddb8d8dd203cdd2e2506a40fd46b37eacb5067c21df84eace0d52f4b1fd48bec"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 35253,
-      "sha256": "5e831d078c442d0bd68a5070ae89689c49d43a640b516c24fdc70546d0b82acd"
+      "bytes": 37027,
+      "sha256": "f1f418fa6734cfb061d2539cbfa9b0aaa0bc422bdaedd3ed764a6eb03f8162e4"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -365,12 +365,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "b750b4eef9841f3f2bed3ab5cba5abe5e63a231bcf5e50afedc0a3bbcdbacbed"
+      "sha256": "302fd86ad1771cddabcacb026523a5910921620c441cf6d4ce2f54ee47692940"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "de08a7941ddfd757127aa5ba4ca732df26b675c47089e20648f3f1e90465e839"
+      "sha256": "86d38ac24c6daec93a06316aae89ca1536c4eb7b87801fbf2d87a3a2671670d4"
     },
     {
       "path": "data/README.md",
@@ -614,8 +614,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 97717,
-      "sha256": "257b459b8102f3363fb5a3645114e7c5783e1da5440714cc29b2c611e91d2282"
+      "bytes": 99825,
+      "sha256": "497c2811fa264af12e269eef0ab36afd9a6f6079ae82722208f0c5bd4b9cc8c4"
     },
     {
       "path": "docs/results-data.js",
@@ -654,13 +654,13 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 42074,
-      "sha256": "152bfeb0a7549a4af0517181f49f54da13985152388afdb2c450bc6ebbcf7f8a"
+      "bytes": 43672,
+      "sha256": "7c9bf746215ff4e16dbd61050384d7bd29a1985c68c094a9e856d50dc7000314"
     },
     {
       "path": "docs/specialties.js",
-      "bytes": 30511,
-      "sha256": "90f53e0d1f7829cd235fc3758f8b0da9b0a03fd08e7b65683387690e2091c5b6"
+      "bytes": 32700,
+      "sha256": "60f0d4562f797962857e82578aed5996ac15e6390ff1780cd664ef7f40835fb8"
     },
     {
       "path": "docs/style.css",
@@ -776,6 +776,26 @@
       "path": "reports/cardiac-gyn-evidence-expansion.md",
       "bytes": 26272,
       "sha256": "4f625e29b736adcfde6baf673b517a9915ac960228442734aae0c6c7b83bef2b"
+    },
+    {
+      "path": "reports/cardiac-motion-cues-input.json",
+      "bytes": 1696,
+      "sha256": "0e237c7a5292522cb3d164d8a619457a469965d1f6890610e6c2b87ef02a3f07"
+    },
+    {
+      "path": "reports/cardiac-motion-cues-plan.md",
+      "bytes": 3109,
+      "sha256": "7353a1dc9021c42951e1cccc55ddec6df04f9ae2a1f406b58f7cd42a678713e8"
+    },
+    {
+      "path": "reports/cardiac-motion-cues-receipt.json",
+      "bytes": 7082,
+      "sha256": "d081c9a11f19c9054a23c3d450db0c713bdd5f310afd76d488b07f39cf39b057"
+    },
+    {
+      "path": "reports/cardiac-motion-cues.md",
+      "bytes": 9480,
+      "sha256": "67e4304f8f93683fa55d17a60c9a4af9304194ef71f796c36d31173a31960531"
     },
     {
       "path": "reports/cardiac-shift.md",
@@ -1513,6 +1533,11 @@
       "sha256": "a49ca1ee5aa52c9a8c3b6624518b45d105cd7379bfaaa086455a3ec4b2b2882b"
     },
     {
+      "path": "research/cardiac_motion_cues.py",
+      "bytes": 6867,
+      "sha256": "3df7e822a6dd308114f21b6f920d3bf84b6697cdfdc2ed3eb1ef3dd5494d58fa"
+    },
+    {
       "path": "research/cardiac_shift.py",
       "bytes": 5312,
       "sha256": "30b7b408e9239d43d025281d01ec46bf1e9782215da5c4533024de8aff6dcc3e"
@@ -1736,6 +1761,11 @@
       "path": "research/test_bronchoscopy_transfer.py",
       "bytes": 7189,
       "sha256": "ef6ca0e3714c89a58bf06f15d3f59d331896eb017fe356712ced9e5ba2ddab71"
+    },
+    {
+      "path": "research/test_cardiac_motion_cues.py",
+      "bytes": 5625,
+      "sha256": "c16caec1d2622dc60c2937ff9a762e419f772755716c86d28cedbfa230bae38f"
     },
     {
       "path": "research/test_flow_pairing.py",

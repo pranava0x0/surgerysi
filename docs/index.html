@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=12"></script>
-<link rel="stylesheet" href="specialties.css?v=26">
-<script defer src="specialties.js?v=16"></script>
+<link rel="stylesheet" href="specialties.css?v=27">
+<script defer src="specialties.js?v=17"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -173,6 +173,30 @@
 <a class="path-link" data-study="mitral-reference">Check the six assignments and source measurements →</a>
 </section>
 <p><b>Coronary artery bypass grafting (CABG).</b> A three-hospital study rated teamwork in 14,500 segments from 1,000 source videos. The methods and results give conflicting durations. These ratings cannot label a vessel’s return.</p>
+<section id="cm-study" aria-labelledby="cm-title">
+<div class="sp-kicker">CM1 · Coronary imaging · Moving heart phantom</div>
+<h3 id="cm-title">Same averages, opposite verdicts</h3>
+<p>Risch and colleagues scanned a coronary insert at programmed motion rates. Could its apparent calcium volume tell us which of two scans came from the faster setting?</p>
+<p>We learned which way volume changed from rest to 60 beats per minute, then tested that direction at 80 versus 100. The paper gives group averages and spreads. It leaves the scan pairs unknown.</p>
+<div class="cm-lab">
+<label for="cm-mode">Image reconstruction</label>
+<select id="cm-mode"><option value="VNCconv">Conventional</option><option value="VNCpc">Calcium-preserving</option></select>
+<div class="cm-source"><b>Published volume · mean ± SD in mm³</b><div id="cm-measured"></div></div>
+<p id="cm-rule"></p>
+<div class="cm-examples">
+<b>Constructed examples · no individual scans</b>
+<p>Keep both sets of nine numbers. Change only which values are paired.</p>
+<label class="cm-toggle"><input type="checkbox" id="cm-switch"> Switch to the other pairing</label>
+<div aria-live="polite" aria-atomic="true" id="cm-outcome"></div>
+<table><caption>Possible volumes in mm³</caption>
+<thead><tr><th scope="col">80 bpm</th><th scope="col">100 bpm</th><th scope="col">Order</th></tr></thead>
+<tbody id="cm-pairs"></tbody></table>
+</div>
+</div>
+<p><b>The rule failed.</b> The conventional averages pointed the right way, but our bound guaranteed just one correct comparison out of nine. The calcium-preserving averages reversed direction. Neither reconstruction guaranteed a majority.</p>
+<p class="sp-rights">Both reconstructions share acquisitions. The examples match the printed means and sample standard deviations. Actual pairings and scan-mode effects remain unknown. This bench test cannot establish clinical performance.</p>
+<div class="refs"><a data-study="cardiac-motion-cues">Check the bounds and background control</a><a href="https://doi.org/10.1007/s11547-024-01773-3">Risch et al. · Tables 3 and 4 · CC BY 4.0</a></div>
+</section>
 <section id="af-study" aria-labelledby="af-title">
 <div class="sp-kicker">AF1 · Aortic valve bench · Measured flow</div>
 <h3 id="af-title">Same score, different misses</h3>

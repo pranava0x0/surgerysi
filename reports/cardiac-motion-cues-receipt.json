@@ -1,0 +1,384 @@
+{
+  "code": "3df7e822a6dd308114f21b6f920d3bf84b6697cdfdc2ed3eb1ef3dd5494d58fa",
+  "input": "0e237c7a5292522cb3d164d8a619457a469965d1f6890610e6c2b87ef02a3f07",
+  "passed": false,
+  "patterns": 32,
+  "plan": "7353a1dc9021c42951e1cccc55ddec6df04f9ae2a1f406b58f7cd42a678713e8",
+  "results": {
+    "VNCconv": {
+      "agatston": {
+        "constructed": {
+          "few": {
+            "indices": [
+              6,
+              5,
+              7,
+              1,
+              8,
+              0,
+              2,
+              3,
+              4
+            ],
+            "wins": 4
+          },
+          "high20": [
+            32,
+            32,
+            93,
+            93,
+            93,
+            154,
+            215,
+            276,
+            398
+          ],
+          "low20": [
+            28,
+            28,
+            68,
+            88,
+            88,
+            108,
+            128,
+            128,
+            128
+          ],
+          "many": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "wins": 9
+          }
+        },
+        "direction": 1,
+        "guaranteed": 2,
+        "mean_order": "correct",
+        "nominal": 2,
+        "reversed": 0
+      },
+      "background": {
+        "constructed": {
+          "few": {
+            "indices": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              2
+            ],
+            "wins": 1
+          },
+          "high20": [
+            65,
+            65,
+            67,
+            68,
+            68,
+            69,
+            70,
+            70,
+            70
+          ],
+          "low20": [
+            60,
+            64,
+            68,
+            68,
+            68,
+            70,
+            70,
+            70,
+            74
+          ],
+          "many": {
+            "indices": [
+              8,
+              7,
+              2,
+              0,
+              1,
+              5,
+              3,
+              4,
+              6
+            ],
+            "wins": 7
+          }
+        },
+        "direction": -1,
+        "guaranteed": 0,
+        "mean_order": "uncertain",
+        "nominal": 0,
+        "reversed": 0
+      },
+      "heart": {
+        "constructed": null,
+        "direction": 0,
+        "guaranteed": 0,
+        "mean_order": "abstain",
+        "nominal": 0,
+        "reversed": 0
+      },
+      "volume": {
+        "constructed": {
+          "few": {
+            "indices": [
+              6,
+              7,
+              0,
+              1,
+              8,
+              2,
+              3,
+              4,
+              5
+            ],
+            "wins": 3
+          },
+          "high20": [
+            70,
+            70,
+            138,
+            138,
+            138,
+            206,
+            274,
+            342,
+            478
+          ],
+          "low20": [
+            8,
+            72,
+            136,
+            136,
+            136,
+            168,
+            168,
+            168,
+            232
+          ],
+          "many": {
+            "indices": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              1
+            ],
+            "wins": 8
+          }
+        },
+        "direction": 1,
+        "guaranteed": 1,
+        "mean_order": "correct",
+        "nominal": 2,
+        "reversed": 0
+      }
+    },
+    "VNCpc": {
+      "agatston": {
+        "constructed": {
+          "few": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "wins": 0
+          },
+          "high20": [
+            710,
+            710,
+            710,
+            898,
+            898,
+            1274,
+            1462,
+            1462,
+            1650
+          ],
+          "low20": [
+            368,
+            572,
+            674,
+            776,
+            878,
+            878,
+            878,
+            980,
+            980
+          ],
+          "many": {
+            "indices": [
+              5,
+              7,
+              6,
+              8,
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "wins": 5
+          }
+        },
+        "direction": -1,
+        "guaranteed": 0,
+        "mean_order": "reversed",
+        "nominal": 0,
+        "reversed": 2
+      },
+      "background": {
+        "constructed": {
+          "few": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "wins": 0
+          },
+          "high20": [
+            66,
+            66,
+            66,
+            68,
+            68,
+            72,
+            74,
+            74,
+            76
+          ],
+          "low20": [
+            58,
+            62,
+            64,
+            66,
+            68,
+            68,
+            68,
+            70,
+            70
+          ],
+          "many": {
+            "indices": [
+              5,
+              7,
+              6,
+              8,
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "wins": 5
+          }
+        },
+        "direction": -1,
+        "guaranteed": 0,
+        "mean_order": "reversed",
+        "nominal": 0,
+        "reversed": 1
+      },
+      "heart": {
+        "constructed": null,
+        "direction": 0,
+        "guaranteed": 0,
+        "mean_order": "abstain",
+        "nominal": 0,
+        "reversed": 0
+      },
+      "volume": {
+        "constructed": {
+          "few": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "wins": 0
+          },
+          "high20": [
+            660,
+            660,
+            660,
+            812,
+            812,
+            1116,
+            1268,
+            1268,
+            1420
+          ],
+          "low20": [
+            296,
+            482,
+            575,
+            668,
+            761,
+            761,
+            761,
+            854,
+            854
+          ],
+          "many": {
+            "indices": [
+              5,
+              7,
+              6,
+              8,
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "wins": 5
+          }
+        },
+        "direction": -1,
+        "guaranteed": 0,
+        "mean_order": "reversed",
+        "nominal": 0,
+        "reversed": 3
+      }
+    }
+  },
+  "source": "d7769252ae27d4ef458d49df7bb11a466b8d27cc49d423b0fb4ebf4bb20ce32c"
+}
