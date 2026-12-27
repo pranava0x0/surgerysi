@@ -37,6 +37,9 @@
 <link rel="stylesheet" href="ring.css">
 <script defer src="ring-weights.js"></script>
 <script defer src="ring.js"></script>
+<link rel="stylesheet" href="reject.css">
+<script defer src="reject-data.js"></script>
+<script defer src="reject.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -150,6 +153,29 @@
 <p>Each rim has 40 sectors and eight radial bins. Color shows measured intensity. Switch on Features to compare the reader’s channels before correlation. Bright bands show positive values and dark bands show negative values. Learned has four channels. Inverse and Phase share the same two. The inner ring stays still. Toggle alignment to move the outer echo from the supplied order into the leading fit. The labels name that proposed pairing, even if the reader abstains. Each bar shows the positive part of the best correlation for one offset over both pairings and directions. Equal peaks can also occur within a single bar.</p>
 <p>Learned fits two small projections. Inverse uses the known sensor equations. Phase uses the same inverse but normalizes frequency amplitudes. All search offsets from −8 to +8. The evidence score is the smaller of the best correlation and three times its lead over second place. Each reader has its own cutoff. This score is not a probability.</p>
 <p>Try Phase on pair 7, then compare Learned. Switch to Unrelated to break correspondence entirely. Practice pairs are separate from the test. These are abstract circular patterns inspired by a valve rim.</p></details>
+<details id="rr-study"><summary>What does saying “unknown” cost?</summary>
+<p>In a new synthetic test, a small network learned when to reject a proposed alignment. No reader met all the requirements. Explore the recorded counts below.</p>
+<div class="rr-options">
+<label>Reader<select id="rr-method"><option value="learned">Trained rejection</option><option value="robust">Physics rule</option><option value="untrained">Untrained</option><option value="rp1">Original RP1</option></select></label>
+<label>Sensor<select id="rr-sensor"><option value="base">Original</option><option value="gain">Gain drift</option><option value="new">New · updated</option><option value="stale">New · stale</option></select></label>
+</div>
+<div class="rr-switch" role="group" aria-label="Threshold comparison">
+<button aria-pressed="true">Frozen cutoff</button><button aria-pressed="false">Match 80% coverage</button>
+</div>
+<div id="rr-output" role="status" aria-atomic="true">
+<div class="rr-grid">
+<div><div class="rr-title">Valid pairs <b id="rr-count"></b></div>
+<div id="rr-cells" aria-hidden="true"></div>
+<div id="rr-key"></div></div>
+<div><div class="rr-title">False calls <span>Limit 16 / 320</span></div>
+<div id="rr-bars"></div></div>
+</div>
+<div id="rr-note"></div>
+</div>
+<p id="rr-context"></p>
+<p>Each condition has 320 pairs. The targets were at least 70% valid coverage, at most 5% errors among valid answers and at most 5% false calls per negative group. Exact ties on mirror twins and identical echoes had to go unanswered.</p>
+<a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/ring-reject.md">See RP2 training and failures ↗</a>
+</details>
 <details><summary>Where confident answers failed</summary>
 <p>On 320 new pairs the learned reader made no errors in 315 calls. When each reader answered its highest-ranked 256, both Learned and Inverse made zero errors and Phase made ten.</p>
 <p>Learned withheld on every mirror and identical-echo pair, yet answered 146 of 320 unrelated pairs and 180 of 320 offsets outside its search range. A clear winner can still be wrong. No medical images or devices were tested.</p>
