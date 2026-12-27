@@ -1,0 +1,837 @@
+{
+  "advantage": false,
+  "cuts": {
+    "blank": 0.0,
+    "first": 0.026411995916827635,
+    "known": 0.02728179486728979,
+    "learned": 0.052497839517061134,
+    "phase": 0.03667223348133837,
+    "radial": 0.017487897467115678,
+    "random": 0.013044076708117448,
+    "raw": 0.009297625608625477
+  },
+  "demo": "e103cb566d21d2cd442780998a49ae11145d656fe3afae301268867713f65c5f",
+  "hashes": {
+    "cal": [
+      "457d80036298880336a8d0dcf3c4e2b356c02a3fe4cfeb7df68a489d7208c201",
+      "e4cbdf0525cd6a33c9345f44fd30de40e29a373eed08c3055f326b95327a7380"
+    ],
+    "demo": [
+      "09a3e610ac39c09c8bf55c6afbc7547eaa418a8674fb5179d39d01f29af3fb9b",
+      "9a096ac11fdcb99882ceab5fd74c29c6bda0b799f1d841e5a9fa8982488c6479"
+    ],
+    "null": [
+      "0bbf905d2755c016a97d741dc6b00424245366cce0b2c21b902fe40b9db14b9c",
+      "da24001f5015a1d040df9729356b0099f1b8dd57deae6995d13fdd4ed642c5a7"
+    ],
+    "test": [
+      "21d19cae0f01340a9d1501dad08a03e92c00706446bd5fb50886f767bbc8c10f",
+      "d3f71400cf1d1ecc64d87686cab2d5d6aac620d1c919e01b570bfa4ef3d816cc"
+    ],
+    "train": [
+      "3e5996f665a38142d11f3138c72514fc3e42fca2abdbbda64adf1f7345059b17",
+      "6405c39d0daccbe7e3f30ceb9d5ac4ed9204c97791ab835b54b5777b42aa0c23"
+    ]
+  },
+  "loss": [
+    3.91794131,
+    1.0606098,
+    0.87259158,
+    0.78587399,
+    0.734296,
+    0.69924927,
+    0.67511586,
+    0.65698091,
+    0.64376942,
+    0.63301097,
+    0.62455457,
+    0.6180122,
+    0.612177,
+    0.60737691,
+    0.60338756,
+    0.60012443
+  ],
+  "numpy": "2.3.5",
+  "ordinary": true,
+  "paired": {
+    "known": [
+      0.015625,
+      0.0,
+      0.034375
+    ],
+    "radial": [
+      0.934375,
+      0.90625,
+      0.9593750000000001
+    ]
+  },
+  "plan": "0499bcbf1f48f2094aacfdda9a9850e185d08866c8ec4d85f7d2006d2eae9e33",
+  "python": "3.12.16",
+  "rejection": false,
+  "results": {
+    "erased": {
+      "blank": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "first": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "known": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "learned": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "phase": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "radial": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "random": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "raw": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      }
+    },
+    "mirror": {
+      "blank": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "first": {
+        "calls": 2,
+        "n": 320,
+        "pass": false,
+        "ties": 316,
+        "withheld": 318
+      },
+      "known": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "learned": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "phase": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "radial": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "random": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "raw": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      }
+    },
+    "null": {
+      "blank": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "first": {
+        "calls": 237,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 83
+      },
+      "known": {
+        "calls": 201,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 119
+      },
+      "learned": {
+        "calls": 146,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 174
+      },
+      "phase": {
+        "calls": 222,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 98
+      },
+      "radial": {
+        "calls": 264,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 56
+      },
+      "random": {
+        "calls": 243,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 77
+      },
+      "raw": {
+        "calls": 249,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 71
+      }
+    },
+    "ordinary": {
+      "blank": {
+        "arc": {
+          "called_components": [
+            0,
+            0,
+            0
+          ],
+          "calls": 0,
+          "components": [
+            85,
+            78,
+            18
+          ],
+          "forced": 3,
+          "gate": false,
+          "matched_n": 0,
+          "matched_wrong": 0,
+          "n": 160,
+          "risk": null,
+          "ties": 160,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "called_components": [
+          0,
+          0,
+          0
+        ],
+        "calls": 0,
+        "components": [
+          166,
+          150,
+          29
+        ],
+        "forced": 6,
+        "gate": false,
+        "matched_n": 0,
+        "matched_wrong": 0,
+        "n": 320,
+        "ridge": {
+          "called_components": [
+            0,
+            0,
+            0
+          ],
+          "calls": 0,
+          "components": [
+            81,
+            72,
+            11
+          ],
+          "forced": 3,
+          "gate": false,
+          "matched_n": 0,
+          "matched_wrong": 0,
+          "n": 160,
+          "risk": null,
+          "ties": 160,
+          "withheld": 160,
+          "wrong": 0
+        },
+        "risk": null,
+        "ties": 320,
+        "withheld": 320,
+        "wrong": 0
+      },
+      "first": {
+        "arc": {
+          "called_components": [
+            160,
+            160,
+            160
+          ],
+          "calls": 160,
+          "components": [
+            160,
+            160,
+            160
+          ],
+          "forced": 160,
+          "gate": true,
+          "matched_n": 128,
+          "matched_wrong": 0,
+          "n": 160,
+          "risk": 0.0,
+          "ties": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "called_components": [
+          311,
+          311,
+          307
+        ],
+        "calls": 311,
+        "components": [
+          320,
+          320,
+          311
+        ],
+        "forced": 311,
+        "gate": true,
+        "matched_n": 256,
+        "matched_wrong": 0,
+        "n": 320,
+        "ridge": {
+          "called_components": [
+            151,
+            151,
+            147
+          ],
+          "calls": 151,
+          "components": [
+            160,
+            160,
+            151
+          ],
+          "forced": 151,
+          "gate": true,
+          "matched_n": 128,
+          "matched_wrong": 1,
+          "n": 160,
+          "risk": 0.026490066225165563,
+          "ties": 0,
+          "withheld": 9,
+          "wrong": 4
+        },
+        "risk": 0.012861736334405145,
+        "ties": 0,
+        "withheld": 9,
+        "wrong": 4
+      },
+      "known": {
+        "arc": {
+          "called_components": [
+            160,
+            160,
+            160
+          ],
+          "calls": 160,
+          "components": [
+            160,
+            160,
+            160
+          ],
+          "forced": 160,
+          "gate": true,
+          "matched_n": 128,
+          "matched_wrong": 0,
+          "n": 160,
+          "risk": 0.0,
+          "ties": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "called_components": [
+          314,
+          314,
+          310
+        ],
+        "calls": 315,
+        "components": [
+          319,
+          319,
+          312
+        ],
+        "forced": 312,
+        "gate": true,
+        "matched_n": 256,
+        "matched_wrong": 0,
+        "n": 320,
+        "ridge": {
+          "called_components": [
+            154,
+            154,
+            150
+          ],
+          "calls": 155,
+          "components": [
+            159,
+            159,
+            152
+          ],
+          "forced": 152,
+          "gate": true,
+          "matched_n": 128,
+          "matched_wrong": 0,
+          "n": 160,
+          "risk": 0.03225806451612903,
+          "ties": 0,
+          "withheld": 5,
+          "wrong": 5
+        },
+        "risk": 0.015873015873015872,
+        "ties": 0,
+        "withheld": 5,
+        "wrong": 5
+      },
+      "learned": {
+        "arc": {
+          "called_components": [
+            160,
+            160,
+            160
+          ],
+          "calls": 160,
+          "components": [
+            160,
+            160,
+            160
+          ],
+          "forced": 160,
+          "gate": true,
+          "matched_n": 128,
+          "matched_wrong": 0,
+          "n": 160,
+          "risk": 0.0,
+          "ties": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "called_components": [
+          315,
+          315,
+          315
+        ],
+        "calls": 315,
+        "components": [
+          320,
+          320,
+          319
+        ],
+        "forced": 319,
+        "gate": true,
+        "matched_n": 256,
+        "matched_wrong": 0,
+        "n": 320,
+        "ridge": {
+          "called_components": [
+            155,
+            155,
+            155
+          ],
+          "calls": 155,
+          "components": [
+            160,
+            160,
+            159
+          ],
+          "forced": 159,
+          "gate": true,
+          "matched_n": 128,
+          "matched_wrong": 0,
+          "n": 160,
+          "risk": 0.0,
+          "ties": 0,
+          "withheld": 5,
+          "wrong": 0
+        },
+        "risk": 0.0,
+        "ties": 0,
+        "withheld": 5,
+        "wrong": 0
+      },
+      "phase": {
+        "arc": {
+          "called_components": [
+            160,
+            160,
+            160
+          ],
+          "calls": 160,
+          "components": [
+            160,
+            160,
+            160
+          ],
+          "forced": 160,
+          "gate": true,
+          "matched_n": 128,
+          "matched_wrong": 0,
+          "n": 160,
+          "risk": 0.0,
+          "ties": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "called_components": [
+          303,
+          302,
+          275
+        ],
+        "calls": 303,
+        "components": [
+          317,
+          316,
+          281
+        ],
+        "forced": 281,
+        "gate": true,
+        "matched_n": 256,
+        "matched_wrong": 10,
+        "n": 320,
+        "ridge": {
+          "called_components": [
+            143,
+            142,
+            115
+          ],
+          "calls": 143,
+          "components": [
+            157,
+            156,
+            121
+          ],
+          "forced": 121,
+          "gate": false,
+          "matched_n": 128,
+          "matched_wrong": 22,
+          "n": 160,
+          "risk": 0.1958041958041958,
+          "ties": 0,
+          "withheld": 17,
+          "wrong": 28
+        },
+        "risk": 0.0924092409240924,
+        "ties": 0,
+        "withheld": 17,
+        "wrong": 28
+      },
+      "radial": {
+        "arc": {
+          "called_components": [
+            66,
+            79,
+            18
+          ],
+          "calls": 135,
+          "components": [
+            77,
+            95,
+            21
+          ],
+          "forced": 12,
+          "gate": false,
+          "matched_n": 128,
+          "matched_wrong": 118,
+          "n": 160,
+          "risk": 0.9185185185185185,
+          "ties": 0,
+          "withheld": 25,
+          "wrong": 124
+        },
+        "called_components": [
+          126,
+          149,
+          30
+        ],
+        "calls": 260,
+        "components": [
+          158,
+          184,
+          35
+        ],
+        "forced": 18,
+        "gate": false,
+        "matched_n": 256,
+        "matched_wrong": 240,
+        "n": 320,
+        "ridge": {
+          "called_components": [
+            60,
+            70,
+            12
+          ],
+          "calls": 125,
+          "components": [
+            81,
+            89,
+            14
+          ],
+          "forced": 6,
+          "gate": false,
+          "matched_n": 128,
+          "matched_wrong": 123,
+          "n": 160,
+          "risk": 0.96,
+          "ties": 0,
+          "withheld": 35,
+          "wrong": 120
+        },
+        "risk": 0.9384615384615385,
+        "ties": 0,
+        "withheld": 60,
+        "wrong": 244
+      },
+      "random": {
+        "arc": {
+          "called_components": [
+            60,
+            46,
+            5
+          ],
+          "calls": 126,
+          "components": [
+            72,
+            63,
+            5
+          ],
+          "forced": 0,
+          "gate": false,
+          "matched_n": 128,
+          "matched_wrong": 128,
+          "n": 160,
+          "risk": 1.0,
+          "ties": 0,
+          "withheld": 34,
+          "wrong": 126
+        },
+        "called_components": [
+          119,
+          97,
+          16
+        ],
+        "calls": 251,
+        "components": [
+          144,
+          131,
+          18
+        ],
+        "forced": 0,
+        "gate": false,
+        "matched_n": 256,
+        "matched_wrong": 256,
+        "n": 320,
+        "ridge": {
+          "called_components": [
+            59,
+            51,
+            11
+          ],
+          "calls": 125,
+          "components": [
+            72,
+            68,
+            13
+          ],
+          "forced": 0,
+          "gate": false,
+          "matched_n": 128,
+          "matched_wrong": 128,
+          "n": 160,
+          "risk": 1.0,
+          "ties": 0,
+          "withheld": 35,
+          "wrong": 125
+        },
+        "risk": 1.0,
+        "ties": 0,
+        "withheld": 69,
+        "wrong": 251
+      },
+      "raw": {
+        "arc": {
+          "called_components": [
+            64,
+            67,
+            6
+          ],
+          "calls": 127,
+          "components": [
+            82,
+            82,
+            8
+          ],
+          "forced": 0,
+          "gate": false,
+          "matched_n": 128,
+          "matched_wrong": 128,
+          "n": 160,
+          "risk": 1.0,
+          "ties": 0,
+          "withheld": 33,
+          "wrong": 127
+        },
+        "called_components": [
+          134,
+          151,
+          13
+        ],
+        "calls": 258,
+        "components": [
+          168,
+          183,
+          17
+        ],
+        "forced": 3,
+        "gate": false,
+        "matched_n": 256,
+        "matched_wrong": 253,
+        "n": 320,
+        "ridge": {
+          "called_components": [
+            70,
+            84,
+            7
+          ],
+          "calls": 131,
+          "components": [
+            86,
+            101,
+            9
+          ],
+          "forced": 3,
+          "gate": false,
+          "matched_n": 128,
+          "matched_wrong": 125,
+          "n": 160,
+          "risk": 0.9770992366412213,
+          "ties": 0,
+          "withheld": 29,
+          "wrong": 128
+        },
+        "risk": 0.9883720930232558,
+        "ties": 0,
+        "withheld": 62,
+        "wrong": 255
+      }
+    },
+    "outside": {
+      "blank": {
+        "calls": 0,
+        "n": 320,
+        "pass": true,
+        "ties": 320,
+        "withheld": 320
+      },
+      "first": {
+        "calls": 265,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 55
+      },
+      "known": {
+        "calls": 211,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 109
+      },
+      "learned": {
+        "calls": 180,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 140
+      },
+      "phase": {
+        "calls": 230,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 90
+      },
+      "radial": {
+        "calls": 257,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 63
+      },
+      "random": {
+        "calls": 232,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 88
+      },
+      "raw": {
+        "calls": 257,
+        "n": 320,
+        "pass": false,
+        "ties": 0,
+        "withheld": 63
+      }
+    }
+  },
+  "script": "a31a12406ff89b41c44ddc14fadc275932ee23076ac694816bc45582b7fa6e56",
+  "unique": 6432
+}

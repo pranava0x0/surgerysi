@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 23595,
-      "sha256": "51b77a0e940ce952127b65773dcc53c622d0dcd1da5fbb0e540e2ed5f8faa34a"
+      "bytes": 23933,
+      "sha256": "21505c987957a2e4cb8952f8f874e933aa5ad78bfc665102a9d9a88fa73e9de3"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -115,7 +115,7 @@
     {
       "path": "audit/imaging_smoke.py",
       "bytes": 4102,
-      "sha256": "ee85c423afce6964c347f851bcc8cd16bffec372cbad8e2a2bca21ed30b64a13"
+      "sha256": "e8d406d7774341d16b980b5adea8141a8f600a91c287e8a3883b8b35ae577b57"
     },
     {
       "path": "audit/integrate_device_pass.py",
@@ -353,6 +353,11 @@
       "sha256": "e86ab610780a36b50da8f83d9eade99db57ec90c647600f7bfa5924d38dab7e9"
     },
     {
+      "path": "audit/ring_pose_smoke.py",
+      "bytes": 4276,
+      "sha256": "73867a6f7b692458d836f59f0bf3ec4117de16a7002b0158849264f24ee9d4e7"
+    },
+    {
       "path": "audit/screening_smoke.py",
       "bytes": 3916,
       "sha256": "de45189c59ac8caeb4aeeeb34d5697e0d7bea558b78223975a81640c18337779"
@@ -385,12 +390,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "71932ad759f69b5916d43c7439886d4d4ea150f90c19bbce6d11123e979be4f4"
+      "sha256": "40be4c72ffccf39a975dd5c28ad16cfd45e85a48a8e6ba8963e74b6be6e4d135"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "e23a282c2fda8e6d0845623ab19da997bbc06b0305cf178adb68eaad6236a03d"
+      "sha256": "dfa1817e17b4018ee8d87cbaa00a09d1856f22ded6987df23b34967dca8a497a"
     },
     {
       "path": "data/README.md",
@@ -684,8 +689,8 @@
     },
     {
       "path": "docs/imaging.js",
-      "bytes": 8881,
-      "sha256": "7e27e2698b007d61ffd01797e731dc29282f560ec778a2d8d8d22497ae735b56"
+      "bytes": 8933,
+      "sha256": "0cf5b97b97bc2044f3545db71154612202e9e7325ad10af9fed57fcde1457b8c"
     },
     {
       "path": "docs/index-data.js",
@@ -694,8 +699,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 117034,
-      "sha256": "7648db6b1e3d291f01b3b519d9ce0ecf4f6ff8c06444a5836e3bfa97ec850775"
+      "bytes": 120955,
+      "sha256": "25a89ca8bce1573c4802e0c164f8e9e06baa7b3e9a7b49c6139490dfa66c5a26"
     },
     {
       "path": "docs/internal-weights.js",
@@ -741,6 +746,21 @@
       "path": "docs/results.js",
       "bytes": 23048,
       "sha256": "f1ca6f54d8f12149479aa05370a543a360c5a101e96ae58160cbcd6b2b731183"
+    },
+    {
+      "path": "docs/ring-weights.js",
+      "bytes": 43568,
+      "sha256": "e103cb566d21d2cd442780998a49ae11145d656fe3afae301268867713f65c5f"
+    },
+    {
+      "path": "docs/ring.css",
+      "bytes": 2655,
+      "sha256": "60347021391e8534a6db4130845c7e73b9757014e565d40429da2547acf8ecdd"
+    },
+    {
+      "path": "docs/ring.js",
+      "bytes": 6657,
+      "sha256": "194c9b7943922b1db31b2f29d71337c98689bc7a62c77fc6c8020ab856fd04e0"
     },
     {
       "path": "docs/screening-data.js",
@@ -1443,6 +1463,21 @@
       "sha256": "e04f99778293f92c727e18f766740375990b97d870eb2423bcad7d23a2669d09"
     },
     {
+      "path": "reports/ring-pose-plan.md",
+      "bytes": 3871,
+      "sha256": "0499bcbf1f48f2094aacfdda9a9850e185d08866c8ec4d85f7d2006d2eae9e33"
+    },
+    {
+      "path": "reports/ring-pose-receipt.json",
+      "bytes": 16971,
+      "sha256": "3c8662a9d3d52fd8ac99c8ecabc53bcc2b65fbbc35d3efc64b2955d01aaf2b19"
+    },
+    {
+      "path": "reports/ring-pose.md",
+      "bytes": 8503,
+      "sha256": "9ea4bfacb0da231ef9d84656ec9b6696b1c46ca456f190c87be734d5be2cb795"
+    },
+    {
       "path": "reports/robot-eval.md",
       "bytes": 5011,
       "sha256": "e00ffe3b4305eff6d1e1d4e65e5477d4b0d4af847c9d3f4c4ebf31b63cb0308e"
@@ -1993,6 +2028,11 @@
       "sha256": "de50d77522f6796ac0be30dbf3530357632762ddd7508dedbc7710062b731c94"
     },
     {
+      "path": "research/ring_pose.py",
+      "bytes": 9444,
+      "sha256": "a31a12406ff89b41c44ddc14fadc275932ee23076ac694816bc45582b7fa6e56"
+    },
+    {
       "path": "research/robot_eval.py",
       "bytes": 9248,
       "sha256": "47616663fa6d369f0ceef55a5504c2bb014e3516db043e780339665e960f855a"
@@ -2116,6 +2156,11 @@
       "path": "research/test_reverse_airflow.py",
       "bytes": 5671,
       "sha256": "8c7d54b583d8b2d8c3ec231f89e2660fd5244aba8d23f366e66d90513061bca6"
+    },
+    {
+      "path": "research/test_ring_pose.py",
+      "bytes": 3172,
+      "sha256": "43afd4aadccfcaf0b8ac445a7c3167b4950388314ac738cc61fa7283aed7cdb0"
     },
     {
       "path": "research/test_sling_clusters.py",
