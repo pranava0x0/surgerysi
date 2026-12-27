@@ -15,9 +15,9 @@
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=21">
-<script defer src="specialties.js?v=11"></script>
+<script defer src="guide.js?v=12"></script>
+<link rel="stylesheet" href="specialties.css?v=22">
+<script defer src="specialties.js?v=12"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -148,6 +148,30 @@
 <p>Sharan’s team reported point F1 of <b>0.4798</b> across four operations and <b>0.7734</b> across ten simulator sessions in cross-validation. AdaptOR shares these cases. Access requires a signed agreement and approval.</p>
 <a class="path-link" href="#models/annular">Compare two filters on simulated marks →</a>
 <div class="refs" data-refs="S170 S171 S172"></div></section>
+<section id="mr-study" aria-labelledby="mr-title">
+<div class="sp-kicker">MR1 · Mitral valve phantom · Physical measurements</div>
+<h3 id="mr-title">Who supplied the answer?</h3>
+<p>Christierson’s team measured flow through a flexible valve. They calculated pressure differences from Doppler speed and also recorded pressure with two catheters. A speed formula can nearly reproduce its own source.</p>
+<p>We used the Medium valve to calibrate the formula and build a lookup by pump setting. Switch the reference to see how they compare on the Soft and Hard valves. Each reference has its own calibration.</p>
+<div class="mr-plot">
+<label for="mr-ref">Reference pressure difference</label>
+<select id="mr-ref">
+<option value="forward">Catheters · atrium minus ventricle</option>
+<option value="coupled">Doppler · same source as speed</option>
+<option value="opposite">Catheters · ventricle minus atrium</option>
+</select>
+<label class="mr-drop"><input id="mr-drop" type="checkbox"> Omit the only Hard case</label>
+<div aria-live="polite" aria-atomic="true">
+<div id="mr-head"></div>
+<p id="mr-note"></p>
+</div>
+<b>Absolute error · mmHg</b>
+<div id="mr-bars"></div>
+</div>
+<p>Across all three conditions the speed formula wins narrowly against the forward catheter peak. Remove Hard and the lookup wins. Reversing the subtraction selects a different peak. No same-cycle pairing was verified.</p>
+<p class="sp-rights">One shared bench. No patient data or clinical validation.</p>
+<a class="path-link" data-study="mitral-reference">Check the six assignments and source measurements →</a>
+</section>
 <p><b>Coronary artery bypass grafting (CABG).</b> A three-hospital study rated teamwork in 14,500 segments from 1,000 source videos. The methods and results give conflicting durations. These ratings cannot label a vessel’s return.</p>
 <section id="af-study" aria-labelledby="af-title">
 <div class="sp-kicker">AF1 · Aortic valve bench · Measured flow</div>

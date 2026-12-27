@@ -184,16 +184,40 @@ document.addEventListener('focusin',e=>{
   if($('#nav').classList.contains('open') && !e.target.closest('#nav, #hamburger')) menu(false);
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && $('#nav').classList.contains('open')){menu(false);$('#hamburger').focus()}});
+// Only top-level procedure switches have shareable routes.
+const specialtyRoutes = new Map();
+function selectPanel(button) {
+  for (const option of button.closest('.sp-switch').querySelectorAll('button')) {
+    option.setAttribute('aria-pressed', String(option === button));
+    document.getElementById(option.getAttribute('aria-controls')).hidden = option !== button;
+  }
+}
+for (const button of all('.sp-switch button')) {
+  const group = button.closest('.ct-rail, .ur-switch');
+  const path = group && group.closest('.page').id + '/' + button.getAttribute('aria-controls').slice(3);
+  if (path) specialtyRoutes.set(path, button);
+  button.addEventListener('click', () => {
+    selectPanel(button);
+    if (path) history.replaceState(history.state, '', '#' + path);
+  });
+}
 function route(){
   const id=location.hash.slice(1);
   const [view,key]=id.split('/');
   const atlas=['organizations','directory','models','funding'].includes(view);
-  const target=view==='experiments'?$('#experiments'):atlas?$('#organizations'):id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
+  const panel=specialtyRoutes.get(id);
+  const target=panel?panel.closest('.page'):view==='experiments'?$('#experiments'):atlas?$('#organizations'):id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
   all('.page').forEach(page=>page.hidden=page!==target);
   if(atlas) showAtlas(view,key);
   if(view==='experiments') showResults(key);
   all('nav a').forEach(a=>a.hash==='#'+target.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   document.title=target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
+  if(panel){
+    selectPanel(panel);
+    panel.focus({preventScroll:true});
+    panel.closest('.sp-switch').scrollIntoView({block:'start',behavior:'instant'});
+    return;
+  }
   const basics=id==='basics'||id==='experiment';
   const method = view==='models' && key;
   const section=method ? $(key==='catalog'?'#model-index':'#path-title') : basics?$('#'+id):$('#main');
