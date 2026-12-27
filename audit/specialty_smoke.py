@@ -35,7 +35,7 @@ check = """() => {
  };
  let min=Infinity;
  const bad=[];
- for (const e of document.querySelectorAll('header *, .specialty:not([hidden]) *')) {
+ for (const e of document.querySelectorAll('header *, .specialty:not([hidden]) *, #memory:not([hidden]) *')) {
    if(!e.getClientRects().length || ![...e.childNodes].some(n=>n.nodeType===3 && n.textContent.trim())) continue;
    let el=e;
    while(el && getComputedStyle(el).backgroundColor==='rgba(0, 0, 0, 0)') el=el.parentElement;
@@ -623,6 +623,50 @@ with sync_playwright() as runtime:
             check_view()
         page.go_back()
         page.wait_for_selector('#ct-adult')
+        page.locator('#cardiothoracic a[href="#memory"]').press('Enter')
+        page.wait_for_selector('#memory')
+        assert page.inner_text('#pm-read') == page.inner_text('#pm-truth') == 'Below'
+        assert page.locator('#pm-turn').bounding_box()['y'] < 800
+        check_view()
+        film = page.inner_html('#pm-film')
+        heads = '#pm-read, #pm-last, #pm-bias'
+        observed = page.eval_on_selector_all(heads, 'els=>els.map(e=>e.dataset.logit)')
+        page.locator('#pm-turn').press('Space')
+        assert page.inner_html('#pm-film') == film
+        assert page.inner_text('#pm-truth') == 'Above'
+        assert page.eval_on_selector_all(heads, 'els=>els.map(e=>e.dataset.logit)') == observed
+        page.locator('#pm-turn').press('Enter')
+        page.locator('#pm-order').press('Enter')
+        assert page.inner_text('#pm-read') == page.inner_text('#pm-geo') == 'Above'
+        page.locator('.pm-modes a').last.press('Enter')
+        page.wait_for_selector('#memory a[aria-current][href="#memory/ports"]')
+        assert page.inner_text('#pm-truth') == 'Same'
+        for opt in ('light', 'glare'):
+            page.click('#pm-'+opt)
+            assert page.get_attribute('#pm-'+opt, 'aria-pressed') == 'true'
+        page.locator('#pm-angle').press('End')
+        assert page.inner_text('#pm-deg') == '55°'
+        assert page.inner_text('#pm-read') == 'Unsure'
+        for summary in page.locator('#memory summary').element_handles():
+            summary.press('Enter')
+        assert page.is_visible('#pm-bars') and '976/1,024' in page.inner_text('#memory')
+        check_view()
+        page.reload()
+        page.wait_for_selector('#pm-title')
+        assert 'port' in page.inner_text('#pm-title')
+        page.click('#pm-return')
+        page.wait_for_selector('#urogynecology')
+        page.click('#urogynecology a[href="#memory/ports"]')
+        page.wait_for_selector('#memory')
+        page.click('.pm-top a')
+        page.wait_for_selector('#build')
+        page.click('#build a[href="#memory"]')
+        page.wait_for_selector('#memory')
+        page.click('header .brand')
+        page.wait_for_selector('#overview')
+        page.click('.pm-invite')
+        page.wait_for_selector('#memory')
+        check_view()
         assert not errors, errors
         print('PASS', width, 'min contrast', round(min(ratios), 2))
         page.close()

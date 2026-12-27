@@ -6,6 +6,10 @@ Public-source surgical AI research, with cardiac and gynecologic deep dives and 
 
 The package contains **236 source records, 159 organizations, 75 people, 32 financing/grant records and 232 documented relationships**. Of the organizations, 63 are investor/funder-only nodes; the organization total is not a startup count.
 
+## Tracking lab
+
+[Track a rim mark](https://pranava0x0.github.io/surgerysi/#memory) or [match two flashes](https://pranava0x0.github.io/surgerysi/#memory/ports). Flip the hidden path and the right answer changes while every observed pixel stays fixed. [PM1](reports/phantom-memory.md) compares two locally trained readers with a geometric rule on synthetic images. [Model and simulator review](reports/phantom-platforms.md) separates that experiment from proposed vision-language tests.
+
 ## Specialty views
 
 [Cardiothoracic](https://pranava0x0.github.io/surgerysi/#cardiothoracic) compares congenital tracking, adult heart surgery and thoracic workflows. [Urogynecology](https://pranava0x0.github.io/surgerysi/#urogynecology) separates prolapse reconstruction and continence research from nonoperative pelvic imaging. The [real-video benchmark plan](reports/specialty-video-design.md) records permissions, label gaps and release checks. No human surgical footage has been cleared for this benchmark; the separate porcine endpoint diagnostic does not establish human-video eligibility.
