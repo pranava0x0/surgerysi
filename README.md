@@ -8,6 +8,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 ## Imaging lab
 
+[Can matching timestamps be wrong?](https://pranava0x0.github.io/surgerysi/#imaging/rings) In Rings, try a late frame with a rounded clock. [RP4](reports/exposure-gap.md) tests irregular motion, missing stamps and repeated exposures. Exact capture IDs caught every simulated timing fault but left unrelated content undetected.
+
 [Can a moving rim reveal a delay?](https://pranava0x0.github.io/surgerysi/#imaging/rings) Open the timing comparison in Rings. Shift six synthetic frames by one tick, then freeze them. In [RP3](reports/ring-sync.md) the primary rule failed on partially matched pairs. A secondary learned reader caught the delays but lost all coverage with stale sensor equations.
 
 [Align two rims with one rotation](https://pranava0x0.github.io/surgerysi/#imaging/rings). Change the sensor offset, compare learned features with the known sensor equations, then switch to unrelated echoes. [RP1](reports/ring-pose.md) recovered all 315 poses it accepted on 320 synthetic pairs, yet answered 146 of 320 unrelated pairs. Open **What does saying “unknown” cost?** in the same view for [RP2](reports/ring-reject.md). Training a rejection network eliminated those false calls on a fresh base-sensor test, but it withheld 156 of 320 valid pairs.
