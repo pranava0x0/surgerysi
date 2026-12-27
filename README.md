@@ -54,6 +54,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [MX1 mesh interaction study](reports/mesh-interaction.md) tests whether three physical stiffness measurements predict a fourth. Switch among four held-out materials in [Urogynecology → Prolapse](https://pranava0x0.github.io/surgerysi/#urogynecology/prolapse) and compare the effect of calibration.
 
+[RA1 reverse-airflow study](reports/reverse-airflow.md) compares two signals on a physical thoracic drainage bench. Switch between equal weighting by mechanism and by manufacturer in [Thoracic VATS](https://pranava0x0.github.io/surgerysi/#cardiothoracic/thorax) to see the comparison reverse.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)

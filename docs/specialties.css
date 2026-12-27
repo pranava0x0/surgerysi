@@ -575,3 +575,17 @@
 #mx-bars>div:first-child i{background:#752548}
 @media(max-width:760px){.mx-bench{grid-template-columns:1fr}}
 @media(max-width:420px){.mx-bench table{font-size:13px}.mx-bench :is(td,th){padding:10px 3px}}
+
+/* RA1 · identical held-out answers, two weighting choices */
+#ra-study{border-bottom:1px solid #92acca;margin-bottom:30px;padding-bottom:22px}
+.ra-board{margin:22px 0;padding:clamp(14px,3vw,28px);background:#112f50;color:white}
+.ra-board label{display:block;font-weight:600;font-size:16px}
+#ra-weight{background:white;color:#112f50;min-height:44px;font:inherit;font-size:16px;width:100%;border:0;padding:6px;margin:8px 0 0;scroll-margin-top:100px}
+#ra-weight:focus-visible{outline:3px solid white;outline-offset:3px}
+#ra-study #ra-winner{margin:22px 0 15px;font:600 clamp(20px,2vw,26px)/1.2 Georgia,serif;color:white}
+#ra-scores>div{display:grid;grid-template-columns:1fr auto;gap:5px;font-size:16px;margin:14px 0;font-variant-numeric:tabular-nums}
+#ra-scores span{grid-column:1/-1;background:#405977}
+#ra-scores i{display:block;height:11px;background:#85e2d4}
+#ra-scores div:nth-child(2) i{background:#ffc989}
+#ra-scores div:nth-child(n+3) i{background:repeating-linear-gradient(125deg,#dae6f6 0 5px,transparent 5px 8px)}
+#ra-study #ra-why{border-top:1px solid #7894ad;margin:18px 0 0;padding-top:12px;color:#eef6ff;font-size:16px;line-height:1.5}
