@@ -48,6 +48,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [AF1 aortic flow benchmark](reports/aortic-phase.md) tests whether a narrow view preserves pump-phase information across physical aortic roots. In [Cardiothoracic](https://pranava0x0.github.io/surgerysi/#cardiothoracic), choose **Adult heart** to compare individual measurements against the pump trigger.
 
+[FP1 cross-device pairing](reports/flow-pairing.md) asks whether a phone and watch recording of the same water pump can be linked by sound. Compare timing controls under [Urogynecology → Continence](https://pranava0x0.github.io/surgerysi/#urogynecology). This is an adjacent urology bench test.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
