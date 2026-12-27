@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=15">
-<script defer src="specialties.js?v=5"></script>
+<link rel="stylesheet" href="specialties.css?v=16">
+<script defer src="specialties.js?v=6"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -160,6 +160,34 @@
 <p><b>LungRes80.</b> The segmentectomy collection lists 269,806 phase-labeled frames across 80 procedures. The split is 50 training, 15 validation and 15 test videos. Phase timing alone cannot identify an individual branch.</p>
 <p class="sp-rights">Academic application · CC BY-NC-ND 4.0 stated. The repository restricts redistribution and publication of derivatives.</p>
 <div class="refs" data-refs="S145"></div>
+<section id="tb-study" aria-labelledby="tb-title">
+<div class="sp-kicker">TB1 · Synthetic phase labels · Segmentectomy scoring</div>
+<h3 id="tb-title">Can a missed phase get full credit?</h3>
+<p>LungReco predicts surgical phases as video arrives. Its public evaluator can forgive timing errors near a phase change. It allows five frames on each side of a change. What happens when those windows overlap?</p>
+<p>Try two invented predictions. Both skip phase B entirely. Move the switch from A to C in the first trace. The mirror switches the same distance from the other end of B.</p>
+<div class="tb-controls">
+<label>Length of B <b id="tb-length"></b><input id="tb-width" type="range" min="1" max="12" value="4"></label>
+<label>A frames inside B · first trace <b id="tb-count"></b><input id="tb-switch" type="range" min="0" max="4" value="0"></label>
+<div id="tb-preview"></div>
+</div>
+<fieldset id="tb-rule"><legend>Scoring rule</legend>
+<label><input type="radio" name="tb-mode" value="strict"> Strict</label>
+<label><input type="radio" name="tb-mode" value="ordered" checked> Published code</label>
+<label><input type="radio" name="tb-mode" value="union"> Either window</label>
+<label><input type="radio" name="tb-mode" value="anchored"> Require a hit</label>
+</fieldset>
+<p class="small" id="tb-explain"></p>
+<div class="tb-board">
+<div class="tb-key">Reference <span>Time →</span></div>
+<div class="tb-strip" id="tb-reference"></div>
+<div id="tb-traces"></div>
+<p class="small">Each row shows the middle phase and one frame on either side. The other 11 frames on each side are always correct.</p>
+</div>
+<p id="tb-reading"></p>
+<p><b>In the synthetic grid</b>, the published five-frame rule gave different credit to <b>25 of 42</b> mirrored pairs. It gave a perfect frame score to <b>10 of 90</b> traces that skipped B.</p>
+<p class="sp-rights">We tested scoring code with invented letters. No LungRes80 recordings or model outputs were used. The frequency of these errors in real video is unknown.</p>
+<div class="refs"><a href="https://doi.org/10.1016/j.media.2026.104237">LungRes80 study</a><a href="https://github.com/RascalGdd/LungRes80/blob/8d534c52cc5f53fa4edd426377accb2ec3b4299d/evaluation_lungreco.py#L91-L111">Boundary rule</a><a data-study="thoracic-boundaries">All scores and controls</a></div>
+</section>
 <p><b>Pulmonary-AV · D043.</b> A sampled frame can show an artery. Which branch is it when the camera returns? The repository describes visible vessel masks and a split by video. Patient separation applies where linkage exists. The five image archives are storage units.</p>
 <p class="sp-rights">Private deposit according to the repository · License pending. No continuous branch labels verified.</p>
 <div class="refs" data-refs="S157"></div></article>
