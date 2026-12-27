@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18783,
-      "sha256": "610afd14cec8fbda79361a105983729b651388de4d70142babbf505f587e4a6d"
+      "bytes": 19055,
+      "sha256": "a78fe041716ee59d6375e6aeda0428026c1a904e7d3a52dc97cee23edb4ac24a"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "audit/specialty_smoke.py",
-      "bytes": 18661,
-      "sha256": "54fb88d7401e509fbede10c226588b1418ddbdb59459e8484157b80561d72f07"
+      "bytes": 21269,
+      "sha256": "efa425ed34262de0a96e139d38aa00064c847351b6db1b264f8f48225593a5a2"
     },
     {
       "path": "audit/url_checks.jsonl",
@@ -365,12 +365,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "43ca6f62da0752954d7df2ebdf1fe4d87e9b5d74d3199b37fee2daacbee2aff6"
+      "sha256": "376a0a5b08830153bb0fdc3f4c7c658109addd7d363c465eae387b2d6c8f8ad1"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "cc95f1a447dc35c4d152871957386d52b365dfda4ee1e38a65d60fbbec33a29e"
+      "sha256": "aab601091e73a3cd3e33c2693af4e3d7712051266c7fbacce53c6c461b396d7b"
     },
     {
       "path": "data/README.md",
@@ -614,8 +614,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 81259,
-      "sha256": "fb1a070ea7431c90c1c7d1285ae7791ce0dc9adb01f4a14d572d9f7f3256adcb"
+      "bytes": 83363,
+      "sha256": "c1b3d3bfde2b454c96d02e60768d0db8b47006b2033438df254e66bb2d487749"
     },
     {
       "path": "docs/results-data.js",
@@ -654,13 +654,13 @@
     },
     {
       "path": "docs/specialties.css",
-      "bytes": 29214,
-      "sha256": "b278aca789cb8ee10cd17cc0aba6d225722dcdfd3d01c9fa25841267a807d128"
+      "bytes": 30960,
+      "sha256": "53f3dae43d93338ea46442ffd697b90285d2b770f246fd85af5dae55e8a8bfc8"
     },
     {
       "path": "docs/specialties.js",
-      "bytes": 12090,
-      "sha256": "2089121cd3e1bcc45ed16dd346cf48a96cd675a46a55a9aa3d3d49b54e7fcff3"
+      "bytes": 15138,
+      "sha256": "ba671a82178b6838114c91226ca37c3a9f25baf50adddde78c7d4189093c7b84"
     },
     {
       "path": "docs/style.css",
@@ -1293,6 +1293,26 @@
       "sha256": "a144274691259941eade6dc57abb8b8abd63aabab5caa7f5fc46f8db445b9261"
     },
     {
+      "path": "reports/valve-linkage-input.csv",
+      "bytes": 20763,
+      "sha256": "9eea2643bf3ae1c2f65e0d3e9fc27f50a1ba56ddcb3b39df9a132d45db2d8020"
+    },
+    {
+      "path": "reports/valve-linkage-plan.md",
+      "bytes": 3126,
+      "sha256": "a57bf7bcf8a3c40bc4a39332d115bacea88f6c059d83719d180189bb17b645c5"
+    },
+    {
+      "path": "reports/valve-linkage-receipt.json",
+      "bytes": 17531,
+      "sha256": "567f54493e0dbc8dc0158feb0b675fafc7c4ed7157229c5162da9e6b819a6d22"
+    },
+    {
+      "path": "reports/valve-linkage.md",
+      "bytes": 8614,
+      "sha256": "af29ccf1d42e204b815357346f7f40eae25e44908e6a352714a735af7fc676dd"
+    },
+    {
       "path": "reports/vision-eval.md",
       "bytes": 6181,
       "sha256": "c848770abf0b133e4dec139acee8eda8e87c5e4c6d66cc5758e4e1c6646f7288"
@@ -1568,6 +1588,11 @@
       "sha256": "d684c64dbfb65862002f7de19381c90dd4ac188f73fdc048235a5c331270d613"
     },
     {
+      "path": "research/test_valve_linkage.py",
+      "bytes": 3761,
+      "sha256": "f74f2e75d79d1bb3bfce8b9f60407167f36f30dacba46892cfb4af1183ffdbd5"
+    },
+    {
       "path": "research/test_visual_holdout.py",
       "bytes": 8648,
       "sha256": "0d38b149674b56438e7b43a926e2b15d7bf8c744020bc6c622431da9de285924"
@@ -1576,6 +1601,11 @@
       "path": "research/thoracic_boundaries.py",
       "bytes": 5227,
       "sha256": "9b642147937cc23bd833acbf0b1c22fcf918f1fee2d6e5b983f5d65d02cfa565"
+    },
+    {
+      "path": "research/valve_linkage.py",
+      "bytes": 8017,
+      "sha256": "ba33baa4a6051f73290c30c0644baba2d98f35c4de92167f2a39a57102670d37"
     },
     {
       "path": "research/verify.py",

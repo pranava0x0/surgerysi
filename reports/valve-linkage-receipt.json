@@ -1,0 +1,845 @@
+{
+  "code_sha256": "ba33baa4a6051f73290c30c0644baba2d98f35c4de92167f2a39a57102670d37",
+  "exploratory_signs": {
+    "+++": {
+      "at_least": 146,
+      "decoy": 1,
+      "exact": 2,
+      "links": [
+        "Soft-4.4",
+        "Soft-2.9",
+        "Medium-4.4",
+        "Hard-4.4",
+        "Medium-2.9"
+      ],
+      "optima": 1,
+      "output": 3,
+      "possibilities": 720,
+      "unused": "Medium-5.4",
+      "withheld": 0,
+      "wrong": 3
+    },
+    "++-": {
+      "at_least": 720,
+      "decoy": 1,
+      "exact": 0,
+      "links": [
+        "Soft-4.4",
+        "Hard-4.4",
+        "Soft-2.9",
+        "Medium-4.4",
+        "Medium-2.9"
+      ],
+      "optima": 1,
+      "output": 1,
+      "possibilities": 720,
+      "unused": "Medium-5.4",
+      "withheld": 0,
+      "wrong": 5
+    },
+    "+-+": {
+      "at_least": 6,
+      "decoy": 1,
+      "exact": 4,
+      "links": [
+        "Soft-2.9",
+        "Medium-2.9",
+        "Medium-4.4",
+        "Hard-4.4",
+        "Soft-4.4"
+      ],
+      "optima": 1,
+      "output": 4,
+      "possibilities": 720,
+      "unused": "Medium-5.4",
+      "withheld": 0,
+      "wrong": 1
+    },
+    "+--": {
+      "at_least": 411,
+      "decoy": 1,
+      "exact": 1,
+      "links": [
+        "Medium-2.9",
+        "Soft-2.9",
+        "Medium-4.4",
+        "Soft-4.4",
+        "Hard-4.4"
+      ],
+      "optima": 1,
+      "output": 4,
+      "possibilities": 720,
+      "unused": "Medium-5.4",
+      "withheld": 0,
+      "wrong": 4
+    },
+    "-++": {
+      "at_least": 720,
+      "decoy": 1,
+      "exact": 0,
+      "links": [
+        "Soft-4.4",
+        "Soft-2.9",
+        "Hard-4.4",
+        "Medium-2.9",
+        "Medium-4.4"
+      ],
+      "optima": 1,
+      "output": 2,
+      "possibilities": 720,
+      "unused": "Medium-5.4",
+      "withheld": 0,
+      "wrong": 5
+    },
+    "-+-": {
+      "at_least": 720,
+      "decoy": 1,
+      "exact": 0,
+      "links": [
+        "Hard-4.4",
+        "Soft-2.9",
+        "Soft-4.4",
+        "Medium-2.9",
+        "Medium-4.4"
+      ],
+      "optima": 1,
+      "output": 2,
+      "possibilities": 720,
+      "unused": "Medium-5.4",
+      "withheld": 0,
+      "wrong": 5
+    },
+    "--+": {
+      "at_least": 36,
+      "decoy": 1,
+      "exact": 3,
+      "links": [
+        "Soft-2.9",
+        "Medium-2.9",
+        "Medium-4.4",
+        "Soft-4.4",
+        "Hard-4.4"
+      ],
+      "optima": 1,
+      "output": 4,
+      "possibilities": 720,
+      "unused": "Medium-5.4",
+      "withheld": 0,
+      "wrong": 2
+    },
+    "---": {
+      "at_least": 720,
+      "decoy": 1,
+      "exact": 0,
+      "links": [
+        "Medium-4.4",
+        "Soft-2.9",
+        "Hard-4.4",
+        "Medium-2.9",
+        "Soft-4.4"
+      ],
+      "optima": 1,
+      "output": 2,
+      "possibilities": 720,
+      "unused": "Medium-5.4",
+      "withheld": 0,
+      "wrong": 5
+    }
+  },
+  "gallery": [
+    "Soft-2.9",
+    "Medium-2.9",
+    "Soft-4.4",
+    "Medium-4.4",
+    "Hard-4.4",
+    "Medium-5.4"
+  ],
+  "input_sha256": "9eea2643bf3ae1c2f65e0d3e9fc27f50a1ba56ddcb3b39df9a132d45db2d8020",
+  "passed": false,
+  "plan_sha256": "a57bf7bcf8a3c40bc4a39332d115bacea88f6c059d83719d180189bb17b645c5",
+  "queries": [
+    "Soft-2.9",
+    "Medium-2.9",
+    "Medium-4.4",
+    "Hard-4.4",
+    "Medium-5.4"
+  ],
+  "results": {
+    "clock": {
+      "costs": [
+        [
+          0.28205319,
+          1.28205981,
+          35.05445255,
+          31.7494383,
+          34.71794681,
+          14.08287135
+        ],
+        [
+          0.74358783,
+          0.25641879,
+          36.08000347,
+          32.77409317,
+          35.74358783,
+          15.10636753
+        ],
+        [
+          35.15384807,
+          36.15385468,
+          0.50442194,
+          3.45643179,
+          0.15384807,
+          20.84185114
+        ],
+        [
+          35.15384807,
+          36.15385468,
+          0.50442194,
+          3.45643179,
+          0.15384807,
+          20.84185114
+        ],
+        [
+          9.51282242,
+          10.51282904,
+          25.82481638,
+          22.53158294,
+          25.48717758,
+          4.91183802
+        ]
+      ],
+      "drop": {
+        "Aortic valve": {
+          "at_least": 36,
+          "decoy": 0,
+          "exact": 3,
+          "links": [
+            "Soft-2.9",
+            "Medium-2.9",
+            null,
+            null,
+            "Medium-5.4"
+          ],
+          "optima": 2,
+          "output": 3,
+          "possibilities": 720,
+          "unused": "Medium-4.4",
+          "withheld": 2,
+          "wrong": 0
+        },
+        "Apex": {
+          "at_least": 36,
+          "decoy": 0,
+          "exact": 3,
+          "links": [
+            "Soft-2.9",
+            "Medium-2.9",
+            null,
+            null,
+            "Medium-5.4"
+          ],
+          "optima": 2,
+          "output": 3,
+          "possibilities": 720,
+          "unused": "Medium-4.4",
+          "withheld": 2,
+          "wrong": 0
+        },
+        "Atrium": {
+          "at_least": 36,
+          "decoy": 0,
+          "exact": 3,
+          "links": [
+            "Soft-2.9",
+            "Medium-2.9",
+            null,
+            null,
+            "Medium-5.4"
+          ],
+          "optima": 2,
+          "output": 3,
+          "possibilities": 720,
+          "unused": "Medium-4.4",
+          "withheld": 2,
+          "wrong": 0
+        }
+      },
+      "joint": {
+        "at_least": 36,
+        "decoy": 0,
+        "exact": 3,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          null,
+          null,
+          "Medium-5.4"
+        ],
+        "optima": 2,
+        "output": 3,
+        "possibilities": 720,
+        "unused": "Medium-4.4",
+        "withheld": 2,
+        "wrong": 0
+      },
+      "nearest": {
+        "decoy": 0,
+        "exact": 4,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          "Hard-4.4",
+          "Hard-4.4",
+          "Medium-5.4"
+        ],
+        "output": 5,
+        "withheld": 0,
+        "wrong": 1
+      },
+      "restricted": {
+        "at_least": 7,
+        "decoy": 0,
+        "exact": 3,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          null,
+          null,
+          "Medium-5.4"
+        ],
+        "optima": 2,
+        "output": 3,
+        "possibilities": 12,
+        "unused": "Medium-4.4",
+        "withheld": 2,
+        "wrong": 0
+      },
+      "self_match": {
+        "at_least": 1,
+        "decoy": 0,
+        "exact": 5,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          "Medium-4.4",
+          "Hard-4.4",
+          "Medium-5.4"
+        ],
+        "optima": 1,
+        "output": 5,
+        "possibilities": 720,
+        "unused": "Soft-4.4",
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "ordered": {
+      "costs": [
+        [
+          143.24755272,
+          130.6392913,
+          163.55138906,
+          169.77258447,
+          167.9032372,
+          189.01447729
+        ],
+        [
+          139.33892905,
+          126.96441507,
+          160.35939097,
+          166.00048862,
+          164.06800664,
+          185.41410192
+        ],
+        [
+          163.37767242,
+          150.77458638,
+          186.62031479,
+          188.53477658,
+          186.66632858,
+          207.36503079
+        ],
+        [
+          115.13587937,
+          120.00685766,
+          134.51815945,
+          129.78308252,
+          126.78230422,
+          135.80560096
+        ],
+        [
+          193.70663485,
+          180.41084399,
+          218.38905792,
+          218.65378612,
+          218.04337159,
+          239.78642604
+        ]
+      ],
+      "drop": {
+        "Aortic valve": {
+          "at_least": 411,
+          "decoy": 1,
+          "exact": 1,
+          "links": [
+            "Soft-4.4",
+            "Medium-4.4",
+            "Soft-2.9",
+            "Hard-4.4",
+            "Medium-2.9"
+          ],
+          "optima": 1,
+          "output": 1,
+          "possibilities": 720,
+          "unused": "Medium-5.4",
+          "withheld": 0,
+          "wrong": 4
+        },
+        "Apex": {
+          "at_least": 720,
+          "decoy": 1,
+          "exact": 0,
+          "links": [
+            "Soft-4.4",
+            "Soft-2.9",
+            "Hard-4.4",
+            "Medium-4.4",
+            "Medium-2.9"
+          ],
+          "optima": 1,
+          "output": 3,
+          "possibilities": 720,
+          "unused": "Medium-5.4",
+          "withheld": 0,
+          "wrong": 5
+        },
+        "Atrium": {
+          "at_least": 146,
+          "decoy": 1,
+          "exact": 2,
+          "links": [
+            "Soft-2.9",
+            "Soft-4.4",
+            "Medium-4.4",
+            "Medium-5.4",
+            "Medium-2.9"
+          ],
+          "optima": 1,
+          "output": 2,
+          "possibilities": 720,
+          "unused": "Hard-4.4",
+          "withheld": 0,
+          "wrong": 3
+        }
+      },
+      "joint": {
+        "at_least": 146,
+        "decoy": 1,
+        "exact": 2,
+        "links": [
+          "Soft-4.4",
+          "Soft-2.9",
+          "Medium-4.4",
+          "Hard-4.4",
+          "Medium-2.9"
+        ],
+        "optima": 1,
+        "output": 3,
+        "possibilities": 720,
+        "unused": "Medium-5.4",
+        "withheld": 0,
+        "wrong": 3
+      },
+      "nearest": {
+        "decoy": 0,
+        "exact": 1,
+        "links": [
+          "Medium-2.9",
+          "Medium-2.9",
+          "Medium-2.9",
+          "Soft-2.9",
+          "Medium-2.9"
+        ],
+        "output": 2,
+        "withheld": 0,
+        "wrong": 4
+      },
+      "restricted": {
+        "at_least": 9,
+        "decoy": 1,
+        "exact": 2,
+        "links": [
+          "Medium-2.9",
+          "Soft-2.9",
+          "Soft-4.4",
+          "Hard-4.4",
+          "Medium-5.4"
+        ],
+        "optima": 1,
+        "output": 5,
+        "possibilities": 12,
+        "unused": "Medium-4.4",
+        "withheld": 0,
+        "wrong": 3
+      },
+      "self_match": {
+        "at_least": 1,
+        "decoy": 0,
+        "exact": 5,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          "Medium-4.4",
+          "Hard-4.4",
+          "Medium-5.4"
+        ],
+        "optima": 1,
+        "output": 5,
+        "possibilities": 720,
+        "unused": "Soft-4.4",
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "shape": {
+      "costs": [
+        [
+          1.62997941,
+          1.63052186,
+          1.60723814,
+          1.62460577,
+          1.60939416,
+          1.61215777
+        ],
+        [
+          1.6290539,
+          1.62913779,
+          1.60812255,
+          1.62580828,
+          1.61167404,
+          1.61036618
+        ],
+        [
+          1.62619833,
+          1.62057517,
+          1.62600757,
+          1.62974786,
+          1.62404543,
+          1.62606611
+        ],
+        [
+          1.1457339,
+          1.14298011,
+          1.15740715,
+          1.14689846,
+          1.15273867,
+          1.1580997
+        ],
+        [
+          1.61215446,
+          1.60453339,
+          1.63164449,
+          1.61913725,
+          1.62482742,
+          1.63109103
+        ]
+      ],
+      "drop": {
+        "Aortic valve": {
+          "at_least": 720,
+          "decoy": 1,
+          "exact": 0,
+          "links": [
+            "Soft-4.4",
+            "Hard-4.4",
+            "Medium-5.4",
+            "Soft-2.9",
+            "Medium-2.9"
+          ],
+          "optima": 1,
+          "output": 0,
+          "possibilities": 720,
+          "unused": "Medium-4.4",
+          "withheld": 0,
+          "wrong": 5
+        },
+        "Apex": {
+          "at_least": 720,
+          "decoy": 1,
+          "exact": 0,
+          "links": [
+            "Soft-4.4",
+            "Medium-5.4",
+            "Hard-4.4",
+            "Soft-2.9",
+            "Medium-2.9"
+          ],
+          "optima": 1,
+          "output": 1,
+          "possibilities": 720,
+          "unused": "Medium-4.4",
+          "withheld": 0,
+          "wrong": 5
+        },
+        "Atrium": {
+          "at_least": 720,
+          "decoy": 0,
+          "exact": 0,
+          "links": [
+            "Hard-4.4",
+            "Medium-5.4",
+            "Medium-2.9",
+            "Medium-4.4",
+            "Soft-2.9"
+          ],
+          "optima": 1,
+          "output": 1,
+          "possibilities": 720,
+          "unused": "Soft-4.4",
+          "withheld": 0,
+          "wrong": 5
+        }
+      },
+      "joint": {
+        "at_least": 720,
+        "decoy": 1,
+        "exact": 0,
+        "links": [
+          "Soft-4.4",
+          "Medium-5.4",
+          "Hard-4.4",
+          "Soft-2.9",
+          "Medium-2.9"
+        ],
+        "optima": 1,
+        "output": 1,
+        "possibilities": 720,
+        "unused": "Medium-4.4",
+        "withheld": 0,
+        "wrong": 5
+      },
+      "nearest": {
+        "decoy": 2,
+        "exact": 0,
+        "links": [
+          "Soft-4.4",
+          "Soft-4.4",
+          "Medium-2.9",
+          "Medium-2.9",
+          "Medium-2.9"
+        ],
+        "output": 0,
+        "withheld": 0,
+        "wrong": 5
+      },
+      "restricted": {
+        "at_least": 7,
+        "decoy": 0,
+        "exact": 3,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          "Hard-4.4",
+          "Medium-4.4",
+          "Medium-5.4"
+        ],
+        "optima": 1,
+        "output": 5,
+        "possibilities": 12,
+        "unused": "Soft-4.4",
+        "withheld": 0,
+        "wrong": 2
+      },
+      "self_match": {
+        "at_least": 1,
+        "decoy": 0,
+        "exact": 5,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          "Medium-4.4",
+          "Hard-4.4",
+          "Medium-5.4"
+        ],
+        "optima": 1,
+        "output": 5,
+        "possibilities": 720,
+        "unused": "Soft-4.4",
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "sorted": {
+      "costs": [
+        [
+          63.00194808,
+          57.36895827,
+          70.4963815,
+          87.33442948,
+          85.60171579,
+          96.94466453
+        ],
+        [
+          63.30465676,
+          56.64260104,
+          70.79509006,
+          87.73029523,
+          85.85352738,
+          97.86894953
+        ],
+        [
+          68.4164375,
+          66.54383117,
+          67.37434777,
+          82.57134514,
+          79.18995116,
+          82.67523994
+        ],
+        [
+          79.85782592,
+          87.81476715,
+          69.34456808,
+          81.20991505,
+          76.89092985,
+          65.71511487
+        ],
+        [
+          73.10159365,
+          77.78583062,
+          61.57431209,
+          77.30224489,
+          73.13022054,
+          65.78560385
+        ]
+      ],
+      "drop": {
+        "Aortic valve": {
+          "at_least": 146,
+          "decoy": 1,
+          "exact": 2,
+          "links": [
+            "Soft-2.9",
+            "Medium-2.9",
+            "Soft-4.4",
+            "Medium-5.4",
+            "Hard-4.4"
+          ],
+          "optima": 1,
+          "output": 3,
+          "possibilities": 720,
+          "unused": "Medium-4.4",
+          "withheld": 0,
+          "wrong": 3
+        },
+        "Apex": {
+          "at_least": 146,
+          "decoy": 1,
+          "exact": 2,
+          "links": [
+            "Medium-2.9",
+            "Soft-2.9",
+            "Soft-4.4",
+            "Hard-4.4",
+            "Medium-5.4"
+          ],
+          "optima": 1,
+          "output": 5,
+          "possibilities": 720,
+          "unused": "Medium-4.4",
+          "withheld": 0,
+          "wrong": 3
+        },
+        "Atrium": {
+          "at_least": 411,
+          "decoy": 1,
+          "exact": 1,
+          "links": [
+            "Soft-4.4",
+            "Medium-2.9",
+            "Soft-2.9",
+            "Medium-5.4",
+            "Medium-4.4"
+          ],
+          "optima": 1,
+          "output": 1,
+          "possibilities": 720,
+          "unused": "Hard-4.4",
+          "withheld": 0,
+          "wrong": 4
+        }
+      },
+      "joint": {
+        "at_least": 146,
+        "decoy": 1,
+        "exact": 2,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          "Soft-4.4",
+          "Medium-5.4",
+          "Hard-4.4"
+        ],
+        "optima": 1,
+        "output": 3,
+        "possibilities": 720,
+        "unused": "Medium-4.4",
+        "withheld": 0,
+        "wrong": 3
+      },
+      "nearest": {
+        "decoy": 1,
+        "exact": 1,
+        "links": [
+          "Medium-2.9",
+          "Medium-2.9",
+          "Medium-2.9",
+          "Medium-5.4",
+          "Soft-4.4"
+        ],
+        "output": 2,
+        "withheld": 0,
+        "wrong": 4
+      },
+      "restricted": {
+        "at_least": 3,
+        "decoy": 1,
+        "exact": 4,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          "Soft-4.4",
+          "Hard-4.4",
+          "Medium-5.4"
+        ],
+        "optima": 1,
+        "output": 5,
+        "possibilities": 12,
+        "unused": "Medium-4.4",
+        "withheld": 0,
+        "wrong": 1
+      },
+      "self_match": {
+        "at_least": 1,
+        "decoy": 0,
+        "exact": 5,
+        "links": [
+          "Soft-2.9",
+          "Medium-2.9",
+          "Medium-4.4",
+          "Hard-4.4",
+          "Medium-5.4"
+        ],
+        "optima": 1,
+        "output": 5,
+        "possibilities": 720,
+        "unused": "Soft-4.4",
+        "withheld": 0,
+        "wrong": 0
+      }
+    }
+  },
+  "source_sha256": {
+    "2D": "ab176c29f1cf033a9f551376937687e3e1a6f6cd4cecfc01ca12d701eac96dbd",
+    "4D": "e62df846bace4b5112de365adcb1b58115768de92744c7ee441c7b3f499ff640"
+  }
+}

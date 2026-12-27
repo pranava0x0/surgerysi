@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=17">
-<script defer src="specialties.js?v=7"></script>
+<link rel="stylesheet" href="specialties.css?v=18">
+<script defer src="specialties.js?v=8"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -202,6 +202,32 @@
 <p class="sp-rights">D045 · Nonpublic. A separate phase study split 38 videos by patient. We cannot verify which cases the two tasks share.</p>
 <div class="refs" data-refs="S159"></div></article>
 </div></div>
+<section class="sp-test" id="vl-study" aria-labelledby="vl-title">
+<div><div class="eyebrow">VL1 · Physical mitral valve phantom</div>
+<h2 id="vl-title">Can the clock give away the answer?</h2>
+<p>A lab measured flow through a replica heart with two MRI methods. Each setting pairs a valve stiffness with a nominal pump output in litres per minute. Only five of six settings have both flow records.</p>
+<p>We hid the setting names and tried to reunite each pair. The waveform got <b>2 of 5</b> right when each record could be used once. The clock alone got <b>3 of 5</b> and left two ties unresolved.</p>
+<p class="sp-rights">A clue in how the lab sampled the data can look like knowledge of flow. These are five comparisons on one bench setup. No patient scans or trained model.</p>
+<div class="refs"><a data-study="valve-linkage">Study and controls</a><a href="https://zenodo.org/records/10117609">Christierson et al. · CC BY 4.0</a></div>
+</div>
+<div class="vl-lab">
+<div class="vl-inputs"><label>Evidence<select id="vl-reader">
+<option value="ordered">Flow over time</option><option value="clock">Clock only</option>
+<option value="sorted">Flow, order removed</option><option value="shape">Standardized flow</option>
+</select></label><label>Pairing rule<select id="vl-rule">
+<option value="joint">Use each at most once</option><option value="nearest">Allow reuse</option>
+<option value="restricted">Once, output given</option>
+</select></label></div>
+<p id="vl-hint"></p>
+<figure aria-labelledby="vl-caption">
+<div class="vl-head"><b>4D query</b><b>2D candidate</b></div>
+<div id="vl-map" aria-hidden="true"><div id="vl-left"></div>
+<svg viewBox="0 0 100 252" preserveAspectRatio="none" focusable="false"></svg><div id="vl-right"></div></div>
+<figcaption id="vl-caption">Solid lines match the setting. Dashed lines miss. Soft-4.4 has no 4D flow series, so it should stay unused.</figcaption>
+</figure>
+<div role="status" aria-atomic="true"><div id="vl-score"></div><div id="vl-detail"></div></div>
+<details><summary>Read the five pairings</summary><ol id="vl-text"></ol></details>
+</div></section>
 <section class="sp-test mt-study" aria-labelledby="mt-title">
 <div><div class="eyebrow">MT1 · Mitral repair · Published scores</div>
 <h2 id="mt-title">Which detector leads?</h2>
