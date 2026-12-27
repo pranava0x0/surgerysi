@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 24523,
-      "sha256": "b626618a7effa1d4f9834f100c3f9fd053ca9b350ce72fd07dc24aeba3e106be"
+      "bytes": 24851,
+      "sha256": "495da7c0f398345fe7e1b3cd12b786688e8685de03bd91c16e328b7629615037"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -81,6 +81,11 @@
       "path": "audit/evidence-contract.md",
       "bytes": 1860,
       "sha256": "bed0bab57e1d83ddb100eb824db1c709a99024fb9d8f80dff5a42b54019a2085"
+    },
+    {
+      "path": "audit/exposure_gap_smoke.py",
+      "bytes": 3217,
+      "sha256": "1859e5c1c20b190f7c20c068364c6bf60870f2b8472b2c12f32a829387f3d7cc"
     },
     {
       "path": "audit/finalize_phase2.py",
@@ -400,12 +405,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "a2442fcab064a22668c074d94ed35dc7c01a47e34d63d4a693c7062f1fc7e73f"
+      "sha256": "ad4ac8f24497f8813605bc657723d02ef722ae756af6640f41bbbb3771b9be2a"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "557e1144493369db3b5f466ac507f1ee854d09dabc996f5d682e104f0235a025"
+      "sha256": "f0f19f4486494cfe2ae705d3a6dd1a605cd258e420445bde49294f7b1572c965"
     },
     {
       "path": "data/README.md",
@@ -663,6 +668,21 @@
       "sha256": "4df3533c5a5474deb2ba20c01b88b213642d3de80183a25b0e98df9854ac8052"
     },
     {
+      "path": "docs/exposure-data.js",
+      "bytes": 25617,
+      "sha256": "666ec2510c54cbaf170d87f831ae3f08c9a128f4267482cf462f28f1d639a8a0"
+    },
+    {
+      "path": "docs/exposure.css",
+      "bytes": 1762,
+      "sha256": "cd8f00bdd2d1299f1036fbc05d527a88457bf4bd17eeb3621b5b45925b9b0c5e"
+    },
+    {
+      "path": "docs/exposure.js",
+      "bytes": 3044,
+      "sha256": "8ee9b0c4fdf5070efb7a3035fc7a730c3e9d4dc236a1be0d7406be68c226714e"
+    },
+    {
       "path": "docs/glimpse-data.js",
       "bytes": 1346,
       "sha256": "9ed94e3ea911a8ead98781d828f6ef8b938d3c63d13700bf0b787b00467862ff"
@@ -709,8 +729,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 124331,
-      "sha256": "656ab756904f1d66a14161be61d126aaceb38ac694a25b59dffc8a4cb2095e59"
+      "bytes": 126187,
+      "sha256": "03c64f91b205883b41853d8130a0b2fa4e40a3bb787bb9b5e320820748e9b101"
     },
     {
       "path": "docs/internal-weights.js",
@@ -1031,6 +1051,21 @@
       "path": "reports/ecosystem.md",
       "bytes": 22385,
       "sha256": "f50c0999122af88e71b76fc74179f92a0305c33651755d77c67fec337ac6438d"
+    },
+    {
+      "path": "reports/exposure-gap-plan.md",
+      "bytes": 5268,
+      "sha256": "480e4c37b8b509a1f21ba944248a0bea447038c9913e584603a66e3ae83d510b"
+    },
+    {
+      "path": "reports/exposure-gap-receipt.json",
+      "bytes": 38311,
+      "sha256": "168addd0004572ed69983162872cbd37c39f258f59276496f64182a61be365b9"
+    },
+    {
+      "path": "reports/exposure-gap.md",
+      "bytes": 10085,
+      "sha256": "56470ab8c0cc0ad3ff14a2174711ce6cb01b0726dee11228d9afc2cd7229a81c"
     },
     {
       "path": "reports/flow-pairing-input.json",
@@ -1893,6 +1928,11 @@
       "sha256": "72821af6e7b50fe0c19ef138189620bcc2fbc1f9f87f6fd35eed8b7da60771c3"
     },
     {
+      "path": "research/exposure_gap.py",
+      "bytes": 10781,
+      "sha256": "7f07b48039d0855fe0a822b8719582152db0fde065fd98796cf5195d14deec8b"
+    },
+    {
       "path": "research/factorial_reader.py",
       "bytes": 3393,
       "sha256": "7e3eaefe94f367e5910c9678a74e4638dae58848bcac8ba6e461a5936a9dc306"
@@ -2176,6 +2216,11 @@
       "path": "research/test_echo_encoder.py",
       "bytes": 3447,
       "sha256": "15094a9b13de4166a950ceb8286a10d0d84036543cc4c828c3243bdf154b1c15"
+    },
+    {
+      "path": "research/test_exposure_gap.py",
+      "bytes": 4460,
+      "sha256": "452f1da947d668b06cb5d51de7bd8fac23488e6bb5126b0a5fbddb989dbf4eed"
     },
     {
       "path": "research/test_flow_pairing.py",
