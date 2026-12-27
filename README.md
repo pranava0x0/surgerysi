@@ -40,6 +40,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 [TB1 thoracic phase audit](reports/thoracic-boundaries.md) checks whether a scoring rule can credit a phase missing from a prediction. Open [Cardiothoracic](https://pranava0x0.github.io/surgerysi/#cardiothoracic) and choose **Thoracic VATS** to compare two mirrored omissions.
 
+[PX1 pelvic floor measurement audit](reports/pelvic-edge.md) tests whether a filter can recover peak height while missing its timing. Open [Urogynecology](https://pranava0x0.github.io/surgerysi/#urogynecology) and choose **Anatomy** to compare two explanations for the same geometric mask.
+
 ## Illustrated guide
 
 [Live beginner’s guide](https://pranava0x0.github.io/surgerysi/) · [Local HTML](docs/index.html) · [Maintenance and artwork](audit/guide.md)
