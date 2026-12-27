@@ -564,3 +564,37 @@ function showMeshTest() {
 }
 mxPick.addEventListener('change', showMeshTest);
 showMeshTest();
+
+// RA1 · correct / eligible single-label rows. Same predictions, different units.
+const raCounts = [
+  ['Duration', [[6,7],[4,4]], [[1,1],[2,2],[4,4],[2,2],[0,1],[1,1]]],
+  ['Vacuum level', [[7,7],[2,4]], [[1,1],[2,2],[2,4],[2,2],[1,1],[1,1]]],
+  ['Table order', [[6,7],[4,4]], [[1,1],[2,2],[4,4],[2,2],[0,1],[1,1]]],
+  ['Reversed order', [[3,7],[0,4]], [[1,1],[0,2],[0,4],[0,2],[1,1],[1,1]]]
+];
+const raWeight = document.getElementById('ra-weight');
+function weighAirflow() {
+  const grouped = raWeight.value === 'macro';
+  const plot = document.getElementById('ra-scores');
+  plot.replaceChildren();
+  for (const [name, mechanisms, manufacturers] of raCounts) {
+    const counts = grouped ? manufacturers : mechanisms;
+    const rate = 100 * counts.reduce((sum, [hit, total]) => sum + hit / total, 0) / counts.length;
+    const row = document.createElement('div');
+    const score = document.createElement('b');
+    score.textContent = rate.toFixed(1) + '%';
+    const track = document.createElement('span');
+    const bar = document.createElement('i');
+    bar.style.width = rate + '%';
+    track.append(bar);
+    row.append(name, score, track);
+    plot.append(row);
+  }
+  document.getElementById('ra-winner').textContent = grouped ?
+    'Vacuum level leads across manufacturers' : 'Duration leads across mechanisms';
+  document.getElementById('ra-why').textContent = grouped ?
+    'Duration missed the sole scored row in one group. Vacuum level missed two of four in another. Averaging six group scores gives the first miss twice the weight of the other two combined.' :
+    'Duration matched 6 of 7 emptying rows and all 4 bending rows. Vacuum level matched all 7 emptying rows but only 2 of 4 bending rows. Each mechanism supplies half the score.';
+}
+raWeight.addEventListener('change', weighAirflow);
+weighAirflow();

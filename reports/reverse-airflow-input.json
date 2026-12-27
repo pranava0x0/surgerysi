@@ -1,0 +1,98 @@
+{
+  "01": {
+    "block": 1,
+    "duration": 64,
+    "group": "A",
+    "label": "E",
+    "level": 25,
+    "notched": true
+  },
+  "02": {
+    "block": 2,
+    "duration": 29,
+    "group": "B",
+    "label": "E",
+    "level": 28,
+    "notched": true
+  },
+  "03": {
+    "block": 2,
+    "duration": 1,
+    "group": "B",
+    "label": "B",
+    "level": 80,
+    "notched": true
+  },
+  "04": {
+    "block": 3,
+    "duration": 20,
+    "group": "C",
+    "label": "E",
+    "level": 30,
+    "notched": false
+  },
+  "05": {
+    "block": 3,
+    "duration": 3,
+    "group": "C",
+    "label": "B",
+    "level": 35,
+    "notched": false
+  },
+  "06": {
+    "block": 4,
+    "duration": 18,
+    "group": "C",
+    "label": "E",
+    "level": 24,
+    "notched": false
+  },
+  "07": {
+    "block": 4,
+    "duration": 7,
+    "group": "C",
+    "label": "B",
+    "level": 40,
+    "notched": false
+  },
+  "08": {
+    "block": 5,
+    "duration": 42,
+    "group": "D",
+    "label": "E",
+    "level": 24,
+    "notched": true
+  },
+  "09": {
+    "block": 5,
+    "duration": 1,
+    "group": "D",
+    "label": "B",
+    "level": 63,
+    "notched": true
+  },
+  "10": {
+    "block": 6,
+    "duration": 244,
+    "group": "E",
+    "label": "EB",
+    "level": 131,
+    "notched": false
+  },
+  "11": {
+    "block": 6,
+    "duration": 1,
+    "group": "E",
+    "label": "E",
+    "level": 25,
+    "notched": false
+  },
+  "12": {
+    "block": 7,
+    "duration": 119,
+    "group": "F",
+    "label": "E",
+    "level": 29,
+    "notched": true
+  }
+}
