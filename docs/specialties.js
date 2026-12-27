@@ -33,3 +33,37 @@ function updateTimingComparison() {
 }
 frameSteps.addEventListener('input', updateTimingComparison);
 updateTimingComparison();
+
+// MT1. Signed V2 minus V1 contrasts from mitral-transfer-receipt.json.
+// The four displayed columns share one test set.
+const mtGaps = {
+  'F0.5': [-0.026124996, -0.006800989, -0.03500356, -0.032045083],
+  'F1': [0.0436, 0.0316, -0.0297, -0.0202],
+  'F2': [0.067875934, 0.046564017, -0.025659192, -0.01375437]
+};
+const mtWeight = document.getElementById('mt-weight');
+function compareTransfer() {
+  const metric = mtWeight.querySelector('input:checked').value;
+  const gaps = mtGaps[metric];
+  const average = gaps.reduce((sum, x) => sum + x, 0) / gaps.length;
+  const lead = average > 0 ? 2 : 1;
+  const wins = gaps.filter(x => Math.sign(x) === Math.sign(average)).length;
+  document.getElementById('mt-summary').textContent =
+    `Variant ${lead} leads by ${Math.abs(average).toFixed(6)} in mean ${metric} and wins ${wins} of 4 columns.`;
+  const plot = document.getElementById('mt-columns');
+  plot.replaceChildren();
+  gaps.forEach((gap, index) => {
+    const row = document.createElement('div');
+    row.setAttribute('role', 'listitem');
+    const mark = document.createElement('i');
+    mark.setAttribute('aria-hidden', 'true');
+    mark.style.setProperty('--delta', Math.abs(gap) / 0.16 * 100 + '%');
+    mark.classList.toggle('mt-left', gap < 0);
+    const value = document.createElement('b');
+    value.textContent = (gap < 0 ? '−' : '+') + Math.abs(gap).toFixed(4);
+    row.append('f' + (index + 1), mark, value);
+    plot.append(row);
+  });
+}
+mtWeight.addEventListener('change', compareTransfer);
+compareTransfer();

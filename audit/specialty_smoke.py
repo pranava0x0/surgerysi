@@ -1,5 +1,6 @@
 """Local guide specialty routes, controls, keyboard, contrast and source targets."""
 import csv
+import json
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from playwright.sync_api import sync_playwright
@@ -8,6 +9,7 @@ root = Path(__file__).resolve().parents[1]
 url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
+transfer = json.loads((root / "reports/mitral-transfer-receipt.json").read_text())["metrics"]
 # Computed solid backgrounds and foregrounds. Inspect artwork and focus separately.
 check = """() => {
  const lum = c => {
@@ -122,6 +124,29 @@ with sync_playwright() as runtime:
                 fill = bars.nth(i).locator('i').evaluate("""e =>
                     parseFloat(getComputedStyle(e,'::after').width)/e.getBoundingClientRect().width""")
                 assert abs(fill - alarms/256) < .001
+        weight = page.locator('#mt-weight input:checked')
+        assert weight.input_value() == 'F1'
+        assert page.is_visible('.mt-study a[data-study="mitral-transfer"]')
+        for key, metric in [('ArrowLeft', 'F0.5'), ('ArrowLeft', 'F2'), ('ArrowLeft', 'F1')]:
+            weight.press(key)
+            assert weight.input_value() == metric
+            diff = transfer[metric]['comparisons']['v2_minus_v1']
+            lead = 2 if diff['mean'] > 0 else 1
+            wins = sum(x * diff['mean'] > 0 for x in diff['by_column'])
+            assert page.inner_text('#mt-summary') == (
+                f"Variant {lead} leads by {abs(diff['mean']):.6f} in mean {metric} and wins {wins} of 4 columns.")
+            rows = page.locator('#mt-columns [role=listitem]')
+            assert rows.count() == 4
+            for i, x in enumerate(diff['by_column']):
+                assert rows.nth(i).inner_text().startswith('f'+str(i+1))
+                assert rows.nth(i).locator('b').inner_text() == f'{x:+.4f}'.replace('-', '−')
+                shown = rows.nth(i).locator('i').evaluate("""e => {
+                    const bar = getComputedStyle(e,'::after');
+                    const w = e.getBoundingClientRect().width;
+                    return (parseFloat(bar.left) < w/2 - 1 ? -1 : 1)*parseFloat(bar.width)/w;
+                }""")
+                assert abs(shown - x/.16) < .001
+            check_view()
         slider = page.locator('#me-steps')
         assert page.inner_text('#me-delta') == 'Difference of 42.55 seconds'
         slider.press('Home')
