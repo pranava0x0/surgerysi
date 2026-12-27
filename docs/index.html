@@ -16,8 +16,8 @@
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
 <script defer src="guide.js?v=11"></script>
-<link rel="stylesheet" href="specialties.css?v=16">
-<script defer src="specialties.js?v=6"></script>
+<link rel="stylesheet" href="specialties.css?v=17">
+<script defer src="specialties.js?v=7"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -399,7 +399,49 @@
 <p><b>Proposed comparison.</b> Compare segmentation at rest and during motion within the same examination. Group every frame from one participant before splitting.</p>
 <p><b>How many participants?</b> The paper reports 111 patients in the abstract, 101 in the description and 102 folders. Zenodo lists 110 patients and 110 folders. We have not reconciled these counts.</p>
 <p class="sp-rights">PFUS1 v1 · Zenodo lists CC BY 4.0 for the ultrasound dataset. We still need to verify privacy safeguards and whether the proposed benchmark use is permitted. No images were reviewed.</p>
-<div class="refs" data-refs="S152 S156"></div></article>
+<div class="refs" data-refs="S152 S156"></div>
+<section class="ur-entry" id="px-study" aria-labelledby="px-title">
+<div>
+<div class="sp-kicker">PX1 · Synthetic masks</div>
+<h3 id="px-title">Right height, wrong frame?</h3>
+<p>Pelvic floor imaging researchers measure distances from a reference line. An outline can overlap the reference mask almost perfectly while a few pixels move its lowest point.</p>
+<p>Here a square sets the reference line. A thin tab appears on an oval at frame 3. Both are invented shapes.</p>
+<figure id="px-example">
+<svg viewBox="0 0 106 62" aria-hidden="true" shape-rendering="crispEdges">
+<rect x="4" y="19" width="13" height="13" fill="#12605e"/>
+<path id="px-oval" fill="#743058"/>
+<rect x="58" y="46" width="1" height="10" fill="#a43819"/>
+<path d="M1 25.5H102" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 2"/>
+<path d="M1 25.5H102" stroke="#152942" stroke-width=".6" stroke-dasharray="3 2"/>
+<path d="M62 51H75" stroke="#a43819" stroke-width=".65"/>
+<text x="77" y="53" font-size="5" fill="#742716">10 px</text>
+</svg>
+<figcaption>Frame 3 · The observed mask stays the same. The tab is one pixel wide and ten pixels long.</figcaption>
+</figure>
+<div class="refs"><a href="https://doi.org/10.1002/mp.16389">Measurement study</a><a data-study="pelvic-edge">Design and results</a></div>
+</div>
+<div>
+<fieldset id="px-truth"><legend>What caused the tab?</legend>
+<label><input type="radio" name="px-truth" value="bottom" checked> Extra pixels</label>
+<label><input type="radio" name="px-truth" value="genuine"> Real shape change</label>
+</fieldset>
+<fieldset id="px-filter"><legend>How should we read the lowest point?</legend>
+<label><input type="radio" name="px-filter" value="edge"> Raw edge</label>
+<label><input type="radio" name="px-filter" value="edge_median" checked> Three-frame median</label>
+</fieldset>
+<div id="px-plot">
+<div class="px-legend"><span>True motion</span><span>Estimate</span></div>
+<div class="px-axes">Displacement from frame 1 in pixels</div>
+<svg viewBox="0 0 360 174" id="px-chart" aria-hidden="true"></svg>
+<label for="px-frame">Inspect frame <b id="px-position"></b></label>
+<input id="px-frame" type="range" min="1" max="9" value="3">
+<div id="px-sample"></div>
+</div>
+<p id="px-result"></p>
+<p class="small">The median takes the middle value of three consecutive readings. It uses the next frame and can move the apparent peak.</p>
+<p><b>Across 576 simulated sequences with extra pixels</b>, the median got the peak height right every time and missed the peak frame every time. When the tab was genuine, the raw edge found all 576 peaks.</p>
+<p class="sp-rights">A controlled geometry test. No ultrasound images, model predictions or clinical measurements were used. These counts describe the constructed sequences only.</p>
+</div></section></article>
 </div>
 <div class="sp-test"><div><div class="eyebrow">Proxy evidence · Hysterectomy</div><h2>What can transfer?</h2></div>
 <div><p>AutoLaparo’s 21 hysterectomy videos motivate a camera-motion test. The paper and website disagree on split counts. We need verified timing, operation groups and academic access before testing.</p>
