@@ -67,3 +67,54 @@ function compareTransfer() {
 }
 mtWeight.addEventListener('change', compareTransfer);
 compareTransfer();
+
+// SC1. Group totals are published. All memberships below are hypothetical.
+const scTotals = { hand: [4, 18], head: [3, 17], force: [6, 25] };
+function scCrossing(d) {
+  // Probability all d contributors land in the same half, given the first.
+  let together = 1;
+  for (let i = 1; i < d; i++) together *= (8 - i) / (16 - i);
+  return 1 - together;
+}
+function showSlingClusters() {
+  const [expert, k] = scTotals[document.querySelector('#sc-signal :checked').value];
+  const budget = Number(document.querySelector('#sc-budget :checked').value);
+  document.getElementById('sc-expert').textContent = expert + ' clusters';
+  document.getElementById('sc-novice').textContent = k + ' clusters';
+  document.getElementById('sc-floor').textContent =
+    `Suppose every cluster reported for novices has at least one novice contributor and the original assignments stay fixed. Under those assumptions, drawing eight of the 16 novices uniformly at random without replacement gives an average of at least ${k / 2} occupied clusters across all draws.`;
+  const target = document.getElementById('sc-pairs');
+  target.replaceChildren();
+  const total = budget * 16;
+  for (const spread of [false, true]) {
+    const row = document.createElement('section');
+    const title = document.createElement('h4');
+    title.textContent = spread ? 'Spread repeats evenly' : 'Concentrate repeats';
+    const tiles = document.createElement('div');
+    tiles.className = 'sc-tiles';
+    tiles.setAttribute('aria-hidden', 'true');
+    const support = new Map();
+    let shared = 0;
+    for (let i = 0; i < k; i++) {
+      const d = spread ? Math.floor(total / k) + Number(i < total % k)
+        : 1 + Math.min(15, Math.max(0, total - k - 15 * i));
+      support.set(d, (support.get(d) || 0) + 1);
+      shared += scCrossing(d);
+      const tile = document.createElement('span');
+      tile.textContent = String(d);
+      if (d > 1) tile.className = 'sc-repeat';
+      tiles.append(tile);
+    }
+    const key = document.createElement('p');
+    key.textContent = Array.from(support, ([d, count]) =>
+      `${count} ${count === 1 ? 'cluster' : 'clusters'} with ${d} ${d === 1 ? 'person' : 'people'}`).join(' · ');
+    const result = document.createElement('strong');
+    result.textContent = Number(shared.toFixed(4)) + ' shared on average';
+    row.append(title, tiles, key, result);
+    target.append(row);
+  }
+  document.getElementById('sc-reading').textContent =
+    `Both examples use ${total} memberships across ${k} clusters. The averages cover all 6,435 ways to split the group. The study totals alone cannot tell us which patterns recur.`;
+}
+document.getElementById('sc-study').addEventListener('change', showSlingClusters);
+showSlingClusters();

@@ -1,5 +1,6 @@
 """Local guide specialty routes, controls, keyboard, contrast and source targets."""
 import csv
+from collections import Counter
 import json
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -9,6 +10,7 @@ root = Path(__file__).resolve().parents[1]
 url = (root / 'docs/index.html').as_uri()
 with (root / 'reports/landmark-calibration-cells.csv').open(newline='') as f:
     cells = list(csv.DictReader(f))
+sling = json.loads((root / 'reports/sling-clusters-receipt.json').read_text())['signals']
 transfer = json.loads((root / "reports/mitral-transfer-receipt.json").read_text())["metrics"]
 # Computed solid backgrounds and foregrounds. Inspect artwork and focus separately.
 check = """() => {
@@ -172,6 +174,40 @@ with sync_playwright() as runtime:
         panel('ct-congenital', 'right ventricle')
         navigate('urogynecology')
         panel('ur-continence', 'Midurethral')
+        assert page.is_visible('#sc-study a[data-study="sling-clusters"]')
+        assert page.is_visible('#sc-study a[href="https://pubmed.ncbi.nlm.nih.gov/41627304/"]')
+        signal = page.locator('#sc-signal input:checked')
+        budget = page.locator('#sc-budget input:checked')
+        assert signal.input_value() == 'hand' and budget.input_value() == '2'
+        for key in ('hand', 'head', 'force'):
+            if key != 'hand':
+                signal.press('ArrowRight')
+            assert signal.input_value() == key
+            study = sling[key]
+            assert page.inner_text('#sc-novice') == f"{study['novice_clusters']} clusters"
+            assert page.inner_text('#sc-expert') == f"{study['expert_clusters']} clusters"
+            floor = page.inner_text('#sc-floor')
+            assert 'at least one novice contributor' in floor and 'original assignments stay fixed' in floor
+            assert 'eight of the 16 novices uniformly at random without replacement' in floor
+            assert f"average of at least {study['novice_half_mean_floor']:g} occupied clusters" in floor
+            for size in ('2', '3'):
+                if budget.input_value() != size:
+                    budget.press('ArrowRight')
+                assert budget.input_value() == size
+                assert f'{16*int(size)} memberships' in page.inner_text('#sc-reading')
+                for i, mode in enumerate(('concentrated','spread')):
+                    record = study['scenarios'][size][mode]
+                    row = page.locator('#sc-pairs section').nth(i)
+                    tiles = row.locator('.sc-tiles span').all_text_contents()
+                    assert Counter(tiles) == record['labels_by_support']
+                    assert row.locator('.sc-tiles').get_attribute('aria-hidden') == 'true'
+                    for people, count in record['labels_by_support'].items():
+                        label = 'cluster' if count == 1 else 'clusters'
+                        unit = 'person' if people == '1' else 'people'
+                        assert f'{count} {label} with {people} {unit}' in row.locator('p').inner_text()
+                    shown = f"{record['mean_shared']:.4f}".rstrip('0').rstrip('.')
+                    assert row.locator('strong').inner_text() == f'{shown} shared on average'
+                check_view()
         panel('ur-anatomy', 'Levator ani')
         anatomy = page.inner_text('#ur-anatomy')
         assert all(s in anatomy for s in ('CC BY 4.0', '110', '111', '101', '102', 'privacy'))
