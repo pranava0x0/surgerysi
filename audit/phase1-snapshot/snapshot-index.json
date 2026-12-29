@@ -3,8 +3,12 @@
   "files": [
     {
       "original_path": "README.md",
-      "sha256": "6ee9a72e6305f79c8bb479c968b0898fd07ae50c91701e7511effeceba28aef8",
-      "bytes": 5610
+      "sha256": "cc662217c3e0f9c41f6cc1619bdead0089c7fa2fd8ef1518dbe6ea91053ad570",
+      "bytes": 5597,
+      "before_privacy_redaction": {
+        "sha256": "6ee9a72e6305f79c8bb479c968b0898fd07ae50c91701e7511effeceba28aef8",
+        "bytes": 5610
+      }
     },
     {
       "original_path": "PROGRESS.md",

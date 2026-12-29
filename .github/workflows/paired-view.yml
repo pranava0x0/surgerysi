@@ -1,0 +1,29 @@
+name: Imaging checks
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/paired-view.yml'
+      - 'research/*paired_view.py'
+      - 'research/*mask_grid.py'
+      - 'reports/paired-view*'
+      - 'reports/mask-grid*'
+      - 'docs/paired*.js'
+      - 'docs/imaging.*'
+      - 'docs/index.html'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Replay simulated views and archived score bounds
+        run: python3 -B -m unittest discover -s research -p test_paired_view.py
+      - name: Check documentary inventory and browser scripts
+        run: |
+          python3 -B audit/validate.py --check-index
+          node --check docs/paired.js
+          node --check docs/imaging.js

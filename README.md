@@ -8,6 +8,8 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 ## Imaging lab
 
+[Paired camera and section replay](https://pranava0x0.github.io/surgerysi/#imaging/paired) follows a mark on a moving ring or rotating inlets. [PV1](reports/paired-view.md) compares clock fitting, interpolation and confidence during camera cover. [MG1](reports/mask-grid.md) checks how sampling infrared masks changes measured displacement in porcine endoscopy.
+
 [Can matching timestamps be wrong?](https://pranava0x0.github.io/surgerysi/#imaging/rings) In Rings, try a late frame with a rounded clock. [RP4](reports/exposure-gap.md) tests irregular motion, missing stamps and repeated exposures. Exact capture IDs caught every simulated timing fault but left unrelated content undetected.
 
 [Can a moving rim reveal a delay?](https://pranava0x0.github.io/surgerysi/#imaging/rings) Open the timing comparison in Rings. Shift six synthetic frames by one tick, then freeze them. In [RP3](reports/ring-sync.md) the primary rule failed on partially matched pairs. A secondary learned reader caught the delays but lost all coverage with stale sensor equations.
@@ -102,7 +104,7 @@ A hysterectomy team questioned a vessel seal before an instrument fault appeared
 
 Each report links the data source, aggregate scores and rerun instructions. None of these tests establish clinical performance. The models received no patient images or surgical footage.
 
-## Test design on the Mac Mini
+## Test design for motion and label alignment
 
 [Can four frames reveal more than five?](reports/visual-evidence.md) Try the synthetic bead example in [Experiments → Test design](https://pranava0x0.github.io/surgerysi/#experiments/checks). The study measures when two paths look identical under different sampling schedules. The separate blinded model test is pending.
 

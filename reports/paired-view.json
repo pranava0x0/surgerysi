@@ -1,0 +1,434 @@
+{
+  "model": {
+    "means": [
+      1.77584037,
+      1.55583012,
+      5.01425082,
+      211.73046875,
+      3.5
+    ],
+    "scales": [
+      1.68417034,
+      1.02246758,
+      4.48407886,
+      15.39274074,
+      1.70782513
+    ],
+    "weights": [
+      0.38277773,
+      -1.20465142,
+      0.06692731,
+      -1.48758293,
+      -0.18228591,
+      -0.03332339
+    ]
+  },
+  "thresholds": {
+    "residual": -1.41421356,
+    "learned": 0.50303434
+  },
+  "archive": {
+    "disjoint heart Nemotron-3-Nano-4B": {
+      "n": 78,
+      "question": 37,
+      "choices": 31,
+      "possible": [
+        6,
+        37
+      ]
+    },
+    "disjoint heart Gemma-4-E4B": {
+      "n": 78,
+      "question": 29,
+      "choices": 22,
+      "possible": [
+        7,
+        29
+      ]
+    },
+    "disjoint gyn Nemotron-3-Nano-4B": {
+      "n": 33,
+      "question": 19,
+      "choices": 12,
+      "possible": [
+        7,
+        19
+      ]
+    },
+    "disjoint gyn Gemma-4-E4B": {
+      "n": 33,
+      "question": 11,
+      "choices": 6,
+      "possible": [
+        5,
+        11
+      ]
+    },
+    "expert heart Nemotron-3-Nano-4B": {
+      "n": 14,
+      "question": 3,
+      "choices": 3,
+      "possible": [
+        0,
+        3
+      ]
+    },
+    "expert heart Gemma-4-E4B": {
+      "n": 14,
+      "question": 4,
+      "choices": 1,
+      "possible": [
+        3,
+        4
+      ]
+    },
+    "expert gyn Nemotron-3-Nano-4B": {
+      "n": 1,
+      "question": 0,
+      "choices": 0,
+      "possible": [
+        0,
+        0
+      ]
+    },
+    "expert gyn Gemma-4-E4B": {
+      "n": 1,
+      "question": 0,
+      "choices": 1,
+      "possible": [
+        0,
+        0
+      ]
+    }
+  },
+  "tests": {
+    "ring": {
+      "accurate": {
+        "mean": {
+          "hold": 5.17008575,
+          "linear": 7.24980012,
+          "recorded": 3.47630522,
+          "fit": 3.76994546,
+          "capture": 3.47630522
+        },
+        "gain": -0.29364024,
+        "interval": [
+          -0.54910008,
+          -0.07550791
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 318,
+            "wrong": 69
+          },
+          "learned": {
+            "accepted": 289,
+            "wrong": 31
+          }
+        },
+        "brier": 0.10981162,
+        "locations": 384,
+        "sequences": 64
+      },
+      "offset": {
+        "mean": {
+          "hold": 5.17008575,
+          "linear": 7.24980012,
+          "recorded": 7.39715044,
+          "fit": 4.08637823,
+          "capture": 3.47630522
+        },
+        "gain": 3.31077221,
+        "interval": [
+          2.38076613,
+          4.19014537
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 300,
+            "wrong": 61
+          },
+          "learned": {
+            "accepted": 286,
+            "wrong": 29
+          }
+        },
+        "brier": 0.09766488,
+        "locations": 384,
+        "sequences": 64
+      },
+      "slip": {
+        "mean": {
+          "hold": 5.17008575,
+          "linear": 7.24980012,
+          "recorded": 6.31511055,
+          "fit": 5.2700355,
+          "capture": 3.47630522
+        },
+        "gain": 1.04507505,
+        "interval": [
+          0.28546659,
+          1.85640297
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 294,
+            "wrong": 217
+          },
+          "learned": {
+            "accepted": 305,
+            "wrong": 214
+          }
+        },
+        "brier": 0.43133096,
+        "locations": 384,
+        "sequences": 64
+      },
+      "donor": {
+        "mean": {
+          "hold": 5.17008575,
+          "linear": 7.24980012,
+          "recorded": 17.76074972,
+          "fit": 18.78405481,
+          "capture": 17.96768197
+        },
+        "gain": -1.02330509,
+        "interval": [
+          -1.77246099,
+          -0.29664475
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 0,
+            "wrong": 0
+          },
+          "learned": {
+            "accepted": 6,
+            "wrong": 6
+          }
+        },
+        "brier": 0.01725154,
+        "locations": 384,
+        "sequences": 64
+      },
+      "slip_negative": {
+        "mean": {
+          "hold": 5.20547821,
+          "linear": 7.48857208,
+          "recorded": 4.69410999,
+          "fit": 4.27338501,
+          "capture": 3.36221458
+        },
+        "gain": 0.42072498,
+        "interval": [
+          -0.63098733,
+          1.57791239
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 168,
+            "wrong": 124
+          },
+          "learned": {
+            "accepted": 163,
+            "wrong": 112
+          }
+        },
+        "brier": 0.46086311,
+        "locations": 192,
+        "sequences": 32
+      },
+      "slip_positive": {
+        "mean": {
+          "hold": 5.13469328,
+          "linear": 7.01102816,
+          "recorded": 7.93611112,
+          "fit": 6.26668599,
+          "capture": 3.59039586
+        },
+        "gain": 1.66942512,
+        "interval": [
+          0.50629014,
+          2.7145573
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 126,
+            "wrong": 93
+          },
+          "learned": {
+            "accepted": 142,
+            "wrong": 102
+          }
+        },
+        "brier": 0.40179881,
+        "locations": 192,
+        "sequences": 32
+      }
+    },
+    "ports": {
+      "accurate": {
+        "mean": {
+          "hold": 8.03476785,
+          "linear": 12.00696955,
+          "recorded": 4.1358432,
+          "fit": 4.59801334,
+          "capture": 4.1358432
+        },
+        "gain": -0.46217014,
+        "interval": [
+          -0.98680142,
+          -0.05797386
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 276,
+            "wrong": 60
+          },
+          "learned": {
+            "accepted": 275,
+            "wrong": 33
+          }
+        },
+        "brier": 0.10623779,
+        "locations": 384,
+        "sequences": 64
+      },
+      "offset": {
+        "mean": {
+          "hold": 8.03476785,
+          "linear": 12.00696955,
+          "recorded": 9.32399228,
+          "fit": 4.67556772,
+          "capture": 4.1358432
+        },
+        "gain": 4.64842456,
+        "interval": [
+          3.79786671,
+          5.52735624
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 276,
+            "wrong": 60
+          },
+          "learned": {
+            "accepted": 275,
+            "wrong": 33
+          }
+        },
+        "brier": 0.10803787,
+        "locations": 384,
+        "sequences": 64
+      },
+      "slip": {
+        "mean": {
+          "hold": 8.03476785,
+          "linear": 12.00696955,
+          "recorded": 8.31229827,
+          "fit": 7.06855309,
+          "capture": 4.1358432
+        },
+        "gain": 1.24374519,
+        "interval": [
+          0.30326639,
+          2.07570481
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 222,
+            "wrong": 197
+          },
+          "learned": {
+            "accepted": 294,
+            "wrong": 262
+          }
+        },
+        "brier": 0.49845755,
+        "locations": 384,
+        "sequences": 64
+      },
+      "donor": {
+        "mean": {
+          "hold": 8.03476785,
+          "linear": 12.00696955,
+          "recorded": 12.47713562,
+          "fit": 12.11665637,
+          "capture": 11.6080084
+        },
+        "gain": 0.36047925,
+        "interval": [
+          -0.36430677,
+          1.06073607
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 0,
+            "wrong": 0
+          },
+          "learned": {
+            "accepted": 14,
+            "wrong": 14
+          }
+        },
+        "brier": 0.04234765,
+        "locations": 384,
+        "sequences": 64
+      },
+      "slip_negative": {
+        "mean": {
+          "hold": 8.33336999,
+          "linear": 12.3245909,
+          "recorded": 6.41520163,
+          "fit": 7.31038512,
+          "capture": 4.96678204
+        },
+        "gain": -0.89518349,
+        "interval": [
+          -1.93904513,
+          0.09212773
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 84,
+            "wrong": 76
+          },
+          "learned": {
+            "accepted": 131,
+            "wrong": 117
+          }
+        },
+        "brier": 0.44841557,
+        "locations": 192,
+        "sequences": 32
+      },
+      "slip_positive": {
+        "mean": {
+          "hold": 7.7361657,
+          "linear": 11.68934821,
+          "recorded": 10.20939492,
+          "fit": 6.82672106,
+          "capture": 3.30490437
+        },
+        "gain": 3.38267386,
+        "interval": [
+          2.19133612,
+          4.32450569
+        ],
+        "calls": {
+          "residual": {
+            "accepted": 138,
+            "wrong": 121
+          },
+          "learned": {
+            "accepted": 163,
+            "wrong": 145
+          }
+        },
+        "brier": 0.54849954,
+        "locations": 192,
+        "sequences": 32
+      }
+    }
+  }
+}

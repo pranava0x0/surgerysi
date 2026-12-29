@@ -3,6 +3,11 @@
   "latest_source_access_utc": "2026-12-26",
   "files": [
     {
+      "path": ".github/workflows/paired-view.yml",
+      "bytes": 880,
+      "sha256": "c52fdb25e90bb57096314f2043d1792e0dfe2794044c3c8b87b22fbd1cb57323"
+    },
+    {
       "path": ".gitignore",
       "bytes": 175,
       "sha256": "e2222ed8b6fe82340e2b33799da2927a4e41293e37fca9e03d33485dad284295"
@@ -14,8 +19,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 24851,
-      "sha256": "495da7c0f398345fe7e1b3cd12b786688e8685de03bd91c16e328b7629615037"
+      "bytes": 25229,
+      "sha256": "4622ca79df8cbb85f8006529d4e415398292d40d36aafcfb8849675892b0a68c"
     },
     {
       "path": "audit/add_registry_pass.py",
@@ -134,8 +139,8 @@
     },
     {
       "path": "audit/local-repo-leads.md",
-      "bytes": 3528,
-      "sha256": "0a097cdec7ede709dd8084eaa35e225362ee14966f920bac23f672a05b7f259e"
+      "bytes": 3170,
+      "sha256": "17081f4eb13824e9f0da5d1bfd48fab70792f16f8227769b08ad05b4e7f0b7af"
     },
     {
       "path": "audit/map_smoke.py",
@@ -146,6 +151,11 @@
       "path": "audit/motion_evidence_smoke.py",
       "bytes": 8267,
       "sha256": "5cef253170ef58d4fb4f1d2c1038f2fa6acec3c91a48fec3f676d8dbc1517a26"
+    },
+    {
+      "path": "audit/paired_view_smoke.py",
+      "bytes": 2337,
+      "sha256": "b81b9c240f5e06da5d64bef1fdd88dd2ca8084b8aa6d6eba8b703aad53ce9bd2"
     },
     {
       "path": "audit/phantom_appearance_smoke.py",
@@ -174,8 +184,8 @@
     },
     {
       "path": "audit/phase1-snapshot/README.md",
-      "bytes": 5610,
-      "sha256": "6ee9a72e6305f79c8bb479c968b0898fd07ae50c91701e7511effeceba28aef8"
+      "bytes": 5597,
+      "sha256": "cc662217c3e0f9c41f6cc1619bdead0089c7fa2fd8ef1518dbe6ea91053ad570"
     },
     {
       "path": "audit/phase1-snapshot/audit/claim_checks.csv",
@@ -314,8 +324,8 @@
     },
     {
       "path": "audit/phase1-snapshot/snapshot-index.json",
-      "bytes": 4879,
-      "sha256": "b052815219a76276a17766b91cc0a501e3492f9828bf53e7e4b18893cd6fd8f6"
+      "bytes": 5032,
+      "sha256": "c3d0c071fbfa6db37931d7efae163eee12f9a4aa2277415d2c996dacc7431c51"
     },
     {
       "path": "audit/phase2-access-checks.jsonl",
@@ -405,12 +415,12 @@
     {
       "path": "audit/validation.json",
       "bytes": 2343,
-      "sha256": "ad4ac8f24497f8813605bc657723d02ef722ae756af6640f41bbbb3771b9be2a"
+      "sha256": "342f797b88d9bd8290b2635c7b08218a612dd48d1217b3242f79f13ee1e64d46"
     },
     {
       "path": "audit/validation.md",
       "bytes": 2133,
-      "sha256": "f0f19f4486494cfe2ae705d3a6dd1a605cd258e420445bde49294f7b1572c965"
+      "sha256": "b2ec715f4f642dd52df148621cfe9d573daad22ca3e49514881580154f85dad1"
     },
     {
       "path": "data/README.md",
@@ -714,13 +724,13 @@
     },
     {
       "path": "docs/imaging.css",
-      "bytes": 4680,
-      "sha256": "759af90d07206d0d07b221d2b039aa67bd511782226c6a73e8421b344c21a38b"
+      "bytes": 6499,
+      "sha256": "43c93161fa4e840fd471abcd6dfe3d8bf7adc909fb0987d7ea725165d2485b08"
     },
     {
       "path": "docs/imaging.js",
-      "bytes": 8974,
-      "sha256": "9223886c405286880b4c62cd50eccd5549e6ca387347d545ccb38a7763fbd870"
+      "bytes": 9161,
+      "sha256": "5996c535252b848a584e7c8f76c4c02d18ae0f341d96eaa25b603abb890f4b14"
     },
     {
       "path": "docs/index-data.js",
@@ -729,8 +739,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 142895,
-      "sha256": "4d48c6077258d1a80782bf8eadc12cc058011cc030d786214410097f4cf7dd44"
+      "bytes": 148398,
+      "sha256": "c7f545fadb535531229bb4ee75517f932207467186a3b289910097f819fbef3a"
     },
     {
       "path": "docs/internal-weights.js",
@@ -746,6 +756,16 @@
       "path": "docs/internal.js",
       "bytes": 4799,
       "sha256": "d62242edcc2a4e5c939c2203b4f17fb1ddae8a9fbc7bdca9768c5f534e9665dc"
+    },
+    {
+      "path": "docs/paired-data.js",
+      "bytes": 539823,
+      "sha256": "86cce327376addfef3c8e06876569b89eb601430be1051ca6d4d2e0a5376b924"
+    },
+    {
+      "path": "docs/paired.js",
+      "bytes": 5035,
+      "sha256": "0a50f1360886799091c25eba6201905b83d64545ef788af8fa84702f4cd64151"
     },
     {
       "path": "docs/phantom-weights.js",
@@ -799,8 +819,8 @@
     },
     {
       "path": "docs/ring.css",
-      "bytes": 2655,
-      "sha256": "60347021391e8534a6db4130845c7e73b9757014e565d40429da2547acf8ecdd"
+      "bytes": 2805,
+      "sha256": "d7572617b3f7e3a72695273843cf17ebbb9b6690bf299818f15c2bfe83a5e0ce"
     },
     {
       "path": "docs/ring.js",
@@ -819,8 +839,8 @@
     },
     {
       "path": "docs/screening.html",
-      "bytes": 14788,
-      "sha256": "6d3d62b22f8e08c13ce290437502f83c96280ed25b062c563cd4aa817821d896"
+      "bytes": 15739,
+      "sha256": "d1650e526163051deb89205f990be780046e40c46e4c6843a5b44b198b59b494"
     },
     {
       "path": "docs/screening.js",
@@ -1198,6 +1218,21 @@
       "sha256": "b8604754dd5e22f3d2b890abe2eab9a7cfca34a6d50af434956b90c589f10299"
     },
     {
+      "path": "reports/mask-grid-plan.md",
+      "bytes": 1474,
+      "sha256": "e839bc2b8faed210318a2686fd3044271c81352733ba383fb24e5d5e61c56b6f"
+    },
+    {
+      "path": "reports/mask-grid.json",
+      "bytes": 4236,
+      "sha256": "3622b9d26320c0fd2fce5e6c75c2600187b3967e6a7bf448f3af5b4b1bb8748d"
+    },
+    {
+      "path": "reports/mask-grid.md",
+      "bytes": 4043,
+      "sha256": "f4f3e65cc87bca93ea08476cd6c020a6503e45e2e24b774790c10e7c58563b56"
+    },
+    {
       "path": "reports/mesh-interaction-development.json",
       "bytes": 1951,
       "sha256": "9d1ce29e71d40bd6ecf7fad68a5cd5673f6739bea819088519fbdfa7df0b6f3b"
@@ -1331,6 +1366,21 @@
       "path": "reports/paired-controls.md",
       "bytes": 3466,
       "sha256": "19d03f28c05d558404c79e5cd474909f67237ef2fc0355967a378de66fc7da8d"
+    },
+    {
+      "path": "reports/paired-view-plan.md",
+      "bytes": 3379,
+      "sha256": "a4c01326e0e5392b69675bc94112434f16149b6c0b05af44bfc7b04b1c18db6b"
+    },
+    {
+      "path": "reports/paired-view.json",
+      "bytes": 9024,
+      "sha256": "4f00518e323ae31bbdfbdb29282974f5a5e8db868e5901fdd5dbfb7a89b63d3f"
+    },
+    {
+      "path": "reports/paired-view.md",
+      "bytes": 9639,
+      "sha256": "f9fedc5f187b9df8fa4b9cc03604a0d5498fb56fcfd46465bbd5f1dc9dad9444"
     },
     {
       "path": "reports/peg-audit.md",
@@ -2008,6 +2058,11 @@
       "sha256": "cbd9bf1b7abcb7232615e37732e3b4ac389b0eaeab32dba4c6347f4fec0db7b5"
     },
     {
+      "path": "research/mask_grid.py",
+      "bytes": 3206,
+      "sha256": "6cbc55636fa03469e40a2e8258ede1a90b1d6ffeb90aa54afe1d40de1da77888"
+    },
+    {
       "path": "research/mesh_interaction.py",
       "bytes": 6759,
       "sha256": "b9e09550765ab5aecfe79062a2bbb9b29ec8cd692d0a379b7f8531689d0bf90c"
@@ -2056,6 +2111,11 @@
       "path": "research/paired_controls.py",
       "bytes": 12968,
       "sha256": "4345f6afd2de1518cac9f182c1064b2ab7b1d419755a572a23de067c9fe169e6"
+    },
+    {
+      "path": "research/paired_view.py",
+      "bytes": 10529,
+      "sha256": "68f78e2b656a19b31e9d4be1018fd1a2c50b84d6a8c9edc1aa7bd21138570745"
     },
     {
       "path": "research/peg_audit.py",
@@ -2243,6 +2303,11 @@
       "sha256": "a6456700bda5b2bdc174ae2a5c0f595c5ea8ed5bdd63f7d8942e97ed7a3df4c6"
     },
     {
+      "path": "research/test_mask_grid.py",
+      "bytes": 2659,
+      "sha256": "5ae79f82d62ff74552131f96a58edd8b3ce6d32d5fa1579bea1549fada235b39"
+    },
+    {
       "path": "research/test_mesh_interaction.py",
       "bytes": 5520,
       "sha256": "825e5f7c749a5884e45f76811fb3d7067fa26453ab8caac69fc6de797969c532"
@@ -2271,6 +2336,11 @@
       "path": "research/test_one_glimpse.py",
       "bytes": 3108,
       "sha256": "a3d047934998a87c1bb627ec33c53c8d93bcaad3ea7b31233bf1cd1dacb61bc1"
+    },
+    {
+      "path": "research/test_paired_view.py",
+      "bytes": 4404,
+      "sha256": "8d41087da0fd58f2bb7aa808a830abf9bce627d1b9572970e284feed40c7265a"
     },
     {
       "path": "research/test_pelvic_edge.py",

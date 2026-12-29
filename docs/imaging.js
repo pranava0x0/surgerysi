@@ -136,14 +136,16 @@
     const [page,key]=location.hash.slice(1).split('/')
     if(page!=='imaging')return
     const special=key==='heart'||key==='pelvis'
+    at('paired').hidden=key!=='paired'
+    if(key==='paired')showPaired(location.hash.endsWith('/ports')?'ports':'ring')
     at('special').hidden=!special
     at('match').hidden=key!=='match'
     at('rings').hidden=key!=='rings'
     at('inside').hidden=key!=='inside'
-    at('time').hidden=special||key==='depth'||key==='match'||key==='inside'||key==='rings'
+    at('time').hidden=special||key==='paired'||key==='depth'||key==='match'||key==='inside'||key==='rings'
     at('depth').hidden=key!=='depth'
     document.querySelectorAll('.im-tabs a').forEach(a=>{
-      if (a.hash===location.hash)a.setAttribute('aria-current','page')
+      if (a.hash===location.hash || (key==='paired' && a.hash==='#imaging/paired'))a.setAttribute('aria-current','page')
       else a.removeAttribute('aria-current')
     })
     if(special)specialty(key==='heart')
