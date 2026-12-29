@@ -1,0 +1,195 @@
+{
+  "directory": "be70b5ba226ea5c8c88f3e9b5b8a37fed8494482e03e9921ea9abf5854090ca2",
+  "body_bytes": 111699,
+  "cases": {
+    "01/03": {
+      "previous": true,
+      "end_levels": [
+        0,
+        255
+      ],
+      "hashes": [
+        "3346e5b756e97883ebea6eb30d397cf5e23b842c2d69639d4e088698b260e9af",
+        "046d32824270cd6f6b038ae8dc4d3b4c995de317892b593304e256a7ea0f0a36"
+      ],
+      "sizes": [
+        6566,
+        6084
+      ],
+      "grids": {
+        "4": {
+          "block": 0.010534,
+          "empty": 0,
+          "median": 3.457256,
+          "maximum": 6.959532
+        },
+        "8": {
+          "block": 0.03056,
+          "empty": 0,
+          "median": 14.521264,
+          "maximum": 34.489496
+        }
+      }
+    },
+    "03/04": {
+      "previous": false,
+      "end_levels": [
+        0,
+        255
+      ],
+      "hashes": [
+        "d138d222e7eed43010e15d1c1ee8bfece4855d1f50fae0ce9dff30a31855ee07",
+        "102936684894768d6cc7be59d51d22d059e13b5c8d2e843b51b2744742434edf"
+      ],
+      "sizes": [
+        19896,
+        18362
+      ],
+      "grids": {
+        "4": {
+          "block": 0.001791,
+          "empty": 0,
+          "median": 1.7678735,
+          "maximum": 3.071617
+        },
+        "8": {
+          "block": 0.013552,
+          "empty": 0,
+          "median": 2.987955,
+          "maximum": 7.006875
+        }
+      }
+    },
+    "03/06": {
+      "previous": true,
+      "end_levels": [
+        0,
+        255
+      ],
+      "hashes": [
+        "0294fa33a7da01b9c8d99ab9f24ce4c248518513a772b2e0e8d5a4be6e9fcd04",
+        "73d7c1d22c015e57356e7c68cbff113f9df93b77b7df4e9104c1063f97b57ca7"
+      ],
+      "sizes": [
+        20160,
+        18882
+      ],
+      "grids": {
+        "4": {
+          "block": 0.003241,
+          "empty": 0,
+          "median": 0.672226,
+          "maximum": 1.426004
+        },
+        "8": {
+          "block": 0.008807,
+          "empty": 0,
+          "median": 2.130772,
+          "maximum": 6.538231
+        }
+      }
+    },
+    "04/05": {
+      "previous": false,
+      "end_levels": [
+        0,
+        255
+      ],
+      "hashes": [
+        "98e112d9e0a8835d600fcff89de5af01b69b6256e780a63f8d984832981ad12e",
+        "3176b6b933b76e0c946b2a9bfa385c1f7630fcdf141b10c17c82018cf68cdf3e"
+      ],
+      "sizes": [
+        2168,
+        1268
+      ],
+      "grids": {
+        "4": {
+          "block": 0.056287,
+          "empty": 0,
+          "median": 3.880456,
+          "maximum": 8.906677
+        },
+        "8": {
+          "block": 0.196833,
+          "empty": 0,
+          "median": 15.90289,
+          "maximum": 47.589658
+        }
+      }
+    },
+    "07/00": {
+      "previous": false,
+      "end_levels": [
+        0,
+        254,
+        255
+      ],
+      "hashes": [
+        "4532d7427288d698becbb1032c8af8a0bd42af49c21776ccb949b94cd40dd04a",
+        "afd2059ee3c018fdc558c7ecc47b6353dc1fbf18a3bfce2c8960d4dac04579cf"
+      ],
+      "sizes": [
+        10889,
+        7532
+      ],
+      "grids": {
+        "4": {
+          "block": 0.011354,
+          "empty": 0,
+          "median": 4.5961615,
+          "maximum": 5.264712
+        },
+        "8": {
+          "block": 0.073226,
+          "empty": 0,
+          "median": 16.132178,
+          "maximum": 29.009725
+        }
+      },
+      "white_only": {
+        "4": {
+          "block": 0.011051,
+          "empty": 0,
+          "median": 4.437957,
+          "maximum": 5.531333
+        },
+        "8": {
+          "block": 0.071686,
+          "empty": 0,
+          "median": 16.327066,
+          "maximum": 29.129728
+        }
+      }
+    },
+    "07/04": {
+      "previous": true,
+      "end_levels": [
+        0,
+        255
+      ],
+      "hashes": [
+        "9aeae140002db5c9e290a864cf99604ca7aaafb8d19d5523158f0a96826f9b5e",
+        "a771d635a9c1132a8007e7b3af7d421926a864f1027d995b050f06cd1473853e"
+      ],
+      "sizes": [
+        7304,
+        6976
+      ],
+      "grids": {
+        "4": {
+          "block": 0.007328,
+          "empty": 0,
+          "median": 2.0602765,
+          "maximum": 3.311557
+        },
+        "8": {
+          "block": 0.049078,
+          "empty": 0,
+          "median": 4.3371845,
+          "maximum": 8.643525
+        }
+      }
+    }
+  }
+}

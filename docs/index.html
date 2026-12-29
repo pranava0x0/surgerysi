@@ -24,17 +24,18 @@
 <link rel="stylesheet" href="glimpse.css">
 <script defer src="glimpse-data.js"></script>
 <script defer src="glimpse.js"></script>
-<link rel="stylesheet" href="imaging.css">
+<link rel="stylesheet" href="imaging.css?v=2">
 <script defer src="imaging-phantom.js"></script>
 <script defer src="imaging-witness.js"></script>
-<script defer src="imaging.js?v=4"></script>
+<script defer src="paired.js"></script>
+<script defer src="imaging.js?v=5"></script>
 <link rel="stylesheet" href="echo.css">
 <script defer src="echo-weights.js"></script>
 <script defer src="echo.js"></script>
 <link rel="stylesheet" href="internal.css">
 <script defer src="internal-weights.js"></script>
 <script defer src="internal.js"></script>
-<link rel="stylesheet" href="ring.css">
+<link rel="stylesheet" href="ring.css?v=2">
 <script defer src="ring-weights.js"></script>
 <script defer src="ring.js"></script>
 <link rel="stylesheet" href="reject.css">
@@ -127,7 +128,63 @@
 <div class="im-wrap">
 <div class="im-head"><h1 id="im-title">Imaging lab</h1><span>Simulated inputs</span></div>
 <div class="im-tabs" role="group" aria-label="Imaging labs">
-<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/match">Match</a><a href="#imaging/inside">Inside</a><a href="#imaging/rings">Rings</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/match">Match</a><a href="#imaging/inside">Inside</a><a href="#imaging/rings">Rings</a><a href="#imaging/paired">Paired</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+</div>
+<div id="im-paired" hidden>
+<h2>Tracking a mark while the camera is covered</h2>
+<p class="im-lead">The camera loses sight of the mark after tick 7. Move through the replay to compare the slower section view with the hidden position.</p>
+<p id="pv-loading" role="status">Loading the two simulated views…</p>
+<div id="pv-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Phantom<select id="pv-geometry"><option value="ring">Moving ring</option><option value="ports">Paired inlets</option></select></label>
+<label>Section input<select id="pv-case"><option value="offset">Fixed offset</option><option value="accurate">Accurate clock</option><option value="slip">Clock jump</option><option value="donor">Wrong sequence</option></select></label>
+</div>
+<div class="pv-film">
+<canvas id="pv-frame" width="800" height="420" role="img" aria-describedby="pv-explain" aria-label="Last camera image and the two section exposures used for the fitted position"></canvas>
+<div class="pv-key" id="pv-key"><span>○ Fitted position</span><span>+ Hidden mark</span></div>
+</div>
+<div class="im-row"><label for="pv-tick">Replay tick</label><output id="pv-time" for="pv-tick"></output></div>
+<input id="pv-tick" type="range" min="0" max="13" value="10" step="1">
+<div aria-live="polite" id="pv-explain"></div>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/main/research/paired_view.py">Frame generator</a><a href="paired-data.js">Replay data</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-view-plan.md">Test design</a></div>
+</div>
+<div class="pv-summary" aria-live="polite">
+<h3>Mean location error</h3>
+<p id="pv-size"></p>
+<div id="pv-bars"></div>
+<p id="pv-interval"></p><p id="pv-calls"></p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-view.md">Methods and limits</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-view.json">Results and weights</a></div>
+</div>
+</div>
+<details><summary>How we matched the views</summary>
+<p>We used the first eight camera images to estimate a time offset. The bright spots in the section can include clutter. We mirrored the section back into camera coordinates and interpolated between samples offline. Later sections can contribute to an earlier estimate.</p>
+<p>In the offset and jump examples the section clock starts three ticks behind the camera. The jump advances the clock by two ticks during the gap. The cohort also includes clocks that started ahead. The wrong sequence comes from another layout of the same phantom.</p>
+<p>These generated images share a coordinate system. They do not reproduce ultrasound physics or identify a tissue point. The orange cross uses the simulator’s withheld coordinates. The fitted location stays visible here even when the confidence model rejects it.</p>
+<div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-view.md">Alignment and confidence model</a></div>
+</details>
+<details id="pv-mask">
+<summary>Label resolution in porcine endoscopy</summary>
+<p>We reduced infrared masks at both ends of each clip and measured how much the displacement of the foreground center changed. The five binary pairs cover four porcine sessions. A sixth pair had three gray levels and was analyzed separately.</p>
+<label for="pv-grid">Sampling grid</label>
+<select id="pv-grid"><option value="8">8 × 8 pixels</option><option value="4">4 × 4 pixels</option></select>
+<p id="pv-mask-result" aria-live="polite"></p>
+<p>The difference comes from processing the labels. It tells us nothing about the accuracy of a tracker during the clip.</p>
+<div class="cite"><a href="https://zenodo.org/records/20191078">STIRC2025 masks</a><a href="https://arxiv.org/html/2607.12939v1#S2">Session types</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/mask-grid.md">Mask analysis</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/mask-grid.json">Per-clip results</a></div>
+</details>
+<div class="pv-context" id="pv-ring">
+<h3>Mitral repair research</h3>
+<p>For suture placement, separate localization of a mark from deciding which stitch it represents. The ring here carries one moving mark. The AdaptOR study evaluates detections near several suture points. This simulation uses no study frames.</p>
+<div class="refs" data-refs="S170 S171 S172"></div><a href="#cardiothoracic/adult">Compare overlapping detection zones</a>
+</div>
+<div class="pv-context" id="pv-ports" hidden>
+<h3>Cystoscopy research during prolapse repair</h3>
+<p>A pulse can appear at a different screen position after the view rotates. Our inlet test follows one port. A separate flow experiment would need to match an inlet command, a measured pulse and its first visible frame. Port position alone cannot establish flow.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/bilateral-events.md">Port tracking study</a></div>
+<a href="#urogynecology/prolapse">Compare the flow and visibility labels</a>
+</div>
+</div>
 </div>
 <div id="im-rings" hidden>
 <h2>Rotation of paired rims</h2>
@@ -416,6 +473,7 @@
 <h3 id="ap-question">Overlapping detection zones in mitral annuloplasty</h3>
 <p>At a five-pixel gap, a peak between two suture marks can fall inside both six-pixel circles. It can earn credit for only one.</p>
 <p>Sharan’s team reported point F1 of <b>0.4798</b> across four operations and <b>0.7734</b> across ten simulator sessions in cross-validation. AdaptOR shares these cases. Access requires a signed agreement and approval.</p>
+<a class="path-link" href="#imaging/paired">Track a moving ring during camera cover →</a>
 <a class="path-link" href="#models/annular">Compare two filters on simulated marks →</a>
 <div class="refs" data-refs="S170 S171 S172"></div><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/annular-points.md">AP1 geometry and scoring</a></div></section>
 <section id="mr-study" aria-labelledby="mr-title">
@@ -771,6 +829,7 @@
 <div class="cite"><a href="https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.17363">Zhao et al. · jet identification</a></div>
 <section class="me-ports" aria-labelledby="me-ports-title">
 <h3 id="me-ports-title">Pulse timing in a bladder phantom</h3>
+<a class="path-link" href="#imaging/paired/ports">Track a rotating inlet during camera cover →</a>
 <p>Mohammadi and colleagues built a silicone phantom with two independently controlled inlets. The thesis reports a 4.00 s programmed duration and a 3.8 s mean measured duration for one waveform. The difference cannot tell us the onset time of an individual pulse.</p>
 <ol>
 <li><b>Command</b> Which inlet received a signal?</li>
@@ -1178,7 +1237,7 @@
 <div id="checks" hidden>
 
 <p class="lead">Before running the models, we checked where the right answers appeared and which recordings turned up in more than one dataset.</p>
-<p>A prediction can be paired with the wrong recording even when the totals look right. Our Mac Mini review checked published counts and tested examples with deliberately swapped labels. We couldn’t verify individual recordings.</p>
+<p>A prediction can be paired with the wrong recording even when the totals look right. We checked published counts and tested examples with deliberately swapped labels. We couldn’t verify individual recordings.</p>
 <div class="refs" id="mini-reports"><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/cardiac-gyn-evidence-expansion.md">Heart and gynecology evidence</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/surgical-expansion-join-review.md">How we checked the joins</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/visual-evidence.md">Visual test and sampling results</a></div>
 <article class="split" id="beads">
 <div><h2>Frame timing in simulated motion</h2>

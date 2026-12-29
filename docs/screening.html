@@ -89,7 +89,12 @@
 </select>
 <div id="model-result" aria-live="polite"></div>
 <div class="cite"><a href="https://huggingface.co/datasets/filbel/SurgAtlas/tree/e1c06ef9005b39c8a4e1b650cc8b3bdee0cba25b">SurgAtlas data</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/screening/models.md">Test methods</a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/screening/local.md">Local runs</a></div>
-</figure><p class="small" id="method"></p></div>
+</figure><p class="small" id="method"></p>
+<details id="scene-bounds"><summary>Consistency across all four answer orders</summary>
+<p>On 78 heart scene questions, Nemotron answered 37 correctly in every order with the question and 31 with choices alone. The archived counts leave between 6 and 37 questions where it passed with the question but failed at least once without it.</p>
+<p>Gemma’s range was 7–29. On 33 gynecology questions the ranges were 7–19 for Nemotron and 5–11 for Gemma. These bounds come from the totals. We cannot identify which answers changed from those totals. Neither model saw the video.</p>
+<div class="cite"><a href="https://huggingface.co/datasets/filbel/SurgAtlas/tree/e1c06ef9005b39c8a4e1b650cc8b3bdee0cba25b">SurgAtlas</a><a data-file="model-scores.csv">Archived scores</a><a data-file="local.md">Model releases</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/paired-view.md#archived-text-controls">Calculation</a></div>
+</details></div>
 </section>
 <section id="alarms">
 <div><h2>Error messages in FDA reports</h2>
