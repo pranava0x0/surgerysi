@@ -99,6 +99,11 @@ document.addEventListener('click',e=>{
   if(!item)return;
   if(item.dataset.topic) lesson(item.dataset.topic);
   if(item.hasAttribute('data-glossary')) dictionary();
+  if(item.matches('a[href="#main"]')){
+    e.preventDefault();
+    $('#main').focus();
+    return;
+  }
   if(item.matches('a[href^="#"]')){
     if(modal.open)modal.close();
     menu(false);
@@ -214,24 +219,40 @@ for (const button of all('.sp-switch button')) {
     if (path) history.replaceState(history.state, '', '#' + path);
   });
 }
+let lastPage=null, lastView=null, lastKey=null;
 function route(){
   const id=location.hash.slice(1);
+  if(id==='main'){
+    $('#main').focus();
+    return;
+  }
   const [view,key]=id.split('/');
   const atlas=['organizations','directory','models','funding'].includes(view);
   const panel=specialtyRoutes.get(id);
   const lab=view==='memory' || view==='glimpse';
   const target=(lab||view==='imaging')?$('#'+view):panel?panel.closest('.page'):view==='experiments'?$('#experiments'):atlas?$('#organizations'):id==='experiment'?$('#research'):all('.page').find(page=>page.id===id)||$('#overview');
+  const sameContext = target===lastPage && (
+    (view==='imaging' && lastView==='imaging' && key===lastKey) ||
+    (view==='organizations' && lastView==='organizations' && document.activeElement && document.activeElement.id==='org-pick')
+  );
+  lastPage=target; lastView=view; lastKey=key;
   all('.page').forEach(page=>page.hidden=page!==target);
   if(atlas) showAtlas(view,key);
   if(view==='experiments') showResults(key);
   all('nav a').forEach(a=>a.hash==='#'+(lab?'build':target.id)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  document.title=view==='glimpse'?'Frame selection · surgerysi':lab?'Tracking lab · surgerysi':target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
+  let title=view==='glimpse'?'Frame selection · surgerysi':lab?'Tracking lab · surgerysi':target.id==='overview'?'surgerysi':$('nav [aria-current]').textContent+' · surgerysi';
+  if(view==='organizations' && key && typeof atlasData!=='undefined' && atlasData.ids.includes(key)){
+    const o=orgs[atlasData.ids.indexOf(key)];
+    if(o) title=o[0].split(' (historical')[0]+' · Field guide · surgerysi';
+  }
+  document.title=title;
   if(panel){
     selectPanel(panel);
     panel.focus({preventScroll:true});
     panel.closest('.sp-switch').scrollIntoView({block:'start',behavior:'instant'});
     return;
   }
+  if(sameContext) return;
   const basics=id==='basics'||id==='experiment';
   const method = view==='models' && key;
   const section=method ? $(key==='catalog'?'#model-index':'#path-title') : basics?$('#'+id):$('#main');

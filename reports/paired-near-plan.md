@@ -1,0 +1,7 @@
+# Nearby glare under fixed camera offsets
+
+Local follow-up specified after [the first results](paired-bracket.json). The original glare spot sits far from the point. Challenge the same eight-pixel motion check at short separations. Freeze the [readers and cameras](../research/paired_bracket.py). Use only the A-early schedule with opposing scans. Use 64 fresh paths per geometry from 27600000 and 27610000, with offsets 1000–1004 reserved for tests. No model fitting or threshold adjustment.
+
+Use clean observations as matched controls. In the fifth image of B, locate the clean peak. Put a peak of 240 on its row, displaced horizontally by 4, 8 or 12 pixels toward the image center. Use the existing radius-one spot and match direction across distances. The replacement preserves the clock strips and all other frames. Its placement is a deliberate stress test. These separations are measured from the clean detected peak, without access to the continuous path.
+
+For each condition count how often the check removes B's fifth observation, and how often it removes another observation across either camera. Measure mean pooled and checked position errors over the seven fixed targets. Report their paired difference and the change in that difference relative to the same clean paths. Use 2,000 paired bootstrap draws of 64 trajectories per geometry with seed 976 and ordered draws 50 and 1,950 for descriptive 95% intervals. A removal of the fifth observation in the clean condition discards a real detection. Do not interpret any cutoff as a physical specification.

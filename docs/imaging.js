@@ -132,24 +132,204 @@
     at('source').href=heart?'https://pmc.ncbi.nlm.nih.gov/articles/PMC4644157/':'https://pmc.ncbi.nlm.nih.gov/articles/PMC9828486/'
     write('source',heart?'Probe registration study ↗':'Pelvic ultrasound study ↗')
   }
+  const psRoot = location.protocol==='file:'?'../':'https://github.com/pranava0x0/surgerysi/blob/main/'
+  document.querySelectorAll('[data-ps-path]').forEach(a=>{ a.href=psRoot+a.dataset.psPath })
+
+  // Declarative registry for all 26 paired imaging labs (lazy-loaded on route activation).
+  const PAIRED_LABS = [
+    {key:'paired', file:'paired.js', get:()=>typeof showPaired==='function'?showPaired:null, title:'Camera cover & clock fitting', cat:'Clock & timing', tags:['clock','cover','interpolation','PV1']},
+    {key:'signal', file:'paired-signal.js', get:()=>typeof showSignal==='function'?showSignal:null, title:'Clock jumps, glare & warp', cat:'Clock & timing', tags:['clock jump','glare','distortion','pulse']},
+    {key:'log', file:'paired-log.js', get:()=>typeof showExposure==='function'?showExposure:null, title:'Exposure logs & backward jumps', cat:'Clock & timing', tags:['log','clock jump','glare','pulse']},
+    {key:'beacon', file:'paired-beacon.js', get:()=>typeof showBeacon==='function'?showBeacon:null, title:'Periodic beacon & clock shifts', cat:'Clock & timing', tags:['beacon','clock','irregular']},
+    {key:'dual', file:'paired-dual.js', get:()=>typeof showDual==='function'?showDual:null, title:'Dual light cycles & shared drift', cat:'Clock & timing', tags:['dual','drift','fallback']},
+    {key:'anchor', file:'paired-anchor.js', get:()=>typeof showAnchor==='function'?showAnchor:null, title:'Asynchronous pulse calibration', cat:'Clock & timing', tags:['anchor','calibration','pulse']},
+    {key:'pulses', file:'paired-pulses.js', get:()=>typeof showPulses==='function'?showPulses:null, title:'Matching pulses across two clocks', cat:'Clock & timing', tags:['pulses','dropout','codes']},
+    {key:'onset', file:'paired-onset.js', get:()=>typeof showOnset==='function'?showOnset:null, title:'Switch time from two arrivals', cat:'Clock & timing', tags:['onset','arrival','delay']},
+    {key:'scan', file:'paired-scan.js', get:()=>typeof showScan==='function'?showScan:null, title:'Row timing & opposing scans', cat:'Rolling scan & glare', tags:['rolling scan','row','motion']},
+    {key:'bracket', file:'paired-bracket.js', get:()=>typeof showBracket==='function'?showBracket:null, title:'Staggered scans & nearby glare', cat:'Rolling scan & glare', tags:['staggered','glare','schedule']},
+    {key:'patch', file:'paired-patch.js', get:()=>typeof showPatch==='function'?showPatch:null, title:'Rolling exposure & clock drift', cat:'Rolling scan & glare', tags:['rolling','patch','drift']},
+    {key:'readout', file:'paired-readout.js', get:()=>typeof showReadout==='function'?showReadout:null, title:'Scan direction under glare', cat:'Rolling scan & glare', tags:['readout','glare','gap','reversal']},
+    {key:'reset', file:'paired-reset.js', get:()=>typeof showReset==='function'?showReset:null, title:'Clock reset during rolling scan', cat:'Rolling scan & glare', tags:['reset','rolling scan','row delay']},
+    {key:'strips', file:'paired-strips.js', get:()=>typeof showStrips==='function'?showStrips:null, title:'Clock jumps under glare strips', cat:'Rolling scan & glare', tags:['strips','glare','residuals']},
+    {key:'order', file:'paired-order.js', get:()=>typeof showOrder==='function'?showOrder:null, title:'Frame swaps & target identity', cat:'Identity & occlusion', tags:['swap','identity','order']},
+    {key:'recovery', file:'paired-recovery.js', get:()=>typeof showRecovery==='function'?showRecovery:null, title:'Tracking after hidden reversal', cat:'Identity & occlusion', tags:['reversal','recovery','identity']},
+    {key:'partial', file:'paired-partial.js', get:()=>typeof showPartial==='function'?showPartial:null, title:'Identity under partial cover', cat:'Identity & occlusion', tags:['partial','cover','glare']},
+    {key:'angle', file:'paired-angle.js', get:()=>typeof showAngle==='function'?showAngle:null, title:'Opposing views & late exposures', cat:'Identity & occlusion', tags:['angle','projection','stale']},
+    {key:'attribution', file:'paired-attribution.js', get:()=>typeof showAttribution==='function'?showAttribution:null, title:'Switch attribution to wrong mark', cat:'Identity & occlusion', tags:['attribution','brighter copy','switch']},
+    {key:'crossing', file:'paired-crossing.js', get:()=>typeof showCrossing==='function'?showCrossing:null, title:'Mark identity after hidden crossing', cat:'Identity & occlusion', tags:['crossing','tags','readout']},
+    {key:'reference', file:'paired-reference.js', get:()=>typeof showReference==='function'?showReference:null, title:'Second crossing vs inverted tag', cat:'Identity & occlusion', tags:['reference','inverted tag','crossing']},
+    {key:'arrival', file:'paired-arrival.js', get:()=>typeof showArrival==='function'?showArrival:null, title:'Tracking at frame delivery', cat:'Replay & deadlines', tags:['arrival','delay','forecast']},
+    {key:'feedback', file:'paired-feedback.js', get:()=>typeof showFeedback==='function'?showFeedback:null, title:'Tracking after a wrong choice', cat:'Replay & deadlines', tags:['feedback','reflection','history']},
+    {key:'deadline', file:'paired-deadline.js', get:()=>typeof showDeadline==='function'?showDeadline:null, title:'Ambiguous frame deadlines', cat:'Replay & deadlines', tags:['deadline','interpolation','frozen']},
+    {key:'gaps', file:'paired-gaps.js', get:()=>typeof showGaps==='function'?showGaps:null, title:'Reversed time gaps', cat:'Replay & deadlines', tags:['gaps','out-of-order','history']},
+    {key:'replay', file:'paired-replay.js', get:()=>typeof showReplay==='function'?showReplay:null, title:'Late trigger records & replay', cat:'Replay & deadlines', tags:['replay','late trigger','clock fault']}
+  ]
+  const LAB_MAP = new Map(PAIRED_LABS.map((lab,idx)=>[lab.key,{...lab,index:idx}]))
+  const pendingScripts = new Map()
+  window.SURGERYSI_LABS = PAIRED_LABS
+
+  function loadAndShow(lab, kind){
+    const fn = lab.get()
+    if(fn){ fn(kind); return }
+    if(pendingScripts.has(lab.file)){
+      pendingScripts.get(lab.file).push(()=> { const f=lab.get(); if(f) f(kind) })
+      return
+    }
+    const queue = [()=>{ const f=lab.get(); if(f) f(kind) }]
+    pendingScripts.set(lab.file, queue)
+    const script = document.createElement('script')
+    script.src = lab.file
+    script.onload = ()=>{
+      const callbacks = pendingScripts.get(lab.file) || []
+      pendingScripts.delete(lab.file)
+      callbacks.forEach(cb=>cb())
+    }
+    script.onerror = ()=>{
+      pendingScripts.delete(lab.file)
+      script.remove()
+      const panel = at(lab.key)
+      const status = panel && panel.querySelector('[role="status"]')
+      if(status) status.textContent = 'Could not load '+lab.file+'. Reload to retry.'
+    }
+    document.head.appendChild(script)
+  }
+
+  // Build unified Imaging Lab Explorer + Prev/Next navigation bar inside #im-experiments.
+  let explorerBuilt = false, activeCat = 'All', activeQuery = ''
+  function ensureExplorer(){
+    if(explorerBuilt) return
+    explorerBuilt = true
+    const host = at('experiments')
+    const box = document.createElement('div')
+    box.id = 'im-explorer'
+    box.innerHTML = `<div class="im-pager" aria-label="Paired lab navigation">
+      <a id="im-prev-lab" class="im-step" href="#imaging/paired">← Prev</a>
+      <span id="im-lab-pos" class="im-pos"></span>
+      <a id="im-next-lab" class="im-step" href="#imaging/signal">Next →</a>
+      <button type="button" id="im-all-toggle" aria-expanded="false" aria-controls="im-catalog">All 26 labs ▾</button>
+    </div>
+    <div id="im-catalog" hidden>
+      <div class="im-cat-bar">
+        <input id="im-lab-search" type="search" aria-label="Filter 26 paired labs" placeholder="Filter 26 labs (e.g. glare, clock jump, crossing)…">
+        <div class="im-cats" role="group" aria-label="Lab category">
+          <button type="button" data-cat="All" aria-pressed="true">All (26)</button>
+          <button type="button" data-cat="Clock & timing" aria-pressed="false">Clock &amp; timing</button>
+          <button type="button" data-cat="Rolling scan & glare" aria-pressed="false">Rolling scan</button>
+          <button type="button" data-cat="Identity & occlusion" aria-pressed="false">Identity</button>
+          <button type="button" data-cat="Replay & deadlines" aria-pressed="false">Replay</button>
+        </div>
+      </div>
+      <div id="im-lab-list" class="im-lab-list"></div>
+    </div>`
+    host.appendChild(box)
+    const toggle = at('all-toggle'), catalog = at('catalog'), search = at('lab-search')
+    toggle.onclick = ()=>{
+      const open = catalog.hidden
+      catalog.hidden = !open
+      toggle.setAttribute('aria-expanded', String(open))
+      toggle.textContent = open ? 'Hide labs ▴' : 'All 26 labs ▾'
+      if(open){ renderCatalog(); search.focus({preventScroll:true}) }
+    }
+    search.oninput = ()=>{ activeQuery = search.value.trim().toLowerCase(); renderCatalog() }
+    box.querySelectorAll('.im-cats button').forEach(btn=>{
+      btn.onclick = ()=>{
+        activeCat = btn.dataset.cat
+        box.querySelectorAll('.im-cats button').forEach(b=>b.setAttribute('aria-pressed', String(b===btn)))
+        renderCatalog()
+      }
+    })
+  }
+
+  function renderCatalog(){
+    const list = at('lab-list')
+    if(!list) return
+    const [,currentKey] = location.hash.slice(1).split('/')
+    const suffix = location.hash.endsWith('/ports') ? '/ports' : ''
+    const matches = PAIRED_LABS.filter(lab=>{
+      if(activeCat !== 'All' && lab.cat !== activeCat) return false
+      if(!activeQuery) return true
+      return (lab.title+' '+lab.key+' '+lab.cat+' '+lab.tags.join(' ')).toLowerCase().includes(activeQuery)
+    })
+    list.innerHTML = matches.length ? matches.map(lab=>{
+      const current = lab.key === currentKey ? ' aria-current="page"' : ''
+      return `<a href="#imaging/${lab.key}${suffix}"${current}><strong>${lab.title}</strong><span>${lab.cat}</span></a>`
+    }).join('') : '<p class="im-empty">No labs match that filter.</p>'
+  }
+
+  function updateExplorer(key, ports){
+    ensureExplorer()
+    const entry = LAB_MAP.get(key)
+    if(!entry) return
+    const suffix = ports ? '/ports' : ''
+    const prev = PAIRED_LABS[(entry.index - 1 + PAIRED_LABS.length) % PAIRED_LABS.length]
+    const next = PAIRED_LABS[(entry.index + 1) % PAIRED_LABS.length]
+    const prevEl = at('prev-lab'), nextEl = at('next-lab'), posEl = at('lab-pos')
+    prevEl.href = '#imaging/' + prev.key + suffix
+    prevEl.title = prev.title
+    nextEl.href = '#imaging/' + next.key + suffix
+    nextEl.title = next.title
+    posEl.textContent = `${entry.index + 1} / ${PAIRED_LABS.length} · ${entry.cat}`
+    if(!at('catalog').hidden) renderCatalog()
+  }
+
+  // Keyboard shortcuts [ and ] to step through the 26 paired imaging labs.
+  document.addEventListener('keydown', e=>{
+    if(e.metaKey || e.ctrlKey || e.altKey) return
+    const tag = e.target && e.target.tagName
+    if(tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return
+    const [page, key] = location.hash.slice(1).split('/')
+    if(page !== 'imaging' || !LAB_MAP.has(key)) return
+    if(e.key === '[' || e.key === ']'){
+      const entry = LAB_MAP.get(key)
+      const delta = e.key === ']' ? 1 : -1
+      const target = PAIRED_LABS[(entry.index + delta + PAIRED_LABS.length) % PAIRED_LABS.length]
+      location.hash = '#imaging/' + target.key + (location.hash.endsWith('/ports') ? '/ports' : '')
+    }
+  })
+
   function route(){
     const [page,key]=location.hash.slice(1).split('/')
     if(page!=='imaging')return
     const special=key==='heart'||key==='pelvis'
-    at('paired').hidden=key!=='paired'
-    if(key==='paired')showPaired(location.hash.endsWith('/ports')?'ports':'ring')
+    const paired=LAB_MAP.has(key)
+    const ports=location.hash.endsWith('/ports')
+    at('experiments').hidden=!paired
+    for(const [link,view] of [['original-link','paired'],['signal-link','signal'],['log-link','log'],['order-link','order']]){
+      at(link).href='#imaging/'+view+(ports?'/ports':'')
+      if(key===view)at(link).setAttribute('aria-current','page')
+      else if(view==='log'&&['scan','bracket','arrival','feedback','deadline','gaps','replay','beacon','patch','readout','dual','anchor','pulses','reset','strips','onset','attribution','crossing','reference'].includes(key))at(link).setAttribute('aria-current','location')
+      else if(view==='order'&&['recovery','partial','angle'].includes(key))at(link).setAttribute('aria-current','location')
+      else at(link).removeAttribute('aria-current')
+    }
+    for(const lab of PAIRED_LABS){
+      const link = at(lab.key+'-link')
+      if(link) link.href = '#imaging/'+lab.key+(ports?'/ports':'')
+      const panel = at(lab.key)
+      if(panel) panel.hidden = key !== lab.key
+      if(key === lab.key) loadAndShow(lab, ports ? 'ports' : 'ring')
+    }
+    if(paired) updateExplorer(key, ports)
     at('special').hidden=!special
     at('match').hidden=key!=='match'
     at('rings').hidden=key!=='rings'
     at('inside').hidden=key!=='inside'
-    at('time').hidden=special||key==='paired'||key==='depth'||key==='match'||key==='inside'||key==='rings'
+    at('time').hidden=special||paired||key==='depth'||key==='match'||key==='inside'||key==='rings'
     at('depth').hidden=key!=='depth'
+    const timeActive = !at('time').hidden
     document.querySelectorAll('.im-tabs a').forEach(a=>{
-      if (a.hash===location.hash || (key==='paired' && a.hash==='#imaging/paired'))a.setAttribute('aria-current','page')
+      if (a.hash===location.hash || (paired && a.hash==='#imaging/paired') || (timeActive && a.hash==='#imaging')) a.setAttribute('aria-current','page')
       else a.removeAttribute('aria-current')
     })
+    if(paired){
+      document.title = LAB_MAP.get(key).title + ' · Imaging · surgerysi'
+    }else if(special){
+      document.title = (key==='heart'?'Heart motion':'Pelvic planes') + ' · Imaging · surgerysi'
+    }else if(key && !timeActive){
+      const labels = {depth:'Depth',match:'Match',inside:'Inside',rings:'Rings'}
+      if(labels[key]) document.title = labels[key] + ' · Imaging · surgerysi'
+    }
     if(special)specialty(key==='heart')
-    else if(!at('time').hidden)timing()
+    else if(timeActive)timing()
   }
   at('buttons').onclick=e=>{
     if(e.target.tagName==='BUTTON'){at('lag').value=e.target.textContent;timing()}

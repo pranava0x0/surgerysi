@@ -1,0 +1,1551 @@
+{
+  "plan_sha256": "8df2e189a576ab5499207e4744f3c2c5926da7535d66dd771642878d9b45cfdf",
+  "model_sha256": "80b22e8afbd77f90e6da0348e464d29fc575a1fe7bcd23cc12e4bc52327be0af",
+  "n": 96,
+  "results": {
+    "ring": {
+      "A/immediate": {
+        "changed": 96,
+        "flagged": 96,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 447,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 476,
+            "gained": 31,
+            "lost": 2
+          },
+          "retime": {
+            "hits": 476,
+            "gained": 31,
+            "lost": 2
+          },
+          "replay": {
+            "hits": 476,
+            "gained": 31,
+            "lost": 2
+          },
+          "clean": {
+            "hits": 476,
+            "gained": 31,
+            "lost": 2
+          }
+        }
+      },
+      "A/delayed": {
+        "changed": 96,
+        "flagged": 96,
+        "exact": 384,
+        "revisions": 4,
+        "counts": {
+          "raw": {
+            "hits": 447,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 474,
+            "gained": 28,
+            "lost": 1
+          },
+          "retime": {
+            "hits": 476,
+            "gained": 29,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 476,
+            "gained": 29,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 476,
+            "gained": 31,
+            "lost": 2
+          }
+        }
+      },
+      "A/sparse": {
+        "changed": 96,
+        "flagged": 94,
+        "exact": 359,
+        "revisions": 4,
+        "counts": {
+          "raw": {
+            "hits": 447,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 473,
+            "gained": 27,
+            "lost": 1
+          },
+          "retime": {
+            "hits": 474,
+            "gained": 27,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 474,
+            "gained": 27,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 476,
+            "gained": 31,
+            "lost": 2
+          }
+        },
+        "effects": {
+          "forward-raw": [
+            5.41666667,
+            3.54166667,
+            7.5
+          ],
+          "retime-forward": [
+            0.20833333,
+            0.0,
+            0.625
+          ],
+          "replay-retime": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "replay-raw": [
+            5.625,
+            3.75,
+            7.70833333
+          ]
+        }
+      },
+      "A/stable": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/stamp": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/common": {
+        "changed": 96,
+        "flagged": 0,
+        "exact": 93,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 447,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 447,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 447,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 447,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 476,
+            "gained": 31,
+            "lost": 2
+          }
+        }
+      },
+      "A/trigger": {
+        "changed": 0,
+        "flagged": 94,
+        "exact": 214,
+        "revisions": 2,
+        "counts": {
+          "raw": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 465,
+            "gained": 1,
+            "lost": 12
+          },
+          "retime": {
+            "hits": 463,
+            "gained": 1,
+            "lost": 14
+          },
+          "replay": {
+            "hits": 463,
+            "gained": 1,
+            "lost": 14
+          },
+          "clean": {
+            "hits": 476,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/brief": {
+        "changed": 96,
+        "flagged": 75,
+        "exact": 290,
+        "revisions": 6,
+        "counts": {
+          "raw": {
+            "hits": 474,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 468,
+            "gained": 0,
+            "lost": 6
+          },
+          "retime": {
+            "hits": 471,
+            "gained": 1,
+            "lost": 4
+          },
+          "replay": {
+            "hits": 471,
+            "gained": 1,
+            "lost": 4
+          },
+          "clean": {
+            "hits": 476,
+            "gained": 4,
+            "lost": 2
+          }
+        }
+      },
+      "A/warp": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 464,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 464,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 464,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 464,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 464,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/warped_step": {
+        "changed": 96,
+        "flagged": 94,
+        "exact": 359,
+        "revisions": 8,
+        "counts": {
+          "raw": {
+            "hits": 421,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 456,
+            "gained": 37,
+            "lost": 2
+          },
+          "retime": {
+            "hits": 456,
+            "gained": 38,
+            "lost": 3
+          },
+          "replay": {
+            "hits": 456,
+            "gained": 38,
+            "lost": 3
+          },
+          "clean": {
+            "hits": 464,
+            "gained": 46,
+            "lost": 3
+          }
+        }
+      },
+      "A/clear": {
+        "changed": 96,
+        "flagged": 94,
+        "exact": 359,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/immediate": {
+        "changed": 96,
+        "flagged": 96,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 465,
+            "gained": 31,
+            "lost": 2
+          },
+          "retime": {
+            "hits": 465,
+            "gained": 31,
+            "lost": 2
+          },
+          "replay": {
+            "hits": 465,
+            "gained": 31,
+            "lost": 2
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 31,
+            "lost": 2
+          }
+        }
+      },
+      "B/delayed": {
+        "changed": 96,
+        "flagged": 96,
+        "exact": 384,
+        "revisions": 3,
+        "counts": {
+          "raw": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 461,
+            "gained": 26,
+            "lost": 1
+          },
+          "retime": {
+            "hits": 462,
+            "gained": 28,
+            "lost": 2
+          },
+          "replay": {
+            "hits": 462,
+            "gained": 28,
+            "lost": 2
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 31,
+            "lost": 2
+          }
+        }
+      },
+      "B/sparse": {
+        "changed": 96,
+        "flagged": 94,
+        "exact": 359,
+        "revisions": 4,
+        "counts": {
+          "raw": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 458,
+            "gained": 23,
+            "lost": 1
+          },
+          "retime": {
+            "hits": 460,
+            "gained": 25,
+            "lost": 1
+          },
+          "replay": {
+            "hits": 460,
+            "gained": 25,
+            "lost": 1
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 31,
+            "lost": 2
+          }
+        },
+        "effects": {
+          "forward-raw": [
+            4.58333333,
+            2.91666667,
+            6.66666667
+          ],
+          "retime-forward": [
+            0.41666667,
+            0.0,
+            1.04166667
+          ],
+          "replay-retime": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "replay-raw": [
+            5.0,
+            3.125,
+            7.08333333
+          ]
+        }
+      },
+      "B/stable": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/stamp": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/common": {
+        "changed": 96,
+        "flagged": 0,
+        "exact": 93,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 31,
+            "lost": 2
+          }
+        }
+      },
+      "B/trigger": {
+        "changed": 0,
+        "flagged": 94,
+        "exact": 214,
+        "revisions": 5,
+        "counts": {
+          "raw": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 452,
+            "gained": 4,
+            "lost": 17
+          },
+          "retime": {
+            "hits": 448,
+            "gained": 4,
+            "lost": 21
+          },
+          "replay": {
+            "hits": 448,
+            "gained": 4,
+            "lost": 21
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/brief": {
+        "changed": 96,
+        "flagged": 75,
+        "exact": 290,
+        "revisions": 7,
+        "counts": {
+          "raw": {
+            "hits": 461,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 457,
+            "gained": 3,
+            "lost": 7
+          },
+          "retime": {
+            "hits": 461,
+            "gained": 4,
+            "lost": 4
+          },
+          "replay": {
+            "hits": 459,
+            "gained": 2,
+            "lost": 4
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 5,
+            "lost": 1
+          }
+        }
+      },
+      "B/warp": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/warped_step": {
+        "changed": 96,
+        "flagged": 94,
+        "exact": 359,
+        "revisions": 14,
+        "counts": {
+          "raw": {
+            "hits": 421,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 447,
+            "gained": 29,
+            "lost": 3
+          },
+          "retime": {
+            "hits": 449,
+            "gained": 32,
+            "lost": 4
+          },
+          "replay": {
+            "hits": 450,
+            "gained": 32,
+            "lost": 3
+          },
+          "clean": {
+            "hits": 465,
+            "gained": 47,
+            "lost": 3
+          }
+        }
+      },
+      "B/clear": {
+        "changed": 96,
+        "flagged": 94,
+        "exact": 359,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      }
+    },
+    "ports": {
+      "A/immediate": {
+        "changed": 96,
+        "flagged": 96,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 462,
+            "gained": 30,
+            "lost": 4
+          },
+          "retime": {
+            "hits": 462,
+            "gained": 30,
+            "lost": 4
+          },
+          "replay": {
+            "hits": 462,
+            "gained": 30,
+            "lost": 4
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 30,
+            "lost": 4
+          }
+        }
+      },
+      "A/delayed": {
+        "changed": 96,
+        "flagged": 96,
+        "exact": 384,
+        "revisions": 8,
+        "counts": {
+          "raw": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 455,
+            "gained": 22,
+            "lost": 3
+          },
+          "retime": {
+            "hits": 456,
+            "gained": 23,
+            "lost": 3
+          },
+          "replay": {
+            "hits": 456,
+            "gained": 23,
+            "lost": 3
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 30,
+            "lost": 4
+          }
+        }
+      },
+      "A/sparse": {
+        "changed": 96,
+        "flagged": 91,
+        "exact": 351,
+        "revisions": 8,
+        "counts": {
+          "raw": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 451,
+            "gained": 17,
+            "lost": 2
+          },
+          "retime": {
+            "hits": 453,
+            "gained": 19,
+            "lost": 2
+          },
+          "replay": {
+            "hits": 452,
+            "gained": 19,
+            "lost": 3
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 30,
+            "lost": 4
+          }
+        },
+        "effects": {
+          "forward-raw": [
+            3.125,
+            1.45833333,
+            5.0
+          ],
+          "retime-forward": [
+            0.41666667,
+            0.0,
+            1.04166667
+          ],
+          "replay-retime": [
+            -0.20833333,
+            -0.625,
+            0.0
+          ],
+          "replay-raw": [
+            3.33333333,
+            1.45833333,
+            5.20833333
+          ]
+        }
+      },
+      "A/stable": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/stamp": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/common": {
+        "changed": 96,
+        "flagged": 0,
+        "exact": 103,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 436,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 30,
+            "lost": 4
+          }
+        }
+      },
+      "A/trigger": {
+        "changed": 0,
+        "flagged": 91,
+        "exact": 232,
+        "revisions": 5,
+        "counts": {
+          "raw": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 445,
+            "gained": 2,
+            "lost": 19
+          },
+          "retime": {
+            "hits": 442,
+            "gained": 3,
+            "lost": 23
+          },
+          "replay": {
+            "hits": 444,
+            "gained": 4,
+            "lost": 22
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/brief": {
+        "changed": 96,
+        "flagged": 70,
+        "exact": 293,
+        "revisions": 11,
+        "counts": {
+          "raw": {
+            "hits": 455,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 449,
+            "gained": 2,
+            "lost": 8
+          },
+          "retime": {
+            "hits": 450,
+            "gained": 1,
+            "lost": 6
+          },
+          "replay": {
+            "hits": 450,
+            "gained": 1,
+            "lost": 6
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 8,
+            "lost": 1
+          }
+        }
+      },
+      "A/warp": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 443,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 443,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 443,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 443,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 443,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/warped_step": {
+        "changed": 96,
+        "flagged": 91,
+        "exact": 351,
+        "revisions": 10,
+        "counts": {
+          "raw": {
+            "hits": 412,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 433,
+            "gained": 23,
+            "lost": 2
+          },
+          "retime": {
+            "hits": 435,
+            "gained": 25,
+            "lost": 2
+          },
+          "replay": {
+            "hits": 434,
+            "gained": 24,
+            "lost": 2
+          },
+          "clean": {
+            "hits": 443,
+            "gained": 35,
+            "lost": 4
+          }
+        }
+      },
+      "A/clear": {
+        "changed": 96,
+        "flagged": 91,
+        "exact": 351,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/immediate": {
+        "changed": 96,
+        "flagged": 96,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 462,
+            "gained": 34,
+            "lost": 6
+          },
+          "retime": {
+            "hits": 462,
+            "gained": 34,
+            "lost": 6
+          },
+          "replay": {
+            "hits": 462,
+            "gained": 34,
+            "lost": 6
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 34,
+            "lost": 6
+          }
+        }
+      },
+      "B/delayed": {
+        "changed": 96,
+        "flagged": 96,
+        "exact": 384,
+        "revisions": 5,
+        "counts": {
+          "raw": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 458,
+            "gained": 29,
+            "lost": 5
+          },
+          "retime": {
+            "hits": 460,
+            "gained": 31,
+            "lost": 5
+          },
+          "replay": {
+            "hits": 461,
+            "gained": 31,
+            "lost": 4
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 34,
+            "lost": 6
+          }
+        }
+      },
+      "B/sparse": {
+        "changed": 96,
+        "flagged": 91,
+        "exact": 351,
+        "revisions": 6,
+        "counts": {
+          "raw": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 455,
+            "gained": 26,
+            "lost": 5
+          },
+          "retime": {
+            "hits": 456,
+            "gained": 27,
+            "lost": 5
+          },
+          "replay": {
+            "hits": 457,
+            "gained": 27,
+            "lost": 4
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 34,
+            "lost": 6
+          }
+        },
+        "effects": {
+          "forward-raw": [
+            4.375,
+            2.08333333,
+            6.66666667
+          ],
+          "retime-forward": [
+            0.20833333,
+            0.0,
+            0.625
+          ],
+          "replay-retime": [
+            0.20833333,
+            0.0,
+            0.625
+          ],
+          "replay-raw": [
+            4.79166667,
+            2.5,
+            7.08333333
+          ]
+        }
+      },
+      "B/stable": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/stamp": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/common": {
+        "changed": 96,
+        "flagged": 0,
+        "exact": 103,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 34,
+            "lost": 6
+          }
+        }
+      },
+      "B/trigger": {
+        "changed": 0,
+        "flagged": 91,
+        "exact": 232,
+        "revisions": 5,
+        "counts": {
+          "raw": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 447,
+            "gained": 2,
+            "lost": 17
+          },
+          "retime": {
+            "hits": 444,
+            "gained": 3,
+            "lost": 21
+          },
+          "replay": {
+            "hits": 445,
+            "gained": 3,
+            "lost": 20
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/brief": {
+        "changed": 96,
+        "flagged": 70,
+        "exact": 293,
+        "revisions": 7,
+        "counts": {
+          "raw": {
+            "hits": 458,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 451,
+            "gained": 1,
+            "lost": 8
+          },
+          "retime": {
+            "hits": 453,
+            "gained": 1,
+            "lost": 6
+          },
+          "replay": {
+            "hits": 454,
+            "gained": 2,
+            "lost": 6
+          },
+          "clean": {
+            "hits": 462,
+            "gained": 6,
+            "lost": 2
+          }
+        }
+      },
+      "B/warp": {
+        "changed": 0,
+        "flagged": 0,
+        "exact": 480,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 434,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/warped_step": {
+        "changed": 96,
+        "flagged": 91,
+        "exact": 351,
+        "revisions": 9,
+        "counts": {
+          "raw": {
+            "hits": 403,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 429,
+            "gained": 35,
+            "lost": 9
+          },
+          "retime": {
+            "hits": 428,
+            "gained": 36,
+            "lost": 11
+          },
+          "replay": {
+            "hits": 429,
+            "gained": 36,
+            "lost": 10
+          },
+          "clean": {
+            "hits": 434,
+            "gained": 45,
+            "lost": 14
+          }
+        }
+      },
+      "B/clear": {
+        "changed": 96,
+        "flagged": 91,
+        "exact": 351,
+        "revisions": 0,
+        "counts": {
+          "raw": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "forward": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "retime": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "replay": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "clean": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      }
+    }
+  }
+}

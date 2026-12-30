@@ -1,0 +1,2043 @@
+{
+  "plan_sha256": "1c83f93c1dfc05130627e8e6597cd34d705175db957ee8536a0b94f650d7627c",
+  "tests": {
+    "ring": {
+      "normal/-2/clean": {
+        "correct": 77,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 3.42300146,
+          "pulse": 1.17168526,
+          "median": 1.19622737,
+          "local": 1.23553108,
+          "known": 1.07834266
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 472,
+          "pulse": 53,
+          "median": 57,
+          "local": 63,
+          "known": 45
+        },
+        "accepted": 624,
+        "selected_misses": {
+          "pulse": 39,
+          "local": 50
+        }
+      },
+      "normal/0/clean": {
+        "correct": 80,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 1.01060616,
+          "pulse": 1.01060616,
+          "median": 1.03486787,
+          "local": 1.07834266,
+          "known": 1.07834266
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 35,
+          "pulse": 35,
+          "median": 39,
+          "local": 45,
+          "known": 45
+        },
+        "accepted": 624,
+        "selected_misses": {
+          "pulse": 35,
+          "local": 45
+        }
+      },
+      "normal/2/clean": {
+        "correct": 76,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 3.20589121,
+          "pulse": 1.21757846,
+          "median": 1.24184016,
+          "local": 1.28127012,
+          "known": 1.07834266
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 434,
+          "pulse": 57,
+          "median": 61,
+          "local": 69,
+          "known": 45
+        },
+        "accepted": 624,
+        "selected_misses": {
+          "pulse": 47,
+          "local": 58
+        }
+      },
+      "delayed/-2/clean": {
+        "correct": 0,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 3.42300146,
+          "pulse": 3.47118056,
+          "median": 3.48811275,
+          "local": 3.51165531,
+          "known": 1.07834266
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 472,
+          "pulse": 473,
+          "median": 478,
+          "local": 479,
+          "known": 45
+        },
+        "accepted": 632,
+        "selected_misses": {
+          "pulse": 467,
+          "local": 473
+        }
+      },
+      "delayed/0/clean": {
+        "correct": 1,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 1.01060616,
+          "pulse": 3.37348412,
+          "median": 3.39199862,
+          "local": 3.41401796,
+          "known": 1.07834266
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 35,
+          "pulse": 462,
+          "median": 467,
+          "local": 467,
+          "known": 45
+        },
+        "accepted": 632,
+        "selected_misses": {
+          "pulse": 462,
+          "local": 467
+        }
+      },
+      "delayed/2/clean": {
+        "correct": 22,
+        "ties": 17,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 3.20589121,
+          "pulse": 3.03359472,
+          "median": 3.05002571,
+          "local": 3.07673134,
+          "known": 1.07834266
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 434,
+          "pulse": 349,
+          "median": 355,
+          "local": 362,
+          "known": 45
+        },
+        "accepted": 504,
+        "selected_misses": {
+          "pulse": 250,
+          "local": 261
+        }
+      },
+      "partial/-2/clean": {
+        "correct": 61,
+        "ties": 11,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 3.42300146,
+          "pulse": 1.86681719,
+          "median": 1.8923951,
+          "local": 1.93105271,
+          "known": 1.07834266
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 472,
+          "pulse": 146,
+          "median": 150,
+          "local": 159,
+          "known": 45
+        },
+        "accepted": 552,
+        "selected_misses": {
+          "pulse": 78,
+          "local": 90
+        }
+      },
+      "partial/0/clean": {
+        "correct": 74,
+        "ties": 9,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 1.01060616,
+          "pulse": 1.13807353,
+          "median": 1.16233524,
+          "local": 1.19674605,
+          "known": 1.07834266
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 35,
+          "pulse": 59,
+          "median": 63,
+          "local": 71,
+          "known": 45
+        },
+        "accepted": 568,
+        "selected_misses": {
+          "pulse": 58,
+          "local": 71
+        }
+      },
+      "partial/2/clean": {
+        "correct": 62,
+        "ties": 10,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 3.20589121,
+          "pulse": 1.55662865,
+          "median": 1.57850646,
+          "local": 1.62051979,
+          "known": 1.07834266
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 434,
+          "pulse": 126,
+          "median": 130,
+          "local": 139,
+          "known": 45
+        },
+        "accepted": 560,
+        "selected_misses": {
+          "pulse": 75,
+          "local": 87
+        }
+      },
+      "normal/-2/glare": {
+        "correct": 77,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 10.29754166,
+          "pulse": 9.33543515,
+          "median": 9.34533643,
+          "local": 9.37410621,
+          "known": 9.27743061
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 584,
+          "pulse": 417,
+          "median": 417,
+          "local": 417,
+          "known": 409
+        },
+        "accepted": 225,
+        "selected_misses": {
+          "pulse": 11,
+          "local": 12
+        }
+      },
+      "normal/0/glare": {
+        "correct": 80,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 9.23913189,
+          "pulse": 9.23913189,
+          "median": 9.24875277,
+          "local": 9.27743061,
+          "known": 9.27743061
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 409,
+          "pulse": 409,
+          "median": 409,
+          "local": 409,
+          "known": 409
+        },
+        "accepted": 223,
+        "selected_misses": {
+          "pulse": 8,
+          "local": 8
+        }
+      },
+      "normal/2/glare": {
+        "correct": 76,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 8.3819744,
+          "pulse": 9.2277677,
+          "median": 9.23738858,
+          "local": 9.26937453,
+          "known": 9.27743061
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 527,
+          "pulse": 419,
+          "median": 419,
+          "local": 420,
+          "known": 409
+        },
+        "accepted": 229,
+        "selected_misses": {
+          "pulse": 18,
+          "local": 19
+        }
+      },
+      "delayed/-2/glare": {
+        "correct": 0,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 10.29754166,
+          "pulse": 10.30400741,
+          "median": 10.31705062,
+          "local": 10.3279212,
+          "known": 9.27743061
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 584,
+          "pulse": 584,
+          "median": 585,
+          "local": 586,
+          "known": 409
+        },
+        "accepted": 225,
+        "selected_misses": {
+          "pulse": 173,
+          "local": 175
+        }
+      },
+      "delayed/0/glare": {
+        "correct": 1,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 9.23913189,
+          "pulse": 10.22760603,
+          "median": 10.24101382,
+          "local": 10.25537578,
+          "known": 9.27743061
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 409,
+          "pulse": 576,
+          "median": 577,
+          "local": 579,
+          "known": 409
+        },
+        "accepted": 226,
+        "selected_misses": {
+          "pulse": 167,
+          "local": 170
+        }
+      },
+      "delayed/2/glare": {
+        "correct": 22,
+        "ties": 17,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 8.3819744,
+          "pulse": 8.34547316,
+          "median": 8.36286899,
+          "local": 8.38414548,
+          "known": 9.27743061
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 527,
+          "pulse": 499,
+          "median": 501,
+          "local": 506,
+          "known": 409
+        },
+        "accepted": 266,
+        "selected_misses": {
+          "pulse": 144,
+          "local": 151
+        }
+      },
+      "partial/-2/glare": {
+        "correct": 61,
+        "ties": 11,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 10.29754166,
+          "pulse": 9.62414868,
+          "median": 9.63591082,
+          "local": 9.66251176,
+          "known": 9.27743061
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 584,
+          "pulse": 456,
+          "median": 457,
+          "local": 458,
+          "known": 409
+        },
+        "accepted": 190,
+        "selected_misses": {
+          "pulse": 18,
+          "local": 20
+        }
+      },
+      "partial/0/glare": {
+        "correct": 74,
+        "ties": 9,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 9.23913189,
+          "pulse": 9.21535179,
+          "median": 9.22497267,
+          "local": 9.24734773,
+          "known": 9.27743061
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 409,
+          "pulse": 415,
+          "median": 415,
+          "local": 416,
+          "known": 409
+        },
+        "accepted": 203,
+        "selected_misses": {
+          "pulse": 17,
+          "local": 18
+        }
+      },
+      "partial/2/glare": {
+        "correct": 62,
+        "ties": 10,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 8.3819744,
+          "pulse": 8.90666923,
+          "median": 8.91744261,
+          "local": 8.95676216,
+          "known": 9.27743061
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 527,
+          "pulse": 430,
+          "median": 430,
+          "local": 432,
+          "known": 409
+        },
+        "accepted": 224,
+        "selected_misses": {
+          "pulse": 37,
+          "local": 38
+        }
+      },
+      "normal/-2/bend": {
+        "correct": 77,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 4.40471577,
+          "pulse": 3.37759045,
+          "median": 3.72055697,
+          "local": 1.32772099,
+          "known": 1.17130741
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 575,
+          "pulse": 513,
+          "median": 508,
+          "local": 79,
+          "known": 63
+        },
+        "accepted": 624,
+        "selected_misses": {
+          "pulse": 498,
+          "local": 66
+        }
+      },
+      "normal/0/bend": {
+        "correct": 80,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 3.2887007,
+          "pulse": 3.2887007,
+          "median": 3.63415538,
+          "local": 1.17130741,
+          "known": 1.17130741
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 512,
+          "pulse": 512,
+          "median": 508,
+          "local": 63,
+          "known": 63
+        },
+        "accepted": 624,
+        "selected_misses": {
+          "pulse": 500,
+          "local": 63
+        }
+      },
+      "normal/2/bend": {
+        "correct": 76,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 4.75417672,
+          "pulse": 3.47117617,
+          "median": 3.81190145,
+          "local": 1.36926553,
+          "known": 1.17130741
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 579,
+          "pulse": 519,
+          "median": 511,
+          "local": 87,
+          "known": 63
+        },
+        "accepted": 624,
+        "selected_misses": {
+          "pulse": 503,
+          "local": 76
+        }
+      },
+      "delayed/-2/bend": {
+        "correct": 0,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 4.40471577,
+          "pulse": 4.43864499,
+          "median": 4.66979133,
+          "local": 3.47346846,
+          "known": 1.17130741
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 575,
+          "pulse": 575,
+          "median": 575,
+          "local": 473,
+          "known": 63
+        },
+        "accepted": 632,
+        "selected_misses": {
+          "pulse": 568,
+          "local": 467
+        }
+      },
+      "delayed/0/bend": {
+        "correct": 1,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 3.2887007,
+          "pulse": 4.40755223,
+          "median": 4.63862141,
+          "local": 3.37562839,
+          "known": 1.17130741
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 512,
+          "pulse": 575,
+          "median": 575,
+          "local": 465,
+          "known": 63
+        },
+        "accepted": 632,
+        "selected_misses": {
+          "pulse": 567,
+          "local": 463
+        }
+      },
+      "delayed/2/bend": {
+        "correct": 22,
+        "ties": 17,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 4.75417672,
+          "pulse": 4.83351259,
+          "median": 5.20233307,
+          "local": 3.18096641,
+          "known": 1.17130741
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 579,
+          "pulse": 570,
+          "median": 580,
+          "local": 358,
+          "known": 63
+        },
+        "accepted": 504,
+        "selected_misses": {
+          "pulse": 448,
+          "local": 264
+        }
+      },
+      "partial/-2/bend": {
+        "correct": 61,
+        "ties": 11,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 4.40471577,
+          "pulse": 3.74765433,
+          "median": 4.0273574,
+          "local": 1.97221503,
+          "known": 1.17130741
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 575,
+          "pulse": 523,
+          "median": 513,
+          "local": 164,
+          "known": 63
+        },
+        "accepted": 552,
+        "selected_misses": {
+          "pulse": 441,
+          "local": 100
+        }
+      },
+      "partial/0/bend": {
+        "correct": 74,
+        "ties": 9,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 3.2887007,
+          "pulse": 3.35067181,
+          "median": 3.68115082,
+          "local": 1.28073203,
+          "known": 1.17130741
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 512,
+          "pulse": 515,
+          "median": 512,
+          "local": 88,
+          "known": 63
+        },
+        "accepted": 568,
+        "selected_misses": {
+          "pulse": 459,
+          "local": 83
+        }
+      },
+      "partial/2/bend": {
+        "correct": 62,
+        "ties": 10,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 4.75417672,
+          "pulse": 3.70355015,
+          "median": 4.05309162,
+          "local": 1.7158184,
+          "known": 1.17130741
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 579,
+          "pulse": 533,
+          "median": 528,
+          "local": 151,
+          "known": 63
+        },
+        "accepted": 560,
+        "selected_misses": {
+          "pulse": 459,
+          "local": 101
+        }
+      },
+      "normal/-2/both": {
+        "correct": 77,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 10.76620454,
+          "pulse": 10.24955093,
+          "median": 10.40192867,
+          "local": 9.34753236,
+          "known": 9.26521493
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 612,
+          "pulse": 584,
+          "median": 575,
+          "local": 428,
+          "known": 421
+        },
+        "accepted": 225,
+        "selected_misses": {
+          "pulse": 176,
+          "local": 22
+        }
+      },
+      "normal/0/both": {
+        "correct": 80,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 10.14073324,
+          "pulse": 10.14073324,
+          "median": 10.29558329,
+          "local": 9.26521493,
+          "known": 9.26521493
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 580,
+          "pulse": 580,
+          "median": 574,
+          "local": 421,
+          "known": 421
+        },
+        "accepted": 223,
+        "selected_misses": {
+          "pulse": 175,
+          "local": 18
+        }
+      },
+      "normal/2/both": {
+        "correct": 76,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 9.21823266,
+          "pulse": 10.14847935,
+          "median": 10.31185777,
+          "local": 9.22231694,
+          "known": 9.26521493
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 599,
+          "pulse": 584,
+          "median": 576,
+          "local": 431,
+          "known": 421
+        },
+        "accepted": 229,
+        "selected_misses": {
+          "pulse": 181,
+          "local": 29
+        }
+      },
+      "delayed/-2/both": {
+        "correct": 0,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 10.76620454,
+          "pulse": 10.76554288,
+          "median": 10.86588625,
+          "local": 10.27803564,
+          "known": 9.26521493
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 612,
+          "pulse": 612,
+          "median": 616,
+          "local": 584,
+          "known": 421
+        },
+        "accepted": 225,
+        "selected_misses": {
+          "pulse": 204,
+          "local": 174
+        }
+      },
+      "delayed/0/both": {
+        "correct": 1,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 10.14073324,
+          "pulse": 10.7316447,
+          "median": 10.83491391,
+          "local": 10.20272409,
+          "known": 9.26521493
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 580,
+          "pulse": 612,
+          "median": 616,
+          "local": 579,
+          "known": 421
+        },
+        "accepted": 226,
+        "selected_misses": {
+          "pulse": 204,
+          "local": 171
+        }
+      },
+      "delayed/2/both": {
+        "correct": 22,
+        "ties": 17,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 9.21823266,
+          "pulse": 9.30514648,
+          "median": 9.53460772,
+          "local": 8.41403474,
+          "known": 9.26521493
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 599,
+          "pulse": 594,
+          "median": 601,
+          "local": 500,
+          "known": 421
+        },
+        "accepted": 266,
+        "selected_misses": {
+          "pulse": 234,
+          "local": 150
+        }
+      },
+      "partial/-2/both": {
+        "correct": 61,
+        "ties": 11,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 10.76620454,
+          "pulse": 10.36738942,
+          "median": 10.46579032,
+          "local": 9.63431342,
+          "known": 9.26521493
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 612,
+          "pulse": 585,
+          "median": 573,
+          "local": 463,
+          "known": 421
+        },
+        "accepted": 190,
+        "selected_misses": {
+          "pulse": 142,
+          "local": 25
+        }
+      },
+      "partial/0/both": {
+        "correct": 74,
+        "ties": 9,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 10.14073324,
+          "pulse": 10.10417081,
+          "median": 10.24733966,
+          "local": 9.21466186,
+          "known": 9.26521493
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 580,
+          "pulse": 580,
+          "median": 573,
+          "local": 426,
+          "known": 421
+        },
+        "accepted": 203,
+        "selected_misses": {
+          "pulse": 158,
+          "local": 23
+        }
+      },
+      "partial/2/both": {
+        "correct": 62,
+        "ties": 10,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 8.37430865,
+          "recorded": 9.21823266,
+          "pulse": 9.84550034,
+          "median": 10.03165074,
+          "local": 8.91598888,
+          "known": 9.26521493
+        },
+        "misses": {
+          "hold": 608,
+          "recorded": 599,
+          "pulse": 584,
+          "median": 580,
+          "local": 439,
+          "known": 421
+        },
+        "accepted": 224,
+        "selected_misses": {
+          "pulse": 181,
+          "local": 46
+        }
+      }
+    },
+    "ports": {
+      "normal/-2/clean": {
+        "correct": 77,
+        "ties": 3,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 4.96398562,
+          "pulse": 1.59159027,
+          "median": 1.62084213,
+          "local": 1.65861643,
+          "known": 1.51536429
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 577,
+          "pulse": 168,
+          "median": 170,
+          "local": 179,
+          "known": 160
+        },
+        "accepted": 616,
+        "selected_misses": {
+          "pulse": 147,
+          "local": 157
+        }
+      },
+      "normal/0/clean": {
+        "correct": 79,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 1.45259207,
+          "pulse": 1.49041647,
+          "median": 1.52373196,
+          "local": 1.54968043,
+          "known": 1.51536429
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 150,
+          "pulse": 158,
+          "median": 160,
+          "local": 167,
+          "known": 160
+        },
+        "accepted": 632,
+        "selected_misses": {
+          "pulse": 158,
+          "local": 167
+        }
+      },
+      "normal/2/clean": {
+        "correct": 77,
+        "ties": 0,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 4.7270955,
+          "pulse": 1.66582264,
+          "median": 1.69913814,
+          "local": 1.72770546,
+          "known": 1.51536429
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 568,
+          "pulse": 162,
+          "median": 164,
+          "local": 171,
+          "known": 160
+        },
+        "accepted": 640,
+        "selected_misses": {
+          "pulse": 162,
+          "local": 171
+        }
+      },
+      "delayed/-2/clean": {
+        "correct": 0,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 4.96398562,
+          "pulse": 4.96398562,
+          "median": 4.98739472,
+          "local": 4.99627433,
+          "known": 1.51536429
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 577,
+          "pulse": 577,
+          "median": 578,
+          "local": 578,
+          "known": 160
+        },
+        "accepted": 624,
+        "selected_misses": {
+          "pulse": 563,
+          "local": 563
+        }
+      },
+      "delayed/0/clean": {
+        "correct": 1,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 1.45259207,
+          "pulse": 4.92760597,
+          "median": 4.95156901,
+          "local": 4.95655161,
+          "known": 1.51536429
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 150,
+          "pulse": 570,
+          "median": 571,
+          "local": 570,
+          "known": 160
+        },
+        "accepted": 632,
+        "selected_misses": {
+          "pulse": 570,
+          "local": 570
+        }
+      },
+      "delayed/2/clean": {
+        "correct": 23,
+        "ties": 14,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 4.7270955,
+          "pulse": 4.29622176,
+          "median": 4.29639476,
+          "local": 4.3323933,
+          "known": 1.51536429
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 568,
+          "pulse": 454,
+          "median": 451,
+          "local": 459,
+          "known": 160
+        },
+        "accepted": 528,
+        "selected_misses": {
+          "pulse": 354,
+          "local": 358
+        }
+      },
+      "partial/-2/clean": {
+        "correct": 59,
+        "ties": 17,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 4.96398562,
+          "pulse": 2.54459101,
+          "median": 2.58167129,
+          "local": 2.6044467,
+          "known": 1.51536429
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 577,
+          "pulse": 265,
+          "median": 270,
+          "local": 271,
+          "known": 160
+        },
+        "accepted": 504,
+        "selected_misses": {
+          "pulse": 137,
+          "local": 144
+        }
+      },
+      "partial/0/clean": {
+        "correct": 75,
+        "ties": 15,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 1.45259207,
+          "pulse": 1.6909311,
+          "median": 1.72732576,
+          "local": 1.74811438,
+          "known": 1.51536429
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 150,
+          "pulse": 177,
+          "median": 181,
+          "local": 186,
+          "known": 160
+        },
+        "accepted": 520,
+        "selected_misses": {
+          "pulse": 146,
+          "local": 152
+        }
+      },
+      "partial/2/clean": {
+        "correct": 64,
+        "ties": 12,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 4.7270955,
+          "pulse": 2.16974707,
+          "median": 2.19916353,
+          "local": 2.22709288,
+          "known": 1.51536429
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 568,
+          "pulse": 231,
+          "median": 233,
+          "local": 238,
+          "known": 160
+        },
+        "accepted": 544,
+        "selected_misses": {
+          "pulse": 144,
+          "local": 151
+        }
+      },
+      "normal/-2/glare": {
+        "correct": 77,
+        "ties": 3,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 11.25140946,
+          "pulse": 9.02245868,
+          "median": 9.02711008,
+          "local": 9.07384892,
+          "known": 8.91294277
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 604,
+          "pulse": 428,
+          "median": 429,
+          "local": 437,
+          "known": 430
+        },
+        "accepted": 243,
+        "selected_misses": {
+          "pulse": 42,
+          "local": 50
+        }
+      },
+      "normal/0/glare": {
+        "correct": 79,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 8.86460493,
+          "pulse": 8.79880502,
+          "median": 8.80323767,
+          "local": 8.84448787,
+          "known": 8.91294277
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 423,
+          "pulse": 428,
+          "median": 429,
+          "local": 434,
+          "known": 430
+        },
+        "accepted": 253,
+        "selected_misses": {
+          "pulse": 52,
+          "local": 58
+        }
+      },
+      "normal/2/glare": {
+        "correct": 77,
+        "ties": 0,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 8.21507432,
+          "pulse": 8.76557085,
+          "median": 8.7700035,
+          "local": 8.81171299,
+          "known": 8.91294277
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 586,
+          "pulse": 431,
+          "median": 432,
+          "local": 437,
+          "known": 430
+        },
+        "accepted": 264,
+        "selected_misses": {
+          "pulse": 61,
+          "local": 67
+        }
+      },
+      "delayed/-2/glare": {
+        "correct": 0,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 11.25140946,
+          "pulse": 11.25140946,
+          "median": 11.2474675,
+          "local": 11.26571723,
+          "known": 8.91294277
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 604,
+          "pulse": 604,
+          "median": 606,
+          "local": 606,
+          "known": 430
+        },
+        "accepted": 232,
+        "selected_misses": {
+          "pulse": 205,
+          "local": 207
+        }
+      },
+      "delayed/0/glare": {
+        "correct": 1,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 8.86460493,
+          "pulse": 11.17303758,
+          "median": 11.16964955,
+          "local": 11.18477978,
+          "known": 8.91294277
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 423,
+          "pulse": 601,
+          "median": 603,
+          "local": 602,
+          "known": 430
+        },
+        "accepted": 234,
+        "selected_misses": {
+          "pulse": 207,
+          "local": 209
+        }
+      },
+      "delayed/2/glare": {
+        "correct": 23,
+        "ties": 14,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 8.21507432,
+          "pulse": 8.38573746,
+          "median": 8.37083812,
+          "local": 8.41995442,
+          "known": 8.91294277
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 586,
+          "pulse": 542,
+          "median": 540,
+          "local": 544,
+          "known": 430
+        },
+        "accepted": 290,
+        "selected_misses": {
+          "pulse": 208,
+          "local": 208
+        }
+      },
+      "partial/-2/glare": {
+        "correct": 59,
+        "ties": 17,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 11.25140946,
+          "pulse": 9.58231368,
+          "median": 9.58930515,
+          "local": 9.62179078,
+          "known": 8.91294277
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 604,
+          "pulse": 475,
+          "median": 477,
+          "local": 481,
+          "known": 430
+        },
+        "accepted": 200,
+        "selected_misses": {
+          "pulse": 47,
+          "local": 52
+        }
+      },
+      "partial/0/glare": {
+        "correct": 75,
+        "ties": 15,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 8.86460493,
+          "pulse": 8.81457777,
+          "median": 8.82051424,
+          "local": 8.8601457,
+          "known": 8.91294277
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 423,
+          "pulse": 434,
+          "median": 435,
+          "local": 440,
+          "known": 430
+        },
+        "accepted": 206,
+        "selected_misses": {
+          "pulse": 51,
+          "local": 55
+        }
+      },
+      "partial/2/glare": {
+        "correct": 64,
+        "ties": 12,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 8.21507432,
+          "pulse": 8.71211462,
+          "median": 8.7170794,
+          "local": 8.75580084,
+          "known": 8.91294277
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 586,
+          "pulse": 460,
+          "median": 460,
+          "local": 463,
+          "known": 430
+        },
+        "accepted": 218,
+        "selected_misses": {
+          "pulse": 51,
+          "local": 55
+        }
+      },
+      "normal/-2/bend": {
+        "correct": 77,
+        "ties": 3,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 5.94088195,
+          "pulse": 3.42601027,
+          "median": 3.7293553,
+          "local": 1.77981765,
+          "known": 1.6408849
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 603,
+          "pulse": 496,
+          "median": 509,
+          "local": 212,
+          "known": 195
+        },
+        "accepted": 616,
+        "selected_misses": {
+          "pulse": 474,
+          "local": 191
+        }
+      },
+      "normal/0/bend": {
+        "correct": 79,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 3.32769913,
+          "pulse": 3.36466858,
+          "median": 3.67112687,
+          "local": 1.6779227,
+          "known": 1.6408849
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 493,
+          "pulse": 495,
+          "median": 507,
+          "local": 201,
+          "known": 195
+        },
+        "accepted": 632,
+        "selected_misses": {
+          "pulse": 487,
+          "local": 201
+        }
+      },
+      "normal/2/bend": {
+        "correct": 77,
+        "ties": 0,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 5.77018093,
+          "pulse": 3.5405061,
+          "median": 3.84926896,
+          "local": 1.84962532,
+          "known": 1.6408849
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 607,
+          "pulse": 496,
+          "median": 508,
+          "local": 204,
+          "known": 195
+        },
+        "accepted": 640,
+        "selected_misses": {
+          "pulse": 496,
+          "local": 204
+        }
+      },
+      "delayed/-2/bend": {
+        "correct": 0,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 5.94088195,
+          "pulse": 5.94088195,
+          "median": 6.14418686,
+          "local": 5.05167757,
+          "known": 1.6408849
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 603,
+          "pulse": 603,
+          "median": 609,
+          "local": 579,
+          "known": 195
+        },
+        "accepted": 624,
+        "selected_misses": {
+          "pulse": 588,
+          "local": 564
+        }
+      },
+      "delayed/0/bend": {
+        "correct": 1,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 3.32769913,
+          "pulse": 5.91274123,
+          "median": 6.11702069,
+          "local": 5.01207856,
+          "known": 1.6408849
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 493,
+          "pulse": 603,
+          "median": 609,
+          "local": 571,
+          "known": 195
+        },
+        "accepted": 632,
+        "selected_misses": {
+          "pulse": 595,
+          "local": 571
+        }
+      },
+      "delayed/2/bend": {
+        "correct": 23,
+        "ties": 14,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 5.77018093,
+          "pulse": 5.58890284,
+          "median": 5.86550969,
+          "local": 4.41228012,
+          "known": 1.6408849
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 607,
+          "pulse": 586,
+          "median": 591,
+          "local": 472,
+          "known": 195
+        },
+        "accepted": 528,
+        "selected_misses": {
+          "pulse": 479,
+          "local": 371
+        }
+      },
+      "partial/-2/bend": {
+        "correct": 59,
+        "ties": 17,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 5.94088195,
+          "pulse": 4.12219897,
+          "median": 4.36848797,
+          "local": 2.70848608,
+          "known": 1.6408849
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 603,
+          "pulse": 512,
+          "median": 521,
+          "local": 296,
+          "known": 195
+        },
+        "accepted": 504,
+        "selected_misses": {
+          "pulse": 387,
+          "local": 172
+        }
+      },
+      "partial/0/bend": {
+        "correct": 75,
+        "ties": 15,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 3.32769913,
+          "pulse": 3.51748943,
+          "median": 3.81244808,
+          "local": 1.86910329,
+          "known": 1.6408849
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 493,
+          "pulse": 500,
+          "median": 513,
+          "local": 218,
+          "known": 195
+        },
+        "accepted": 520,
+        "selected_misses": {
+          "pulse": 399,
+          "local": 176
+        }
+      },
+      "partial/2/bend": {
+        "correct": 64,
+        "ties": 12,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 5.77018093,
+          "pulse": 3.96547591,
+          "median": 4.27214316,
+          "local": 2.35592097,
+          "known": 1.6408849
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 607,
+          "pulse": 518,
+          "median": 529,
+          "local": 266,
+          "known": 195
+        },
+        "accepted": 544,
+        "selected_misses": {
+          "pulse": 423,
+          "local": 179
+        }
+      },
+      "normal/-2/both": {
+        "correct": 77,
+        "ties": 3,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 11.69054844,
+          "pulse": 9.87699531,
+          "median": 10.07710658,
+          "local": 9.27073209,
+          "known": 9.12237884
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 619,
+          "pulse": 576,
+          "median": 585,
+          "local": 452,
+          "known": 446
+        },
+        "accepted": 243,
+        "selected_misses": {
+          "pulse": 187,
+          "local": 66
+        }
+      },
+      "normal/0/both": {
+        "correct": 79,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 9.75954742,
+          "pulse": 9.69124843,
+          "median": 9.89150189,
+          "local": 9.05872591,
+          "known": 9.12237884
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 576,
+          "pulse": 577,
+          "median": 584,
+          "local": 449,
+          "known": 446
+        },
+        "accepted": 253,
+        "selected_misses": {
+          "pulse": 196,
+          "local": 73
+        }
+      },
+      "normal/2/both": {
+        "correct": 77,
+        "ties": 0,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 8.95900656,
+          "pulse": 9.67642448,
+          "median": 9.8807066,
+          "local": 9.02870806,
+          "known": 9.12237884
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 611,
+          "pulse": 579,
+          "median": 586,
+          "local": 452,
+          "known": 446
+        },
+        "accepted": 264,
+        "selected_misses": {
+          "pulse": 208,
+          "local": 82
+        }
+      },
+      "delayed/-2/both": {
+        "correct": 0,
+        "ties": 2,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 11.69054844,
+          "pulse": 11.69054844,
+          "median": 11.82533935,
+          "local": 11.37301787,
+          "known": 9.12237884
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 619,
+          "pulse": 619,
+          "median": 624,
+          "local": 607,
+          "known": 446
+        },
+        "accepted": 232,
+        "selected_misses": {
+          "pulse": 219,
+          "local": 209
+        }
+      },
+      "delayed/0/both": {
+        "correct": 1,
+        "ties": 1,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 9.75954742,
+          "pulse": 11.61821734,
+          "median": 11.75448342,
+          "local": 11.29152213,
+          "known": 9.12237884
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 576,
+          "pulse": 619,
+          "median": 624,
+          "local": 603,
+          "known": 446
+        },
+        "accepted": 234,
+        "selected_misses": {
+          "pulse": 221,
+          "local": 211
+        }
+      },
+      "delayed/2/both": {
+        "correct": 23,
+        "ties": 14,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 8.95900656,
+          "pulse": 9.23838566,
+          "median": 9.44614308,
+          "local": 8.60522586,
+          "known": 9.12237884
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 611,
+          "pulse": 605,
+          "median": 607,
+          "local": 551,
+          "known": 446
+        },
+        "accepted": 290,
+        "selected_misses": {
+          "pulse": 264,
+          "local": 215
+        }
+      },
+      "partial/-2/both": {
+        "correct": 59,
+        "ties": 17,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 11.69054844,
+          "pulse": 10.34385429,
+          "median": 10.49753501,
+          "local": 9.81236338,
+          "known": 9.12237884
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 619,
+          "pulse": 589,
+          "median": 593,
+          "local": 491,
+          "known": 446
+        },
+        "accepted": 200,
+        "selected_misses": {
+          "pulse": 158,
+          "local": 65
+        }
+      },
+      "partial/0/both": {
+        "correct": 75,
+        "ties": 15,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 9.75954742,
+          "pulse": 9.69125971,
+          "median": 9.88575309,
+          "local": 9.07766202,
+          "known": 9.12237884
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 576,
+          "pulse": 580,
+          "median": 587,
+          "local": 454,
+          "known": 446
+        },
+        "accepted": 206,
+        "selected_misses": {
+          "pulse": 161,
+          "local": 64
+        }
+      },
+      "partial/2/both": {
+        "correct": 64,
+        "ties": 12,
+        "parents": 80,
+        "queries": 640,
+        "mean": {
+          "hold": 10.94161791,
+          "recorded": 8.95900656,
+          "pulse": 9.62956207,
+          "median": 9.83547965,
+          "local": 8.99373931,
+          "known": 9.12237884
+        },
+        "misses": {
+          "hold": 620,
+          "recorded": 611,
+          "pulse": 588,
+          "median": 595,
+          "local": 476,
+          "known": 446
+        },
+        "accepted": 218,
+        "selected_misses": {
+          "pulse": 171,
+          "local": 68
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "ring": {
+      "-2": {
+        "mean": 2.2513162,
+        "interval": [
+          1.99246844,
+          2.51938225
+        ]
+      },
+      "0": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "mean": 1.98831275,
+        "interval": [
+          1.7013362,
+          2.25906651
+        ]
+      },
+      "spatial": {
+        "mean": 2.46284797,
+        "interval": [
+          2.2543538,
+          2.66734302
+        ]
+      },
+      "glare": {
+        "mean": 8.19908795,
+        "interval": [
+          7.24621701,
+          9.0873424
+        ]
+      },
+      "interaction": {
+        "mean": -0.10518043,
+        "interval": [
+          -0.31909627,
+          0.09899028
+        ]
+      }
+    },
+    "ports": {
+      "-2": {
+        "mean": 3.37239535,
+        "interval": [
+          3.12615745,
+          3.60234522
+        ]
+      },
+      "0": {
+        "mean": -0.0378244,
+        "interval": [
+          -0.11347319,
+          0.0
+        ]
+      },
+      "2": {
+        "mean": 3.06127286,
+        "interval": [
+          2.72436716,
+          3.3476703
+        ]
+      },
+      "spatial": {
+        "mean": 1.99320417,
+        "interval": [
+          1.76319595,
+          2.23454826
+        ]
+      },
+      "glare": {
+        "mean": 7.29480744,
+        "interval": [
+          6.43832313,
+          8.12948045
+        ]
+      },
+      "interaction": {
+        "mean": 0.08599577,
+        "interval": [
+          -0.12804402,
+          0.30604087
+        ]
+      }
+    }
+  }
+}

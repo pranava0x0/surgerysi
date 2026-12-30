@@ -425,7 +425,7 @@
 #px-example{margin:20px 0;background:#f4e7ed;padding:16px;border-radius:4px 28px 4px 4px}
 #px-study svg{height:auto;stroke:none}
 #px-example svg{display:block;width:100%;max-height:200px}
-#px-example figcaption{font:400 15px/1.45 var(--sans, sans-serif);color:#44213a;margin-top:10px}
+#px-example figcaption{font:400 15px/1.45 DM,Arial,sans-serif;color:#44213a;margin-top:10px}
 #px-study fieldset{display:flex;flex-wrap:wrap;border:0;padding:0;min-width:0;gap:6px;margin:0 0 14px}
 #px-study legend{font-weight:600;margin-bottom:6px;padding:0}
 #px-study fieldset label{border:1px solid #874361;display:flex;gap:6px;align-items:center;padding:7px 12px;min-height:44px;font-size:16px;cursor:pointer;color:#571935;border-radius:24px}

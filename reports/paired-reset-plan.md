@@ -1,0 +1,21 @@
+# PV21 design before scoring
+
+[PV20](paired-pulses.md) found that correctly paired records can carry the wrong time. Test a discontinuity inside a rolling scan. A flash clock can jump while the camera is integrating light. A genuine scan speed change may resemble a clock fault.
+
+## Acquisition
+
+Use 96 fresh synthetic paths per geometry, starting at 39100000 for the ring and 39110000 for the inlet. Reuse the [PV18 camera speeds](../research/paired_dual.py), [irregular capture and point images](../research/paired_readout.py), [delivery jitter and switch tracker](../research/paired_gaps.py). Score target frames four through eight for each camera assignment. Use the same paths for both. No fitting or tuning.
+
+Use a common physical reset instant for both cameras in each assignment. Choose target frame five or six, add a uniform offset from −0.65 to +0.65 ticks to its center and draw a sign for a persistent one-tick jump. Use seed 100 times the path seed plus 87, drawing frame, offset and sign in that order. Share the frame, offset and sign across roles. The trigger frame always spans the reset. The same latent instant defines controls without a clock fault.
+
+Simulate nominal periods five and ten ticks on a single light controller. Integrate each row over 0.6 ticks centered on its acquisition time. For an optical reset, split the integral exactly at the jump. Use independent integer pixel noise from −6 to +6 as in PV18. Default glare leaves the outer four rows per end on each light. Camera and separate witness timestamp the frame center with uniform errors bounded by 0.08 and 0.12 ticks respectively. Both records arrive with the image. Draw camera error, witness error and missingness variate for each image in capture index order from seed 100 times path seed plus 86. Clock jumps affect timestamps at or after onset. Both cameras use the same three clock sources. Reset timing and clock labels are unavailable to readers.
+
+Cross camera, optical and witness jumps in all eight combinations using the same sign. Separately test optical jump with full visibility, inner strips, sideways nonrigid distortion, removal of the six-column competitor, and 40% independent witness dropout. Include dropout without jumps. Also halve signed row delays from the assigned frame onward in both cameras and rerender all affected rows, alone and with an optical jump. Preserve exposures, noise and foreground whenever possible.
+
+## Comparisons
+
+Use [the two-light fit](../research/paired_dual.py) to recover a current signed half-scan and center, selecting the long cycle nearest the camera timestamp. Estimate a fixed half-scan per view as the median of the three warm-up optical fits. Compare camera center plus fixed row offset, current optical estimate at the mark, median of three center estimates plus current row offset, the same median plus fixed offset, and a guarded rule. With the witness missing, the median reader uses the midpoint of the two remaining centers. Guard when current and warm-up half-scans differ by more than 0.25 ticks. In that case use the mean of camera and witness centers (camera alone if missing) plus the warm-up offset. Otherwise use the median plus current offset. Include true row time as a diagnostic. Keep previously issued times and columns fixed. Use only arrived images for tracking.
+
+Report mean absolute row time error and correct columns over all five decisions, at the designated frame alone and on subsequent frames. Also report mean absolute error in the signed interval to the latest other view, errors above half a tick, and guard triggers at the designated frame and outside it. Show the first path at that frame, including optical samples and estimated versus actual scan durations.
+
+Primary contrasts are current-median minus guarded absolute error at the designated frame for optical alone, full visibility with optical reset, genuine speed change alone and speed change with optical reset. Compare guarded minus current-median overall tracking in percentage points for optical alone and speed change alone. Compare guarded minus camera absolute time error after onset frame for camera alone and for optical plus witness. Use paired whole-path bootstrap resampling with seed 2121, 2000 draws and sorted ranks 50 and 1950. No clinical or hardware claims.

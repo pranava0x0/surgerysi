@@ -1,0 +1,1174 @@
+{
+  "weights": [
+    -1.96812482,
+    -1.30863025,
+    -1.41689869,
+    -0.86425581
+  ],
+  "plan_sha256": "3c979931766f8e67a1af4cc4d85cf2ce31316e5a474a968ff2fe3688ec572fdb",
+  "layouts": 96,
+  "results": {
+    "ring": {
+      "tables": {
+        "clean/intact": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "bits": {
+            "identity": 191,
+            "twins": 95,
+            "order": 184,
+            "joint": 184
+          },
+          "smooth": {
+            "identity": 191,
+            "twins": 95,
+            "order": 191,
+            "joint": 191
+          },
+          "model": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "clean/jump": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "bits": {
+            "identity": 191,
+            "twins": 95,
+            "order": 184,
+            "joint": 184
+          },
+          "smooth": {
+            "identity": 191,
+            "twins": 95,
+            "order": 191,
+            "joint": 191
+          },
+          "model": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "clean/swap": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 158,
+            "twins": 66,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 192,
+            "twins": 96,
+            "order": 180,
+            "joint": 180
+          },
+          "smooth": {
+            "identity": 190,
+            "twins": 94,
+            "order": 190,
+            "joint": 190
+          },
+          "model": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "clean/both": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 158,
+            "twins": 66,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 192,
+            "twins": 96,
+            "order": 180,
+            "joint": 180
+          },
+          "smooth": {
+            "identity": 190,
+            "twins": 94,
+            "order": 190,
+            "joint": 190
+          },
+          "model": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "clean/repaint": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 158,
+            "twins": 66,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 159,
+            "twins": 67,
+            "order": 0,
+            "joint": 0
+          },
+          "smooth": {
+            "identity": 190,
+            "twins": 94,
+            "order": 190,
+            "joint": 190
+          },
+          "model": {
+            "identity": 191,
+            "twins": 95,
+            "order": 133,
+            "joint": 133
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "glare/intact": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 125,
+            "twins": 42,
+            "order": 192,
+            "joint": 125
+          },
+          "bits": {
+            "identity": 126,
+            "twins": 43,
+            "order": 184,
+            "joint": 120
+          },
+          "smooth": {
+            "identity": 144,
+            "twins": 55,
+            "order": 82,
+            "joint": 70
+          },
+          "model": {
+            "identity": 129,
+            "twins": 45,
+            "order": 167,
+            "joint": 112
+          },
+          "known": {
+            "identity": 125,
+            "twins": 42,
+            "order": 192,
+            "joint": 125
+          }
+        },
+        "glare/jump": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 125,
+            "twins": 42,
+            "order": 192,
+            "joint": 125
+          },
+          "bits": {
+            "identity": 126,
+            "twins": 43,
+            "order": 184,
+            "joint": 120
+          },
+          "smooth": {
+            "identity": 144,
+            "twins": 55,
+            "order": 82,
+            "joint": 70
+          },
+          "model": {
+            "identity": 129,
+            "twins": 45,
+            "order": 167,
+            "joint": 112
+          },
+          "known": {
+            "identity": 125,
+            "twins": 42,
+            "order": 192,
+            "joint": 125
+          }
+        },
+        "glare/swap": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 118,
+            "twins": 36,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 125,
+            "twins": 42,
+            "order": 180,
+            "joint": 118
+          },
+          "smooth": {
+            "identity": 130,
+            "twins": 44,
+            "order": 130,
+            "joint": 92
+          },
+          "model": {
+            "identity": 129,
+            "twins": 45,
+            "order": 175,
+            "joint": 114
+          },
+          "known": {
+            "identity": 125,
+            "twins": 42,
+            "order": 192,
+            "joint": 125
+          }
+        },
+        "glare/both": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 118,
+            "twins": 36,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 125,
+            "twins": 42,
+            "order": 180,
+            "joint": 118
+          },
+          "smooth": {
+            "identity": 130,
+            "twins": 44,
+            "order": 130,
+            "joint": 92
+          },
+          "model": {
+            "identity": 129,
+            "twins": 45,
+            "order": 175,
+            "joint": 114
+          },
+          "known": {
+            "identity": 125,
+            "twins": 42,
+            "order": 192,
+            "joint": 125
+          }
+        },
+        "glare/repaint": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 118,
+            "twins": 36,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 119,
+            "twins": 37,
+            "order": 0,
+            "joint": 0
+          },
+          "smooth": {
+            "identity": 130,
+            "twins": 44,
+            "order": 130,
+            "joint": 92
+          },
+          "model": {
+            "identity": 131,
+            "twins": 43,
+            "order": 78,
+            "joint": 52
+          },
+          "known": {
+            "identity": 125,
+            "twins": 42,
+            "order": 192,
+            "joint": 125
+          }
+        },
+        "bend/intact": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 191,
+            "twins": 95,
+            "order": 192,
+            "joint": 191
+          },
+          "bits": {
+            "identity": 189,
+            "twins": 93,
+            "order": 184,
+            "joint": 183
+          },
+          "smooth": {
+            "identity": 187,
+            "twins": 91,
+            "order": 147,
+            "joint": 147
+          },
+          "model": {
+            "identity": 192,
+            "twins": 96,
+            "order": 188,
+            "joint": 188
+          },
+          "known": {
+            "identity": 191,
+            "twins": 95,
+            "order": 192,
+            "joint": 191
+          }
+        },
+        "bend/jump": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 191,
+            "twins": 95,
+            "order": 192,
+            "joint": 191
+          },
+          "bits": {
+            "identity": 189,
+            "twins": 93,
+            "order": 184,
+            "joint": 183
+          },
+          "smooth": {
+            "identity": 187,
+            "twins": 91,
+            "order": 147,
+            "joint": 147
+          },
+          "model": {
+            "identity": 192,
+            "twins": 96,
+            "order": 188,
+            "joint": 188
+          },
+          "known": {
+            "identity": 191,
+            "twins": 95,
+            "order": 192,
+            "joint": 191
+          }
+        },
+        "bend/swap": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 153,
+            "twins": 62,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 189,
+            "twins": 93,
+            "order": 180,
+            "joint": 179
+          },
+          "smooth": {
+            "identity": 182,
+            "twins": 86,
+            "order": 154,
+            "joint": 154
+          },
+          "model": {
+            "identity": 188,
+            "twins": 92,
+            "order": 188,
+            "joint": 187
+          },
+          "known": {
+            "identity": 191,
+            "twins": 95,
+            "order": 192,
+            "joint": 191
+          }
+        },
+        "bend/both": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 153,
+            "twins": 62,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 189,
+            "twins": 93,
+            "order": 180,
+            "joint": 179
+          },
+          "smooth": {
+            "identity": 182,
+            "twins": 86,
+            "order": 154,
+            "joint": 154
+          },
+          "model": {
+            "identity": 188,
+            "twins": 92,
+            "order": 188,
+            "joint": 187
+          },
+          "known": {
+            "identity": 191,
+            "twins": 95,
+            "order": 192,
+            "joint": 191
+          }
+        },
+        "bend/repaint": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 153,
+            "twins": 62,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 151,
+            "twins": 61,
+            "order": 0,
+            "joint": 0
+          },
+          "smooth": {
+            "identity": 182,
+            "twins": 86,
+            "order": 154,
+            "joint": 154
+          },
+          "model": {
+            "identity": 184,
+            "twins": 88,
+            "order": 104,
+            "joint": 104
+          },
+          "known": {
+            "identity": 191,
+            "twins": 95,
+            "order": 192,
+            "joint": 191
+          }
+        }
+      },
+      "effects": {
+        "clean/swap/recorded": [
+          31.25,
+          22.91666667,
+          40.625
+        ],
+        "clean/swap/bits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clean/swap/smooth": [
+          2.08333333,
+          0.0,
+          5.20833333
+        ],
+        "clean/intact/model": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clean/repaint/model": [
+          1.04166667,
+          0.0,
+          3.125
+        ],
+        "glare/swap/model": [
+          53.125,
+          43.75,
+          63.54166667
+        ],
+        "bend/swap/model": [
+          4.16666667,
+          1.04166667,
+          8.33333333
+        ]
+      }
+    },
+    "ports": {
+      "tables": {
+        "clean/intact": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "bits": {
+            "identity": 192,
+            "twins": 96,
+            "order": 188,
+            "joint": 188
+          },
+          "smooth": {
+            "identity": 191,
+            "twins": 95,
+            "order": 189,
+            "joint": 189
+          },
+          "model": {
+            "identity": 192,
+            "twins": 96,
+            "order": 191,
+            "joint": 191
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "clean/jump": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "bits": {
+            "identity": 192,
+            "twins": 96,
+            "order": 188,
+            "joint": 188
+          },
+          "smooth": {
+            "identity": 191,
+            "twins": 95,
+            "order": 189,
+            "joint": 189
+          },
+          "model": {
+            "identity": 192,
+            "twins": 96,
+            "order": 191,
+            "joint": 191
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "clean/swap": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 155,
+            "twins": 66,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 192,
+            "twins": 96,
+            "order": 182,
+            "joint": 182
+          },
+          "smooth": {
+            "identity": 177,
+            "twins": 81,
+            "order": 177,
+            "joint": 177
+          },
+          "model": {
+            "identity": 191,
+            "twins": 95,
+            "order": 189,
+            "joint": 189
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "clean/both": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 155,
+            "twins": 66,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 192,
+            "twins": 96,
+            "order": 182,
+            "joint": 182
+          },
+          "smooth": {
+            "identity": 177,
+            "twins": 81,
+            "order": 177,
+            "joint": 177
+          },
+          "model": {
+            "identity": 191,
+            "twins": 95,
+            "order": 189,
+            "joint": 189
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "clean/repaint": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 155,
+            "twins": 66,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 155,
+            "twins": 66,
+            "order": 0,
+            "joint": 0
+          },
+          "smooth": {
+            "identity": 177,
+            "twins": 81,
+            "order": 177,
+            "joint": 177
+          },
+          "model": {
+            "identity": 181,
+            "twins": 86,
+            "order": 103,
+            "joint": 103
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "glare/intact": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 150,
+            "twins": 64,
+            "order": 192,
+            "joint": 150
+          },
+          "bits": {
+            "identity": 150,
+            "twins": 64,
+            "order": 188,
+            "joint": 147
+          },
+          "smooth": {
+            "identity": 148,
+            "twins": 55,
+            "order": 88,
+            "joint": 84
+          },
+          "model": {
+            "identity": 152,
+            "twins": 63,
+            "order": 173,
+            "joint": 137
+          },
+          "known": {
+            "identity": 150,
+            "twins": 64,
+            "order": 192,
+            "joint": 150
+          }
+        },
+        "glare/jump": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 150,
+            "twins": 64,
+            "order": 192,
+            "joint": 150
+          },
+          "bits": {
+            "identity": 150,
+            "twins": 64,
+            "order": 188,
+            "joint": 147
+          },
+          "smooth": {
+            "identity": 148,
+            "twins": 55,
+            "order": 88,
+            "joint": 84
+          },
+          "model": {
+            "identity": 152,
+            "twins": 63,
+            "order": 173,
+            "joint": 137
+          },
+          "known": {
+            "identity": 150,
+            "twins": 64,
+            "order": 192,
+            "joint": 150
+          }
+        },
+        "glare/swap": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 127,
+            "twins": 43,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 149,
+            "twins": 63,
+            "order": 182,
+            "joint": 140
+          },
+          "smooth": {
+            "identity": 147,
+            "twins": 56,
+            "order": 121,
+            "joint": 103
+          },
+          "model": {
+            "identity": 149,
+            "twins": 62,
+            "order": 172,
+            "joint": 135
+          },
+          "known": {
+            "identity": 150,
+            "twins": 64,
+            "order": 192,
+            "joint": 150
+          }
+        },
+        "glare/both": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 127,
+            "twins": 43,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 149,
+            "twins": 63,
+            "order": 182,
+            "joint": 140
+          },
+          "smooth": {
+            "identity": 147,
+            "twins": 56,
+            "order": 121,
+            "joint": 103
+          },
+          "model": {
+            "identity": 149,
+            "twins": 62,
+            "order": 172,
+            "joint": 135
+          },
+          "known": {
+            "identity": 150,
+            "twins": 64,
+            "order": 192,
+            "joint": 150
+          }
+        },
+        "glare/repaint": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 127,
+            "twins": 43,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 128,
+            "twins": 44,
+            "order": 0,
+            "joint": 0
+          },
+          "smooth": {
+            "identity": 147,
+            "twins": 56,
+            "order": 121,
+            "joint": 103
+          },
+          "model": {
+            "identity": 145,
+            "twins": 53,
+            "order": 60,
+            "joint": 51
+          },
+          "known": {
+            "identity": 150,
+            "twins": 64,
+            "order": 192,
+            "joint": 150
+          }
+        },
+        "bend/intact": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "bits": {
+            "identity": 192,
+            "twins": 96,
+            "order": 188,
+            "joint": 188
+          },
+          "smooth": {
+            "identity": 185,
+            "twins": 89,
+            "order": 160,
+            "joint": 160
+          },
+          "model": {
+            "identity": 190,
+            "twins": 94,
+            "order": 186,
+            "joint": 186
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "bend/jump": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          },
+          "bits": {
+            "identity": 192,
+            "twins": 96,
+            "order": 188,
+            "joint": 188
+          },
+          "smooth": {
+            "identity": 185,
+            "twins": 89,
+            "order": 160,
+            "joint": 160
+          },
+          "model": {
+            "identity": 190,
+            "twins": 94,
+            "order": 186,
+            "joint": 186
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "bend/swap": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 144,
+            "twins": 55,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 191,
+            "twins": 95,
+            "order": 182,
+            "joint": 182
+          },
+          "smooth": {
+            "identity": 163,
+            "twins": 67,
+            "order": 151,
+            "joint": 151
+          },
+          "model": {
+            "identity": 188,
+            "twins": 92,
+            "order": 184,
+            "joint": 184
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "bend/both": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 144,
+            "twins": 55,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 191,
+            "twins": 95,
+            "order": 182,
+            "joint": 182
+          },
+          "smooth": {
+            "identity": 163,
+            "twins": 67,
+            "order": 151,
+            "joint": 151
+          },
+          "model": {
+            "identity": 188,
+            "twins": 92,
+            "order": 184,
+            "joint": 184
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        },
+        "bend/repaint": {
+          "endpoints": {
+            "identity": 96,
+            "twins": 0
+          },
+          "recorded": {
+            "identity": 144,
+            "twins": 55,
+            "order": 0,
+            "joint": 0
+          },
+          "bits": {
+            "identity": 143,
+            "twins": 54,
+            "order": 0,
+            "joint": 0
+          },
+          "smooth": {
+            "identity": 163,
+            "twins": 67,
+            "order": 151,
+            "joint": 151
+          },
+          "model": {
+            "identity": 170,
+            "twins": 74,
+            "order": 84,
+            "joint": 84
+          },
+          "known": {
+            "identity": 192,
+            "twins": 96,
+            "order": 192,
+            "joint": 192
+          }
+        }
+      },
+      "effects": {
+        "clean/swap/recorded": [
+          30.20833333,
+          19.79166667,
+          39.58333333
+        ],
+        "clean/swap/bits": [
+          -1.04166667,
+          -3.125,
+          0.0
+        ],
+        "clean/swap/smooth": [
+          14.58333333,
+          8.33333333,
+          21.875
+        ],
+        "clean/intact/model": [
+          -1.04166667,
+          -3.125,
+          0.0
+        ],
+        "clean/repaint/model": [
+          9.375,
+          4.16666667,
+          15.625
+        ],
+        "glare/swap/model": [
+          34.375,
+          25.0,
+          44.79166667
+        ],
+        "bend/swap/model": [
+          3.125,
+          0.0,
+          7.29166667
+        ]
+      }
+    }
+  }
+}

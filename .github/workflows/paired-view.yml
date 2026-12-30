@@ -1,29 +1,77 @@
-name: Imaging checks
+name: Imaging and Integrity Checks
 on:
   pull_request:
     paths:
-      - '.github/workflows/paired-view.yml'
-      - 'research/*paired_view.py'
-      - 'research/*mask_grid.py'
-      - 'reports/paired-view*'
-      - 'reports/mask-grid*'
-      - 'docs/paired*.js'
-      - 'docs/imaging.*'
-      - 'docs/index.html'
+      - '.github/workflows/**'
+      - 'research/**'
+      - 'reports/**'
+      - 'docs/**'
+      - 'audit/**'
+      - 'data/**'
+      - 'README.md'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/**'
+      - 'research/**'
+      - 'reports/**'
+      - 'docs/**'
+      - 'audit/**'
+      - 'data/**'
+      - 'README.md'
+  workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
-  replay:
+  integrity:
+    name: Documentary integrity, Pages assets & JS syntax
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
-      - name: Replay simulated views and archived score bounds
-        run: python3 -B -m unittest discover -s research -p test_paired_view.py
-      - name: Check documentary inventory and browser scripts
+      - name: Validate documentary index and SHA-256 receipts
+        run: python3 -B audit/validate.py --check-index
+      - name: Check GitHub Pages assets, README links, and all JS/CJS syntax
+        run: python3 -B audit/pages_check.py
+      - name: Run offline Phase C and screening verification
         run: |
-          python3 -B audit/validate.py --check-index
-          node --check docs/paired.js
-          node --check docs/imaging.js
+          python3 -B research/verify.py
+          python3 -B reports/screening/later.py --test
+
+  stdlib-tests:
+    name: Parallel stdlib unit tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.9', '3.12']
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run all pure-stdlib research unit tests in parallel
+        run: python3 -B research/run_tests.py --suite stdlib
+
+  numpy-tests:
+    name: Parallel NumPy unit tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install NumPy
+        run: python3 -m pip install --no-cache-dir numpy
+      - name: Run NumPy-dependent research unit tests in parallel
+        run: python3 -B research/run_tests.py --suite numpy

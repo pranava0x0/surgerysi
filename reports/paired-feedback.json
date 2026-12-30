@@ -1,0 +1,3533 @@
+{
+  "plan_sha256": "c7a1fe6e6d7f88ed61fc9bdff38f15bd63008fd9689ce8463d2a45757fe65ccb",
+  "model_sha256": "80b22e8afbd77f90e6da0348e464d29fc575a1fe7bcd23cc12e4bc52327be0af",
+  "n": 96,
+  "results": {
+    "ring": {
+      "table": {
+        "prompt/fixed": {
+          "nearest": {
+            "first": 92,
+            "last": 87,
+            "all": 58,
+            "errors": 59
+          },
+          "stamp": {
+            "first": 91,
+            "last": 91,
+            "all": 69,
+            "errors": 32
+          },
+          "row": {
+            "first": 92,
+            "last": 93,
+            "all": 80,
+            "errors": 18
+          },
+          "fit": {
+            "first": 95,
+            "last": 94,
+            "all": 82,
+            "errors": 15
+          },
+          "oracle": {
+            "first": 95,
+            "last": 94,
+            "all": 82,
+            "errors": 20
+          },
+          "original": {
+            "first": 92,
+            "last": 94,
+            "all": 82,
+            "errors": 15
+          },
+          "copy": {
+            "first": 96,
+            "last": 94,
+            "all": 82,
+            "errors": 15
+          },
+          "paired": {
+            "differ": 6,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 14
+          }
+        },
+        "late/fixed": {
+          "nearest": {
+            "first": 83,
+            "last": 71,
+            "all": 21,
+            "errors": 153
+          },
+          "stamp": {
+            "first": 75,
+            "last": 75,
+            "all": 10,
+            "errors": 138
+          },
+          "row": {
+            "first": 81,
+            "last": 75,
+            "all": 10,
+            "errors": 134
+          },
+          "fit": {
+            "first": 88,
+            "last": 75,
+            "all": 10,
+            "errors": 133
+          },
+          "oracle": {
+            "first": 88,
+            "last": 62,
+            "all": 10,
+            "errors": 186
+          },
+          "original": {
+            "first": 65,
+            "last": 75,
+            "all": 10,
+            "errors": 126
+          },
+          "copy": {
+            "first": 92,
+            "last": 76,
+            "all": 13,
+            "errors": 115
+          },
+          "paired": {
+            "differ": 33,
+            "final_loss": 0,
+            "final_win": 1,
+            "final_differ": 1,
+            "first_return": [
+              92,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            "relapse": 79
+          }
+        },
+        "reordered/fixed": {
+          "nearest": {
+            "first": 83,
+            "last": 60,
+            "all": 28,
+            "errors": 203
+          },
+          "stamp": {
+            "first": 75,
+            "last": 29,
+            "all": 29,
+            "errors": 295
+          },
+          "row": {
+            "first": 81,
+            "last": 28,
+            "all": 28,
+            "errors": 291
+          },
+          "fit": {
+            "first": 88,
+            "last": 40,
+            "all": 40,
+            "errors": 210
+          },
+          "oracle": {
+            "first": 88,
+            "last": 85,
+            "all": 40,
+            "errors": 86
+          },
+          "original": {
+            "first": 76,
+            "last": 41,
+            "all": 41,
+            "errors": 197
+          },
+          "copy": {
+            "first": 0,
+            "last": 0,
+            "all": 0,
+            "errors": 480
+          },
+          "paired": {
+            "differ": 76,
+            "final_loss": 41,
+            "final_win": 0,
+            "final_differ": 41,
+            "first_return": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              96
+            ],
+            "relapse": 0
+          }
+        },
+        "missing/fixed": {
+          "nearest": {
+            "first": 83,
+            "last": 60,
+            "all": 28,
+            "errors": 203
+          },
+          "stamp": {
+            "first": 75,
+            "last": 55,
+            "all": 23,
+            "errors": 228
+          },
+          "row": {
+            "first": 81,
+            "last": 56,
+            "all": 22,
+            "errors": 217
+          },
+          "fit": {
+            "first": 88,
+            "last": 66,
+            "all": 40,
+            "errors": 140
+          },
+          "oracle": {
+            "first": 88,
+            "last": 81,
+            "all": 40,
+            "errors": 84
+          },
+          "original": {
+            "first": 74,
+            "last": 68,
+            "all": 42,
+            "errors": 122
+          },
+          "copy": {
+            "first": 1,
+            "last": 37,
+            "all": 1,
+            "errors": 342
+          },
+          "paired": {
+            "differ": 87,
+            "final_loss": 34,
+            "final_win": 3,
+            "final_differ": 37,
+            "first_return": [
+              1,
+              27,
+              6,
+              13,
+              7,
+              42
+            ],
+            "relapse": 17
+          }
+        },
+        "prompt/alternate": {
+          "nearest": {
+            "first": 92,
+            "last": 86,
+            "all": 58,
+            "errors": 56
+          },
+          "stamp": {
+            "first": 91,
+            "last": 73,
+            "all": 65,
+            "errors": 78
+          },
+          "row": {
+            "first": 92,
+            "last": 80,
+            "all": 79,
+            "errors": 58
+          },
+          "fit": {
+            "first": 95,
+            "last": 80,
+            "all": 79,
+            "errors": 57
+          },
+          "oracle": {
+            "first": 95,
+            "last": 92,
+            "all": 79,
+            "errors": 21
+          },
+          "original": {
+            "first": 94,
+            "last": 81,
+            "all": 80,
+            "errors": 51
+          },
+          "copy": {
+            "first": 13,
+            "last": 36,
+            "all": 13,
+            "errors": 352
+          },
+          "paired": {
+            "differ": 81,
+            "final_loss": 45,
+            "final_win": 0,
+            "final_differ": 45,
+            "first_return": [
+              13,
+              7,
+              6,
+              7,
+              3,
+              60
+            ],
+            "relapse": 0
+          }
+        },
+        "late/alternate": {
+          "nearest": {
+            "first": 83,
+            "last": 65,
+            "all": 22,
+            "errors": 143
+          },
+          "stamp": {
+            "first": 75,
+            "last": 22,
+            "all": 11,
+            "errors": 344
+          },
+          "row": {
+            "first": 81,
+            "last": 22,
+            "all": 11,
+            "errors": 333
+          },
+          "fit": {
+            "first": 88,
+            "last": 27,
+            "all": 12,
+            "errors": 302
+          },
+          "oracle": {
+            "first": 88,
+            "last": 58,
+            "all": 12,
+            "errors": 176
+          },
+          "original": {
+            "first": 61,
+            "last": 27,
+            "all": 12,
+            "errors": 290
+          },
+          "copy": {
+            "first": 8,
+            "last": 15,
+            "all": 0,
+            "errors": 421
+          },
+          "paired": {
+            "differ": 54,
+            "final_loss": 12,
+            "final_win": 0,
+            "final_differ": 12,
+            "first_return": [
+              8,
+              9,
+              11,
+              2,
+              8,
+              58
+            ],
+            "relapse": 29
+          }
+        },
+        "reordered/alternate": {
+          "nearest": {
+            "first": 83,
+            "last": 73,
+            "all": 27,
+            "errors": 111
+          },
+          "stamp": {
+            "first": 75,
+            "last": 81,
+            "all": 28,
+            "errors": 95
+          },
+          "row": {
+            "first": 81,
+            "last": 80,
+            "all": 29,
+            "errors": 89
+          },
+          "fit": {
+            "first": 88,
+            "last": 76,
+            "all": 36,
+            "errors": 93
+          },
+          "oracle": {
+            "first": 88,
+            "last": 79,
+            "all": 36,
+            "errors": 83
+          },
+          "original": {
+            "first": 84,
+            "last": 76,
+            "all": 38,
+            "errors": 85
+          },
+          "copy": {
+            "first": 96,
+            "last": 81,
+            "all": 35,
+            "errors": 87
+          },
+          "paired": {
+            "differ": 30,
+            "final_loss": 0,
+            "final_win": 5,
+            "final_differ": 5,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 61
+          }
+        },
+        "missing/alternate": {
+          "nearest": {
+            "first": 83,
+            "last": 73,
+            "all": 27,
+            "errors": 111
+          },
+          "stamp": {
+            "first": 75,
+            "last": 78,
+            "all": 23,
+            "errors": 105
+          },
+          "row": {
+            "first": 81,
+            "last": 78,
+            "all": 23,
+            "errors": 100
+          },
+          "fit": {
+            "first": 88,
+            "last": 88,
+            "all": 43,
+            "errors": 62
+          },
+          "oracle": {
+            "first": 88,
+            "last": 86,
+            "all": 43,
+            "errors": 75
+          },
+          "original": {
+            "first": 82,
+            "last": 89,
+            "all": 47,
+            "errors": 54
+          },
+          "copy": {
+            "first": 96,
+            "last": 86,
+            "all": 66,
+            "errors": 30
+          },
+          "paired": {
+            "differ": 34,
+            "final_loss": 3,
+            "final_win": 0,
+            "final_differ": 3,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 30
+          }
+        },
+        "prompt/clear": {
+          "nearest": {
+            "first": 92,
+            "last": 87,
+            "all": 63,
+            "errors": 45
+          },
+          "stamp": {
+            "first": 91,
+            "last": 91,
+            "all": 71,
+            "errors": 29
+          },
+          "row": {
+            "first": 92,
+            "last": 93,
+            "all": 82,
+            "errors": 16
+          },
+          "fit": {
+            "first": 95,
+            "last": 94,
+            "all": 83,
+            "errors": 13
+          },
+          "oracle": {
+            "first": 95,
+            "last": 94,
+            "all": 83,
+            "errors": 15
+          },
+          "original": {
+            "first": 92,
+            "last": 94,
+            "all": 83,
+            "errors": 13
+          },
+          "copy": {
+            "first": 96,
+            "last": 94,
+            "all": 87,
+            "errors": 9
+          },
+          "paired": {
+            "differ": 4,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 9
+          }
+        },
+        "late/clear": {
+          "nearest": {
+            "first": 83,
+            "last": 71,
+            "all": 22,
+            "errors": 121
+          },
+          "stamp": {
+            "first": 75,
+            "last": 72,
+            "all": 12,
+            "errors": 124
+          },
+          "row": {
+            "first": 81,
+            "last": 72,
+            "all": 12,
+            "errors": 119
+          },
+          "fit": {
+            "first": 88,
+            "last": 73,
+            "all": 12,
+            "errors": 120
+          },
+          "oracle": {
+            "first": 88,
+            "last": 62,
+            "all": 12,
+            "errors": 148
+          },
+          "original": {
+            "first": 65,
+            "last": 73,
+            "all": 12,
+            "errors": 115
+          },
+          "copy": {
+            "first": 92,
+            "last": 73,
+            "all": 25,
+            "errors": 87
+          },
+          "paired": {
+            "differ": 27,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              92,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 68
+          }
+        },
+        "reordered/clear": {
+          "nearest": {
+            "first": 83,
+            "last": 66,
+            "all": 32,
+            "errors": 127
+          },
+          "stamp": {
+            "first": 75,
+            "last": 61,
+            "all": 34,
+            "errors": 139
+          },
+          "row": {
+            "first": 81,
+            "last": 57,
+            "all": 33,
+            "errors": 138
+          },
+          "fit": {
+            "first": 88,
+            "last": 63,
+            "all": 49,
+            "errors": 105
+          },
+          "oracle": {
+            "first": 88,
+            "last": 85,
+            "all": 49,
+            "errors": 67
+          },
+          "original": {
+            "first": 76,
+            "last": 63,
+            "all": 50,
+            "errors": 96
+          },
+          "copy": {
+            "first": 0,
+            "last": 46,
+            "all": 0,
+            "errors": 231
+          },
+          "paired": {
+            "differ": 76,
+            "final_loss": 17,
+            "final_win": 0,
+            "final_differ": 17,
+            "first_return": [
+              0,
+              96,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 50
+          }
+        },
+        "missing/clear": {
+          "nearest": {
+            "first": 83,
+            "last": 66,
+            "all": 32,
+            "errors": 127
+          },
+          "stamp": {
+            "first": 75,
+            "last": 64,
+            "all": 32,
+            "errors": 133
+          },
+          "row": {
+            "first": 81,
+            "last": 63,
+            "all": 31,
+            "errors": 130
+          },
+          "fit": {
+            "first": 88,
+            "last": 69,
+            "all": 45,
+            "errors": 92
+          },
+          "oracle": {
+            "first": 88,
+            "last": 81,
+            "all": 45,
+            "errors": 67
+          },
+          "original": {
+            "first": 74,
+            "last": 70,
+            "all": 48,
+            "errors": 78
+          },
+          "copy": {
+            "first": 1,
+            "last": 61,
+            "all": 1,
+            "errors": 156
+          },
+          "paired": {
+            "differ": 73,
+            "final_loss": 9,
+            "final_win": 0,
+            "final_differ": 9,
+            "first_return": [
+              1,
+              95,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 35
+          }
+        },
+        "prompt/jump": {
+          "nearest": {
+            "first": 92,
+            "last": 87,
+            "all": 58,
+            "errors": 59
+          },
+          "stamp": {
+            "first": 91,
+            "last": 77,
+            "all": 14,
+            "errors": 105
+          },
+          "row": {
+            "first": 92,
+            "last": 93,
+            "all": 80,
+            "errors": 18
+          },
+          "fit": {
+            "first": 95,
+            "last": 94,
+            "all": 82,
+            "errors": 15
+          },
+          "oracle": {
+            "first": 95,
+            "last": 94,
+            "all": 82,
+            "errors": 20
+          },
+          "original": {
+            "first": 92,
+            "last": 94,
+            "all": 82,
+            "errors": 15
+          },
+          "copy": {
+            "first": 96,
+            "last": 94,
+            "all": 82,
+            "errors": 15
+          },
+          "paired": {
+            "differ": 6,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 14
+          }
+        },
+        "late/jump": {
+          "nearest": {
+            "first": 83,
+            "last": 71,
+            "all": 21,
+            "errors": 153
+          },
+          "stamp": {
+            "first": 75,
+            "last": 75,
+            "all": 10,
+            "errors": 138
+          },
+          "row": {
+            "first": 81,
+            "last": 75,
+            "all": 10,
+            "errors": 134
+          },
+          "fit": {
+            "first": 88,
+            "last": 75,
+            "all": 10,
+            "errors": 133
+          },
+          "oracle": {
+            "first": 88,
+            "last": 62,
+            "all": 10,
+            "errors": 186
+          },
+          "original": {
+            "first": 65,
+            "last": 75,
+            "all": 10,
+            "errors": 126
+          },
+          "copy": {
+            "first": 92,
+            "last": 76,
+            "all": 13,
+            "errors": 115
+          },
+          "paired": {
+            "differ": 33,
+            "final_loss": 0,
+            "final_win": 1,
+            "final_differ": 1,
+            "first_return": [
+              92,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            "relapse": 79
+          }
+        },
+        "reordered/jump": {
+          "nearest": {
+            "first": 83,
+            "last": 60,
+            "all": 28,
+            "errors": 203
+          },
+          "stamp": {
+            "first": 75,
+            "last": 38,
+            "all": 36,
+            "errors": 266
+          },
+          "row": {
+            "first": 81,
+            "last": 28,
+            "all": 28,
+            "errors": 291
+          },
+          "fit": {
+            "first": 88,
+            "last": 40,
+            "all": 40,
+            "errors": 210
+          },
+          "oracle": {
+            "first": 88,
+            "last": 85,
+            "all": 40,
+            "errors": 86
+          },
+          "original": {
+            "first": 76,
+            "last": 41,
+            "all": 41,
+            "errors": 197
+          },
+          "copy": {
+            "first": 0,
+            "last": 0,
+            "all": 0,
+            "errors": 480
+          },
+          "paired": {
+            "differ": 76,
+            "final_loss": 41,
+            "final_win": 0,
+            "final_differ": 41,
+            "first_return": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              96
+            ],
+            "relapse": 0
+          }
+        },
+        "missing/jump": {
+          "nearest": {
+            "first": 83,
+            "last": 60,
+            "all": 28,
+            "errors": 203
+          },
+          "stamp": {
+            "first": 75,
+            "last": 55,
+            "all": 23,
+            "errors": 228
+          },
+          "row": {
+            "first": 81,
+            "last": 56,
+            "all": 22,
+            "errors": 217
+          },
+          "fit": {
+            "first": 88,
+            "last": 66,
+            "all": 40,
+            "errors": 140
+          },
+          "oracle": {
+            "first": 88,
+            "last": 81,
+            "all": 40,
+            "errors": 84
+          },
+          "original": {
+            "first": 74,
+            "last": 68,
+            "all": 42,
+            "errors": 122
+          },
+          "copy": {
+            "first": 1,
+            "last": 37,
+            "all": 1,
+            "errors": 342
+          },
+          "paired": {
+            "differ": 87,
+            "final_loss": 34,
+            "final_win": 3,
+            "final_differ": 37,
+            "first_return": [
+              1,
+              27,
+              6,
+              13,
+              7,
+              42
+            ],
+            "relapse": 17
+          }
+        },
+        "prompt/copied": {
+          "nearest": {
+            "first": 92,
+            "last": 87,
+            "all": 58,
+            "errors": 59
+          },
+          "stamp": {
+            "first": 91,
+            "last": 77,
+            "all": 14,
+            "errors": 105
+          },
+          "row": {
+            "first": 92,
+            "last": 78,
+            "all": 15,
+            "errors": 96
+          },
+          "fit": {
+            "first": 95,
+            "last": 80,
+            "all": 40,
+            "errors": 62
+          },
+          "oracle": {
+            "first": 95,
+            "last": 75,
+            "all": 40,
+            "errors": 73
+          },
+          "original": {
+            "first": 91,
+            "last": 80,
+            "all": 40,
+            "errors": 62
+          },
+          "copy": {
+            "first": 96,
+            "last": 80,
+            "all": 38,
+            "errors": 64
+          },
+          "paired": {
+            "differ": 9,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 58
+          }
+        },
+        "late/copied": {
+          "nearest": {
+            "first": 83,
+            "last": 71,
+            "all": 21,
+            "errors": 153
+          },
+          "stamp": {
+            "first": 75,
+            "last": 75,
+            "all": 10,
+            "errors": 138
+          },
+          "row": {
+            "first": 81,
+            "last": 75,
+            "all": 10,
+            "errors": 134
+          },
+          "fit": {
+            "first": 88,
+            "last": 75,
+            "all": 10,
+            "errors": 133
+          },
+          "oracle": {
+            "first": 88,
+            "last": 62,
+            "all": 10,
+            "errors": 186
+          },
+          "original": {
+            "first": 65,
+            "last": 75,
+            "all": 10,
+            "errors": 126
+          },
+          "copy": {
+            "first": 92,
+            "last": 76,
+            "all": 13,
+            "errors": 115
+          },
+          "paired": {
+            "differ": 33,
+            "final_loss": 0,
+            "final_win": 1,
+            "final_differ": 1,
+            "first_return": [
+              92,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            "relapse": 79
+          }
+        },
+        "reordered/copied": {
+          "nearest": {
+            "first": 83,
+            "last": 60,
+            "all": 28,
+            "errors": 203
+          },
+          "stamp": {
+            "first": 75,
+            "last": 38,
+            "all": 36,
+            "errors": 266
+          },
+          "row": {
+            "first": 81,
+            "last": 37,
+            "all": 34,
+            "errors": 265
+          },
+          "fit": {
+            "first": 88,
+            "last": 33,
+            "all": 33,
+            "errors": 222
+          },
+          "oracle": {
+            "first": 88,
+            "last": 80,
+            "all": 33,
+            "errors": 110
+          },
+          "original": {
+            "first": 76,
+            "last": 34,
+            "all": 34,
+            "errors": 209
+          },
+          "copy": {
+            "first": 0,
+            "last": 0,
+            "all": 0,
+            "errors": 479
+          },
+          "paired": {
+            "differ": 76,
+            "final_loss": 34,
+            "final_win": 0,
+            "final_differ": 34,
+            "first_return": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              95
+            ],
+            "relapse": 1
+          }
+        },
+        "missing/copied": {
+          "nearest": {
+            "first": 83,
+            "last": 60,
+            "all": 28,
+            "errors": 203
+          },
+          "stamp": {
+            "first": 75,
+            "last": 55,
+            "all": 23,
+            "errors": 228
+          },
+          "row": {
+            "first": 81,
+            "last": 57,
+            "all": 23,
+            "errors": 213
+          },
+          "fit": {
+            "first": 88,
+            "last": 66,
+            "all": 40,
+            "errors": 140
+          },
+          "oracle": {
+            "first": 88,
+            "last": 81,
+            "all": 40,
+            "errors": 84
+          },
+          "original": {
+            "first": 74,
+            "last": 68,
+            "all": 42,
+            "errors": 122
+          },
+          "copy": {
+            "first": 1,
+            "last": 37,
+            "all": 1,
+            "errors": 342
+          },
+          "paired": {
+            "differ": 87,
+            "final_loss": 34,
+            "final_win": 3,
+            "final_differ": 37,
+            "first_return": [
+              1,
+              27,
+              6,
+              13,
+              7,
+              42
+            ],
+            "relapse": 17
+          }
+        },
+        "prompt/warp": {
+          "nearest": {
+            "first": 89,
+            "last": 82,
+            "all": 45,
+            "errors": 81
+          },
+          "stamp": {
+            "first": 80,
+            "last": 81,
+            "all": 25,
+            "errors": 83
+          },
+          "row": {
+            "first": 88,
+            "last": 84,
+            "all": 58,
+            "errors": 46
+          },
+          "fit": {
+            "first": 93,
+            "last": 91,
+            "all": 65,
+            "errors": 33
+          },
+          "oracle": {
+            "first": 93,
+            "last": 90,
+            "all": 65,
+            "errors": 37
+          },
+          "original": {
+            "first": 86,
+            "last": 91,
+            "all": 67,
+            "errors": 31
+          },
+          "copy": {
+            "first": 96,
+            "last": 91,
+            "all": 74,
+            "errors": 23
+          },
+          "paired": {
+            "differ": 10,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 22
+          }
+        },
+        "late/warp": {
+          "nearest": {
+            "first": 78,
+            "last": 68,
+            "all": 5,
+            "errors": 200
+          },
+          "stamp": {
+            "first": 77,
+            "last": 69,
+            "all": 3,
+            "errors": 162
+          },
+          "row": {
+            "first": 75,
+            "last": 69,
+            "all": 3,
+            "errors": 163
+          },
+          "fit": {
+            "first": 84,
+            "last": 68,
+            "all": 3,
+            "errors": 160
+          },
+          "oracle": {
+            "first": 84,
+            "last": 60,
+            "all": 3,
+            "errors": 222
+          },
+          "original": {
+            "first": 56,
+            "last": 68,
+            "all": 3,
+            "errors": 153
+          },
+          "copy": {
+            "first": 90,
+            "last": 69,
+            "all": 6,
+            "errors": 138
+          },
+          "paired": {
+            "differ": 37,
+            "final_loss": 0,
+            "final_win": 1,
+            "final_differ": 1,
+            "first_return": [
+              90,
+              4,
+              2,
+              0,
+              0,
+              0
+            ],
+            "relapse": 86
+          }
+        },
+        "reordered/warp": {
+          "nearest": {
+            "first": 78,
+            "last": 47,
+            "all": 4,
+            "errors": 266
+          },
+          "stamp": {
+            "first": 77,
+            "last": 12,
+            "all": 9,
+            "errors": 362
+          },
+          "row": {
+            "first": 75,
+            "last": 9,
+            "all": 5,
+            "errors": 379
+          },
+          "fit": {
+            "first": 84,
+            "last": 17,
+            "all": 16,
+            "errors": 305
+          },
+          "oracle": {
+            "first": 84,
+            "last": 78,
+            "all": 16,
+            "errors": 124
+          },
+          "original": {
+            "first": 68,
+            "last": 20,
+            "all": 19,
+            "errors": 273
+          },
+          "copy": {
+            "first": 2,
+            "last": 1,
+            "all": 0,
+            "errors": 474
+          },
+          "paired": {
+            "differ": 67,
+            "final_loss": 19,
+            "final_win": 0,
+            "final_differ": 19,
+            "first_return": [
+              2,
+              0,
+              0,
+              1,
+              0,
+              93
+            ],
+            "relapse": 2
+          }
+        },
+        "missing/warp": {
+          "nearest": {
+            "first": 78,
+            "last": 47,
+            "all": 4,
+            "errors": 266
+          },
+          "stamp": {
+            "first": 77,
+            "last": 50,
+            "all": 4,
+            "errors": 273
+          },
+          "row": {
+            "first": 75,
+            "last": 49,
+            "all": 2,
+            "errors": 278
+          },
+          "fit": {
+            "first": 84,
+            "last": 52,
+            "all": 8,
+            "errors": 236
+          },
+          "oracle": {
+            "first": 84,
+            "last": 75,
+            "all": 8,
+            "errors": 142
+          },
+          "original": {
+            "first": 62,
+            "last": 52,
+            "all": 10,
+            "errors": 218
+          },
+          "copy": {
+            "first": 8,
+            "last": 47,
+            "all": 1,
+            "errors": 280
+          },
+          "paired": {
+            "differ": 77,
+            "final_loss": 15,
+            "final_win": 10,
+            "final_differ": 25,
+            "first_return": [
+              8,
+              33,
+              22,
+              10,
+              11,
+              12
+            ],
+            "relapse": 43
+          }
+        },
+        "prompt/both": {
+          "nearest": {
+            "first": 89,
+            "last": 82,
+            "all": 45,
+            "errors": 81
+          },
+          "stamp": {
+            "first": 80,
+            "last": 68,
+            "all": 7,
+            "errors": 133
+          },
+          "row": {
+            "first": 88,
+            "last": 69,
+            "all": 8,
+            "errors": 124
+          },
+          "fit": {
+            "first": 93,
+            "last": 73,
+            "all": 22,
+            "errors": 92
+          },
+          "oracle": {
+            "first": 93,
+            "last": 68,
+            "all": 22,
+            "errors": 116
+          },
+          "original": {
+            "first": 87,
+            "last": 73,
+            "all": 23,
+            "errors": 90
+          },
+          "copy": {
+            "first": 96,
+            "last": 73,
+            "all": 25,
+            "errors": 88
+          },
+          "paired": {
+            "differ": 14,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 71
+          }
+        },
+        "late/both": {
+          "nearest": {
+            "first": 78,
+            "last": 68,
+            "all": 5,
+            "errors": 200
+          },
+          "stamp": {
+            "first": 77,
+            "last": 69,
+            "all": 3,
+            "errors": 162
+          },
+          "row": {
+            "first": 75,
+            "last": 69,
+            "all": 3,
+            "errors": 163
+          },
+          "fit": {
+            "first": 84,
+            "last": 68,
+            "all": 3,
+            "errors": 160
+          },
+          "oracle": {
+            "first": 84,
+            "last": 60,
+            "all": 3,
+            "errors": 222
+          },
+          "original": {
+            "first": 56,
+            "last": 68,
+            "all": 3,
+            "errors": 153
+          },
+          "copy": {
+            "first": 90,
+            "last": 69,
+            "all": 6,
+            "errors": 138
+          },
+          "paired": {
+            "differ": 37,
+            "final_loss": 0,
+            "final_win": 1,
+            "final_differ": 1,
+            "first_return": [
+              90,
+              4,
+              2,
+              0,
+              0,
+              0
+            ],
+            "relapse": 86
+          }
+        },
+        "reordered/both": {
+          "nearest": {
+            "first": 78,
+            "last": 47,
+            "all": 4,
+            "errors": 266
+          },
+          "stamp": {
+            "first": 77,
+            "last": 15,
+            "all": 10,
+            "errors": 344
+          },
+          "row": {
+            "first": 75,
+            "last": 12,
+            "all": 7,
+            "errors": 358
+          },
+          "fit": {
+            "first": 84,
+            "last": 13,
+            "all": 12,
+            "errors": 313
+          },
+          "oracle": {
+            "first": 84,
+            "last": 69,
+            "all": 12,
+            "errors": 163
+          },
+          "original": {
+            "first": 68,
+            "last": 17,
+            "all": 16,
+            "errors": 280
+          },
+          "copy": {
+            "first": 2,
+            "last": 1,
+            "all": 0,
+            "errors": 469
+          },
+          "paired": {
+            "differ": 66,
+            "final_loss": 16,
+            "final_win": 0,
+            "final_differ": 16,
+            "first_return": [
+              2,
+              2,
+              0,
+              2,
+              0,
+              90
+            ],
+            "relapse": 5
+          }
+        },
+        "missing/both": {
+          "nearest": {
+            "first": 78,
+            "last": 47,
+            "all": 4,
+            "errors": 266
+          },
+          "stamp": {
+            "first": 77,
+            "last": 50,
+            "all": 4,
+            "errors": 273
+          },
+          "row": {
+            "first": 75,
+            "last": 49,
+            "all": 2,
+            "errors": 277
+          },
+          "fit": {
+            "first": 84,
+            "last": 52,
+            "all": 8,
+            "errors": 234
+          },
+          "oracle": {
+            "first": 84,
+            "last": 75,
+            "all": 8,
+            "errors": 140
+          },
+          "original": {
+            "first": 63,
+            "last": 52,
+            "all": 10,
+            "errors": 216
+          },
+          "copy": {
+            "first": 8,
+            "last": 47,
+            "all": 1,
+            "errors": 280
+          },
+          "paired": {
+            "differ": 77,
+            "final_loss": 15,
+            "final_win": 10,
+            "final_differ": 25,
+            "first_return": [
+              8,
+              33,
+              22,
+              10,
+              11,
+              12
+            ],
+            "relapse": 43
+          }
+        }
+      },
+      "effects": {
+        "prompt_extra": [
+          0,
+          -0.04166667,
+          0.04166667
+        ],
+        "prompt_oracle": [
+          -0.05208333,
+          -0.10416667,
+          -0.01041667
+        ],
+        "prompt_nearest": [
+          7.29166667,
+          3.125,
+          12.5
+        ],
+        "late_extra": [
+          -0.11458333,
+          -0.20833333,
+          -0.02083333
+        ],
+        "late_oracle": [
+          -0.55208333,
+          -0.66666667,
+          -0.44791667
+        ],
+        "late_nearest": [
+          4.16666667,
+          -4.16666667,
+          12.5
+        ],
+        "reordered_extra": [
+          2.94791667,
+          2.52083333,
+          3.34375
+        ],
+        "reordered_oracle": [
+          1.29166667,
+          0.97916667,
+          1.61458333
+        ],
+        "reordered_nearest": [
+          -20.83333333,
+          -32.29166667,
+          -9.375
+        ],
+        "missing_extra": [
+          2.29166667,
+          1.88541667,
+          2.69791667
+        ],
+        "missing_oracle": [
+          0.58333333,
+          0.40625,
+          0.80208333
+        ],
+        "missing_nearest": [
+          6.25,
+          -3.125,
+          14.58333333
+        ],
+        "prompt_late": [
+          19.79166667,
+          12.5,
+          28.125
+        ],
+        "reordered_late": [
+          -36.45833333,
+          -48.95833333,
+          -23.95833333
+        ],
+        "reordered_missing": [
+          -27.08333333,
+          -38.54166667,
+          -15.625
+        ],
+        "alternate": [
+          2.92708333,
+          2.45833333,
+          3.39583333
+        ],
+        "clear": [
+          1.54166667,
+          1.17708333,
+          1.90625
+        ],
+        "clear_final": [
+          47.91666667,
+          37.5,
+          58.33333333
+        ],
+        "warp": [
+          3.125,
+          -2.08333333,
+          8.33333333
+        ],
+        "copied": [
+          14.58333333,
+          7.29166667,
+          21.875
+        ],
+        "jump": [
+          14.58333333,
+          6.25,
+          23.95833333
+        ]
+      }
+    },
+    "ports": {
+      "table": {
+        "prompt/fixed": {
+          "nearest": {
+            "first": 89,
+            "last": 85,
+            "all": 53,
+            "errors": 59
+          },
+          "stamp": {
+            "first": 86,
+            "last": 83,
+            "all": 44,
+            "errors": 69
+          },
+          "row": {
+            "first": 89,
+            "last": 87,
+            "all": 65,
+            "errors": 43
+          },
+          "fit": {
+            "first": 91,
+            "last": 88,
+            "all": 70,
+            "errors": 36
+          },
+          "oracle": {
+            "first": 91,
+            "last": 89,
+            "all": 70,
+            "errors": 38
+          },
+          "original": {
+            "first": 88,
+            "last": 88,
+            "all": 73,
+            "errors": 31
+          },
+          "copy": {
+            "first": 96,
+            "last": 88,
+            "all": 74,
+            "errors": 24
+          },
+          "paired": {
+            "differ": 9,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 22
+          }
+        },
+        "late/fixed": {
+          "nearest": {
+            "first": 73,
+            "last": 59,
+            "all": 11,
+            "errors": 185
+          },
+          "stamp": {
+            "first": 68,
+            "last": 68,
+            "all": 4,
+            "errors": 156
+          },
+          "row": {
+            "first": 69,
+            "last": 68,
+            "all": 4,
+            "errors": 155
+          },
+          "fit": {
+            "first": 68,
+            "last": 65,
+            "all": 5,
+            "errors": 159
+          },
+          "oracle": {
+            "first": 68,
+            "last": 51,
+            "all": 5,
+            "errors": 229
+          },
+          "original": {
+            "first": 56,
+            "last": 65,
+            "all": 5,
+            "errors": 150
+          },
+          "copy": {
+            "first": 94,
+            "last": 67,
+            "all": 8,
+            "errors": 124
+          },
+          "paired": {
+            "differ": 40,
+            "final_loss": 0,
+            "final_win": 2,
+            "final_differ": 2,
+            "first_return": [
+              94,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "relapse": 87
+          }
+        },
+        "reordered/fixed": {
+          "nearest": {
+            "first": 73,
+            "last": 42,
+            "all": 13,
+            "errors": 263
+          },
+          "stamp": {
+            "first": 68,
+            "last": 13,
+            "all": 10,
+            "errors": 387
+          },
+          "row": {
+            "first": 69,
+            "last": 12,
+            "all": 11,
+            "errors": 376
+          },
+          "fit": {
+            "first": 68,
+            "last": 17,
+            "all": 17,
+            "errors": 347
+          },
+          "oracle": {
+            "first": 68,
+            "last": 75,
+            "all": 17,
+            "errors": 126
+          },
+          "original": {
+            "first": 71,
+            "last": 24,
+            "all": 24,
+            "errors": 236
+          },
+          "copy": {
+            "first": 0,
+            "last": 0,
+            "all": 0,
+            "errors": 479
+          },
+          "paired": {
+            "differ": 72,
+            "final_loss": 24,
+            "final_win": 0,
+            "final_differ": 24,
+            "first_return": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              95
+            ],
+            "relapse": 1
+          }
+        },
+        "missing/fixed": {
+          "nearest": {
+            "first": 73,
+            "last": 42,
+            "all": 13,
+            "errors": 263
+          },
+          "stamp": {
+            "first": 68,
+            "last": 49,
+            "all": 7,
+            "errors": 280
+          },
+          "row": {
+            "first": 69,
+            "last": 50,
+            "all": 9,
+            "errors": 273
+          },
+          "fit": {
+            "first": 68,
+            "last": 52,
+            "all": 14,
+            "errors": 239
+          },
+          "oracle": {
+            "first": 68,
+            "last": 70,
+            "all": 14,
+            "errors": 143
+          },
+          "original": {
+            "first": 69,
+            "last": 52,
+            "all": 15,
+            "errors": 195
+          },
+          "copy": {
+            "first": 4,
+            "last": 38,
+            "all": 0,
+            "errors": 295
+          },
+          "paired": {
+            "differ": 83,
+            "final_loss": 21,
+            "final_win": 7,
+            "final_differ": 28,
+            "first_return": [
+              4,
+              40,
+              16,
+              10,
+              9,
+              17
+            ],
+            "relapse": 45
+          }
+        },
+        "prompt/alternate": {
+          "nearest": {
+            "first": 89,
+            "last": 89,
+            "all": 55,
+            "errors": 53
+          },
+          "stamp": {
+            "first": 86,
+            "last": 65,
+            "all": 53,
+            "errors": 138
+          },
+          "row": {
+            "first": 89,
+            "last": 79,
+            "all": 73,
+            "errors": 93
+          },
+          "fit": {
+            "first": 91,
+            "last": 77,
+            "all": 74,
+            "errors": 77
+          },
+          "oracle": {
+            "first": 91,
+            "last": 90,
+            "all": 74,
+            "errors": 32
+          },
+          "original": {
+            "first": 91,
+            "last": 80,
+            "all": 77,
+            "errors": 55
+          },
+          "copy": {
+            "first": 9,
+            "last": 43,
+            "all": 7,
+            "errors": 337
+          },
+          "paired": {
+            "differ": 82,
+            "final_loss": 37,
+            "final_win": 0,
+            "final_differ": 37,
+            "first_return": [
+              9,
+              11,
+              13,
+              9,
+              5,
+              49
+            ],
+            "relapse": 4
+          }
+        },
+        "late/alternate": {
+          "nearest": {
+            "first": 73,
+            "last": 70,
+            "all": 1,
+            "errors": 178
+          },
+          "stamp": {
+            "first": 68,
+            "last": 10,
+            "all": 1,
+            "errors": 432
+          },
+          "row": {
+            "first": 69,
+            "last": 10,
+            "all": 1,
+            "errors": 431
+          },
+          "fit": {
+            "first": 68,
+            "last": 13,
+            "all": 1,
+            "errors": 419
+          },
+          "oracle": {
+            "first": 68,
+            "last": 60,
+            "all": 1,
+            "errors": 222
+          },
+          "original": {
+            "first": 55,
+            "last": 13,
+            "all": 1,
+            "errors": 352
+          },
+          "copy": {
+            "first": 6,
+            "last": 12,
+            "all": 0,
+            "errors": 435
+          },
+          "paired": {
+            "differ": 50,
+            "final_loss": 1,
+            "final_win": 0,
+            "final_differ": 1,
+            "first_return": [
+              6,
+              9,
+              4,
+              5,
+              5,
+              67
+            ],
+            "relapse": 21
+          }
+        },
+        "reordered/alternate": {
+          "nearest": {
+            "first": 73,
+            "last": 77,
+            "all": 13,
+            "errors": 123
+          },
+          "stamp": {
+            "first": 68,
+            "last": 76,
+            "all": 16,
+            "errors": 123
+          },
+          "row": {
+            "first": 69,
+            "last": 81,
+            "all": 23,
+            "errors": 107
+          },
+          "fit": {
+            "first": 68,
+            "last": 83,
+            "all": 28,
+            "errors": 111
+          },
+          "oracle": {
+            "first": 68,
+            "last": 74,
+            "all": 28,
+            "errors": 118
+          },
+          "original": {
+            "first": 80,
+            "last": 82,
+            "all": 36,
+            "errors": 81
+          },
+          "copy": {
+            "first": 96,
+            "last": 87,
+            "all": 29,
+            "errors": 98
+          },
+          "paired": {
+            "differ": 41,
+            "final_loss": 0,
+            "final_win": 5,
+            "final_differ": 5,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 67
+          }
+        },
+        "missing/alternate": {
+          "nearest": {
+            "first": 73,
+            "last": 77,
+            "all": 13,
+            "errors": 123
+          },
+          "stamp": {
+            "first": 68,
+            "last": 80,
+            "all": 13,
+            "errors": 117
+          },
+          "row": {
+            "first": 69,
+            "last": 80,
+            "all": 15,
+            "errors": 115
+          },
+          "fit": {
+            "first": 68,
+            "last": 80,
+            "all": 25,
+            "errors": 97
+          },
+          "oracle": {
+            "first": 68,
+            "last": 70,
+            "all": 25,
+            "errors": 140
+          },
+          "original": {
+            "first": 73,
+            "last": 77,
+            "all": 30,
+            "errors": 80
+          },
+          "copy": {
+            "first": 96,
+            "last": 80,
+            "all": 46,
+            "errors": 52
+          },
+          "paired": {
+            "differ": 38,
+            "final_loss": 2,
+            "final_win": 5,
+            "final_differ": 7,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 50
+          }
+        },
+        "prompt/clear": {
+          "nearest": {
+            "first": 89,
+            "last": 85,
+            "all": 57,
+            "errors": 52
+          },
+          "stamp": {
+            "first": 86,
+            "last": 83,
+            "all": 47,
+            "errors": 62
+          },
+          "row": {
+            "first": 89,
+            "last": 87,
+            "all": 70,
+            "errors": 37
+          },
+          "fit": {
+            "first": 91,
+            "last": 88,
+            "all": 73,
+            "errors": 32
+          },
+          "oracle": {
+            "first": 91,
+            "last": 89,
+            "all": 73,
+            "errors": 34
+          },
+          "original": {
+            "first": 88,
+            "last": 88,
+            "all": 76,
+            "errors": 27
+          },
+          "copy": {
+            "first": 96,
+            "last": 88,
+            "all": 78,
+            "errors": 19
+          },
+          "paired": {
+            "differ": 8,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 18
+          }
+        },
+        "late/clear": {
+          "nearest": {
+            "first": 73,
+            "last": 59,
+            "all": 15,
+            "errors": 153
+          },
+          "stamp": {
+            "first": 68,
+            "last": 66,
+            "all": 8,
+            "errors": 141
+          },
+          "row": {
+            "first": 69,
+            "last": 66,
+            "all": 8,
+            "errors": 140
+          },
+          "fit": {
+            "first": 68,
+            "last": 63,
+            "all": 9,
+            "errors": 140
+          },
+          "oracle": {
+            "first": 68,
+            "last": 51,
+            "all": 9,
+            "errors": 188
+          },
+          "original": {
+            "first": 56,
+            "last": 63,
+            "all": 9,
+            "errors": 136
+          },
+          "copy": {
+            "first": 94,
+            "last": 63,
+            "all": 19,
+            "errors": 95
+          },
+          "paired": {
+            "differ": 38,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              94,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 77
+          }
+        },
+        "reordered/clear": {
+          "nearest": {
+            "first": 73,
+            "last": 46,
+            "all": 15,
+            "errors": 175
+          },
+          "stamp": {
+            "first": 68,
+            "last": 34,
+            "all": 13,
+            "errors": 211
+          },
+          "row": {
+            "first": 69,
+            "last": 31,
+            "all": 15,
+            "errors": 214
+          },
+          "fit": {
+            "first": 68,
+            "last": 36,
+            "all": 22,
+            "errors": 215
+          },
+          "oracle": {
+            "first": 68,
+            "last": 75,
+            "all": 22,
+            "errors": 114
+          },
+          "original": {
+            "first": 71,
+            "last": 39,
+            "all": 31,
+            "errors": 152
+          },
+          "copy": {
+            "first": 0,
+            "last": 27,
+            "all": 0,
+            "errors": 271
+          },
+          "paired": {
+            "differ": 71,
+            "final_loss": 12,
+            "final_win": 0,
+            "final_differ": 12,
+            "first_return": [
+              0,
+              96,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 69
+          }
+        },
+        "missing/clear": {
+          "nearest": {
+            "first": 73,
+            "last": 46,
+            "all": 15,
+            "errors": 175
+          },
+          "stamp": {
+            "first": 68,
+            "last": 44,
+            "all": 14,
+            "errors": 188
+          },
+          "row": {
+            "first": 69,
+            "last": 43,
+            "all": 17,
+            "errors": 186
+          },
+          "fit": {
+            "first": 68,
+            "last": 44,
+            "all": 18,
+            "errors": 180
+          },
+          "oracle": {
+            "first": 68,
+            "last": 70,
+            "all": 18,
+            "errors": 127
+          },
+          "original": {
+            "first": 69,
+            "last": 45,
+            "all": 21,
+            "errors": 135
+          },
+          "copy": {
+            "first": 4,
+            "last": 40,
+            "all": 0,
+            "errors": 195
+          },
+          "paired": {
+            "differ": 68,
+            "final_loss": 8,
+            "final_win": 3,
+            "final_differ": 11,
+            "first_return": [
+              4,
+              92,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 61
+          }
+        },
+        "prompt/jump": {
+          "nearest": {
+            "first": 89,
+            "last": 85,
+            "all": 53,
+            "errors": 59
+          },
+          "stamp": {
+            "first": 86,
+            "last": 73,
+            "all": 12,
+            "errors": 129
+          },
+          "row": {
+            "first": 89,
+            "last": 87,
+            "all": 65,
+            "errors": 43
+          },
+          "fit": {
+            "first": 91,
+            "last": 88,
+            "all": 70,
+            "errors": 36
+          },
+          "oracle": {
+            "first": 91,
+            "last": 89,
+            "all": 70,
+            "errors": 38
+          },
+          "original": {
+            "first": 88,
+            "last": 88,
+            "all": 73,
+            "errors": 31
+          },
+          "copy": {
+            "first": 96,
+            "last": 88,
+            "all": 74,
+            "errors": 24
+          },
+          "paired": {
+            "differ": 9,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 22
+          }
+        },
+        "late/jump": {
+          "nearest": {
+            "first": 73,
+            "last": 59,
+            "all": 11,
+            "errors": 185
+          },
+          "stamp": {
+            "first": 68,
+            "last": 68,
+            "all": 4,
+            "errors": 156
+          },
+          "row": {
+            "first": 69,
+            "last": 68,
+            "all": 4,
+            "errors": 155
+          },
+          "fit": {
+            "first": 68,
+            "last": 65,
+            "all": 5,
+            "errors": 159
+          },
+          "oracle": {
+            "first": 68,
+            "last": 51,
+            "all": 5,
+            "errors": 229
+          },
+          "original": {
+            "first": 56,
+            "last": 65,
+            "all": 5,
+            "errors": 150
+          },
+          "copy": {
+            "first": 94,
+            "last": 67,
+            "all": 8,
+            "errors": 124
+          },
+          "paired": {
+            "differ": 40,
+            "final_loss": 0,
+            "final_win": 2,
+            "final_differ": 2,
+            "first_return": [
+              94,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "relapse": 87
+          }
+        },
+        "reordered/jump": {
+          "nearest": {
+            "first": 73,
+            "last": 42,
+            "all": 13,
+            "errors": 263
+          },
+          "stamp": {
+            "first": 68,
+            "last": 17,
+            "all": 14,
+            "errors": 363
+          },
+          "row": {
+            "first": 69,
+            "last": 12,
+            "all": 11,
+            "errors": 376
+          },
+          "fit": {
+            "first": 68,
+            "last": 17,
+            "all": 17,
+            "errors": 347
+          },
+          "oracle": {
+            "first": 68,
+            "last": 75,
+            "all": 17,
+            "errors": 126
+          },
+          "original": {
+            "first": 71,
+            "last": 24,
+            "all": 24,
+            "errors": 236
+          },
+          "copy": {
+            "first": 0,
+            "last": 0,
+            "all": 0,
+            "errors": 479
+          },
+          "paired": {
+            "differ": 72,
+            "final_loss": 24,
+            "final_win": 0,
+            "final_differ": 24,
+            "first_return": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              95
+            ],
+            "relapse": 1
+          }
+        },
+        "missing/jump": {
+          "nearest": {
+            "first": 73,
+            "last": 42,
+            "all": 13,
+            "errors": 263
+          },
+          "stamp": {
+            "first": 68,
+            "last": 49,
+            "all": 7,
+            "errors": 280
+          },
+          "row": {
+            "first": 69,
+            "last": 50,
+            "all": 9,
+            "errors": 273
+          },
+          "fit": {
+            "first": 68,
+            "last": 52,
+            "all": 14,
+            "errors": 239
+          },
+          "oracle": {
+            "first": 68,
+            "last": 70,
+            "all": 14,
+            "errors": 143
+          },
+          "original": {
+            "first": 69,
+            "last": 52,
+            "all": 15,
+            "errors": 195
+          },
+          "copy": {
+            "first": 4,
+            "last": 38,
+            "all": 0,
+            "errors": 295
+          },
+          "paired": {
+            "differ": 83,
+            "final_loss": 21,
+            "final_win": 7,
+            "final_differ": 28,
+            "first_return": [
+              4,
+              40,
+              16,
+              10,
+              9,
+              17
+            ],
+            "relapse": 45
+          }
+        },
+        "prompt/copied": {
+          "nearest": {
+            "first": 89,
+            "last": 85,
+            "all": 53,
+            "errors": 59
+          },
+          "stamp": {
+            "first": 86,
+            "last": 73,
+            "all": 12,
+            "errors": 129
+          },
+          "row": {
+            "first": 89,
+            "last": 74,
+            "all": 11,
+            "errors": 124
+          },
+          "fit": {
+            "first": 91,
+            "last": 75,
+            "all": 28,
+            "errors": 101
+          },
+          "oracle": {
+            "first": 91,
+            "last": 71,
+            "all": 28,
+            "errors": 115
+          },
+          "original": {
+            "first": 86,
+            "last": 75,
+            "all": 30,
+            "errors": 94
+          },
+          "copy": {
+            "first": 96,
+            "last": 75,
+            "all": 26,
+            "errors": 95
+          },
+          "paired": {
+            "differ": 20,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 70
+          }
+        },
+        "late/copied": {
+          "nearest": {
+            "first": 73,
+            "last": 59,
+            "all": 11,
+            "errors": 185
+          },
+          "stamp": {
+            "first": 68,
+            "last": 68,
+            "all": 4,
+            "errors": 156
+          },
+          "row": {
+            "first": 69,
+            "last": 68,
+            "all": 4,
+            "errors": 155
+          },
+          "fit": {
+            "first": 68,
+            "last": 65,
+            "all": 5,
+            "errors": 159
+          },
+          "oracle": {
+            "first": 68,
+            "last": 51,
+            "all": 5,
+            "errors": 229
+          },
+          "original": {
+            "first": 56,
+            "last": 65,
+            "all": 5,
+            "errors": 150
+          },
+          "copy": {
+            "first": 94,
+            "last": 67,
+            "all": 8,
+            "errors": 124
+          },
+          "paired": {
+            "differ": 40,
+            "final_loss": 0,
+            "final_win": 2,
+            "final_differ": 2,
+            "first_return": [
+              94,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "relapse": 87
+          }
+        },
+        "reordered/copied": {
+          "nearest": {
+            "first": 73,
+            "last": 42,
+            "all": 13,
+            "errors": 263
+          },
+          "stamp": {
+            "first": 68,
+            "last": 17,
+            "all": 14,
+            "errors": 363
+          },
+          "row": {
+            "first": 69,
+            "last": 20,
+            "all": 17,
+            "errors": 347
+          },
+          "fit": {
+            "first": 68,
+            "last": 14,
+            "all": 14,
+            "errors": 345
+          },
+          "oracle": {
+            "first": 68,
+            "last": 67,
+            "all": 14,
+            "errors": 148
+          },
+          "original": {
+            "first": 71,
+            "last": 22,
+            "all": 21,
+            "errors": 233
+          },
+          "copy": {
+            "first": 0,
+            "last": 0,
+            "all": 0,
+            "errors": 475
+          },
+          "paired": {
+            "differ": 74,
+            "final_loss": 22,
+            "final_win": 0,
+            "final_differ": 22,
+            "first_return": [
+              0,
+              2,
+              0,
+              1,
+              0,
+              93
+            ],
+            "relapse": 3
+          }
+        },
+        "missing/copied": {
+          "nearest": {
+            "first": 73,
+            "last": 42,
+            "all": 13,
+            "errors": 263
+          },
+          "stamp": {
+            "first": 68,
+            "last": 49,
+            "all": 7,
+            "errors": 280
+          },
+          "row": {
+            "first": 69,
+            "last": 48,
+            "all": 8,
+            "errors": 280
+          },
+          "fit": {
+            "first": 68,
+            "last": 52,
+            "all": 14,
+            "errors": 242
+          },
+          "oracle": {
+            "first": 68,
+            "last": 70,
+            "all": 14,
+            "errors": 143
+          },
+          "original": {
+            "first": 68,
+            "last": 52,
+            "all": 15,
+            "errors": 198
+          },
+          "copy": {
+            "first": 4,
+            "last": 39,
+            "all": 0,
+            "errors": 291
+          },
+          "paired": {
+            "differ": 81,
+            "final_loss": 20,
+            "final_win": 7,
+            "final_differ": 27,
+            "first_return": [
+              4,
+              41,
+              16,
+              10,
+              9,
+              16
+            ],
+            "relapse": 45
+          }
+        },
+        "prompt/warp": {
+          "nearest": {
+            "first": 89,
+            "last": 82,
+            "all": 21,
+            "errors": 102
+          },
+          "stamp": {
+            "first": 84,
+            "last": 74,
+            "all": 9,
+            "errors": 124
+          },
+          "row": {
+            "first": 83,
+            "last": 81,
+            "all": 28,
+            "errors": 88
+          },
+          "fit": {
+            "first": 90,
+            "last": 87,
+            "all": 39,
+            "errors": 71
+          },
+          "oracle": {
+            "first": 90,
+            "last": 84,
+            "all": 39,
+            "errors": 79
+          },
+          "original": {
+            "first": 79,
+            "last": 87,
+            "all": 41,
+            "errors": 67
+          },
+          "copy": {
+            "first": 96,
+            "last": 87,
+            "all": 53,
+            "errors": 52
+          },
+          "paired": {
+            "differ": 18,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 43
+          }
+        },
+        "late/warp": {
+          "nearest": {
+            "first": 72,
+            "last": 56,
+            "all": 2,
+            "errors": 199
+          },
+          "stamp": {
+            "first": 59,
+            "last": 65,
+            "all": 0,
+            "errors": 179
+          },
+          "row": {
+            "first": 58,
+            "last": 65,
+            "all": 0,
+            "errors": 179
+          },
+          "fit": {
+            "first": 67,
+            "last": 64,
+            "all": 0,
+            "errors": 182
+          },
+          "oracle": {
+            "first": 67,
+            "last": 51,
+            "all": 0,
+            "errors": 239
+          },
+          "original": {
+            "first": 54,
+            "last": 64,
+            "all": 0,
+            "errors": 170
+          },
+          "copy": {
+            "first": 95,
+            "last": 64,
+            "all": 3,
+            "errors": 142
+          },
+          "paired": {
+            "differ": 42,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              95,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "relapse": 92
+          }
+        },
+        "reordered/warp": {
+          "nearest": {
+            "first": 72,
+            "last": 49,
+            "all": 2,
+            "errors": 250
+          },
+          "stamp": {
+            "first": 59,
+            "last": 5,
+            "all": 2,
+            "errors": 408
+          },
+          "row": {
+            "first": 58,
+            "last": 4,
+            "all": 0,
+            "errors": 431
+          },
+          "fit": {
+            "first": 67,
+            "last": 6,
+            "all": 5,
+            "errors": 393
+          },
+          "oracle": {
+            "first": 67,
+            "last": 66,
+            "all": 5,
+            "errors": 186
+          },
+          "original": {
+            "first": 61,
+            "last": 10,
+            "all": 8,
+            "errors": 315
+          },
+          "copy": {
+            "first": 3,
+            "last": 0,
+            "all": 0,
+            "errors": 467
+          },
+          "paired": {
+            "differ": 64,
+            "final_loss": 10,
+            "final_win": 0,
+            "final_differ": 10,
+            "first_return": [
+              3,
+              3,
+              1,
+              3,
+              0,
+              86
+            ],
+            "relapse": 10
+          }
+        },
+        "missing/warp": {
+          "nearest": {
+            "first": 72,
+            "last": 49,
+            "all": 2,
+            "errors": 250
+          },
+          "stamp": {
+            "first": 59,
+            "last": 45,
+            "all": 0,
+            "errors": 298
+          },
+          "row": {
+            "first": 58,
+            "last": 45,
+            "all": 0,
+            "errors": 302
+          },
+          "fit": {
+            "first": 67,
+            "last": 42,
+            "all": 2,
+            "errors": 280
+          },
+          "oracle": {
+            "first": 67,
+            "last": 67,
+            "all": 2,
+            "errors": 194
+          },
+          "original": {
+            "first": 60,
+            "last": 44,
+            "all": 3,
+            "errors": 245
+          },
+          "copy": {
+            "first": 16,
+            "last": 42,
+            "all": 1,
+            "errors": 262
+          },
+          "paired": {
+            "differ": 63,
+            "final_loss": 5,
+            "final_win": 3,
+            "final_differ": 8,
+            "first_return": [
+              16,
+              42,
+              26,
+              9,
+              1,
+              2
+            ],
+            "relapse": 68
+          }
+        },
+        "prompt/both": {
+          "nearest": {
+            "first": 89,
+            "last": 82,
+            "all": 21,
+            "errors": 102
+          },
+          "stamp": {
+            "first": 84,
+            "last": 69,
+            "all": 1,
+            "errors": 163
+          },
+          "row": {
+            "first": 83,
+            "last": 69,
+            "all": 1,
+            "errors": 161
+          },
+          "fit": {
+            "first": 90,
+            "last": 69,
+            "all": 8,
+            "errors": 140
+          },
+          "oracle": {
+            "first": 90,
+            "last": 62,
+            "all": 8,
+            "errors": 159
+          },
+          "original": {
+            "first": 78,
+            "last": 68,
+            "all": 9,
+            "errors": 135
+          },
+          "copy": {
+            "first": 96,
+            "last": 69,
+            "all": 11,
+            "errors": 123
+          },
+          "paired": {
+            "differ": 25,
+            "final_loss": 0,
+            "final_win": 1,
+            "final_differ": 1,
+            "first_return": [
+              96,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "relapse": 85
+          }
+        },
+        "late/both": {
+          "nearest": {
+            "first": 72,
+            "last": 56,
+            "all": 2,
+            "errors": 199
+          },
+          "stamp": {
+            "first": 59,
+            "last": 65,
+            "all": 0,
+            "errors": 179
+          },
+          "row": {
+            "first": 58,
+            "last": 65,
+            "all": 0,
+            "errors": 179
+          },
+          "fit": {
+            "first": 67,
+            "last": 64,
+            "all": 0,
+            "errors": 182
+          },
+          "oracle": {
+            "first": 67,
+            "last": 51,
+            "all": 0,
+            "errors": 239
+          },
+          "original": {
+            "first": 54,
+            "last": 64,
+            "all": 0,
+            "errors": 170
+          },
+          "copy": {
+            "first": 95,
+            "last": 64,
+            "all": 3,
+            "errors": 142
+          },
+          "paired": {
+            "differ": 42,
+            "final_loss": 0,
+            "final_win": 0,
+            "final_differ": 0,
+            "first_return": [
+              95,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "relapse": 92
+          }
+        },
+        "reordered/both": {
+          "nearest": {
+            "first": 72,
+            "last": 49,
+            "all": 2,
+            "errors": 250
+          },
+          "stamp": {
+            "first": 59,
+            "last": 15,
+            "all": 4,
+            "errors": 377
+          },
+          "row": {
+            "first": 58,
+            "last": 17,
+            "all": 3,
+            "errors": 387
+          },
+          "fit": {
+            "first": 67,
+            "last": 11,
+            "all": 6,
+            "errors": 372
+          },
+          "oracle": {
+            "first": 67,
+            "last": 63,
+            "all": 6,
+            "errors": 192
+          },
+          "original": {
+            "first": 62,
+            "last": 18,
+            "all": 11,
+            "errors": 286
+          },
+          "copy": {
+            "first": 2,
+            "last": 5,
+            "all": 0,
+            "errors": 450
+          },
+          "paired": {
+            "differ": 63,
+            "final_loss": 13,
+            "final_win": 0,
+            "final_differ": 13,
+            "first_return": [
+              2,
+              6,
+              1,
+              4,
+              1,
+              82
+            ],
+            "relapse": 9
+          }
+        },
+        "missing/both": {
+          "nearest": {
+            "first": 72,
+            "last": 49,
+            "all": 2,
+            "errors": 250
+          },
+          "stamp": {
+            "first": 59,
+            "last": 45,
+            "all": 0,
+            "errors": 298
+          },
+          "row": {
+            "first": 58,
+            "last": 45,
+            "all": 0,
+            "errors": 298
+          },
+          "fit": {
+            "first": 67,
+            "last": 42,
+            "all": 2,
+            "errors": 278
+          },
+          "oracle": {
+            "first": 67,
+            "last": 67,
+            "all": 2,
+            "errors": 192
+          },
+          "original": {
+            "first": 60,
+            "last": 44,
+            "all": 3,
+            "errors": 243
+          },
+          "copy": {
+            "first": 16,
+            "last": 42,
+            "all": 1,
+            "errors": 262
+          },
+          "paired": {
+            "differ": 62,
+            "final_loss": 5,
+            "final_win": 3,
+            "final_differ": 8,
+            "first_return": [
+              16,
+              42,
+              26,
+              9,
+              1,
+              2
+            ],
+            "relapse": 68
+          }
+        }
+      },
+      "effects": {
+        "prompt_extra": [
+          -0.07291667,
+          -0.13541667,
+          -0.02083333
+        ],
+        "prompt_oracle": [
+          -0.02083333,
+          -0.05208333,
+          0.0
+        ],
+        "prompt_nearest": [
+          3.125,
+          -3.125,
+          10.41666667
+        ],
+        "late_extra": [
+          -0.27083333,
+          -0.375,
+          -0.16666667
+        ],
+        "late_oracle": [
+          -0.72916667,
+          -0.86458333,
+          -0.59375
+        ],
+        "late_nearest": [
+          6.25,
+          -4.16666667,
+          15.625
+        ],
+        "reordered_extra": [
+          2.53125,
+          2.14583333,
+          2.89583333
+        ],
+        "reordered_oracle": [
+          2.30208333,
+          1.95833333,
+          2.63541667
+        ],
+        "reordered_nearest": [
+          -26.04166667,
+          -36.45833333,
+          -15.625
+        ],
+        "missing_extra": [
+          1.04166667,
+          0.66666667,
+          1.40625
+        ],
+        "missing_oracle": [
+          1,
+          0.79166667,
+          1.22916667
+        ],
+        "missing_nearest": [
+          10.41666667,
+          2.08333333,
+          18.75
+        ],
+        "prompt_late": [
+          23.95833333,
+          12.5,
+          35.41666667
+        ],
+        "reordered_late": [
+          -50,
+          -61.45833333,
+          -38.54166667
+        ],
+        "reordered_missing": [
+          -36.45833333,
+          -47.91666667,
+          -25.0
+        ],
+        "alternate": [
+          2.35416667,
+          1.95833333,
+          2.75
+        ],
+        "clear": [
+          1.29166667,
+          1.0,
+          1.59375
+        ],
+        "clear_final": [
+          28.125,
+          19.79166667,
+          37.5
+        ],
+        "warp": [
+          1.04166667,
+          -5.20833333,
+          8.33333333
+        ],
+        "copied": [
+          13.54166667,
+          5.20833333,
+          21.875
+        ],
+        "jump": [
+          10.41666667,
+          2.08333333,
+          18.75
+        ]
+      }
+    }
+  }
+}
