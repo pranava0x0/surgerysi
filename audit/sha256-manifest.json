@@ -1154,8 +1154,8 @@
     },
     {
       "path": "docs/section-fusion-data.js",
-      "bytes": 253077,
-      "sha256": "a06e1b0bd3fb4d72c914b9650446010ea75eb5700d8f12068f28c97aaab2113d"
+      "bytes": 253080,
+      "sha256": "a15c70f284403092304c87757028197cfaa725806d392128abf639f3a0320d69"
     },
     {
       "path": "docs/section-fusion.js",
@@ -2729,13 +2729,13 @@
     },
     {
       "path": "reports/section-fusion.json",
-      "bytes": 563927,
-      "sha256": "d0188acd477b3b3b2eae5c63dcb3beea4752ad347c546f3a3ef2d894ac1e18a0"
+      "bytes": 563934,
+      "sha256": "4d13ac287dbb244f868df6de418146f7c1aaa200c5c52574f0db46120fe7ae53"
     },
     {
       "path": "reports/section-fusion.md",
-      "bytes": 11447,
-      "sha256": "58b198e8166b2d41024cad521aab207f063d99158ec934807cb48382c1b3d476"
+      "bytes": 11607,
+      "sha256": "ec0d252999e7812742244a0a539dd14ef374e2e790167fd01851f61110b2c719"
     },
     {
       "path": "reports/section-spacing-plan.md",
@@ -3524,8 +3524,8 @@
     },
     {
       "path": "research/section_fusion.py",
-      "bytes": 10050,
-      "sha256": "a3578b9287ecbc35aca561bad4da575b16304d4ec1be438673d2af2a7864bf10"
+      "bytes": 10213,
+      "sha256": "33c2090b66570181d951e729ff458b9a884b5b6839dca3efe37d577b2368e4e2"
     },
     {
       "path": "research/section_spacing.py",

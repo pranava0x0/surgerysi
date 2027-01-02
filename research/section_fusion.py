@@ -109,7 +109,9 @@ def jacobian(pts, b, state):
 def solve(data):
     pts, b, seen, dst, section = data
     src, support = pts[:-1][seen], b[:-1][seen]
-    initial = rigid(project(src), dst)
+    projected = project(pts)
+    visible = projected[:-1][seen]
+    initial = rigid(visible, dst)
     state = initial.copy()
     identifiable = bool(support.any() or (section and section[0]))
     for _ in range(6):
@@ -124,8 +126,9 @@ def solve(data):
         if np.linalg.norm(step) < 1e-10:
             break
     base = transform(pts, b, initial)
-    nearest = np.linalg.norm(base[:-1][seen]-base[-1], axis=1)
-    ids = np.argsort(nearest)[:4]
+    # Rigid alignment preserves distances. Resolve numerical ties in label order.
+    nearest = np.linalg.norm(visible-projected[-1], axis=1)
+    ids = np.argsort(nearest.round(10), kind='stable')[:4]
     weights = 1/(1+nearest[ids]**2)
     local = base[-1]+np.average((dst-base[:-1][seen])[ids], axis=0, weights=weights)
     rms = np.sqrt(np.mean(((transform(src, support, state)-dst)**2).sum(1)))
