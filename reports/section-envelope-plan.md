@@ -1,0 +1,7 @@
+# Allowing either direction of buried shear
+
+Exploratory test after the shallow reversal failure. Freeze the earlier trials and weights. For each model use 100 new calibration parents at original widths starting at 875000 and 120 new wider test parents at 876000, adding 10000 for inlets. Use both shear signs for each parent with identical shallow inputs. Score pairs as the unit. A shared overlay fails if either world misses by over 2 px.
+
+Compare the original gated correction, raw warp with the original gate, and warp as midpoint of two predictions with opposite learned residuals. Estimate half separation by the norm of the learned correction. Add a nonnegative margin equal to the 90th percentile of paired worst warp error minus estimated half separation on calibration parents, using the next higher order statistic. Require original gate, radius at most 2 px and absolute section reading over three noise SDs. Hold this rule fixed under full slip and a second stress with true section response half nominal. Both stress cases share the exact camera, pose, target and noise with the corresponding aligned case. The reader receives no fault labels.
+
+Report paired misses among issued, actual disjoint pairs issued, per-sign misses, rejected pairs where warp would succeed, and coverage. Check whether the envelope issues at least 12 of 120 aligned parents per shape with at most 10% paired misses among issued and zero disjoint pairs issued. Report even empty selections. This is an empirical calibration under two specified motion laws, with no safety guarantee.

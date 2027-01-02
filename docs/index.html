@@ -5,9 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>surgerysi</title>
 <meta name="description" content="How AI reads surgical videos, with dedicated cardiothoracic surgery and urogynecology views. An illustrated guide to the studies, who funded the work and how to test a model.">
+<meta name="theme-color" content="#faf9f5">
+<link rel="canonical" href="https://pranava0x0.github.io/surgerysi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="surgerysi — Surgical AI research & interactive imaging labs">
+<meta property="og:description" content="Public-source surgical AI research, cardiothoracic and urogynecology deep dives, interactive imaging labs, and a 159-organization funding map.">
+<meta property="og:url" content="https://pranava0x0.github.io/surgerysi/">
+<meta property="og:image" content="https://pranava0x0.github.io/surgerysi/assets/heart.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/mark.svg">
 <link rel="preload" as="font" href="assets/newsreader.woff2" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="stylesheet" href="atlas.css">
 <script defer src="index-data.js?v=9"></script>
 <script defer src="atlas-data.js?v=12"></script>
@@ -15,7 +23,7 @@
 <link rel="stylesheet" href="results.css">
 <script defer src="results-data.js"></script>
 <script defer src="results.js"></script>
-<script defer src="guide.js?v=16"></script>
+<script defer src="guide.js?v=17"></script>
 <link rel="stylesheet" href="specialties.css?v=27">
 <script defer src="specialties.js?v=17"></script>
 <link rel="stylesheet" href="phantom.css">
@@ -24,11 +32,11 @@
 <link rel="stylesheet" href="glimpse.css">
 <script defer src="glimpse-data.js"></script>
 <script defer src="glimpse.js"></script>
-<link rel="stylesheet" href="imaging.css?v=2">
+<link rel="stylesheet" href="imaging.css?v=17">
 <script defer src="imaging-phantom.js"></script>
 <script defer src="imaging-witness.js"></script>
-<script defer src="paired.js"></script>
-<script defer src="imaging.js?v=5"></script>
+<script defer src="imaging.js?v=20"></script>
+<script defer src="palette.js?v=3"></script>
 <link rel="stylesheet" href="echo.css">
 <script defer src="echo-weights.js"></script>
 <script defer src="echo.js"></script>
@@ -61,8 +69,12 @@
 <nav id="nav" aria-label="Main">
 <a href="#overview" aria-current="page">Overview</a><a href="#research">Research</a><a href="#cardiothoracic">Cardiothoracic</a><a href="#urogynecology">Urogynecology</a><a href="#imaging">Imaging</a><a href="#organizations">Field guide</a><a href="#experiments">Experiments</a><a href="#build">Build a model</a><a href="#sources">Sources</a>
 </nav>
-<button class="glossary" data-glossary><svg><use href="#book"/></svg>Glossary</button>
-<button id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
+<div class="header-tools">
+<button type="button" id="palette-open" class="icon-btn" aria-label="Quick search" title="Quick search (⌘K or /)"><span aria-hidden="true">⌕</span><span class="btn-label">Search</span><kbd>⌘K</kbd></button>
+<button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to dark theme" aria-pressed="false" title="Toggle theme"><span class="theme-glyph" aria-hidden="true">☾</span></button>
+<button class="glossary" aria-label="Glossary" data-glossary><svg aria-hidden="true"><use href="#book"/></svg>Glossary</button>
+<button id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true"><use href="#menu"/></svg></button>
+</div>
 </div></header>
 <main id="main" tabindex="-1">
 <noscript>Turn on JavaScript to open the studies, directory and glossary.</noscript>
@@ -71,31 +83,31 @@
 <div class="intro">
 <h1>AI in surgery</h1>
 <p>A model can trace a moving heart in a video. In robotics studies, researchers also measure how often a surgeon needs to take over.</p>
-<div class="actions"><a class="primary" href="#basics">How AI works <svg class="down"><use href="#arrow"/></svg></a><a class="link" href="#research">Read the studies <svg><use href="#arrow"/></svg></a></div>
-<a class="im-entry" href="#imaging">Imaging lab ↗</a> <a class="pm-invite" href="#memory">Tracking lab <svg><use href="#arrow"/></svg></a>
+<div class="actions"><a class="primary" href="#basics">How AI works <svg aria-hidden="true" class="down"><use href="#arrow"/></svg></a><a class="link" href="#research">Read the studies <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+<a class="im-entry" href="#imaging/workbench">Model workbench ↗</a> <a class="pm-invite" href="#memory">Tracking lab <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </div>
 <div class="plate">
 <img src="assets/heart.webp" alt="Illustration of robotic forceps next to a human heart" width="1536" height="1024" fetchpriority="high">
-<button class="pin heart" data-topic="heart" aria-label="Explore the heart"><svg><use href="#plus"/></svg></button>
-<button class="pin tool" data-topic="tool" aria-label="Explore the surgical instrument"><svg><use href="#plus"/></svg></button>
-<button class="pin arm" data-topic="arm" aria-label="Explore the robotic arm"><svg><use href="#plus"/></svg></button>
-<span class="caption"><svg><use href="#plus"/></svg> AI illustration of the heart and robotic forceps</span>
+<button class="pin heart" data-topic="heart" aria-label="Explore the heart"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+<button class="pin tool" data-topic="tool" aria-label="Explore the surgical instrument"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+<button class="pin arm" data-topic="arm" aria-label="Explore the robotic arm"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+<span class="caption"><svg aria-hidden="true"><use href="#plus"/></svg> AI illustration of the heart and robotic forceps</span>
 </div></div></div>
 <div id="basics" class="wrap section" tabindex="-1">
 <h2>Uses of surgical AI</h2>
 <div class="cards">
-<button data-topic="see"><span class="spot eye"></span><strong>Image recognition</strong><span>Find organs and tools in a surgical video.</span><svg><use href="#arrow"/></svg></button>
-<button data-topic="predict"><span class="spot brain"></span><strong>Risk prediction</strong><span>Estimate the chance of a complication.</span><svg><use href="#arrow"/></svg></button>
-<button data-topic="act"><span class="spot hand"></span><strong>Robot control</strong><span>Guide a robot’s movements in a lab.</span><svg><use href="#arrow"/></svg></button>
+<button data-topic="see"><span class="spot eye"></span><strong>Image recognition</strong><span>Find organs and tools in a surgical video.</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+<button data-topic="predict"><span class="spot brain"></span><strong>Risk prediction</strong><span>Estimate the chance of a complication.</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+<button data-topic="act"><span class="spot hand"></span><strong>Robot control</strong><span>Guide a robot’s movements in a lab.</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
 </div></div>
 <div class="tint"><div class="wrap section split">
-<div><h2>Testing a surgical robot</h2><p>In Veridien’s simulated hysterectomy, both systems removed the uterus but violated safety rules.</p><div class="cite"><a href="https://veridienlabs.com/benchmarks/#hysterectomy">Veridien hysterectomy scorecard</a></div><a class="link" href="#research">Compare the studies <svg><use href="#arrow"/></svg></a></div>
+<div><h2>Testing a surgical robot</h2><p>In Veridien’s simulated hysterectomy, both systems removed the uterus but violated safety rules.</p><div class="cite"><a href="https://veridienlabs.com/benchmarks/#hysterectomy">Veridien hysterectomy scorecard</a></div><a class="link" href="#research">Compare the studies <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
 <div class="steps">
 <details open><summary>In a simulation</summary><p>A computer can replay the same difficult moment repeatedly. Real tissue may stretch or tear differently.</p></details>
 <details><summary>In a lab</summary><p>Researchers can film a robot working on a practice model. They count dropped objects and how often a person takes over.</p></details>
 <details><summary>In a hospital</summary><p>A recording can show when a warning appeared. To find out whether the warning prevented injuries, researchers need to compare patient outcomes with and without it.</p></details>
 </div></div></div>
-<div class="wrap highlights"><a href="#funding">Robotics investments <svg><use href="#arrow"/></svg></a><a href="#models">Compare models <svg><use href="#arrow"/></svg></a><a href="#experiments">Our model results <svg><use href="#arrow"/></svg></a></div>
+<div class="wrap highlights"><a href="#funding">Robotics investments <svg aria-hidden="true"><use href="#arrow"/></svg></a><a href="#models">Compare models <svg aria-hidden="true"><use href="#arrow"/></svg></a><a href="#experiments">Our model results <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
 <div class="wrap section split"><div><h2>Surgeon control and automation</h2></div>
 <div><p>A robot copies the surgeon’s hand movements at a control panel. Is AI performing the operation?</p>
 <div class="options quiz"><button>Yes</button><button>No</button></div><p id="feedback" role="status"></p></div></div>
@@ -122,13 +134,1921 @@
 <details><summary>Urinary tract injuries with AI highlighting</summary><p>A Japanese team plans to compare serious urinary tract injuries in operations with AI highlights against injuries in earlier operations. The team aimed to enroll 2,600 people. The registry gave neither a final count nor results.</p><div class="refs" data-refs="S135 S136"></div></details>
 </div></div>
 <a class="next" href="#experiments">Compare our model results</a>
-<a class="next" href="#organizations">See who funds the research <svg><use href="#arrow"/></svg></a>
+<a class="next" href="#organizations">See who funds the research <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </section>
 <section id="imaging" class="page" hidden aria-labelledby="im-title">
 <div class="im-wrap">
-<div class="im-head"><h1 id="im-title">Imaging lab</h1><span>Simulated inputs</span></div>
-<div class="im-tabs" role="group" aria-label="Imaging labs">
-<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/match">Match</a><a href="#imaging/inside">Inside</a><a href="#imaging/rings">Rings</a><a href="#imaging/paired">Paired</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+<div class="im-head"><h1 id="im-title">Imaging lab</h1><a id="im-work-link" href="#imaging/workbench">Model workbench →</a></div>
+<div id="im-tabs" class="im-tabs" role="group" aria-label="Imaging labs">
+<a href="#imaging">Timing</a><a href="#imaging/depth">Depth</a><a href="#imaging/visibility">Visibility</a><a href="#imaging/match">Match</a><a href="#imaging/inside">Inside</a><a href="#imaging/rings">Rings</a><a href="#imaging/paired">Paired</a><a href="#imaging/heart">Heart</a><a href="#imaging/pelvis">Pelvis</a>
+</div>
+<div id="im-workbench" hidden>
+<p id="wb-status" role="status">Loading comparison data…</p>
+<div id="wb-body" hidden>
+<div class="wb-tasks" role="group" aria-label="Model task">
+<a id="wb-motion" href="#imaging/workbench/motion">Motion source</a>
+<a id="wb-activity" href="#imaging/workbench/activity">Transfer</a>
+<a id="wb-view" href="#imaging/workbench/view">View choice</a>
+<a id="wb-overlay" href="#imaging/workbench/overlay">Overlay</a>
+</div>
+<div class="wb-links" id="wb-views" hidden>
+<a id="wb-turn" href="#imaging/workbench/view">Turn or chart</a>
+<a id="wb-side" href="#imaging/workbench/phantom">Stereo side</a>
+<a id="wb-check" href="#imaging/workbench/servct">SERV-CT</a>
+</div>
+<div class="wb-controls">
+<label id="wb-data">Test data<select id="wb-shape"><option value="ring">Mitral ring</option><option value="ports">Cystoscopy inlets</option><option value="robot">CRCD B</option></select></label>
+<label><span id="wb-kind">Condition</span><select id="wb-case"></select></label>
+<label id="wb-retention" hidden>Assumed kept<select id="wb-floor"><option value="100">100% per view</option><option value="99">99% per view</option><option value="95">95% per view</option><option value="90">90% per view</option><option value="75">75% per view</option><option value="50">50% per view</option></select></label>
+<label id="wb-budget" hidden>Keep per scene<select id="wb-keep"><option value="8">8 points</option><option value="16" selected>16 points</option><option value="all">All eligible</option></select></label>
+<label id="wb-training" hidden>Training data<select id="wb-train"><option value="sim">Mitral ring</option><option value="robot">CRCD A</option></select></label>
+</div>
+<div class="wb-layout">
+<div>
+<h2 id="wb-heading"></h2>
+<p id="wb-question"></p>
+<svg id="wb-plot" role="img" viewBox="0 0 360 166" aria-label="Outcomes"></svg>
+<label id="wb-screen">Margin cutoff <output for="wb-cut" id="wb-value"></output><input type="range" id="wb-cut" min="0" max="4" value="2" step="1"></label>
+<p id="wb-note" aria-live="polite"></p>
+</div>
+<div>
+<table><caption id="wb-caption"></caption><thead id="wb-columns"></thead><tbody id="wb-rows"></tbody></table>
+<p id="wb-explain"></p>
+<div class="cite" id="wb-src-motion"><a data-ps-path="reports/workbench.json">Every prediction</a><a data-ps-path="reports/workbench.md">Methods</a><a data-ps-path="research/workbench.py">Training code</a><a data-ps-path="reports/servct-policy.md">Coverage by cause</a></div>
+<div class="cite" id="wb-src-activity" hidden><a data-ps-path="reports/activity.json">Clip scores</a><a data-ps-path="reports/activity.md">Methods</a><a id="wb-crcd" href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data">CRCD data</a></div>
+<div class="cite" id="wb-src-view" hidden><a data-ps-path="reports/active-view.json">Layout scores</a><a data-ps-path="reports/active-view.md">Methods</a><a data-ps-path="research/active_view.py">Policy code</a></div>
+<div id="wb-src-phantom" hidden>
+<div class="cite"><a data-ps-path="reports/phantom-side.json">Point scores</a><a data-ps-path="reports/phantom-side.md">Methods</a><a data-ps-path="research/phantom_side.py">Stereo code</a></div>
+<details><summary>Published porcine stereo results</summary>
+<p>In SERV-CT, including occluded pixels raised the reported error rate above three pixels for 11 of 13 model settings in the first experiment and 13 of 13 in the second. Those published comparisons used different scoring masks. We have not tested the side selector on animal images.</p>
+<div class="cite"><a href="https://discovery.ucl.ac.uk/id/eprint/10141456/1/1-s2.0-S1361841521003479-main.pdf#page=13">SERV-CT tables 2–3</a><a data-ps-path="reports/rim-visibility-ct.csv">Transcribed rates</a></div></details>
+</div>
+<div class="cite" id="wb-src-servct" hidden><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8961000/#tbl0002">SERV-CT tables 2–4</a><a data-ps-path="reports/servct-policy.md">Rank bounds</a><a data-ps-path="reports/servct-policy.json">All comparisons</a><a data-ps-path="research/servct_policy.py">Scoring code</a></div>
+<div class="cite" id="wb-src-overlay" hidden><a data-ps-path="reports/section-fusion.json">Target errors</a><a data-ps-path="reports/section-fusion.md">Methods</a><a data-ps-path="research/section_fusion.py">Fit code</a></div>
+<details id="wb-protocol"><summary>What would verify tool motion?</summary>
+<p>The retained CRCD traces have whole-image change and joint motion. They lack separate tool, surface and camera tracks. A joint change alone cannot label the source of image motion.</p>
+<p>For a bench recording, log independent tool, stage and camera positions. Match image travel across isolated movements. Keep a stationary mark in view. Have blinded readers mark motion intervals, visibility and uncertainty before comparing with the logs. Reserve complete runs before fitting.</p>
+<a data-ps-path="reports/workbench.md">Event record and scoring protocol</a></details>
+<div class="wb-links"><a id="wb-lab" href="#imaging/activity">Replay clips →</a><a id="wb-related" href="#imaging/traces">Check stream identity →</a></div>
+</div>
+</div>
+</div>
+</div>
+<div id="im-experiments" hidden>
+<a id="im-original-link" href="#imaging/paired"><span>Camera </span>cover</a>
+<a id="im-signal-link" href="#imaging/signal">Clock jumps<span> and glare</span></a>
+<a id="im-log-link" href="#imaging/log">Exposure log</a>
+<a id="im-order-link" href="#imaging/order">Identity</a>
+</div>
+<div id="im-angle" hidden>
+<h2>Matching a mark across two views</h2>
+<p class="im-lead">A late image can show the right mark a moment earlier, or its neighbor. Compare the two errors when the visible mark switches.</p>
+<p id="pa-loading" role="status">Loading projections…</p>
+<div id="pa-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Phantom<select id="pa-kind"><option value="ring">Ring marks</option><option value="ports">Two inlets</option></select></label>
+<label>Reversal<select id="pa-turn"><option value="inside">During cover</option><option value="before">Before cover</option><option value="after">After return</option></select></label>
+<label>Test condition<select id="pa-case"><option value="previous">Late neighbor</option><option value="late">Late same mark</option><option value="aligned">Aligned views</option><option value="parallel">Parallel views</option><option value="glare">Glare</option><option value="bend">Distortion</option><option value="step">Clock jump</option><option value="both">Late + jump</option><option value="anchor">Wrong label</option></select></label>
+<label>Partial exposure<select id="pa-frame"><option value="0">First</option><option value="1">Second</option><option value="2" selected>Third</option></select></label>
+</div>
+<figure id="pa-figure">
+<canvas id="pa-image" width="800" height="584" role="img" aria-label="Two projected images and a top view of their rays in the horizontal and depth plane" aria-describedby="pa-state"></canvas>
+<figcaption><span>+ True mark</span><span id="pa-crossing">○ Ray crossing</span></figcaption>
+</figure>
+<p id="pa-state" role="status"></p>
+<div class="cite"><a href="paired-angle-data.js">Projections and labels</a><a data-ps-path="research/paired_angle.py">Reconstruction code</a></div>
+</div>
+<div class="pv-summary">
+<h3>Identity when both marks return</h3>
+<p id="pa-condition"></p>
+<table id="pa-results">
+<thead><tr><th scope="col">Method</th><th scope="col">Mean error</th><th scope="col">Correct /96</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pa-change" aria-live="polite"></p>
+<p>Mean error measures the distance to the current mark in the frontal image across all three partial exposures. Nearest uses only complete views.</p>
+<div class="cite"><a data-ps-path="reports/paired-angle.md">Results and intervals</a><a data-ps-path="reports/paired-angle.json">All conditions</a></div>
+</div>
+</div>
+<details>
+<summary>How projection and timing affect the match</summary>
+<p>Two simulated cameras look at a rotating pair from opposite angles. Only one mark is visible in each partial exposure. In the top view, each line shows possible positions of the brightest point along a viewing ray. Lines can cross in this diagram even when the detections occupy different image rows. Parallel views give no depth estimate.</p>
+<p>One view assumes zero depth. Pair averages the two projections to estimate the frontal coordinates. Checked uses the first view alone if the second peak saturates or the rows differ by more than two pixels. These readers use the direction of the pair to carry the initial label forward. They need the complete return image. The crossing depth helps explain the geometry and never enters the identity decision.</p>
+<p>The replay shows the first test layout. Its times are actual exposure ticks, including any reused image. The recorder can add six ticks to the timestamps used for motion interpolation. The diagram rescales to include the crossing.</p>
+<div class="cite"><a data-ps-path="reports/paired-angle-plan.md">Design</a><a data-ps-path="research/paired_partial.py">Axis reader</a><a data-ps-path="research/test_paired_angle.py">Independent checks</a></div>
+</details>
+<div class="pv-context" id="pa-ring">
+<h3>Nearby marks in a mitral view</h3>
+<p>With close marks, a small error in the estimated midpoint can change which point the tracker follows. The ring example uses synthetic depths and separations. It does not reproduce measured suture motion.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a data-ps-path="reports/annular-points.md">Point separation test</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pa-ports" hidden>
+<h3>Rotating inlets in a cystoscopy phantom</h3>
+<p>The wider pair represents two inlet positions. A cached image can show the inlet that was visible before the switch. No pump, fluid or jet is simulated.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Two-inlet phantom thesis</a><a data-ps-path="reports/bilateral-events.md">Event attribution</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-partial" hidden>
+<h2>Tracking a pair when only one mark is visible</h2>
+<p class="im-lead">During cover, the visible point can switch from one mark to the other. The tracker must identify A when both return. <a id="im-angle-link" href="#imaging/angle">Compare two camera angles</a></p>
+<p id="pp-loading" role="status">Loading paired views…</p>
+<div id="pp-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Phantom<select id="pp-kind"><option value="ring">Ring marks</option><option value="ports">Two inlets</option></select></label>
+<label>Rotation<select id="pp-motion"><option value="reverse">Reversal</option><option value="turn">Continuous</option></select></label>
+<label>Visible mark<select id="pp-visibility"><option value="switch">Switches</option><option value="fixed">Stays the same</option></select></label>
+<label>Section image<select id="pp-scene"><option value="clean">Clear</option><option value="glare">Glare</option><option value="bend">Distortion</option></select></label>
+</div>
+<label id="pp-shift"><input type="checkbox" id="pp-step" checked>Add six ticks to the recorder clock</label>
+<figure id="pp-strip">
+<canvas id="pp-image" width="800" height="384" role="img" aria-label="Selected section above six images from the first test sequence" aria-describedby="pp-state"></canvas>
+<figcaption><span>+ True A</span><span>○ Axis with log</span></figcaption>
+</figure>
+<div class="im-row"><label for="pp-frame">Exposure</label><output id="pp-time" for="pp-frame"></output></div>
+<input id="pp-frame" type="range" min="0" max="5" value="5">
+<p id="pp-state" role="status"></p>
+<div class="cite"><a href="paired-partial-data.js">Pixels and labels</a><a data-ps-path="research/paired_partial.py">Tracking code</a></div>
+</div>
+<div class="pv-summary">
+<h3>Correct identities at return</h3>
+<p>Each tracker ranks the same 128 sequences by its decision margin. The first two columns count correct calls on the sequences it ranked highest.</p>
+<table id="pp-results">
+<thead><tr><th scope="col">Tracker</th><th scope="col">Top 64</th><th scope="col">Top 96</th><th scope="col">All 128</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pp-overlap" aria-live="polite"></p>
+<p id="pp-ties"></p>
+<p id="pp-subset"></p>
+<div class="cite"><a data-ps-path="reports/paired-partial.md">Results and intervals</a><a data-ps-path="reports/paired-partial.json">Counts and overlap</a></div>
+</div>
+</div>
+<details>
+<summary>How the trackers use a single point</summary>
+<p>Nearest matches the returning pair to the last complete pair. Turn estimates how fast the pair rotated before cover and projects that rotation forward. Both ignore the three partial views.</p>
+<p>Fixed identity follows the first and last visible points as if they were the same mark. Axis estimates the midpoint between the marks using the complete views on either side of the gap. For each partial view it uses the line from that midpoint to the brightest point. It chooses the direction closest to its previous estimate of the direction from B to A.</p>
+<p>Turn and Axis each use either the recorder clock or a separate exposure log with up to one tick of jitter. The recorder jump and the reversal occur at independently drawn exposures and can fall outside the gap. Only the last complete view before cover supplies a known identity. The orange cross shows the label for inspection.</p>
+<p>The margin measures how strongly the geometry favors a choice. A high margin can still accompany a wrong answer. Coverage is set after ranking the test layouts, so these counts cannot establish a threshold for new sequences.</p>
+<div class="cite"><a data-ps-path="reports/paired-partial-plan.md">Test design</a><a data-ps-path="research/test_paired_partial.py">Independent checks</a><a data-ps-path="research/paired_recovery.py">Motion generator</a></div>
+</details>
+<div class="pv-context" id="pp-ring">
+<h3>Neighboring mitral marks</h3>
+<p>When the cover moves from one simulated suture mark to its neighbor, each section still contains a point. Its presence alone cannot establish stitch identity. These paths model a rotating pair of dots.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a data-ps-path="reports/annular-points.md">Point separation</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pp-ports" hidden>
+<h3>Inlet identity during cystoscopy</h3>
+<p>Two rotating inlets can exchange positions on screen. Tracking the inlet that stays visible requires a different assumption from tracking a pair as the view moves between them. The simulation labels positions only. It contains no flow measurements.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Two-inlet phantom thesis</a><a data-ps-path="reports/bilateral-events.md">Event attribution</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-recovery" hidden>
+<h2>Tracking a mark after it reappears</h2>
+<p class="im-lead">The tracker can lose A and find it again. Select a row to inspect its calls in the first sequence.</p>
+<p id="pr-loading" role="status">Loading the test sequences…</p>
+<div id="pr-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Phantom<select id="pr-kind"><option value="ring">Ring marks</option><option value="ports">Two inlets</option></select></label>
+<label>Motion<select id="pr-motion"><option value="turn">Keep turning</option><option value="reverse">Reverse</option></select></label>
+<label>Section image<select id="pr-scene"><option value="glare">Glare</option><option value="clean">Clear</option><option value="bend">Distortion</option></select></label>
+<label>Clock jump<select id="pr-clock"><option value="step">Recorder only</option><option value="shared">Both clocks</option><option value="accurate">Neither</option></select></label>
+</div>
+<label id="pr-mask"><input type="checkbox" id="pr-cover" checked>Hide A in frames 6–8</label>
+<div id="pr-view">
+<canvas id="pr-image" width="400" height="280" role="img" aria-label="Simulated image with a circle around the selected tracker's call and a cross at the true center of A" aria-describedby="pr-state"></canvas>
+<div><span>○ Tracker</span><span>+ True A</span><div id="pr-units">Time (ticks)</div><dl id="pr-times"></dl></div>
+</div>
+<div class="im-row"><label for="pr-tick">Frame</label><output id="pr-time" for="pr-tick"></output></div>
+<input id="pr-tick" type="range" min="1" max="13" value="9">
+<p id="pr-state" role="status"></p>
+<div class="cite"><a href="paired-recovery-data.js">Pixels and labels</a><a data-ps-path="research/paired_recovery.py">Tracking code</a></div>
+<div id="pr-tracks" role="group" aria-label="Choose a tracker to display"></div>
+<p id="pr-key">Each row runs from left to right. A and B name the chosen mark. G means glare, a dash means hidden and a dot means no agreement.</p>
+<div class="cite"><a href="paired-recovery-data.js">Frame assignments</a><a data-ps-path="research/test_paired_recovery.py">Replay checks</a></div>
+</div>
+<div class="pv-summary">
+<h3>Identity across 128 sequences</h3>
+<table id="pr-results">
+<thead><tr><th scope="col">Tracker</th><th scope="col">Frame 9</th><th scope="col">Final</th><th scope="col">All visible</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pr-outcome" aria-live="polite"></p>
+<p id="pr-risk"></p>
+<p>Each column counts correct sequences. “All visible” requires A at every visible frame after initialization. Withheld calls do not count as correct.</p>
+<div class="cite"><a data-ps-path="reports/paired-recovery.md">Results and intervals</a><a data-ps-path="reports/paired-recovery.json">All conditions</a></div>
+</div>
+</div>
+<details>
+<summary>What the trackers can see</summary>
+<p>The camera supplies the first and last frames. Eleven simulated sections share its image plane. Only the first frame identifies A. When A is hidden, the tracker sees B alone and waits for two points. Glare adds a brighter spot at frame 9. Distortion moves the marks horizontally by different amounts at different heights.</p>
+<p>Nearest matches the pair to its previous positions. The timed trackers estimate how fast the pair rotated between the two previous complete views and project that rotation forward. Recorder uses recorded timestamps. Log uses a second clock with up to one tick of jitter. True time uses the simulated capture times.</p>
+<p>A clock jump adds six ticks from frame 9 onward. Agreement keeps a call only when Recorder and Log select the same point. Both see the same pixels and assume the same motion, so they can share an error even when the clocks are independent.</p>
+<div class="cite"><a data-ps-path="reports/paired-recovery-plan.md">Design</a><a data-ps-path="research/paired_view.py">Spot renderer</a></div>
+</details>
+<div class="pv-context" id="pr-ring">
+<h3>Adjacent mitral suture marks</h3>
+<p>The two dots represent neighboring points in a small field. A tracker that follows a reflection for one frame can recover the original point later. The labels here distinguish those events without assuming a particular pattern of stitch motion in an operation.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection paper</a><a data-ps-path="reports/annular-points.md">Separation test</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pr-ports" hidden>
+<h3>Inlet tracking during cystoscopy</h3>
+<p>Reverse the turn while one inlet is hidden. A tracker that continues the old rotation can follow the opposite inlet when both reappear. These marks label position only. They carry no flow or pump signal.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Two-inlet phantom thesis</a><a data-ps-path="reports/bilateral-events.md">Event attribution</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-order" hidden>
+<h2>Tracking two marks across a camera gap</h2>
+<p class="im-lead">The camera sees two identical marks before and after a gap. Only the intervening sections show whether they traded places. <a id="im-recovery-link" href="#imaging/recovery">Inspect each identity error</a> · <a id="im-partial-link" href="#imaging/partial">Track one visible mark</a></p>
+<p id="po-loading" role="status">Loading paired sequences…</p>
+<div id="po-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Phantom<select id="po-kind"><option value="ring">Ring marks</option><option value="ports">Two inlets</option></select></label>
+<label>Recording input<select id="po-case"><option value="swap">Frame swap</option><option value="intact">In order</option><option value="jump">Clock jump</option><option value="both">Swap + jump</option><option value="repaint">Code added late</option></select></label>
+<label>Section image<select id="po-scene"><option value="clean">Clear</option><option value="glare">Glare</option><option value="bend">Distortion</option></select></label>
+<label>Frame order<select id="po-reader"><option value="model">Learned</option><option value="recorded">Recorded</option><option value="bits">Optical code</option><option value="smooth">Motion</option><option value="known">True order</option></select></label>
+</div>
+<div id="po-twins" role="group" aria-label="Motion during camera cover">
+<button aria-pressed="true" value="turn">Half turn</button><button aria-pressed="false" value="return">Return</button>
+</div>
+<figure id="po-film">
+<canvas id="po-frame" width="720" height="310" role="img" aria-label="Start and selected frame with estimated path for mark A" aria-describedby="po-point"></canvas>
+<figcaption><span>○ Tracked A</span><span>+ Final A</span></figcaption>
+</figure>
+<div class="im-row"><label for="po-slot">Replay position</label><output id="po-time" for="po-slot"></output></div>
+<input id="po-slot" type="range" min="0" max="6" value="6">
+<p id="po-point" role="status"></p>
+<div class="cite"><a href="paired-order-data.js">Frames and labels</a><a data-ps-path="research/paired_order.py">Tracker and training</a></div>
+</div>
+<div class="pv-summary">
+<h3>Frame order and identity</h3>
+<p>Each of 96 layouts has two motions. “Pair” counts layouts where the tracker found A at the end of both motions.</p>
+<table id="po-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Order<br>/192</th><th scope="col">Final A<br>/192</th><th scope="col">Pair<br>/96</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="po-joint" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-order.md">Results and intervals</a><a data-ps-path="reports/paired-order.json">Counts and weights</a></div>
+</div>
+</div>
+<details>
+<summary>How the reader orders the images</summary>
+<p>Five sections fill the gap between the camera images. Each carries a noisy six-bit light pattern that can be compared with a separate capture log. A frame swap exchanges two sections while their timestamps stay in place. “Code added late” prints the pattern after the swap, so the code follows the slot instead of the image.</p>
+<p>A clock jump adds two ticks partway through the recording. It leaves the order unchanged. The readers use slot order and never estimate absolute time. The learned reader ranks the original sequence and ten swaps using bit errors, point motion, changes in orientation and a penalty for editing.</p>
+<p>The tracker connects the two brightest separated points to the preceding pair by minimum total squared distance. The first camera frame identifies A. The replay traces its estimated path through the first test layout. Each stamp belongs to the original slot. Reordering the images carries those stamps with them. The orange cross appears only at the end. Even the true order can lead to the wrong mark under glare.</p>
+<div class="cite"><a data-ps-path="reports/paired-order-plan.md">Test design</a><a data-ps-path="research/test_paired_order.py">Independent replay checks</a></div>
+</details>
+<div class="pv-context" id="po-ring">
+<h3>Neighboring mitral suture marks</h3>
+<p>A pair of detections can land on both marks while their identities are reversed. This local view models two nearby dots. The half turn tests visual ambiguity and does not represent measured stitch motion.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection paper</a><a data-ps-path="reports/annular-points.md">Point separation experiment</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="po-ports" hidden>
+<h3>Inlet identity during cystoscopy</h3>
+<p>After a view rotates, the inlet on the left may be the one that started on the right. These labels identify the two simulated inlets. They contain no pump or flow events.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Two-inlet phantom thesis</a><a data-ps-path="reports/bilateral-events.md">Bilateral event experiment</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-fusion" hidden>
+<h2>Overlay from a preoperative scan</h2>
+<p id="sf-status" role="status">Loading simulated scans…</p>
+<div id="sf-panel" hidden>
+<p>The camera sees surface landmarks. A mark underneath them moves out of sight. This simulation uses invented voxel labels and displacement readings.</p>
+<div class="sf-grid">
+<div>
+<div class="sf-controls">
+<label>Model<select id="sf-kind"><option value="ring">Mitral ring</option><option value="ports">Cystoscopy</option></select></label>
+<label>Observation<select id="sf-case"><option value="rigid">Rigid motion</option><option value="visible">Patch visible</option><option value="covered">Patch hidden</option><option value="cross">Cross axis</option><option value="shallow">Shallow</option><option value="deep">Deep</option><option value="slip">Plane slip</option><option value="lens">Lens error</option><option value="reverse" selected>Shear flips</option><option value="reverse_deep">Flip + deep</option></select></label>
+</div>
+<svg id="sf-plot" viewBox="0 0 360 225" role="img" aria-label="Scan profile, projected camera landmarks and buried mark error"></svg>
+<p>Dots show landmarks. The dashed outline projects the fitted model. Truth appears only for scoring.</p>
+<label class="sf-pick">Geometry <input id="sf-q" type="range" min="1" max="4" value="1"><output id="sf-id" for="sf-q"></output></label>
+<div class="sf-controls"><button type="button" id="sf-flip">Reverse shear</button><button type="button" id="sf-depth">Read deeper</button></div>
+<p id="sf-outcome" aria-live="polite"></p>
+<p id="sf-note"></p>
+<div class="cite"><a data-ps-path="reports/section-fusion.json">Saved projections</a><a data-ps-path="research/section_fusion.py">Registration code</a></div>
+</div>
+<div>
+<table><caption id="sf-title"></caption><thead><tr><th>Overlay</th><th>Median</th><th>95th</th><th>Misses</th></tr></thead><tbody id="sf-errors"></tbody></table>
+<p>Errors in pixels before rejection. A miss exceeds the simulation’s 2 px tolerance. Ridge learns a correction from surface motion. Deep readings bypass it.</p>
+<table aria-label="Selective output for the final overlay"><thead><tr><th>Final overlay</th><th>Issued</th><th>Misses</th><th>Good held</th></tr></thead><tbody id="sf-issued"></tbody></table>
+<p>The fit check allows up to 1 px RMS at visible landmarks. The stricter check also requires motion evidence and an estimated error radius within 2 px. Good held counts withheld estimates within tolerance.</p>
+<div class="cite"><a data-ps-path="reports/section-fusion.md">Methods</a><a data-ps-path="reports/section-fusion.json">All trials</a><a data-ps-path="reports/section-fusion-plan.md">Test plan</a></div>
+</div>
+</div>
+<details><summary>One estimate for both shear directions</summary>
+<div class="sf-grid">
+<div>
+<label>Shallow response<select id="sf-response"><option value="aligned">As calibrated</option><option value="half">Half strength</option><option value="outside">Outside the patch</option></select></label>
+<p>The screen centers the estimate between opposite learned corrections. It rejects weak readings and wide intervals. A pair fails if either target lies more than 2 px from the estimate.</p>
+<div class="cite"><a data-ps-path="research/section_envelope.py">Screening code</a><a data-ps-path="reports/section-envelope-plan.md">Paired test plan</a></div>
+</div>
+<div>
+<table><caption id="sf-pairs"></caption><thead><tr><th>Reader</th><th>Issued</th><th>Failed</th><th>Disjoint</th></tr></thead><tbody id="sf-screen"></tbody></table>
+<p id="sf-risk" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/section-envelope.json">Paired errors</a><a data-ps-path="reports/section-fusion.md">Methods and limits</a></div>
+</div>
+</div>
+</details>
+<details><summary>Two deep readings at different positions</summary>
+<div class="sf-grid">
+<div>
+<label>Section placement<select id="sf-fault"><option value="aligned">Aligned</option><option value="shift" selected>Slip by 0.35 radii</option><option value="outside">Slip by 1.5 radii</option><option value="narrow">Narrower motion field</option><option value="stationary">Stationary</option></select></label>
+<svg id="sf-curve" viewBox="0 0 360 125" role="img" aria-label="Section sensitivity and actual sampling positions"></svg>
+<p id="sf-why" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="research/section_spacing.py">Sampling code</a><a data-ps-path="reports/section-spacing-plan.md">Protocol</a></div>
+</div>
+<div>
+<table><caption id="sf-budget"></caption><thead><tr><th>Placement</th><th>Issued</th><th>Misses</th><th>Good held</th></tr></thead><tbody id="sf-spacing"></tbody></table>
+<p>Repeat samples one site twice. Pair averages two sites. The check rejects large differences. The last method estimates slip from the pair and rejects weak or inconsistent readings.</p>
+<div class="cite"><a data-ps-path="reports/section-spacing.json">Readings and errors</a><a data-ps-path="reports/section-fusion.md">Derivation</a></div>
+</div>
+</div>
+</details>
+</div>
+</div>
+<div id="im-activity" hidden>
+<h2>Changes in tool activity</h2>
+<p id="ac-status" role="status">Loading stereo measurements…</p>
+<div id="ac-panel" hidden>
+<div class="ac-grid">
+<div>
+<div class="ac-options">
+<label>Source<select id="ac-kind"><option value="ring">Mitral model</option><option value="ports">Inlet model</option><option value="robot">CRCD B</option></select></label>
+<label>Image signal<select id="ac-case"><option value="clean">Original</option><option value="single">Left only</option><option value="absent">Both absent</option><option value="cover">Right cover</option><option value="swap">Clip swap</option><option value="gain">Gain jump</option><option value="reverse">Reversed</option><option value="reference">Subtract scene</option></select></label>
+</div>
+<p id="ac-intro"></p>
+<svg id="ac-plot" viewBox="0 0 360 178" role="img" aria-label="Change in each image over time, with separate activity trace after marking"></svg>
+<label class="ac-slider">Clip <input type="range" id="ac-q" min="1" max="6" value="3"><output id="ac-id" for="ac-q"></output></label>
+<p>Compare the last shaded interval with the first. Mark a doubling or halving of activity, or choose neither. The test adds 0.05 to both means before dividing.</p>
+<div class="ac-mark" role="group" aria-label="Mark this clip and reveal the independent measurement"><button id="ac-down" type="button">Fall</button><button id="ac-flat" type="button">Neither</button><button id="ac-up" type="button">Rise</button><button id="ac-hold" type="button">Unsure</button></div>
+<p id="ac-verdict" aria-live="polite"></p>
+<div id="ac-replay" hidden>
+<svg id="ac-scene" viewBox="0 0 360 105" role="img" aria-label="Simulated left projection, with tool path and moving surface"></svg>
+<label class="ac-slider">Step <input type="range" id="ac-step" min="1" max="33" value="17"><output id="ac-time" for="ac-step"></output></label>
+</div>
+<div class="cite"><a data-ps-path="reports/activity.json">Clip measurements</a><a data-ps-path="research/activity.py">Model and replay</a><a data-ps-path="research/stereo_geometry.py" id="ac-surface">Surfaces</a><a id="ac-source" href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data/B_1">CRCD B recording</a></div>
+</div>
+<div>
+<label>Training source<select id="ac-train"><option value="sim">Simulated mitral ring</option><option value="robot">CRCD recording A</option></select></label>
+<table><caption id="ac-title"></caption><thead><tr><th>Reader</th><th>Right / issued</th><th>Found</th><th>False</th></tr></thead><tbody id="ac-table"></tbody></table>
+<p id="ac-fault"></p>
+<p>Found counts correctly signed changes. False counts incorrect rise or fall calls. The screen rejects conflicting views and scores near a class boundary.</p>
+<div class="cite"><a data-ps-path="reports/activity.md">Methods</a><a data-ps-path="reports/activity.json">All scores</a><a data-ps-path="reports/activity-plan.md">Plan</a><a id="ac-data" href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data">CRCD data</a></div>
+<details><summary>Transfer across recordings</summary>
+<p>The ring network found 4 of 5 changes in B and 1 of 10 in A. On B it made 5 false calls. An untrained image ratio found 3 of 5 with 3 false calls. Shifting clip starts by 16 differences changed the B result to 3 of 4 for the network.</p>
+<p>These short ex vivo porcine recordings contain no specialty or phase labels in the retained extract. A also supplied the scale for the joint measurements.</p>
+<div class="cite"><a data-ps-path="reports/activity-audit.json">Boundary scores</a><a data-ps-path="research/activity_audit.py">Audit code</a><a href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data">UIC CRCD</a></div>
+</details>
+</div>
+</div>
+</div>
+</div>
+<div id="im-traces" hidden>
+<h2>Matching stereo video to motion</h2>
+<a id="im-activity-link" href="#imaging/activity">Mark a change in tool activity →</a>
+<p id="tp-status" role="status">Loading saved matches…</p>
+<div id="tp-panel" hidden>
+<div class="tp-options">
+<label>Test set<select id="tp-kind"><option value="ring">Synthetic ring</option><option value="ports">Synthetic inlets</option><option value="crcd">CRCD robot</option></select></label>
+<label>Observation<select id="tp-case"><option value="clean">Original</option><option value="absent">Partner absent</option><option value="wrong" selected>Right swapped</option><option value="flat">Right eye flat</option><option value="still">Both flat</option><option value="one">Right covered</option><option value="both">Both covered</option><option value="copy">Moving cover</option><option value="shake">Camera shake</option><option value="origin">Origin shift</option><option value="bend">Local bend</option><option value="gain">Joint rescale</option></select></label>
+<label>Scoring rule<select id="tp-rule"><option value="sim">Ring encoder</option><option value="corr">Correlation</option><option value="robot">Robot encoder</option></select></label>
+<label>Cutoff<select id="tp-level"><option value="strict">90th percentile</option><option value="median">Median</option><option value="open">No cutoff</option></select></label>
+</div>
+<div class="tp-grid">
+<div>
+<svg id="tp-plot" viewBox="0 0 350 201" role="img" aria-label="Candidate scores for each eye and training loss"></svg>
+<label class="tp-pick">Example <input id="tp-q" type="range" min="1" max="5" value="1"><output id="tp-id" for="tp-q"></output></label>
+<p id="tp-choice" aria-live="polite"></p>
+<p id="tp-split" hidden></p>
+<div class="cite"><a data-ps-path="reports/trace-pair.json">Scores and weights</a><a data-ps-path="research/trace_pair.py">Encoder</a><a id="tp-data" hidden href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data">CRCD data</a></div>
+</div>
+<div>
+<p id="tp-reason"></p>
+<table><caption id="tp-title"></caption>
+<thead><tr><th scope="col">Rule</th><th scope="col">Issued</th><th scope="col">Correct</th><th scope="col">Supported</th></tr></thead>
+<tbody id="tp-table"></tbody></table>
+<p id="tp-rate" aria-live="polite"></p>
+<p id="tp-risk"></p>
+<div id="tp-balance" role="img"></div>
+<div class="cite"><a data-ps-path="reports/trace-pair.md">Methods</a><a data-ps-path="reports/trace-pair.json">Outcomes</a><a data-ps-path="reports/trace-pair-plan.md">Test plan</a></div>
+<div id="tp-source" class="cite" hidden><a href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data">UIC SITL CRCD</a><a data-ps-path="research/crcd_motion.py">Motion extraction</a><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div>
+<details><summary>Training and rejection</summary>
+<p id="tp-fit"></p>
+<p>Each eye ranks four motion windows. A tie, a flat signal or a score at or below the cutoff withholds that eye. If both pass but disagree, the pair gets no answer. Cutoffs use the best wrong scores when the partner is absent.</p>
+<p>Correct counts matching window identities. Supported also requires every contributing eye to be valid under the test condition. The recorded data have no natural visibility labels.</p>
+<div class="cite"><a data-ps-path="research/trace_pair.py">Training code</a><a data-ps-path="research/stereo_geometry.py">Synthetic surfaces</a></div>
+</details>
+<details><summary>Checking disagreement first</summary>
+<p>On synthetic rings with a swapped right eye, the strict cutoff left 32 wrong answers in 100 queries. Keeping the veto whenever the original winners disagreed cut that to 5. Answers fell from 46 to 7. With an unrelated cover on the right, the earlier veto discarded 31 supported matches.</p>
+<div class="cite"><a data-ps-path="reports/trace-order-plan.md">Exploratory comparison</a><a data-ps-path="research/trace_order.py">Veto code</a><a data-ps-path="reports/trace-order.json">Paired counts</a></div>
+</details>
+<details><summary>Training on partial swaps</summary>
+<p>A second model trained on synthetic clips with the middle third replaced. When the final third changed instead, it accepted 32 of 100 altered right views on rings and 48 of 100 on inlets. Training with whole swaps alone gave 30 and 49.</p>
+<div class="cite"><a data-ps-path="reports/trace-veto-plan.md">Swap test</a><a data-ps-path="research/trace_veto.py">Code</a><a data-ps-path="reports/trace-veto.json">Counts</a></div>
+</details>
+</div>
+</div>
+</div>
+</div>
+<div id="im-active" hidden>
+<h2>Choosing one extra image</h2>
+<a id="im-fusion-link" href="#imaging/fusion">Register a buried scan mark →</a>
+<a id="im-traces-link" href="#imaging/traces">Match the motion behind each view →</a>
+<p id="av-status" role="status">Loading saved observations…</p>
+<div id="av-panel" hidden>
+<div class="av-options">
+<label>Synthetic scene<select id="av-kind"><option value="ring">Mitral ring</option><option value="ports">Cystoscopy</option></select></label>
+<label>Test condition<select id="av-case"><option value="mixed">Cover + shift</option><option value="band">One band</option><option value="both">Two bands</option><option value="glare">Glare</option><option value="clear">Clear</option><option value="weak">Low texture</option><option value="shift">Camera shift</option><option value="twin">Depth change</option><option value="gradient">Varying shift</option><option value="slip">Slipped chart</option></select></label>
+<label>Observation rule<select id="av-rule"><option value="ridge">Learned</option><option value="uncertainty">Uncertainty</option><option value="opposite">Always turn</option><option value="reference">Always chart</option></select></label>
+</div>
+<div class="av-grid">
+<div>
+<svg id="av-plot" viewBox="0 0 352 249" role="img" aria-label="First target, extra image and before and after outcomes on the synthetic source"></svg>
+<p id="av-caption" aria-live="polite"></p>
+<p id="av-reason"></p>
+<div class="cite"><a data-ps-path="docs/active-view-data.js">Example pixels and calls</a><a data-ps-path="research/active_view.py">Acquisition code</a></div>
+</div>
+<div>
+<label class="av-all"><input type="checkbox" id="av-all"> Pool all test conditions</label>
+<table><caption id="av-title"></caption>
+<thead><tr><th scope="col">Rule</th><th scope="col">Hit</th><th scope="col">Miss</th><th scope="col">Hidden</th><th scope="col">Held</th></tr></thead>
+<tbody id="av-table"></tbody></table>
+<p id="av-change"></p>
+<p id="av-limit"></p>
+<div class="cite"><a data-ps-path="reports/active-view.md">Methods and limits</a><a data-ps-path="reports/active-view.json">All results</a><a data-ps-path="reports/active-view-plan.md">Test plan</a></div>
+<details><summary>How often calibration shifts</summary>
+<p>Change the share of layouts with a camera error. This reweights the same test results. The original mix was 40%.</p>
+<label for="av-mix">Simulated share with a shift</label>
+<output id="av-share" for="av-mix"></output>
+<input id="av-mix" type="range" min="0" max="100" value="40">
+<div id="av-bars"></div>
+<p id="av-best" aria-live="polite"></p>
+<p>Score per layout gives one point per hit and subtracts two per failure. The center line marks zero, the score for withholding every estimate. The four shift conditions share equal weight, as do the six others.</p>
+<div class="cite"><a data-ps-path="reports/active-view.json">Condition scores</a><a data-ps-path="docs/active-view.js">Weighting code</a></div>
+</details>
+<details><summary>How the rules choose and score</summary>
+<p>Each rule spends one extra frame per layout. A turn adds a view from the opposite side. The chart uses three dots of known disparity to estimate a calibration correction. Uncertainty picks a turn when at least four initial matches fail the score cutoff. The learned rule predicts which image will yield more hits after subtracting two points per failure.</p>
+<p>Hits are visible matches within one pixel of true disparity. Misses are visible but farther off. Hidden counts estimates from unusable points. Held means no estimate. Before uses no extra frame.</p>
+<div class="cite"><a data-ps-path="research/rim_visibility.py">Patch matcher</a><a data-ps-path="research/active_view.py">Rules and scoring</a></div>
+</details>
+<details><summary>When the chart itself moves</summary>
+<p>On fresh ring layouts, mounting the center dot separately caught an endpoint slip. It withheld all 832 failed calls and corrected none. A shift of the entire rig left all 832 failures in place.</p>
+<div class="cite"><a data-ps-path="reports/active-anchor-plan.md">Mount test</a><a data-ps-path="research/active_anchor.py">Code</a><a data-ps-path="reports/active-anchor.json">Counts</a></div>
+<p>A second test paired a camera shift with a true depth change. When all three dots slipped together in the depth scene, even the chart images matched. No point was correct in both scenes.</p>
+<table>
+<caption>Hits in both scenes per 1,024 pairs</caption>
+<thead><tr><th scope="col">Slipped dots</th><th scope="col">Ring</th><th scope="col">Inlets</th></tr></thead>
+<tbody><tr><th scope="row">All three</th><td>0</td><td>0</td></tr>
+<tr><th scope="row">Both ends</th><td>28</td><td>10</td></tr>
+<tr><th scope="row">One</th><td>892</td><td>934</td></tr></tbody>
+</table>
+<p>The table uses the median of three offsets. It needs two stable dots and nearly uniform error. When the shift varied across the image it withheld every estimate.</p>
+<div class="cite"><a data-ps-path="reports/active-twins-plan.md">Paired test</a><a data-ps-path="research/active_twins.py">Code</a><a data-ps-path="reports/active-twins.json">Paired counts</a></div>
+</details>
+</div>
+</div>
+</div>
+</div>
+<div id="im-visibility" hidden>
+<h2>Reconstructing a partially hidden rim</h2>
+<a id="im-active-link" href="#imaging/active">Compare a new viewpoint with a calibration image →</a>
+<p id="rv-status" role="status">Loading simulated views…</p>
+<div id="rv-panel" hidden>
+<div class="rv-controls">
+<label>Simulated scene<select id="rv-kind"><option value="ring">Mitral ring</option><option value="ports">Cystoscopy inlets</option></select></label>
+<label>Image condition<select id="rv-case"><option value="band">First covered</option><option value="both">Both covered</option><option value="clear">Clear</option><option value="glare">Glare</option><option value="weak">Low texture</option><option value="bias">One biased view</option><option value="shared">Both biased</option></select></label>
+</div>
+<div class="rv-grid">
+<div>
+<svg id="rv-plot" viewBox="0 0 344 266" role="img" aria-label="Simulated source, two targets and depth profile"></svg>
+<label class="rv-scrub"><span id="rv-label">Point</span><input id="rv-point" type="range" min="1" max="32" value="11"></label>
+<p>White circles show the projected point. Gold crosses mark patch matches. The white line shows true depth on a log scale. Nearer points appear lower. Missing markers indicate withheld estimates.</p>
+<p id="rv-detail" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="research/rim_visibility.py">Projection and matcher</a><a data-ps-path="docs/rim-visibility-data.js">Displayed pixels</a></div>
+</div>
+<div>
+<p id="rv-context"></p>
+<table><caption>Outcomes for 1,024 simulated points</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Hit</th><th scope="col">Miss</th><th scope="col">Hidden</th><th scope="col">Held</th></tr></thead>
+<tbody id="rv-table"></tbody></table>
+<p>Patch uses the closest image patch. Return checks the match in reverse. Learned filters the first view by score. The two-view rule rejects conflicting high scores.</p>
+<p>Hits require a visible match within one pixel of the true disparity. Misses exceed that error. Hidden counts calls without a usable match. Held counts points the method skipped.</p>
+<p id="rv-risk"></p>
+<div class="cite"><a data-ps-path="reports/rim-visibility.md">Methods and limits</a><a data-ps-path="reports/rim-visibility.json">Per-layout scores</a><a data-ps-path="reports/rim-visibility-plan.md">Test criteria</a></div>
+</div>
+</div>
+<details><summary>Which rim point is closer?</summary>
+<p id="rv-pair"></p>
+<p>In the scene above, the rule compares points a quarter turn apart on the ring or at matching angles on opposite inlets. It requires a gap above 2 px so that two errors of 1 px each cannot explain the difference.</p>
+<div class="cite"><a data-ps-path="docs/rim-visibility-data.js">Example points</a><a data-ps-path="research/rim_order.py">Pairing rule</a></div>
+<p>On fresh layouts with a uniform bias, the rule correctly ordered 252 of 512 ring pairs. It made 3 unsupported calls and skipped 257. The first patch matcher alone got 439 right, with 22 wrong or unsupported. The stricter rule answered only 3 of 512 inlet pairs.</p>
+<p>When bias varied across the image, 102 of 306 ring comparisons and 153 of 354 inlet comparisons that passed the stricter rule were wrong or unsupported.</p>
+<div class="cite"><a data-ps-path="reports/rim-order-plan.md">Relative depth test</a><a data-ps-path="reports/rim-order.json">All pair counts</a></div>
+</details>
+<details><summary>Evidence from porcine imaging and a thin-cover test</summary>
+<p>In three previously analyzed clips, a single 192 px search radius contained two final mask centers. Splitting the same area across three estimates contained all three. This checks search coverage only.</p>
+<div class="cite"><a href="https://zenodo.org/records/14803158">STIRC2024</a><a data-ps-path="reports/porcine-drift-receipt.json">First two clips</a><a data-ps-path="reports/porcine-replication-receipt.json">Third clip</a><a data-ps-path="reports/rim-visibility.json">Search counts</a></div>
+<p>Including occlusions raised the reported share of disparity errors over three pixels for 11 of 13 methods in the first SERV-CT experiment and all 13 in the second. We used published tables. The simulated scenes have no measured link to those specimens.</p>
+<div class="cite"><a href="https://discovery.ucl.ac.uk/id/eprint/10141456/1/1-s2.0-S1361841521003479-main.pdf#page=13">SERV-CT tables 2 and 3</a><a data-ps-path="reports/rim-visibility-ct.csv">Extracted rates</a></div>
+<p>Training with paired clear and covered patches failed to consistently reduce unsupported calls on new layouts with narrow obstructions.</p>
+<div class="cite"><a data-ps-path="reports/rim-center-plan.md">Paired training design</a><a data-ps-path="research/rim_center.py">Training code</a><a data-ps-path="reports/rim-center.json">Test counts</a></div>
+</details>
+</div>
+</div>
+<div id="im-stereo" hidden>
+<h2>Stereo depth during a clock jump</h2>
+<p id="sd-loading" role="status">Loading projections…</p>
+<div id="sd-lab" hidden>
+<div id="sd-modes" role="group" aria-label="Stereo experiment">
+<button type="button" aria-controls="sd-depth" aria-pressed="true">Depth</button>
+<button type="button" aria-controls="sd-camera" aria-pressed="false">Calibration</button>
+<button type="button" aria-controls="sd-match" aria-pressed="false">Robot match</button>
+</div>
+<p id="sd-status" role="status" hidden></p>
+<div id="sd-camera" hidden>
+<div class="sd-grid">
+<div>
+<div class="sm-options">
+<label>Simulation<select id="sd-model"><option value="ring">Mitral ring</option><option value="ports">Cystoscopy inlet</option></select></label>
+<label>Cause<select id="sd-cause"><optgroup label="One fixed reference"><option value="mimic">Camera shift</option><option value="delay">Image delay</option><option value="drift">Both effects</option><option value="glare">Both + glare</option><option value="wrong">Wrong path</option><option value="still">Still target</option><option value="periodic">Repeated cycle</option><option value="missing">Mark hidden</option></optgroup><optgroup label="Two moving points"><option value="pair-clean">Shear only</option><option value="pair-target">One distorted</option><option value="pair-shared">Both distorted</option><option value="pair-missing">Point hidden</option></optgroup><optgroup label="Motion and light"><option value="light-clean">Clean signals</option><option value="light-geometry">Motion wrong</option><option value="light-unrelated">Wrong light source</option><option value="light-repeat">Repeated light</option><option value="light-light">Light mistimed</option><option value="light-both">Both wrong</option></optgroup></select></label>
+</div>
+<label id="sd-sync-choice" hidden><input type="checkbox" id="sd-sync"> Simulate synchronized cameras</label>
+<svg id="sd-traces" role="img" viewBox="0 0 340 242" aria-label="Target and reference motion"></svg>
+<p id="sd-verdict" aria-live="polite"></p>
+<div id="sd-light-code" hidden><div class="cite"><a data-ps-path="research/stereo_light.py">Light simulation</a><a data-ps-path="reports/stereo-light.json">Traces and fits</a></div></div>
+<div id="sd-pair-code" hidden><div class="cite"><a data-ps-path="research/stereo_witness.py">Two-point fit</a><a data-ps-path="reports/stereo-witness.json">Lag profiles</a></div></div>
+<div id="sd-camera-code"><div class="cite"><a data-ps-path="research/stereo_match.py">Camera model</a><a data-ps-path="reports/stereo-match.json">Paths and fits</a></div></div>
+</div>
+<div>
+<p id="sd-why"></p>
+<table><caption id="sd-cam-title"></caption><thead><tr><th scope="col">Reader</th><th scope="col" id="sd-issue-label">Issued</th><th scope="col">Exact</th></tr></thead><tbody id="sd-cam-results"></tbody></table>
+<p id="sd-limits"></p>
+<div id="sd-light-cites" hidden><div class="cite"><a data-ps-path="reports/stereo-match.md">Motion and light</a><a data-ps-path="reports/stereo-light-plan.md">Design</a><a data-ps-path="reports/stereo-light.json">Results</a></div></div>
+<div id="sd-pair-cites" hidden><div class="cite"><a data-ps-path="reports/stereo-match.md">Spatial tests</a><a data-ps-path="reports/stereo-witness-plan.md">Design</a><a data-ps-path="reports/stereo-witness.json">Counts</a><a data-ps-path="reports/stereo-shear.json">Shear controls</a></div></div>
+<div id="sd-cam-cites"><div class="cite"><a data-ps-path="reports/stereo-match.md">Results</a><a data-ps-path="reports/stereo-match-plan.md">Decision rules</a><a data-ps-path="reports/stereo-match.json">Path scores</a></div></div>
+</div>
+</div>
+</div>
+<div id="sd-match" hidden>
+<div class="sd-grid">
+<div>
+<div class="sm-options">
+<label>Added shift<select id="sd-added"><option value="0">−4 frames</option><option value="1">−2 frames</option><option value="2" selected>Native</option><option value="3">+2 frames</option><option value="4">+4 frames</option></select></label>
+<label>Motion rule<select id="sd-rule"><option value="gate">Calibrated</option><option value="ridge">Accept all</option><option value="abstain">Withhold all</option></select></label>
+</div>
+<svg id="sd-map" role="img" viewBox="0 0 340 232" aria-label="Image and joint motion pairs"></svg>
+<p id="sd-accept" aria-live="polite"></p>
+<div class="cite"><a href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data/B_1">CRCD recording</a><a data-ps-path="reports/stereo-match.json">Pair scores</a><a data-ps-path="research/stereo_match.py">Matching code</a></div>
+</div>
+<div>
+<p>Each row is a window of ex vivo porcine video. Only the joint window on its diagonal belongs to it. The calibrated rule requires both halves to support one lag.</p>
+<table><caption>Changes within one frame</caption><thead><tr><th>Rule</th><th>Issued</th><th>Hits</th><th>Wrong pairs<br>accepted</th></tr></thead><tbody id="sd-comparison"></tbody></table>
+<p>Four shifts give 40 true changes and 360 mismatches. Changes require both estimates. The last column counts mismatches accepted after shifting, regardless of the native decision.</p>
+<p>Of 50 mismatches the calibrated rule accepted after shifting, 46 also passed at native timing. In this follow-up check, 45 of those 46 reproduced the shift within one frame.</p>
+<div class="cite"><a data-ps-path="reports/stereo-match-plan.md">Test design</a><a data-ps-path="reports/stereo-match.md">Mismatch calculation</a><a data-ps-path="reports/stereo-match.json">Counts</a><a href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data">Original data</a></div>
+<p>The five-window rule rejected all 88 native orders with every window out of place. It accepted one of two true orders. Its only estimate was +1 frame for a −4 frame shift. The shared clock gives no independent measure of physical latency.</p>
+<div class="cite"><a data-ps-path="reports/stereo-match.md">Sequence results</a><a data-ps-path="reports/stereo-sequence.json">All orders</a><a data-ps-path="research/stereo_sequence.py">Ranking code</a></div>
+</div>
+</div>
+</div>
+<div id="sd-depth">
+<div class="sd-controls">
+<label>Surface<select id="sd-shape"><option value="ring">Mitral ring</option><option value="ports">Inlets</option></select></label>
+<label>Timing test<select id="sd-case"><option value="jump">Jump 64</option><option value="late" selected>Jump 88</option><option value="steady">No jump</option><option value="glare">Glare</option><option value="bend">Bending</option><option value="still">Still</option></select></label>
+<label>Pairing<select id="sd-reader"><option value="direct">By frame</option><option value="global">One lag</option><option value="split">Split</option><option value="search" selected>Find jump</option><option value="known">Known</option></select></label>
+</div>
+<div class="sd-grid">
+<div>
+<figure>
+<svg id="sd-plot" viewBox="0 0 352 184" role="img" aria-label="Oblique surface view and depth estimates over time"></svg>
+<figcaption><label for="sd-frame">Frame <output id="sd-index"></output></label><input id="sd-frame" type="range" min="12" max="115" value="96"></figcaption>
+</figure>
+<p id="sd-caption" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/stereo-geometry.json">Frame coordinates</a><a data-ps-path="research/stereo_geometry.py">Projection code</a></div>
+</div>
+<div>
+<p id="sd-context"></p>
+<table><caption>Depth on 64 simulated paths</caption><thead><tr><th>Pairing</th><th>Error</th><th>Frames used</th></tr></thead><tbody id="sd-scores"></tbody></table>
+<p id="sd-summary"></p>
+<div class="cite"><a data-ps-path="reports/stereo-delay.md">Methods and results</a><a data-ps-path="reports/stereo-delay-plan.md">Design</a><a data-ps-path="reports/stereo-geometry.json">Counts and jump estimates</a></div>
+</div>
+</div>
+<details id="sd-vertical">
+<summary>False jumps from a vertical camera offset</summary>
+<p id="sd-bias"></p>
+<table><caption id="sd-scene"></caption><thead><tr><th>Test</th><th>0 px</th><th>+1 px</th><th>Corrected</th></tr></thead><tbody id="sd-offsets"></tbody></table>
+<p>The first row counts false jumps. The others count four-frame delays located within three frames of onset. The correction subtracts the median row difference over the first 20 frames and assumes the cameras start in sync.</p>
+<div class="cite"><a data-ps-path="research/stereo_geometry.py">Vertical fit</a><a data-ps-path="reports/stereo-geometry.json">Jump estimates</a><a data-ps-path="reports/stereo-delay.md">Camera assumptions</a></div>
+</details>
+<details id="sd-robot"><summary>Timing control with recorded robot video</summary>
+<p>These clips show a porcine gallbladder task. We shifted video motion relative to joint readings, then repeated the test with the wrong joint window. Even mismatched windows often recovered the shift.</p>
+<div class="sd-grid">
+<div>
+<table><caption>Shifts recovered within one frame</caption><thead><tr><th>Reader</th><th>Paired</th><th>Wrong window</th></tr></thead><tbody id="sd-recovery"></tbody></table>
+<p>Each score measures change from the reader’s own native estimate. The four shifts reuse each window. The shared timestamps cannot establish absolute latency.</p>
+<p id="sd-ranks"></p>
+<div class="cite"><a href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data">UIC SITL dataset</a><a data-ps-path="reports/stereo-delay.md">Control design</a><a data-ps-path="reports/stereo-delay.json">Counts and ranks</a></div>
+</div>
+<div>
+<label>Added image delay in frames<select id="sd-shift"><option value="0">−4</option><option value="1">−2</option><option value="2">0</option><option value="3">+2</option><option value="4" selected>+4</option></select></label>
+<div id="sd-chart"></div>
+<p>Each column tracks one held-out window. The line shows the added shift. Dots show changes from the original ridge estimate. Zero compares each window with itself.</p>
+<div class="cite"><a href="https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data/B_1">B_1 source</a><a data-ps-path="research/stereo_delay.py">Ridge fit</a><a data-ps-path="reports/stereo-delay.json">Native estimates</a></div>
+</div>
+</div>
+</details>
+</div>
+</div>
+</div>
+<div id="im-reference" hidden>
+<h2>Tag errors during a second crossing</h2>
+<p class="im-lead">Two marks exchange sides. If both cameras reverse their tag readings instead, the moving tags look identical. A fixed tag provides a separate check.</p>
+<p id="pfx-loading" role="status">Loading camera readings…</p>
+<div id="pfx-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Signal<select id="pfx-kind"><option value="ring">Ring light</option><option value="ports">Inlet tracer</option></select></label>
+<label>Deadline<select id="pfx-slot"><option>7</option><option selected>8</option><option>9</option></select></label>
+<label>Reader<select id="pfx-reader"><option value="running">Running</option><option value="current">Current</option><option value="corrected" selected>Corrected</option><option value="unanimous">Unanimous</option><option value="known">Known</option></select></label>
+<label>Test<select id="pfx-case">
+<option value="exchange">Cross again</option>
+<option value="invert">Tags inverted</option>
+<option value="steady">No change</option>
+<option value="both">Cross and invert</option>
+<option value="clock">Clock jump</option>
+<option value="warp">Distortion</option>
+<option value="glare">Glare</option>
+<option value="fault">Reference fault</option>
+</select></label>
+</div>
+<p id="pfx-setup"></p>
+<figure id="pfx-plot">
+<figcaption id="pfx-caption"></figcaption>
+<table id="pfx-tags">
+<thead><tr><th scope="col">Camera</th><th scope="col">Left</th><th scope="col">Right</th><th scope="col">Fixed</th></tr></thead>
+<tbody></tbody>
+</table>
+<div id="pfx-choice"></div>
+<div id="pfx-history"></div>
+</figure>
+<p id="pfx-times"></p>
+<div class="cite"><a data-ps-path="reports/paired-reference.json">Example readings</a><a data-ps-path="research/paired_reference.py">Signal simulation</a></div>
+</div>
+<div class="pv-summary">
+<h3>Decisions across 80 paths</h3>
+<p>Correct counts target choices at the deadline. Hits count switch estimates within half a tick using all readings kept so far. False counts estimates in a separate run with only the neighbor active.</p>
+<table id="pfx-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Correct</th><th scope="col">Hits</th><th scope="col">False</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pfx-rate" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-reference.md">Results and intervals</a><a data-ps-path="reports/paired-reference-plan.md">Study design</a><a data-ps-path="reports/paired-reference.json">All deadlines</a></div>
+</div>
+</div>
+<details>
+<summary>How the fixed tag affects each choice</summary>
+<p>Both cameras miss slot five. The target has changed sides by slot six. Each slot ends when both camera readings arrive. The reader keeps its earlier choices even if the next slot gives clearer evidence.</p>
+<p>The target and fixed tag each send three ones. The neighbor sends three zeros. Filled dots count the ones received, in any order. Each camera votes with the left count minus the right count. Positive totals favor left, negative totals favor right and ties yield no choice.</p>
+<p>Running adds votes from slot six onward. Current uses this slot alone. Corrected uses this slot and reverses each camera’s vote when its fixed tag shows fewer than two ones. It skips missing references. Unanimous requires two corrected votes for the same side. Known uses the true identity.</p>
+<p>The example shows the first layout. The timing reader uses retained samples through the selected slot. It can still issue an interval from earlier readings if the current choice is withheld. A hit uses the interval midpoint.</p>
+<div class="cite"><a data-ps-path="research/paired_crossing.py">First crossing</a><a data-ps-path="research/paired_readout.py">Mark motion</a><a data-ps-path="research/paired_onset.py">Time bounds</a><a data-ps-path="research/test_paired_reference.py">Tests</a></div>
+</details>
+<div class="pv-context" id="pfx-ring">
+<h3>Identifying a light on a mitral ring</h3>
+<p>Both simulated channels respond together. Compare a second crossing with a clock jump. The same mark can be selected in both tests while the estimated switch time changes.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/crossing">Hidden crossing</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pfx-ports">
+<h3>Tracer arrival in a rotating inlet view</h3>
+<p>The simulated tracer reaches the near and far channels at different times. Move the deadline forward to see whether another exposure narrows the possible switch times.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/crossing/ports">Hidden crossing</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-crossing" hidden>
+<h2>Mark identity after a hidden crossing</h2>
+<p class="im-lead">Two marks disappear from view. They can cross or turn back and still occupy the same positions when they return. A separate tag identifies each mark. <a id="im-reference-link" href="#imaging/reference">Test a fixed reference</a></p>
+<p id="pcx-loading" role="status">Loading tag readings…</p>
+<div id="pcx-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Signal<select id="pcx-kind"><option value="ring">Ring light</option><option value="ports">Inlet tracer</option></select></label>
+<label>After the gap<select id="pcx-twin"><option value="cross">Cross over</option><option value="return">Turn back</option></select></label>
+<label>Reader<select id="pcx-reader"><option value="motion">Motion</option><option value="local">Local</option><option value="pool" selected>Pool</option><option value="agree">Agree</option><option value="known">Known</option></select></label>
+<label>Test<select id="pcx-case">
+<option value="noisy">Noisy tags</option>
+<option value="perfect">Perfect tags</option>
+<option value="none">No tags</option>
+<option value="glare">Tag glare</option>
+<option value="warp">Distortion</option>
+<option value="clock">Clock jump</option>
+<option value="invert">B inverted</option>
+<option value="shared">Both inverted</option>
+</select></label>
+</div>
+<p id="pcx-setup"></p>
+<figure id="pcx-plot">
+<figcaption>Image column by frame · First layout</figcaption>
+<svg viewBox="0 0 320 158" id="pcx-chart" role="img"></svg>
+<div id="pcx-legend"><span>● Target</span><span>■ Neighbor</span><span>○ Choice</span></div>
+<div id="pcx-pick"></div>
+</figure>
+<p id="pcx-times"></p>
+<div class="cite"><a data-ps-path="reports/paired-crossing.json">Positions and readings</a><a data-ps-path="research/paired_crossing.py">Tag simulation</a></div>
+</div>
+<div class="pv-summary">
+<h3>Timing after the gap</h3>
+<p>Each column counts paths across 64 crossings and 64 returns. Perfect means all eight choices were correct. Hits are estimates within half a tick of the target switch. False counts estimates when only the neighbor switched on.</p>
+<table id="pcx-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Perfect</th><th scope="col">Hits</th><th scope="col">False</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pcx-rate" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-crossing.md">Results and intervals</a><a data-ps-path="reports/paired-crossing-plan.md">Study design</a><a data-ps-path="reports/paired-crossing.json">Counts by path type</a></div>
+</div>
+</div>
+<details>
+<summary>How the readers use the tags</summary>
+<p>The plot shows cameras A and B in that order for each frame. Both miss frame five. Choosing Cross over or Turn back changes the example. The table includes both versions of every layout.</p>
+<p>The target sends three ones. Its neighbor sends three zeros. Motion predicts the next position from the previous four choices. Local selects the mark with more ones, using motion on ties or missing readings.</p>
+<p>Pool adds the tag counts for each side across all eight exposures after the gap. It skips the whole return on a tie. Agree requires both cameras to favor the same side independently. Both readers need the entire return sequence and assume the marks stay in order afterward. Known uses the true identities.</p>
+<p>The timing reader combines exposures from the selected mark with the observations before the gap. The hit test uses the midpoint of the resulting interval. Withholding a result earns neither a hit nor a false call.</p>
+<div class="cite"><a data-ps-path="research/paired_feedback.py">Motion forecast</a><a data-ps-path="reports/paired-arrival.json">Frozen weights</a><a data-ps-path="research/paired_onset.py">Switch intervals</a><a data-ps-path="research/test_paired_crossing.py">Tests</a></div>
+</details>
+<div class="pv-context" id="pcx-ring">
+<h3>Light signals on a moving mitral ring</h3>
+<p>The simulated marks move around a point on the ring. Each lamp illuminates both of its channels together. Switch from noisy tags to a clock jump to see which timing errors remain after the marks are identified.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/attribution">Competing marks</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pcx-ports">
+<h3>Tracer signals in a rotating inlet view</h3>
+<p>The two simulated marks move around a rotating inlet. Each source has a near and a far tracer reading. Invert both tags to see how a consistent timing estimate can belong to the neighboring source.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/attribution/ports">Competing marks</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-attribution" hidden>
+<h2>Tracking the wrong light source</h2>
+<p class="im-lead">A brighter copy moves beside the target. The tracker chooses where to sample before it sees which source switched on. <a id="im-crossing-link" href="#imaging/crossing">Test a hidden crossing</a></p>
+<p id="pat-loading" role="status">Loading tracking records…</p>
+<div id="pat-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Signal<select id="pat-kind"><option value="ring">Ring light</option><option value="ports">Inlet tracer</option></select></label>
+<label>Tracker<select id="pat-reader"><option value="bright">Brightest</option><option value="nearest">Nearest</option><option value="ridge" selected>Ridge</option><option value="select">Selective</option><option value="known">Known target</option></select></label>
+<label id="pat-condition">Test<select id="pat-case">
+<option value="both">Both active</option>
+<option value="copy">Copy only</option>
+<option value="target">Target only</option>
+<option value="off">Both off</option>
+<option value="warp">Distortion, both active</option>
+<option value="warp_copy">Distortion, copy only</option>
+<option value="step">Camera B clock jump</option>
+<option value="shared">Both clocks jump</option>
+<option value="glare">Flagged glare</option>
+<option value="half">Weaker copy signal</option>
+</select></label>
+</div>
+<p id="pat-setup"></p>
+<figure id="pat-plot">
+<figcaption>Image column on a path where Ridge erred in the both-active test</figcaption>
+<svg viewBox="0 0 316 155" id="pat-chart" role="img"></svg>
+<div id="pat-legend"><span>● Target</span><span>□ Copy</span><span>━ Chosen</span></div>
+<label for="pat-step">Frame and camera <output id="pat-frame"></output></label>
+<input id="pat-step" type="range" min="0" max="11" value="0">
+<div id="pat-readout"></div>
+</figure>
+<p id="pat-times"></p>
+<div class="cite"><a data-ps-path="reports/paired-attribution.json">Path and scores</a><a data-ps-path="research/paired_attribution.py">Simulation</a></div>
+</div>
+<div class="pv-summary">
+<h3>Source attribution across 96 paths</h3>
+<p id="pat-key"></p>
+<table id="pat-results">
+<thead><tr><th scope="col">Tracker</th><th scope="col">Perfect</th><th scope="col" id="pat-issued">Issued</th><th scope="col" id="pat-hit">Target hit</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pat-rate" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-attribution.md">Paired results</a><a data-ps-path="reports/paired-attribution-plan.md">Study design</a><a data-ps-path="reports/paired-attribution.json">Full counts</a></div>
+</div>
+</div>
+<details>
+<summary>How the tracker and timing reader interact</summary>
+<p>Both cameras see the target alone for three frames. The copy then appears six columns away. Each frame in the plot shows camera A followed by B. The example is the first path where Ridge chose the copy at least once with both sources active. Switching tests keeps that path fixed.</p>
+<p>Brightest always follows the brighter image peak. Nearest follows the peak closest to the previous choice. Ridge predicts the next column from the last four choices and their row times. Selective keeps those choices but drops the optical reading when the two distances to the prediction differ by less than two pixels. Known target uses the true column.</p>
+<p>The optical signal is separate from image brightness. The timing reader uses the whole sequence to find an interval compatible with one source. It can combine readings from different sources without detecting the switch.</p>
+<div class="cite"><a data-ps-path="research/paired_feedback.py">Predictor</a><a data-ps-path="reports/paired-arrival.json">Frozen weights</a><a data-ps-path="research/paired_onset.py">Timing model</a><a data-ps-path="research/test_paired_attribution.py">Tests</a></div>
+</details>
+<div class="pv-context" id="pat-ring">
+<h3>Illumination on a mitral ring</h3>
+<p>Both channels at the simulated ring mark light up together. Compare both clocks jumping with both sources active. The tracker can choose the correct column while the clocks misdate the signal.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/onset">Ring illumination</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pat-ports">
+<h3>Tracer timing at a bladder phantom inlet</h3>
+<p>The simulated tracer reaches the near channel first. In the copy-only test the target stays off. An estimate then assigns a switch to the wrong source. The copy is an image artifact in this experiment.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/onset/ports">Tracer arrival</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-onset" hidden>
+<h2>When the signal reaches the mark</h2>
+<p class="im-lead"><span id="pon-lead"></span> <a id="im-attribution-link" href="#imaging/attribution">Test a competing mark</a></p>
+<p id="pon-loading" role="status">Loading optical samples…</p>
+<div id="pon-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Signal<select id="pon-kind"><option value="ring">Ring light</option><option value="ports">Inlet tracer</option></select></label>
+<label>Reader<select id="pon-reader"><option value="center">Frame center</option><option value="row">Mark row</option><option value="single">Camera A</option><option value="joint" selected>Both cameras</option></select></label>
+<label id="pon-condition">Test<select id="pon-case">
+<option value="clean">Clear view</option>
+<option value="off">No activation</option>
+<option value="step">Camera B clock jump</option>
+<option value="shared">Both clocks jump</option>
+<option value="glare">Flagged glare</option>
+<option value="bright">Unmarked glare</option>
+<option value="warp">Distortion, fixed column</option>
+<option value="follow">Distortion, recentered</option>
+<option value="late">Extra delay at far channel</option>
+</select></label>
+</div>
+<p id="pon-setup"></p>
+<figure id="pon-plot">
+<figcaption>Light intensity over time in ticks</figcaption>
+<svg viewBox="0 0 316 154" id="pon-chart" role="img"></svg>
+<div id="pon-command"></div>
+<div id="pon-estimate"></div>
+</figure>
+<div class="cite"><a data-ps-path="reports/paired-onset.json">Plotted readings</a><a data-ps-path="research/paired_onset.py">Signal model</a></div>
+</div>
+<div class="pv-summary">
+<h3>Switch time across 96 paths</h3>
+<p id="pon-key"></p>
+<table id="pon-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Issued</th><th scope="col">Inside</th><th scope="col">Hit</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pon-rate" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-onset.md">Results and intervals</a><a data-ps-path="reports/paired-onset-plan.md">Study design</a><a data-ps-path="reports/paired-onset.json">All scores</a></div>
+</div>
+</div>
+<details>
+<summary>Reading the plot and comparing estimates</summary>
+<p>The plot shows the first simulated path. Filled dots are camera A readings and open dots are camera B readings. Greater height means more light. The orange line marks the simulated command. The shaded band covers compatible switch times under the selected model.</p>
+<p>Frame center uses the near channel from both cameras. Mark row adjusts those times for the row containing the mark. Both assume an immediate signal. Camera A and Both cameras use row times and allow travel between the two channels. The plot shows the readings used by the selected reader.</p>
+<p>Each exposure lasts 0.8 ticks. A partly lit exposure can narrow the interval. Each channel needs a low and a high reading. The reader withholds an estimate when observations are missing at either level or their limits contradict one another. It uses the whole sequence.</p>
+<div class="cite"><a data-ps-path="research/paired_onset.py">Interval calculation</a><a data-ps-path="research/paired_dual.py">Row delays</a><a data-ps-path="research/test_paired_onset.py">Replay tests</a></div>
+</details>
+<div class="pv-context" id="pon-ring">
+<h3>Illumination on a moving mitral ring</h3>
+<p>The simulated lamp turns on at both channels at once. Compare the near reading at the mark row with the two-channel estimate. Allowing travel time can widen the estimate here.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a data-ps-path="research/paired_readout.py">Mark motion</a><a href="#imaging/strips">Glare and visible rows</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pon-ports">
+<h3>Tracer arrival at a bladder phantom inlet</h3>
+<p>The simulated inlet moves as the view rotates. Its location sets the sampling row. A separate switch starts the tracer signal, which reaches the far channel later. These readings describe a modeled delay without measuring fluid flow.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a data-ps-path="research/paired_readout.py">Inlet motion</a><a href="#imaging/strips/ports">Glare and visible rows</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-strips" hidden>
+<h2>Clock jumps under glare</h2>
+<p class="im-lead">With eight rows visible, even a smooth change in the light clock can look like a jump. <a id="im-onset-link" href="#imaging/onset">Estimate the switch time</a></p>
+<p id="pst-loading" role="status">Loading light readings…</p>
+<div id="pst-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="pst-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Target camera<select id="pst-side"><option>A</option><option>B</option></select></label>
+<label id="pst-condition">Test<select id="pst-case">
+<option value="jump">One-tick jump</option>
+<option value="slew">Continuous adjustment</option>
+<option value="small">Quarter-tick jump</option>
+<option value="speed">Faster scan</option>
+<option value="both">Faster scan and jump</option>
+<option value="warp">Distortion and jump</option>
+<option value="stable">Stable clocks</option>
+</select></label>
+</div>
+<p id="pst-setup"></p>
+<div class="cite"><a data-ps-path="reports/paired-strips-plan.md">Test settings</a><a data-ps-path="research/paired_strips.py">Light simulation</a></div>
+<fieldset id="pst-mask">
+<legend>Visible rows</legend>
+<label><input type="radio" name="pst-mask" value="edge">Edges</label>
+<label><input type="radio" name="pst-mask" value="center" checked>Center + edges</label>
+<label><input type="radio" name="pst-mask" value="spread">Four pairs</label>
+</fieldset>
+<figure id="pst-plot">
+<figcaption id="pst-caption"></figcaption>
+<svg viewBox="0 0 308 168" id="pst-chart" role="img"></svg>
+<div id="pst-example"></div>
+</figure>
+<div class="cite"><a data-ps-path="reports/paired-strips.json">Plotted samples</a><a data-ps-path="research/paired_dual.py">Line fit</a></div>
+</div>
+<div class="pv-summary">
+<h3>Jump detection</h3>
+<p>The residual rule checks how closely the light readings follow a straight line. Errors count false alarms and missed jumps across the same 64 paths.</p>
+<table id="pst-counts">
+<thead><tr><th scope="col">Rows</th><th scope="col">Jump</th><th scope="col">Undecided</th><th scope="col">Errors</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pst-rate" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-strips.md">Counts and intervals</a><a data-ps-path="reports/paired-strips.json">All scores</a></div>
+<h3>Timing and tracking</h3>
+<p>Mean absolute error in ticks on the test frame includes undecided cases. Hits count correct columns across 320 decisions.</p>
+<table id="pst-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Error</th><th scope="col">Hits</th></tr></thead>
+<tbody></tbody>
+</table>
+<div class="cite"><a data-ps-path="reports/paired-strips.json">Timing and hits</a><a data-ps-path="research/paired_gaps.py">Tracking method</a></div>
+</div>
+</div>
+<details>
+<summary>How the two alarms work</summary>
+<p>The plot shows the first simulated path. Each dot gives the time read from the shorter light cycle minus the fitted time at that row. The row numbers identify the eight readings. The strip above shows their spacing across the image.</p>
+<p>The residual rule calls a jump when the root mean square of the differences exceeds 0.080 ticks. Below 0.045 it calls no jump. Between those limits it abstains. Guard calls a jump when the fitted time from center to edge differs from the warm-up estimate by more than 0.25 ticks.</p>
+<p>Current uses the median frame time from the light, camera and witness clock plus the fitted row offset. On a jump call each rule switches to the mean camera and witness time plus the warm-up offset. Otherwise it uses Current. True uses simulated row times.</p>
+<div class="cite"><a data-ps-path="research/paired_reset.py">Guard rule</a><a data-ps-path="research/paired_strips.py">Residual rule</a><a data-ps-path="research/test_paired_strips.py">Replay tests</a></div>
+</details>
+<div class="pv-context" id="pst-ring">
+<h3>Tracking a mark on a mitral ring</h3>
+<p>Compare the one-tick jump with distortion and jump. The simulated mark shifts sideways during the scan. The timing light stays fixed, so the tracking score can change even when the clock readings agree.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/reset">Mid-scan reset</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pst-ports">
+<h3>Locating a bladder phantom inlet</h3>
+<p>As the simulated view rotates, the inlet moves between rows. Compare the faster scan with and without a jump. Using the warm-up delay after a speed change can misdate the inlet image. The tracker scores position only.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/reset/ports">Mid-scan reset</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-reset" hidden>
+<h2>A clock reset during a scan</h2>
+<p class="im-lead">The camera exposes rows in sequence. A jump in the timing light can make the camera appear to scan at a different speed. <a id="im-strips-link" href="#imaging/strips">Compare visible rows</a></p>
+<p id="prs-loading" role="status">Loading row measurements…</p>
+<div id="prs-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="prs-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Target camera<select id="prs-side"><option>A</option><option>B</option></select></label>
+<label id="prs-condition">Test<select id="prs-case">
+<optgroup label="Scan and light controls">
+<option value="full">Light reset, no glare</option>
+<option value="light">Light reset with glare</option>
+<option value="inner">Narrower glare gap</option>
+<option value="speed">Faster scan only</option>
+<option value="combined">Faster scan and reset</option>
+<option value="stable">Stable clocks</option>
+</optgroup>
+<optgroup label="Camera and witness clocks">
+<option value="camera">Camera only</option>
+<option value="witness">Witness only</option>
+<option value="camera_light">Camera and light</option>
+<option value="camera_witness">Camera and witness</option>
+<option value="light_witness">Light and witness</option>
+<option value="shared">All clocks</option>
+<option value="missing">Witness loss and reset</option>
+<option value="dropout">Witness loss only</option>
+</optgroup>
+<optgroup label="Motion controls with a light reset">
+<option value="warp">Sideways distortion</option>
+<option value="clear">No competing point</option>
+</optgroup>
+</select></label>
+</div>
+<p id="prs-setup"></p>
+<figure id="prs-plot">
+<figcaption id="prs-caption"></figcaption>
+<svg viewBox="0 0 312 166" id="prs-chart" role="img"></svg>
+<div><span>True time</span><span>Light</span><span>Linear fit</span></div>
+<label for="prs-row">Image row <output id="prs-number"></output></label>
+<input id="prs-row" type="range" min="0" max="55" value="27">
+<div id="prs-values"><span></span><span></span><span></span></div>
+<span id="prs-duration"></span>
+</figure>
+<div class="cite"><a data-ps-path="reports/paired-reset.json">Samples and scores</a><a data-ps-path="research/paired_reset.py">Exposure model</a></div>
+</div>
+<div class="pv-summary">
+<h3>Timing and tracking</h3>
+<p>Mean absolute timing error in ticks on the test frame and on later frames across 96 paths. Hits count correct columns over all 480 decisions.</p>
+<table id="prs-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Test</th><th scope="col">Later</th><th scope="col">Hits</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="prs-flags" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-reset.md">Results and intervals</a><a data-ps-path="reports/paired-reset-plan.md">Study design</a></div>
+</div>
+</div>
+<details>
+<summary>How the fallback works</summary>
+<p>The plot shows the first simulated path. Dots give times read from the longer light cycle on visible rows. The dashed line uses both cycles. The slider starts on the mark’s row. Each test uses frame five or six, even when the clocks stay stable.</p>
+<p>The camera and a separate clock called the witness each record the frame center. Light estimates that center and the delay between rows. Current takes the median of the three centers and uses the latest row delay. Fixed uses the same center with the warm-up delay. Camera uses the camera timestamp and warm-up delay. True uses the simulated row times.</p>
+<p>Guard starts with Current. If the signed time from the center to the edge changes by more than 0.25 ticks from warm-up, Guard switches to the initial row delay and averages the camera and witness timestamps. Without a witness, that fallback uses only the camera timestamp.</p>
+<div class="cite"><a data-ps-path="research/paired_dual.py">Light reader</a><a data-ps-path="research/paired_gaps.py">Motion tracker</a><a data-ps-path="research/test_paired_reset.py">Replay tests</a></div>
+</details>
+<div class="pv-context" id="prs-ring">
+<h3>Mitral ring motion</h3>
+<p>As the simulated ring bends, the mark moves between rows. The distortion control adds sideways motion during the scan while keeping the light readings fixed.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/pulses">Pulse matching</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="prs-ports">
+<h3>Bladder phantom inlet</h3>
+<p>The simulated inlet rotates between views. A faster scan changes when the camera samples that motion. Resetting the light clock alone leaves the inlet image unchanged. Flow onset would require its own event labels.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/pulses/ports">Pulse matching</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-pulses" hidden>
+<h2>Matching pulses across two clocks</h2>
+<p class="im-lead">The two clocks can miss different pulses. The tracker can pair the remaining readings by time alone or include a three-bit pulse code. <a id="im-reset-link" href="#imaging/reset">Inspect a reset during a scan</a></p>
+<p id="pmx-loading" role="status">Loading pulse records…</p>
+<div id="pmx-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="pmx-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Target camera<select id="pmx-side"><option>A</option><option>B</option></select></label>
+<label id="pmx-condition">Test<select id="pmx-case">
+<optgroup label="Missing records">
+<option value="loss">Loss on both clocks</option><option value="complete">Complete records</option>
+<option value="controller">Controller loss only</option><option value="recorder">Recorder loss only</option>
+</optgroup>
+<optgroup label="Recorder and code faults">
+<option value="jump">Recorder clock jump</option><option value="copied">Shared drift</option>
+<option value="echo">Extra pulse</option><option value="late">Late records</option>
+<option value="clean">Intact codes</option><option value="random">Unrelated codes</option>
+</optgroup>
+<optgroup label="Camera and motion controls">
+<option value="no_step">No camera jump</option><option value="inner">Narrow glare gap</option>
+<option value="warp">Sideways distortion</option><option value="clear">No competing point</option>
+</optgroup>
+</select></label>
+<label id="pmx-rule">Match by<select id="pmx-method">
+<option value="coded">Time and code</option><option value="time">Learned time score</option>
+<option value="fixed">Fixed time score</option><option value="rank">Timestamp order</option>
+<option value="known">Known identity</option>
+</select></label>
+</div>
+<p id="pmx-setup"></p>
+<figure id="pmx-plot">
+<figcaption>First path at frame 8 · Time in ticks</figcaption>
+<svg id="pmx-chart" viewBox="0 0 312 162" role="img"></svg>
+<div><span id="pmx-good"></span><span id="pmx-wrong"></span><span id="pmx-missed"></span></div>
+</figure>
+<div class="cite"><a data-ps-path="reports/paired-pulses.json">Example and scores</a><a data-ps-path="research/paired_pulses.py">Training and matching</a></div>
+</div>
+<div class="pv-summary">
+<h3>Pairing and tracking</h3>
+<p>Across 480 frames from 96 paths, we count exact pulse sets and correct mark columns (hits). Error is mean absolute exposure time error in ticks.</p>
+<table id="pmx-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Exact</th><th scope="col">Error</th><th scope="col">Hits</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pmx-errors" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-pulses.md">Results and intervals</a><a data-ps-path="reports/paired-pulses-plan.md">Study design</a></div>
+</div>
+</div>
+<details>
+<summary>Reading pulse links and scores</summary>
+<p>The diagram shows the first simulated path. Dots mark available timestamps in ticks. Solid lines connect correct matches. Dashed lines connect different pulses. Dotted lines show true pairs the reader missed. An isolated dot has no matching record available on the other clock.</p>
+<p>Order pairs readings by timestamp rank. Fixed favors small time differences. Time learns from the readings and their difference. Code also uses the fraction of bits that differ in a three-bit word. Both models trained on 64 separate synthetic sequences. Known uses the simulated identities. Lights skips calibration.</p>
+<p>A fully correct set includes every available true pair and no extra links. Five extra pulses per path test timing independently of the images. They never enter training or calibration. The same pulse can appear at successive frame decisions.</p>
+<div class="cite"><a data-ps-path="research/paired_anchor.py">Time conversion</a><a data-ps-path="research/paired_gaps.py">Motion tracker</a><a data-ps-path="research/test_paired_pulses.py">Replay tests</a></div>
+</details>
+<div class="pv-context" id="pmx-ring">
+<h3>Mitral ring motion</h3>
+<p>The simulated mark follows a bending ring. A bright point nearby can draw the tracker away even when the pulse records match. Remove the competing point to isolate timing error.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/anchor">Clock calibration</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pmx-ports">
+<h3>Bladder phantom inlet</h3>
+<p>The simulated inlet rotates between views. A recorder jump changes the estimated exposure time without moving the inlet in either image. The tracker scores position only. Flow onset would require separate labels.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/anchor/ports">Clock calibration</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-anchor" hidden>
+<h2>Clock calibration between frames</h2>
+<p class="im-lead">The light controller and a separate recorder timestamp the same pulses. Their readings can reveal drift unless both clocks run fast together. <a id="im-pulses-link" href="#imaging/pulses">Match incomplete pulse records</a></p>
+<p id="pac-loading" role="status">Loading pulse measurements…</p>
+<div id="pac-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="pac-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Target camera<select id="pac-side"><option>A</option><option>B</option></select></label>
+<label id="pac-condition">Test<select id="pac-case">
+<optgroup label="Clock controls">
+<option value="drift">Fast lights and camera jump</option><option value="no_step">Fast lights only</option>
+<option value="step_only">Camera jump only</option><option value="stable">Stable clocks</option>
+</optgroup>
+<optgroup label="Recorder faults with fast lights">
+<option value="single">One bad timestamp</option><option value="persistent">Lasting jump</option>
+<option value="copied">Shared drift</option><option value="late">Delayed records</option>
+<option value="early">First two pulses only</option><option value="absent">No pulses</option>
+</optgroup>
+<optgroup label="Image controls with fast lights">
+<option value="inner">Narrow glare gap</option><option value="warp">Sideways distortion</option>
+<option value="clear">No competing point</option>
+</optgroup>
+</select></label>
+<label id="pac-metric">Plot<select id="pac-mode"><option value="frames">Exposure time error</option><option value="gaps">Interval error</option></select></label>
+</div>
+<p id="pac-setup"></p>
+<figure id="pac-plot">
+<figcaption>Mean absolute error by frame, in ticks</figcaption>
+<svg id="pac-chart" viewBox="0 0 300 135" role="img"></svg>
+<div><span></span><span></span></div>
+</figure>
+<div class="cite"><a data-ps-path="reports/paired-anchor.json">Frame averages</a><a data-ps-path="research/paired_anchor.py">Calibration code</a></div>
+</div>
+<div class="pv-summary">
+<h3>Timing and tracking</h3>
+<p>Mean absolute errors in ticks across 96 simulated paths. Hits count correct columns out of 480 target frames.</p>
+<table id="pac-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Time</th><th scope="col">Interval</th><th scope="col">Hits</th></tr></thead>
+<tbody></tbody>
+</table>
+<div class="cite"><a data-ps-path="reports/paired-anchor.md">Results and intervals</a><a data-ps-path="reports/paired-anchor-plan.md">Study design</a></div>
+<h3>Withheld pulses</h3>
+<p id="pac-probes" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-anchor.md#withheld-events">Pulse results</a><a data-ps-path="research/paired_anchor.py">Event timing</a></div>
+</div>
+</div>
+<details>
+<summary>How each reader uses the pulses</summary>
+<p>Center keeps the camera timestamp. Lights reads two flash cycles across the image. Offset adds the latest difference between the recorder and the light controller. Line fits a straight line to the timestamp pairs by least squares. Median takes the middle slope across pairs of events and the median remaining offset.</p>
+<p>Each reader keeps the times it assigned at arrival. Reapply updates all earlier times with the current median fit before each decision. Past column choices stay fixed. True uses the simulated row time. Interval measures the error in the time difference to the latest delivered image from the other camera.</p>
+<div class="cite"><a data-ps-path="research/paired_dual.py">Two-light reader</a><a data-ps-path="research/paired_gaps.py">Motion tracker</a><a data-ps-path="research/test_paired_anchor.py">Replay tests</a></div>
+</details>
+<div class="pv-context" id="pac-ring">
+<h3>Mitral ring motion</h3>
+<p>As the simulated ring bends, the mark can approach a brighter point. The distortion control changes the mark’s path during a scan while keeping the pulse records fixed.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/dual">Two light cycles</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pac-ports">
+<h3>Bladder phantom inlet</h3>
+<p>Both views follow a rotating inlet. A shorter timing error can leave the chosen column unchanged. The pulses test the camera timeline. Flow onset would need its own event labels.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/dual/ports">Two light cycles</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-dual" hidden>
+<h2>Two lights and a shared timing error</h2>
+<p class="im-lead">A slower flash helps count cycles hidden by glare. When both lights drift together, they can agree on the wrong exposure time. <a id="im-anchor-link" href="#imaging/anchor">Check against a separate recorder</a></p>
+<p id="pdu-loading" role="status">Loading simulated measurements…</p>
+<div id="pdu-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="pdu-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Target camera<select id="pdu-side"><option>A</option><option>B</option></select></label>
+<label id="pdu-condition">Test<select id="pdu-case">
+<optgroup label="Wide gap and target clock jump">
+<option value="both">Both lights fast</option><option value="short">Short cycle fast</option>
+<option value="long">Long cycle fast</option><option value="slow">Short cycle slow</option>
+<option value="missing">Long signal missing</option><option value="clear">No competing point</option>
+</optgroup>
+<optgroup label="Wide gap with steady lights">
+<option value="outer_step_plain">Clock jump</option><option value="outer_step_warp">Jump and distortion</option>
+<option value="outer_stable_plain">Stable clock</option><option value="outer_stable_warp">Distortion only</option>
+</optgroup>
+<optgroup label="Narrow gap with steady lights">
+<option value="inner_step_plain">Clock jump</option><option value="inner_step_warp">Jump and distortion</option>
+<option value="inner_stable_plain">Stable clock</option><option value="inner_stable_warp">Distortion only</option>
+</optgroup>
+</select></label>
+<label id="pdu-cut">Agreement limit<select id="pdu-limit"><option value="quarter">0.25 ticks</option><option value="half">0.50 ticks</option></select></label>
+</div>
+<p id="pdu-setup"></p>
+<figure id="pdu-chart">
+<figcaption>480 target frames grouped by outcome</figcaption>
+<canvas id="pdu-image" width="576" height="120" role="img"></canvas>
+<div><i></i>Accepted, error ≤ 0.5 ticks<b id="pdu-good"></b></div>
+<div><i></i>Accepted, error &gt; 0.5 ticks<b id="pdu-bad"></b></div>
+<div><i></i>Used camera clock<b id="pdu-back"></b></div>
+</figure>
+<p id="pdu-accepted" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-dual.json">Frame counts</a><a data-ps-path="research/paired_dual.py">Simulator and checks</a></div>
+</div>
+<div class="pv-summary">
+<h3>Timing and tracking</h3>
+<p>Mean absolute errors in ticks across 96 paths, including fallbacks. Hits count correct columns out of 480.</p>
+<table id="pdu-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Time</th><th scope="col">Interval</th><th scope="col">Hits</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pdu-compare"></p>
+<div class="cite"><a data-ps-path="reports/paired-dual.md">Results and intervals</a><a data-ps-path="reports/paired-dual-plan.md">Study design</a></div>
+</div>
+</div>
+<details>
+<summary>How the timing check works</summary>
+<p>The short light repeats every five ticks and the long one every ten. Short and Long each estimate the scan rate across a gap in visible rows. Within uses adjacent short-light rows only. Dual uses Long to count missed short cycles, then estimates the mark’s exposure time. If Long disappears, Dual uses Within.</p>
+<p>Checked accepts Dual when it agrees with Long within the selected limit. Otherwise it uses the camera timestamp, as Center always does. True uses simulated exposure times. Interval measures error in the time difference between the target and the last delivered view from the other camera.</p>
+<div class="cite"><a data-ps-path="research/paired_readout.py">Row exposures</a><a data-ps-path="research/paired_gaps.py">Tracker</a><a data-ps-path="research/test_paired_dual.py">Replay tests</a></div>
+</details>
+<div class="pv-context" id="pdu-ring">
+<h3>Mitral ring motion</h3>
+<p>The simulated mark moves as the ring bends. Comparing a clock jump alone with a jump plus distortion isolates how sideways motion affects the choice between nearby points.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/readout">Scan direction</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pdu-ports">
+<h3>Bladder phantom inlet motion</h3>
+<p>The tracker estimates a rotating inlet’s position between views. A shared clock error can preserve that interval while shifting both exposure times. Flow onset would need its own timing reference.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/readout/ports">Scan direction</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-readout" hidden>
+<h2>Scan direction under glare</h2>
+<p class="im-lead">A strip of flashing light records when each row was exposed. Glare can hide enough of a cycle to reverse the apparent scan. <a id="im-dual-link" href="#imaging/dual">Compare two light cycles</a></p>
+<p id="pu-loading" role="status">Loading simulated scans…</p>
+<div id="pu-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="pu-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Target camera<select id="pu-side"><option>A</option><option>B</option></select></label>
+<label id="pu-condition">Test<select id="pu-case">
+<optgroup label="Follow-up with eight visible rows">
+<option value="outer">Wider gap</option><option value="inner">Narrower gap</option>
+</optgroup>
+<optgroup label="Initial visibility tests with a clock jump">
+<option value="split">Eight rows per edge</option><option value="full">All rows</option>
+<option value="top">Top rows</option><option value="middle">Middle rows</option>
+</optgroup>
+<optgroup label="Controls with eight rows per edge">
+<option value="stable">Stable clocks</option><option value="clear">No competing point</option>
+<option value="warp">Distortion only</option><option value="warped_step">Distortion and jump</option>
+<option value="shared">Both clocks jump</option>
+<option value="fast">Fast light</option><option value="slow">Slow light</option>
+<option value="fast_pos">Fast light, +1 tick</option><option value="fast_neg">Fast light, −1 tick</option>
+<option value="slow_pos">Slow light, +1 tick</option><option value="slow_neg">Slow light, −1 tick</option>
+</optgroup>
+</select></label>
+</div>
+<p id="pu-setup"></p>
+<figure id="pu-figure">
+<div><span>Light</span><span>True</span><span>Across</span><span>Within</span></div>
+<canvas id="pu-image" width="640" height="224" role="img"></canvas>
+<div id="pu-values"><span>Ticks</span><span></span><span></span><span></span></div>
+<figcaption>Frame 7 · Time increases to the right. Each line shows the time shift from the top row to the bottom.</figcaption>
+</figure>
+<div class="cite"><a data-ps-path="reports/paired-readout.json">Pixels and counts</a><a data-ps-path="research/paired_readout.py">Scan simulator</a></div>
+</div>
+<div class="pv-summary">
+<h3>Timing and tracking</h3>
+<p id="pu-total"></p>
+<table id="pu-results">
+<thead><tr><th scope="col">Reader</th><th scope="col">Time</th><th scope="col">Interval</th><th scope="col">Direction</th><th scope="col">Hits</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pu-compare" aria-live="polite"></p>
+<div class="cite"><a data-ps-path="reports/paired-readout.md">Results and intervals</a><a data-ps-path="reports/paired-readout-plan.md">Initial design</a><a data-ps-path="reports/paired-readout-followup.md">Gap comparison</a></div>
+</div>
+</div>
+<details>
+<summary>Reading the lines and scores</summary>
+<p>The four light columns cycle every five ticks at the nominal rate. A white or black band hides the signal. Across takes the shortest change in phase between visible rows. Within estimates the slope using only uninterrupted rows. Both use that slope to estimate the exposure time at the moving mark. The example shows the first path with a 1.6-tick target half-scan.</p>
+<p>Center uses the camera timestamp. Fixed assumes camera A scans down and B scans up. True uses the simulated exposure time. Time and interval give mean absolute errors for the target row and its time difference from the latest delivered view of the other camera. A hit means the tracker selected the original mark column at delivery.</p>
+<div class="cite"><a data-ps-path="research/paired_gaps.py">Tracking rule</a><a data-ps-path="research/test_paired_readout.py">Checks</a></div>
+</details>
+<div class="pv-context" id="pu-ring">
+<h3>Mitral ring marks</h3>
+<p>The simulated ring bends between views. In the distortion test the mark also shifts sideways during each scan. Even with exact times, a nearby bright point can pull the tracker off the mark.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/patch">Rolling exposure</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pu-ports">
+<h3>Bladder phantom inlet</h3>
+<p>As the simulated inlet rotates, the camera can scan with or against its motion. The score measures where the inlet appears in the image. Determining when flow starts would require separate event labels.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/patch/ports">Rolling exposure</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-patch" hidden>
+<h2>Rolling exposure and clock drift</h2>
+<p class="im-lead">The cameras scan in opposite directions. Each row records the same light source at a different instant. <a id="im-readout-link" href="#imaging/readout">Estimate scan direction under glare</a></p>
+<p id="pk-loading" role="status">Loading light measurements…</p>
+<div id="pk-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="pk-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Target camera<select id="pk-side"><option>A</option><option>B</option></select></label>
+<label id="pk-condition">Test<select id="pk-case">
+<option value="shared">Both clocks jump</option><option value="drifting_step">Drift and target jump</option>
+<option value="covered_step">Cover and target jump</option><option value="step">Target jump only</option>
+<option value="stable">Stable clocks</option><option value="cover">Partial cover only</option><option value="drift">Beacon drift only</option>
+<option value="combined">Drift, cover and jump</option><option value="glare">Saturation and jump</option>
+<option value="missing">Patch loss and jump</option><option value="warp">Distortion only</option>
+<option value="warped_step">Bend, cover and jump</option><option value="clear">Jump without glare</option>
+</select></label>
+</div>
+<figure id="pk-figure">
+<div id="pk-labels"><span></span><span></span></div>
+<canvas id="pk-image" width="640" height="224" role="img" aria-describedby="pk-readout"></canvas>
+<label for="pk-row">Image row <output id="pk-number" for="pk-row"></output></label>
+<input id="pk-row" type="range" min="1" max="56" value="28">
+<figcaption id="pk-readout"></figcaption>
+</figure>
+<p id="pk-setup"></p>
+<div class="cite"><a data-ps-path="reports/paired-patch.json">Pixels and counts</a><a data-ps-path="research/paired_patch.py">Exposure model</a></div>
+</div>
+<div class="pv-summary" aria-live="polite">
+<h3>Timing and tracking</h3>
+<p id="pk-total"></p>
+<table id="pk-results">
+<thead><tr><th scope="col">Method</th><th scope="col">Error</th><th scope="col">Used</th><th scope="col">Hits</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pk-compare"></p>
+<div class="cite"><a data-ps-path="reports/paired-patch.md">Results and intervals</a><a data-ps-path="reports/paired-patch-plan.md">Study design</a></div>
+<section id="pk-joint">
+<h3>Correcting one or both cameras</h3>
+<p id="pk-repeat"></p>
+<div class="cite"><a data-ps-path="reports/paired-patch-followup.md">Follow-up design</a><a data-ps-path="reports/paired-patch.md#follow-up-on-new-paths">All four policies</a></div>
+</section>
+</div>
+</div>
+<details>
+<summary>Reading the patches and scores</summary>
+<p>Each patch shows four columns of simulated brightness, enlarged horizontally. A row integrates light for 0.6 ticks. The first two columns show opposite levels of one signal. The last two do the same for a second signal. The readout lists their intensities from left to right. Saturated or dark rows carry no timing signal.</p>
+<p>Raw keeps the recorded time. Pooled combines the visible rows. Rotated aligns each row to the frame center before combining. Relative also subtracts the timing difference measured in the other camera’s latest delivered image. Only the target time changes in the first experiment.</p>
+<p>The reader needs eight usable rows. Otherwise it uses raw time. Timing error averages absolute offset errors within each path and then across paths. Hits count correct mark columns, including decisions made with raw time. The example uses the first path and the seventh target frame.</p>
+<div class="cite"><a data-ps-path="research/paired_beacon.py">Capture schedule</a><a data-ps-path="research/paired_gaps.py">Tracking rule</a><a data-ps-path="research/test_paired_patch.py">Checks</a></div>
+</details>
+<div class="pv-context" id="pk-ring">
+<h3>Mitral ring motion</h3>
+<p>As the ring bends, the simulated mark moves between row exposures. Two shifted clocks can still preserve the time between views. A correct column cannot verify either clock.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/beacon">Light beacon</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pk-ports">
+<h3>Inlet motion</h3>
+<p>The rotating inlet can change direction between clear views. The tracker estimates a horizontal position. Measuring fluid onset would require separate event labels.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/beacon/ports">Light beacon</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-beacon" hidden>
+<h2>Measuring clock shifts with light</h2>
+<p class="im-lead">A simulated beacon cycles between light levels. Its position in the cycle helps check the image clock and trigger. <a id="im-patch-link" href="#imaging/patch">Inspect the light pattern row by row</a></p>
+<p id="pz-loading" role="status">Loading timing comparisons…</p>
+<div id="pz-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="pz-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Target camera<select id="pz-side"><option>A</option><option>B</option></select></label>
+<label>Beacon period<select id="pz-period"><option value="5">5 ticks</option><option value="4">4 ticks</option></select></label>
+<label>Test<select id="pz-case">
+<option value="shared">Shared jump</option><option value="strip">Image clock</option><option value="trigger">Trigger only</option><option value="beacon">Beacon only</option>
+<option value="all">All clocks</option><option value="stable">Stable clocks</option><option value="offgrid">1.25-tick jump</option><option value="warp">Distortion</option>
+<option value="warped_step">Bend and jump</option><option value="clear">No glare</option>
+</select></label>
+</div>
+<figure id="pz-diagram">
+<svg viewBox="0 0 132 132" aria-hidden="true">
+<circle cx="66" cy="64" r="40" stroke="#7c98ae" stroke-width="2" fill="none"/>
+<path id="pz-spokes" stroke="#a1bed3" stroke-width="2" fill="none"/>
+<circle cx="66" cy="24" r="4" fill="white"/>
+<text x="66" y="15">0</text>
+<g id="pz-marks"></g>
+</svg>
+<figcaption id="pz-phase"></figcaption>
+</figure>
+<p id="pz-setup"></p>
+<div class="cite"><a data-ps-path="reports/paired-beacon-plan.md">Study design</a><a data-ps-path="research/paired_beacon.py">Timing model</a></div>
+</div>
+<div class="pv-summary" aria-live="polite">
+<h3>Clock offsets in 480 decisions</h3>
+<div id="pz-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+<div id="pz-counts"><span></span><span></span><span></span></div>
+<p id="pz-pair">Both offsets must be correct. Missing readings or ambiguous results leave the pair unresolved.</p>
+<table id="pz-results">
+<caption>Image clock estimates and tracking</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Used</th><th scope="col">Wrong</th><th scope="col">Hits</th></tr></thead>
+<tbody></tbody>
+</table>
+<p>Used counts offset estimates, including zero. Wrong counts errors among them. Hits count correct image columns across all decisions, including those that fell back to raw time.</p>
+<p id="pz-finding"></p>
+<div class="cite"><a data-ps-path="reports/paired-beacon.md">Results and intervals</a><a data-ps-path="reports/paired-beacon.json">All counts</a></div>
+</div>
+</div>
+<details>
+<summary>How each method chooses a time</summary>
+<p>Each camera contributes five decisions on each of 96 simulated paths. Capture intervals vary independently of delivery times. The diagram shows ideal phase for a two-tick jump in either direction. The experiment adds noise and sometimes omits the beacon or trigger.</p>
+<p>Raw keeps the image time. Trigger estimates the shift from the difference between the image and trigger clocks. Beacon uses the only offset consistent with the light pattern, when there is one. Agreement requires the trigger estimate to fit the beacon pattern. Without an estimate the tracker uses the uncorrected image time.</p>
+<p>The tracker chooses between the mark and a brighter point six columns away. It interpolates when two clear images bracket the target and otherwise predicts from earlier observations. The no-glare control has a single candidate.</p>
+<div class="cite"><a data-ps-path="research/paired_scan.py">Row exposure</a><a data-ps-path="research/paired_gaps.py">Tracking rule</a><a data-ps-path="research/test_paired_beacon.py">Checks</a></div>
+</details>
+<div class="pv-context" id="pz-ring">
+<h3>Mitral ring motion</h3>
+<p>The projected mark moves as the simulated ring bends. The score measures its horizontal position and cannot distinguish overlapping stitches.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/replay">Trigger records</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pz-ports">
+<h3>Inlet motion during rotation</h3>
+<p>When the inlet turns between exposures, the time estimate affects where the tracker expects it to appear. The simulation has no flow onset labels.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/replay/ports">Trigger records</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-replay" hidden>
+<h2>Checking the image clock</h2>
+<p class="im-lead">A trigger records when the camera took each image. The tracker compares that record with a clock strip in the image. <a id="im-beacon-link" href="#imaging/beacon">Compare both clocks with a light beacon</a></p>
+<p id="py-loading" role="status">Loading trigger records…</p>
+<div id="py-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="py-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Target camera<select id="py-side"><option>A</option><option>B</option></select></label>
+<label id="py-condition">Test<select id="py-case">
+<option value="sparse">Late, incomplete records</option><option value="immediate">Immediate records</option><option value="delayed">Late, complete records</option>
+<option value="stable">Stable clocks</option><option value="stamp">Recorder jump only</option><option value="common">All clocks jump together</option>
+<option value="trigger">Trigger jump only</option><option value="brief">One-frame clock error</option><option value="warp">Distortion only</option>
+<option value="warped_step">Distortion and clock jump</option><option value="clear">Clock jump without glare</option>
+</select></label>
+</div>
+<figure id="py-chart">
+<figcaption>Paths with a clock change or alert</figcaption>
+<div>Strip changed<span><i id="py-strip"></i></span><b id="py-changed"></b></div>
+<div>Tracker alert<span><i id="py-alert"></i></span><b id="py-flagged"></b></div>
+</figure>
+<p id="py-setup"></p>
+<div class="cite"><a data-ps-path="reports/paired-replay-plan.md">Test design</a><a data-ps-path="reports/paired-replay.json">Clock and tracking counts</a></div>
+</div>
+<div class="pv-summary" aria-live="polite">
+<h3>Decisions at image arrival</h3>
+<table id="py-results">
+<caption>Correct columns out of 480. Gains and losses compare each method with the raw clock.</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Correct</th><th scope="col">Gained</th><th scope="col">Lost</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="py-finding"></p>
+<p id="py-timing"></p>
+<div class="cite"><a data-ps-path="reports/paired-replay.md">Results and intervals</a><a data-ps-path="research/paired_replay.py">Replay code</a></div>
+</div>
+</div>
+<details>
+<summary>How timing corrections enter the tracker</summary>
+<p>Each of 96 simulated paths contributes five decisions. Except in the immediate and complete tests, trigger records arrive one target frame late and each has a 25% chance of being missing. A bright point competes with the mark except in the test without glare.</p>
+<p>The strip and trigger disagree by more than one tick when the tracker infers a two-tick correction. It holds the last estimate until another record arrives. An alert means it applied a nonzero correction at least once on a path. The comparison alone cannot identify which clock changed.</p>
+<p>Raw uses the strip as received. Forward corrects incoming images. Retime also updates earlier times in memory. Replay recomputes the stored choices with the images available at each original decision. Those internal changes never replace issued decisions. Accurate strip shows the same images with an intact clock.</p>
+<div class="cite"><a data-ps-path="research/paired_gaps.py">Tracking rule</a><a data-ps-path="reports/paired-arrival.json">Frozen weights</a><a data-ps-path="research/test_paired_replay.py">Deadline checks</a></div>
+</details>
+<div class="pv-context" id="py-ring">
+<h3>Following a mitral ring mark</h3>
+<p>As the simulated ring bends, the mark can move before a timing record arrives. The score measures its image column. It cannot establish stitch identity.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/gaps">Reversed time gaps</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="py-ports">
+<h3>Following a rotating inlet</h3>
+<p>The simulated inlet can change direction before the trigger record arrives. The experiment tracks position only and has no label for fluid onset.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/gaps/ports">Reversed time gaps</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-gaps" hidden>
+<h2>Tracking frames that arrive out of order</h2>
+<p class="im-lead">When an older image arrives late, the tracker can mistake a negative time gap for a step forward. <a id="im-replay-link" href="#imaging/replay">Check the image clock against a trigger</a></p>
+<p id="pg-loading" role="status">Loading timing comparisons…</p>
+<div id="pg-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving mark<select id="pg-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Late camera<select id="pg-side"><option>A</option><option>B</option></select></label>
+<label>Comparison<select id="pg-mode"><option value="shared">Same history</option><option value="own">Own history</option><option value="other">Baselines</option></select></label>
+<label>Test<select id="pg-case"><option value="fixed/jitter">Variable delay</option><option value="fixed/early">Always earlier</option><option value="fixed/late">Always later</option><option value="clean/jitter">No glare</option><option value="jump/jitter">Recorder jump</option><option value="copied/jitter">Copied jump</option><option value="warp/jitter">Distortion</option><option value="both/jitter">Both faults</option></select></label>
+</div>
+<table id="pg-results">
+<caption>Correct columns in 480 decisions</caption>
+<thead><tr><th scope="col">Rule</th><th scope="col">Correct</th><th scope="col">Gained</th><th scope="col">Lost</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pg-key">Gains correct an original error. Losses introduce a new one. Each bar spans up to 150 decisions.</p>
+<div class="cite"><a data-ps-path="reports/paired-gaps.json">Matched counts</a><a data-ps-path="research/paired_gaps.py">Replay code</a></div>
+</div>
+<div class="pv-summary" aria-live="polite">
+<h3 id="pg-heading"></h3>
+<p id="pg-description"></p>
+<p id="pg-finding"></p>
+<p id="pg-setup"></p>
+<p id="pg-timing"></p>
+<div class="cite"><a data-ps-path="reports/paired-gaps.md">Results and intervals</a><a data-ps-path="reports/paired-gaps-plan.md">Study design</a></div>
+</div>
+</div>
+<details>
+<summary>Time gaps and comparison methods</summary>
+<p>The tracker uses four positions. The horizon runs from the last position to the target. History covers the three intervals between positions. The original rule limits every interval to 0.75–3 ticks. A negative interval becomes +0.75. Horizon, History and Both signs change it to −0.75 in the selected intervals. Absolute limits the size of the interval and ignores direction. Signed keeps the direction after limiting the size.</p>
+<p>Latest clear uses the most recent clear position. Row clock interpolates between clear neighbors when both have arrived and uses the earlier point otherwise. Earlier slots runs the original tracker on earlier captures in slot order. Switch uses interpolation with two neighbors and Earlier slots otherwise.</p>
+<p>Each simulation scores five decisions on each of 96 paths. Both cameras have variable delays except in the two fixed schedules. The bright point stays six pixels from the mark except in the no-glare control. Clock faults start in frame five and add two ticks. No method sees an undelivered image.</p>
+<div class="cite"><a data-ps-path="research/paired_deadline.py">Image controls</a><a data-ps-path="reports/paired-arrival.json">Frozen weights</a><a data-ps-path="research/test_paired_gaps.py">Tests</a></div>
+</details>
+<div class="pv-context" id="pg-ring">
+<h3>Mitral ring motion</h3>
+<p>A mark on the simulated ring can move between row exposures. The experiment measures its projected column. It cannot distinguish stitches that overlap in the image.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/deadline">Delivery comparison</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pg-ports">
+<h3>Inlet motion during a turn</h3>
+<p>When the simulated inlet changes direction, an older view can place the mark on the opposite side of a turn. The score measures position only. Flow onset needs separate labels.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/deadline/ports">Delivery comparison</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-deadline" hidden>
+<h2>Tracking with one more clear image</h2>
+<p class="im-lead">The late camera can show two bright points. Compare its tracker’s choices just before and after the other camera delivers a clear image. <a id="im-gaps-link" href="#imaging/gaps">Test reversed time gaps</a></p>
+<p id="pt-loading" role="status">Loading timing results…</p>
+<div id="pt-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Mark<select id="pt-kind"><option value="ring">Ring</option><option value="ports">Inlet</option></select></label>
+<label>Late camera<select id="pt-side"><option>A</option><option>B</option></select></label>
+<label id="pt-condition">Test<select id="pt-case"><option value="fixed">Fixed offset</option><option value="moving">Moving point</option><option value="clean">Clear images</option><option value="jump">Recorder jump</option><option value="copied">Jump on strip</option><option value="warp">Distortion</option><option value="both">Jump + distortion</option></select></label>
+</div>
+<table id="pt-results">
+<caption>Correct columns in 480 decisions</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pt-key">The center line marks zero change. Each side spans 100 decisions.</p>
+<div class="cite"><a data-ps-path="reports/paired-deadline.json">Counts by method</a><a data-ps-path="research/paired_deadline.py">Scoring code</a></div>
+</div>
+<div class="pv-summary" aria-live="polite">
+<h3 id="pt-heading"></h3>
+<p id="pt-setup"></p>
+<p id="pt-limit"></p>
+<p id="pt-change"></p>
+<div class="cite"><a data-ps-path="reports/paired-deadline.md">Results and intervals</a><a data-ps-path="reports/paired-deadline-plan.md">Test design</a></div>
+</div>
+</div>
+<details>
+<summary>Delivery times and scoring</summary>
+<p>Each of 96 synthetic paths contributes five decisions. The target camera adds 1.49 or 1.51 ticks of delay. The next clear frame arrives at 1.50 ticks. Each reader chooses once, when the target arrives. Only delivered images are available.</p>
+<p>The tracker uses four positions in delivery order. Earlier slots uses the same model with only earlier nominal captures, sorted by slot. Latest clear uses the most recently delivered clear position.</p>
+<p>Before the next clear image arrives, all three interpolation methods hold the last clear position. Afterward, midpoint averages the two positions. Recorder and row clock weight them by time using the frame stamp or the clock strip in the image.</p>
+<p>The score compares the selected column with the peak before the bright point was added. The result depends on this camera simulation and the frozen predictor.</p>
+<div class="cite"><a data-ps-path="research/paired_arrival.py">Camera and detector</a><a data-ps-path="reports/paired-arrival.json">Model weights</a><a data-ps-path="research/test_paired_deadline.py">Checks</a></div>
+</details>
+<div class="pv-context" id="pt-ring">
+<h3>Mitral mark position</h3>
+<p>The ring experiment follows a projected point. When two marks share a column, the score cannot distinguish their identities.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/feedback">Tracking errors</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pt-ports">
+<h3>Inlet position during a turn</h3>
+<p>The simulated inlet can turn between clear views. The test measures position only. It cannot establish when flow begins.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/feedback/ports">Tracking errors</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-feedback" hidden>
+<h2>Tracking after a wrong choice</h2>
+<p class="im-lead">Two runs start on different peaks in the same image. The tracker uses its last four positions to choose between the mark and its reflection. <a id="im-deadline-link" href="#imaging/deadline">Delay the image with glare</a></p>
+<p id="pf-loading" role="status">Loading paired paths…</p>
+<div id="pf-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving point<select id="pf-kind"><option value="ring">Ring mark</option><option value="ports">Inlet</option></select></label>
+<label>Camera A<select id="pf-order"><option value="reordered">Late, sorted</option><option value="late">Late, unsorted</option><option value="prompt">On time</option><option value="missing">Missing</option></select></label>
+<label id="pf-condition">Test condition<select id="pf-case"><option value="fixed">Persistent reflection</option><option value="alternate">Alternating sides</option><option value="clear">One clear frame</option><option value="jump">Recorder jump</option><option value="copied">Jump on strip</option><option value="warp">Distortion</option><option value="both">Strip jump + distortion</option></select></label>
+</div>
+<figure id="pf-figure">
+<canvas id="pf-image" width="800" height="578" role="img" aria-label="Selected horizontal positions over six frames from two starting points" aria-describedby="pf-state"></canvas>
+<figcaption><span>● Mark</span><span>× Reflection</span><span>◇ Other peak</span></figcaption>
+</figure>
+<p id="pf-state" role="status"></p>
+<div class="cite"><a href="paired-feedback-data.js">Paths and labels</a><a data-ps-path="research/paired_feedback.py">Replay code</a></div>
+</div>
+<div class="pv-summary">
+<h3>Recovery across 96 paths</h3>
+<p id="pf-setup"></p>
+<table id="pf-results">
+<thead><tr><th scope="col">Start</th><th scope="col">Next correct</th><th scope="col">Last correct</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pf-return"></p>
+<p id="pf-change"></p>
+<p id="pf-natural"></p>
+<div class="cite"><a data-ps-path="reports/paired-feedback.md">Results and intervals</a><a data-ps-path="reports/paired-feedback.json">All comparisons</a></div>
+</div>
+</div>
+<details>
+<summary>How the first choice enters the prediction</summary>
+<p>The plot shows the first evaluation path. Height represents the horizontal image column. The first frame sets the starting point and is excluded from the five-frame score. Both runs use the same motion model. We set the first stored position, then let the tracker choose between peaks in the next five frames. Only camera B has a reflection. A’s point is always unambiguous.</p>
+<p>Before each decision the model uses the last four available positions. A late frame arrives half a tick after the decision on B. Sorting puts it back into its capture slot before the next prediction. Neither run revises an earlier decision.</p>
+<div class="cite"><a data-ps-path="reports/paired-feedback-plan.md">Design</a><a data-ps-path="reports/paired-arrival.json">Frozen weights</a><a data-ps-path="research/test_paired_feedback.py">Verification</a></div>
+</details>
+<div class="pv-context">
+<h3>Which position moves the forecast?</h3>
+<p id="pf-memory"></p>
+<p>This separate test shifts one stored position by six pixels toward the reflection. It uses the same four observations in different orders. The effect depends on the model and on which camera supplied the incorrect position.</p>
+<div class="cite"><a data-ps-path="reports/paired-memory-plan.md">Follow-up design</a><a data-ps-path="research/paired_memory.py">Position test</a><a data-ps-path="reports/paired-memory.json">Measured shifts</a></div>
+</div>
+<div class="pv-context" id="pf-ring">
+<h3>A reflection beside a mitral mark</h3>
+<p>The simulated reflection stays beside one moving point unless the test changes its side. A separate suture can move independently. The two-mark experiment covers that distinction.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/angle">Two moving marks</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pf-ports">
+<h3>Following the inlet through a turn</h3>
+<p>The inlet can reverse direction while a frame is in transit. The tracker only follows its position. A return to the correct peak gives no information about fluid onset.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/angle/ports">Inlet identity</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-arrival" hidden>
+<h2>Tracking with a late camera frame</h2>
+<p class="im-lead">When camera B shows two peaks, the tracker uses earlier positions to choose one. A delay puts camera A’s latest image out of reach until after the decision. <a id="im-feedback-link" href="#imaging/feedback">Follow the next five frames</a></p>
+<p id="pd-loading" role="status">Loading camera histories…</p>
+<div id="pd-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving point<select id="pd-kind"><option value="ring">Ring mark</option><option value="ports">Inlet</option></select></label>
+<label>Reflection side<select id="pd-side"><option value="-1">Left</option><option value="1">Right</option></select></label>
+<label>Test condition<select id="pd-case"><option value="glare">Brighter copy</option><option value="single">No copy</option><option value="equal">Equal peaks</option><option value="wide">Wider gap</option><option value="jump">Clock jump</option><option value="copied">Strip jump</option><option value="warp">Distortion</option><option value="both">Jump + warp</option></select></label>
+<label>Tracker<select id="pd-method"><option value="fit">Fitted motion</option><option value="nearest">Nearest peak</option><option value="stamp">Stamp speed</option><option value="row">Row speed</option></select></label>
+</div>
+<figure id="pd-figure">
+<canvas id="pd-image" width="800" height="510" role="img" aria-label="Camera B crop and horizontal predictions with camera A on time or late" aria-describedby="pd-state"></canvas>
+<figcaption><span>+ True peak</span><span>○ Selected</span><span>◆ Prediction</span></figcaption>
+</figure>
+<p id="pd-state" role="status"></p>
+<div class="cite"><a href="paired-arrival-data.js">Pixels and predictions</a><a data-ps-path="research/paired_arrival.py">Training and scoring</a></div>
+</div>
+<div class="pv-summary">
+<h3>Correct paths out of 96</h3>
+<p id="pd-condition"></p>
+<table id="pd-results">
+<thead><tr><th scope="col">Tracker</th><th scope="col">A on time</th><th scope="col">A late</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pd-score"></p>
+<p>Look-ahead uses a later image from A. Shuffled uses the same fitting method with scrambled training labels.</p>
+<div class="cite"><a data-ps-path="reports/paired-arrival.md">Results and intervals</a><a data-ps-path="reports/paired-arrival.json">All counts and weights</a></div>
+</div>
+</div>
+<details>
+<summary>What reaches the tracker before the decision</summary>
+<p>The crop and tracks show the first evaluation path. Each dot marks a previous horizontal position, in delivery order. The diamond marks the prediction for B. The column numbers in the crop use the original image coordinates.</p>
+<p>Under normal delivery, A’s latest frame arrives 1.5 ticks before B. An extra two ticks in transit puts it half a tick past the deadline. Both schedules use the same B image. The recorder and row methods estimate horizontal speed using the last two positions. The fitted method uses four positions and clock readings from the image rows.</p>
+<p>A linear model learned from 64 separate paths per geometry. It predicts the next horizontal displacement. Earlier frames contain a single mark. Only the decision frame can contain a reflection.</p>
+<div class="cite"><a data-ps-path="reports/paired-arrival-plan.md">Study design</a><a data-ps-path="research/paired_scan.py">Sensor model</a><a data-ps-path="research/test_paired_arrival.py">Verification</a></div>
+</details>
+<div class="pv-context" id="pd-ring">
+<h3>A nearby reflection in a mitral view</h3>
+<p>The second peak duplicates the moving mark. A neighboring suture could move independently. That distinction limits what this test can tell us about suture tracking.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a href="#imaging/angle">Two moving marks</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pd-ports">
+<h3>A turn in the inlet path</h3>
+<p>The inlet reverses horizontal direction as the pair rotates. A speed estimate based on older frames can point toward the reflection. This test concerns position only. It does not model fluid or jet onset.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Two-inlet phantom thesis</a><a href="#imaging/angle/ports">Inlet identity</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-bracket" hidden>
+<h2>Tracking between camera exposures</h2>
+<p class="im-lead">Shift the exposures around a fixed target time. The white circles show which observations the tracker uses after checking for unusual motion.</p>
+<p id="pb-loading" role="status">Loading observations…</p>
+<div id="pb-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving point<select id="pb-kind"><option value="ring">Ring mark</option><option value="ports">Inlet</option></select></label>
+<label>Camera timing<select id="pb-shift"><option value="early">A first</option><option value="late">B first</option><option value="zero">On target</option><option value="quarter">Both ¼ early</option><option value="half">Both ½ early</option></select></label>
+<label id="pb-condition">Test condition<select id="pb-case"><option value="clean">Opposite scans</option><option value="same">Both downward</option><option value="global">All rows at once</option><option value="jump">Recorder jump</option><option value="copied">Jump on strip</option><option value="glare">Glare</option><option value="warp">Distortion</option><option value="both">Jump on strip + glare</option></select></label>
+</div>
+<figure id="pb-figure">
+<canvas id="pb-image" width="800" height="498" role="img" aria-label="Capture times for cameras A and B and horizontal position over time" aria-describedby="pb-state"></canvas>
+<figcaption><label for="pb-frame">Target tick <output id="pb-tick" for="pb-frame"></output></label><input type="range" id="pb-frame" min="0" max="6" step="1" value="3"></figcaption>
+</figure>
+<p id="pb-state" role="status"></p>
+<div class="cite"><a href="paired-bracket-data.js">Detections and labels</a><a data-ps-path="research/paired_bracket.py">Tracking code</a></div>
+</div>
+<div class="pv-summary">
+<h3>Position error over 64 paths</h3>
+<p id="pb-setup"></p>
+<table id="pb-results">
+<thead><tr><th scope="col">Method</th><th scope="col">Mean px</th><th scope="col">Over 2 px</th></tr></thead><tbody></tbody>
+</table>
+<p id="pb-count"></p>
+<p>Each path contributes seven positions. The last column counts errors above two pixels among all 448 positions.</p>
+<div class="cite"><a data-ps-path="reports/paired-bracket.md">Results and limits</a><a data-ps-path="reports/paired-bracket.json">All comparisons</a></div>
+</div>
+</div>
+<details>
+<summary>Reading the plot and comparing methods</summary>
+<p>The first simulated path appears above. Each dot marks a detection at its fitted row time. A cross marks a point the motion check discarded. The line joins the retained observations around the selected time. The plot shows horizontal position. Errors use both coordinates.</p>
+<p>Recorder, Center and Row estimate the position separately in each camera, then average. They use the recorder timestamp, the fitted time at the image center or the fitted time at the detected row. Pooled combines both sets of row times before interpolating. Checked first removes at most one point per camera if it lies more than eight pixels from the position predicted by its neighbors. These methods need later images.</p>
+<div class="cite"><a data-ps-path="reports/paired-bracket-plan.md">Design</a><a data-ps-path="research/paired_scan.py">Camera model</a><a data-ps-path="research/test_paired_bracket.py">Verification</a></div>
+</details>
+<div class="pv-context" id="pb-near">
+<h3>Glare near the moving point</h3>
+<p>In a separate test on 64 fresh paths, a bright spot appears in B’s fifth image. The bars count how often the motion check drops that detection. The clean control has no glare.</p>
+<div id="pb-bars"></div>
+<p id="pb-trade"></p>
+<div class="cite"><a data-ps-path="reports/paired-near.json">Glare results</a><a data-ps-path="reports/paired-near-plan.md">Test design</a><a data-ps-path="research/paired_near.py">Glare code</a></div>
+</div>
+<div class="pv-context" id="pb-ring">
+<h3>Separating glare from a mitral mark</h3>
+<p>A reflection near a moving ring mark can stay close to its predicted path. This simulation follows one point. A second nearby suture would also require an identity decision.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Mitral suture study</a><a href="#imaging/angle">Two marks</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pb-ports">
+<h3>Following a rotating inlet</h3>
+<p>As the pair turns, the inlet can travel far from the straight line between its neighboring positions. The check can discard this motion even in a clean image. The simulation tracks position without modeling fluid.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/angle/ports">Inlet identity</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-scan" hidden>
+<h2>When each row sees the mark</h2>
+<p class="im-lead">Two sensors share a frame clock. When they scan in opposite directions, they can see a moving mark at different times. <a id="im-bracket-link" href="#imaging/bracket">Stagger the exposures</a></p>
+<p id="pscan-loading" role="status">Loading simulated scans…</p>
+<div id="pscan-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Moving point<select id="pscan-kind"><option value="ring">Ring mark</option><option value="ports">Inlet</option></select></label>
+<label>Scan condition<select id="pscan-case"><option value="opposed">Opposite scans</option><option value="same">Both downward</option><option value="reverse">Swap directions</option><option value="global">All rows at once</option><option value="jump">Clock jump</option><option value="post">Late stamp</option><option value="glare">Glare</option><option value="bright">Saturated glare</option><option value="glare_jump">Glare + jump</option><option value="warp">Distortion</option><option value="warp_jump">Distortion + jump</option></select></label>
+</div>
+<figure id="pscan-figure">
+<canvas id="pscan-image" width="800" height="546" role="img" aria-label="Two scans with fitted times at the detected rows, followed by position errors over time" aria-describedby="pscan-state"></canvas>
+<figcaption><label for="pscan-frame">Target tick <output id="pscan-tick" for="pscan-frame"></output></label><input type="range" min="0" max="6" step="1" value="3" id="pscan-frame"></figcaption>
+</figure>
+<p id="pscan-state" role="status"></p>
+<div class="cite"><a href="paired-scan-data.js">Pixels and labels</a><a data-ps-path="research/paired_scan.py">Scan and tracking code</a></div>
+</div>
+<div class="pv-summary">
+<h3>Position error over 96 paths</h3>
+<p id="pscan-condition"></p>
+<table id="pscan-results">
+<thead><tr><th scope="col">Time source</th><th scope="col">Mean px</th><th scope="col">Over 2 px</th></tr></thead><tbody></tbody>
+</table>
+<p>Each path contributes seven positions. The last column counts misses among all 672 positions. The check replaces a saturated second detection with the first.</p>
+<div class="cite"><a data-ps-path="reports/paired-scan.md">Results and intervals</a><a data-ps-path="reports/paired-scan.json">All conditions</a></div>
+</div>
+</div>
+<details>
+<summary>How the sensors record time</summary>
+<p>The strip shows time relative to the recorder. Lighter blue means later. A separate clock supplies the values except in the late stamp test. The line and circle locate the brightest spot. The times above the images come from a line fitted to the strip at the detected rows. The solid line shows center error and the dashed line shows row error for the first test path. The vertical scale adjusts to each comparison.</p>
+<p>First and Pair use recorder times for one view and both views respectively. Center uses each strip’s fitted time at the image midpoint. Row uses its time at the detected point. Both interpolate each view to the target tick before averaging positions. This requires later frames.</p>
+<div class="cite"><a data-ps-path="reports/paired-scan-plan.md">Design</a><a data-ps-path="research/paired_view.py">Motion paths</a><a data-ps-path="research/test_paired_scan.py">Replay tests</a></div>
+</details>
+<div class="pv-context" id="pscan-phase">
+<h3>Between exposures</h3>
+<p id="pscan-shift"></p>
+<div class="cite"><a data-ps-path="reports/paired-phase.json">Timing results</a><a data-ps-path="reports/paired-phase-plan.md">Follow-up design</a><a data-ps-path="research/paired_phase.py">Interpolation code</a></div>
+</div>
+<div class="pv-context" id="pscan-ring">
+<h3>Motion in a mitral view</h3>
+<p>The ring changes shape as the point moves. This test isolates the timing of one visible mark. Matching adjacent suture marks adds a separate identity problem.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture study</a><a href="#imaging/angle">Adjacent marks</a><a href="#cardiothoracic/adult">Mitral studies</a></div>
+</div>
+<div class="pv-context" id="pscan-ports">
+<h3>Tracking an inlet during cystoscopy</h3>
+<p>The point follows one inlet as the simulated pair rotates. Position error cannot tell us when fluid first appears or which pump produced it.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a href="#imaging/angle/ports">Inlet identity</a><a href="#urogynecology/prolapse">Prolapse studies</a></div>
+</div>
+</div>
+</div>
+<div id="im-log" hidden>
+<h2>Finding when the clock changed</h2>
+<p class="im-lead">A late pulse can agree with an early timestamp. Compare both with a separate record of each exposure. <a id="im-scan-link" href="#imaging/scan">Compare row timing</a> · <a id="im-arrival-link" href="#imaging/arrival">Delay a frame</a></p>
+<p id="pl-loading" role="status">Loading exposure records…</p>
+<div id="pl-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Phantom<select id="pl-kind"><option value="ring">Moving ring</option><option value="ports">Paired inlets</option></select></label>
+<label>Clock input<select id="pl-jump"><option value="-2">−2 ticks</option><option value="0">No jump</option><option value="2">+2 ticks</option></select></label>
+<label>Pulse delay<select id="pl-delay"><option value="same">At change</option><option value="separate">Random onset</option><option value="none">None</option></select></label>
+<label>Section image<select id="pl-scene"><option value="clean">Unchanged</option><option value="shared">Both bend</option><option value="stationary">Target bends</option><option value="glare">Saturated glare</option><option value="dim">Dimmer glare</option></select></label>
+</div>
+<figure id="pl-figure">
+<figcaption>Position error in the first sequence (px)</figcaption>
+<svg id="pl-trace" viewBox="0 0 348 150" role="img" aria-label="Position error by camera tick for pulse and independent log" aria-describedby="pl-readout"></svg>
+<div id="pl-readout" role="status"></div>
+</figure>
+<div class="im-row"><label for="pl-tick">Camera tick</label><output id="pl-time" for="pl-tick"></output></div>
+<input id="pl-tick" type="range" min="8" max="31" value="27">
+<p id="pl-onset"></p>
+<div class="cite"><a href="paired-log-data.js">Trace data</a><a data-ps-path="research/paired_log.py">Clock fitting and tracking</a></div>
+</div>
+<div class="pv-summary">
+<h3>Timing and position across sequences</h3>
+<table id="pl-results">
+<thead><tr><th scope="col">Clock</th><th scope="col">Exact</th><th scope="col">Ties</th><th scope="col">Mean px</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="pl-count" aria-live="polite"></p>
+<p id="pl-diagnostic"></p>
+<div class="cite"><a data-ps-path="reports/paired-log.md">Results and intervals</a><a data-ps-path="reports/paired-log.json">All conditions</a></div>
+</div>
+</div>
+<details>
+<summary>How the clocks and positions are scored</summary>
+<p>Each sequence has eleven exposures. The clock can change once, anywhere from the fourth through the eighth exposure. A late receiver reads a pulse from two ticks earlier. “At change” starts the delay at the chosen exposure even when the clock stays accurate. Random onset draws the start separately and can pick the same exposure.</p>
+<p>The independent log records exposure time with jitter and missing entries. The shared-delay log records the time of the received pulse instead. The reader tests possible clock changes against each signal separately. A tie keeps the original timestamps. An exact sequence has every timestamp correct, including any correct fallback.</p>
+<p>Mean error includes all positions, even those flagged for glare. For each tick the reader interpolates between the brightest points in the surrounding sections. It adjusts each point with nearby reference dots. The dots bend with the target only in “Both bend”. Known time uses the true capture times with the same noisy points.</p>
+<div class="cite"><a data-ps-path="reports/paired-log-plan.md">Design</a><a data-ps-path="research/paired_signal.py">Pixel reader</a><a data-ps-path="research/test_paired_log.py">Reconstruction tests</a></div>
+</details>
+<div class="pv-context" id="pl-ring">
+<h3>Mitral suture tracking</h3>
+<p>Compare “Both bend” with “Target bends”. The simulated ring moves identically in both. Only the reference dots change. A reference fixed to the view can miss motion of a suture mark relative to the view. This test tracks one mark and cannot score stitch identity.</p>
+<div class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8616891/">Suture detection study</a><a data-ps-path="research/paired_view.py">Ring geometry</a><a href="#cardiothoracic/adult">Mitral experiments</a></div>
+</div>
+<div class="pv-context" id="pl-ports" hidden>
+<h3>Inlet tracking in simulated cystoscopy</h3>
+<p>Compare the two glare settings. Both move the brightest point away from the inlet when the highlight falls elsewhere. Only the saturated spot triggers the filter. The timing log describes image capture. A flow experiment would also need separate times for the pump command and measured flow onset.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Two-inlet phantom thesis</a><a data-ps-path="research/paired_view.py">Inlet geometry</a><a href="#urogynecology/prolapse">Prolapse repair experiments</a></div>
+</div>
+</div>
+</div>
+<div id="im-signal" hidden>
+<h2>Timing errors between two views</h2>
+<p class="im-lead">Both sensors record a timing pulse. Set the clock to “No jump” and delay the pulse to see why the reader can misalign the frames.</p>
+<p id="ps-loading" role="status">Loading the simulated exposures…</p>
+<div id="ps-lab" hidden>
+<div class="pv-layout">
+<div>
+<div class="pv-select">
+<label>Phantom<select id="ps-kind"><option value="ring">Moving ring</option><option value="ports">Paired inlets</option></select></label>
+<label>Clock input<select id="ps-jump"><option value="2">+2 ticks</option><option value="0">No jump</option><option value="-2">−2 ticks</option></select></label>
+<label>Pulse input<select id="ps-channel"><option value="normal">On time</option><option value="delayed">2 ticks late</option><option value="partial">First two only</option></select></label>
+<label>Section image<select id="ps-scene"><option value="clean">Unchanged</option><option value="glare">Glare</option><option value="bend">Deformation</option><option value="both">Both effects</option></select></label>
+</div>
+<div class="ps-film">
+<canvas id="ps-frame" width="920" height="412" role="img" aria-label="Last camera image with estimated and true positions, beside the section exposures used in the estimate" aria-describedby="ps-point"></canvas>
+<div><span>○ Local estimate</span><span>+ True position</span></div>
+</div>
+<div class="im-row"><label for="ps-tick">Hidden camera tick</label><output id="ps-time" for="ps-tick"></output></div>
+<input id="ps-tick" type="range" min="10" max="17" value="13">
+<p id="ps-point" role="status"></p>
+<div class="cite"><a href="paired-signal-data.js">Replay data</a><a data-ps-path="research/paired_signal.py">Signal reader</a><a data-ps-path="reports/paired-signal-plan.md">Protocol</a></div>
+</div>
+<div class="pv-summary">
+<h3>Location error across test sequences</h3>
+<p id="ps-count"></p>
+<div id="ps-bars"></div>
+<p id="ps-effect" aria-live="polite"></p>
+<p id="ps-calls"></p>
+<div class="cite"><a data-ps-path="reports/paired-signal.md">PV2 methods and intervals</a><a data-ps-path="reports/paired-signal.json">All conditions</a></div>
+</div>
+</div>
+<details>
+<summary>How the pulse determines the clock correction</summary>
+<p>The camera records a random three-bit pattern even while the moving mark is hidden. The section sensor reads the pattern at each exposure. Some bits flip. We compare three possible clock jumps using the same noisy readings.</p>
+<div id="ps-pulses"></div>
+<p id="ps-decode"></p>
+<p>We subtract the jump with the fewest differing bits. A tie leaves the clock unchanged. The partial condition drops the last three readings. A late pulse carries the pattern from two ticks earlier.</p>
+<div class="cite"><a data-ps-path="research/paired_signal.py">Pulse simulation and decoding</a><a href="paired-signal-data.js">Readings</a></div>
+</details>
+<details>
+<summary>What the positions and bars measure</summary>
+<p>The left image holds the last visible frame fixed. The cross shows the hidden mark at the selected tick. The circle shows the local estimate even if the reader withholds it. The section labels show recorded times before correction.</p>
+<p>The reader interpolates the brightest spots offline. It can use a later exposure. The five dots beside each section measure horizontal displacement at different heights. The median rule uses one shift for the whole image. The local rule interpolates shifts at the detected height. Known time uses the local rule with the actual exposure times.</p>
+<p>The bars include withheld estimates. The separate acceptance rule rejects pulse ties and saturated exposures with nonzero interpolation weight. Its two-pixel tolerance describes the simulation only.</p>
+<div class="cite"><a data-ps-path="reports/paired-signal.md">Methods and limitations</a><a data-ps-path="reports/paired-signal.json">Counts and errors</a></div>
+</details>
+<div class="pv-context" id="ps-ring">
+<h3>Mitral annuloplasty</h3>
+<p>A tracker can put a mark near the wrong stitch. This ring has only one target, so it isolates position error. A test of stitch identity would need separate labels for neighboring points across views. The AdaptOR study supplies context for point detection. It contributed no frames to this simulation.</p>
+<div class="refs" data-refs="S170 S171 S172"></div>
+<a href="#cardiothoracic/adult">Compare neighboring suture marks</a>
+</div>
+<div class="pv-context" id="ps-ports" hidden>
+<h3>Cystoscopy during prolapse repair</h3>
+<p>The rotating inlet has a position label at every tick. The synchronization pulse is a clock signal, unrelated to flow. To compare a visible jet with a pump command, a separate measurement would have to establish when flow began at each inlet.</p>
+<div class="cite"><a href="https://pure.etsmtl.ca/en/studentTheses/design-validation-and-testing-of-an-in-vitro-bladder-flow-simulat/">Bladder phantom thesis</a><a data-ps-path="reports/pulse-evidence.md">Optical pulse experiment</a></div>
+<a href="#urogynecology/prolapse">Compare command, flow and visibility</a>
+</div>
+</div>
 </div>
 <div id="im-paired" hidden>
 <h2>Tracking a mark while the camera is covered</h2>
@@ -424,7 +2344,7 @@
 <div class="im-lesson"><b>Research question</b><p id="im-test"></p></div>
 <div class="cite"><a id="im-source"></a><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/docs/imaging.js#L99">Schematic code</a></div></div></div>
 </div>
-<div class="im-foot"><a href="#imaging/inside">Test identical widths →</a><a href="#imaging/match">Echo matching →</a><a href="#cardiothoracic/adult">Adult heart →</a><a href="#urogynecology/anatomy">Pelvic floor →</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging.md">Imaging review ↗</a></div>
+<div class="im-foot"><a href="#imaging/signal">Compare clock jumps and glare →</a><a href="#imaging/inside">Test identical widths →</a><a href="#imaging/match">Echo matching →</a><a href="#cardiothoracic/adult">Adult heart →</a><a href="#urogynecology/anatomy">Pelvic floor →</a><a href="https://github.com/pranava0x0/surgerysi/blob/main/reports/imaging.md">Imaging review ↗</a></div>
 </div></section>
 
 <section id="cardiothoracic" class="page specialty ct" hidden>
@@ -432,7 +2352,7 @@
 <div class="ct-intro">
 <div><h1>Cardiothoracic surgery</h1>
 <p class="lead">A tracker must recognize heart tissue when it reappears after an instrument blocks the camera.</p>
-<p class="sp-status">No study footage is cleared for our benchmark.</p><a class="link" href="#memory">Rim simulation →</a><a class="link" href="#imaging/heart">Heart imaging →</a></div>
+<p class="sp-status">No study footage is cleared for our benchmark.</p><a class="link" href="#memory">Rim simulation →</a><a class="link" href="#imaging/heart">Heart imaging →</a><a class="link" href="#imaging/workbench/motion">Model workbench →</a></div>
 <div class="ct-panel">
 <h2>Congenital heart recordings</h2>
 <div class="sp-switch" role="group" aria-label="Compare cardiac records">
@@ -473,7 +2393,7 @@
 <h3 id="ap-question">Overlapping detection zones in mitral annuloplasty</h3>
 <p>At a five-pixel gap, a peak between two suture marks can fall inside both six-pixel circles. It can earn credit for only one.</p>
 <p>Sharan’s team reported point F1 of <b>0.4798</b> across four operations and <b>0.7734</b> across ten simulator sessions in cross-validation. AdaptOR shares these cases. Access requires a signed agreement and approval.</p>
-<a class="path-link" href="#imaging/paired">Track a moving ring during camera cover →</a>
+<div class="im-special-links" role="group" aria-label="Simulated ring marks"><a class="path-link" href="#imaging/fusion">Scan overlay</a><a class="path-link" href="#imaging/visibility">Rim depth</a><a class="path-link" href="#imaging/active">Extra view</a><a class="path-link" href="#imaging/activity">Tool activity</a><a class="path-link" href="#imaging/traces">Motion matching</a><a class="path-link" href="#imaging/arrival">Late frames</a><a class="path-link" href="#imaging/feedback">Tracking errors</a><details><summary>More camera experiments</summary><div><a class="path-link" href="#imaging/stereo">Stereo depth</a><a class="path-link" href="#imaging/reference">Fixed reference</a><a class="path-link" href="#imaging/crossing">Hidden crossing</a><a class="path-link" href="#imaging/attribution">Competing marks</a><a class="path-link" href="#imaging/onset">Ring illumination</a><a class="path-link" href="#imaging/strips">Glare and visible rows</a><a class="path-link" href="#imaging/reset">Mid-scan reset</a><a class="path-link" href="#imaging/pulses">Pulse matching</a><a class="path-link" href="#imaging/anchor">Clock calibration</a><a class="path-link" href="#imaging/dual">Two light cycles</a><a class="path-link" href="#imaging/readout">Scan direction</a><a class="path-link" href="#imaging/patch">Rolling exposure</a><a class="path-link" href="#imaging/beacon">Light beacon</a><a class="path-link" href="#imaging/replay">Trigger records</a><a class="path-link" href="#imaging/gaps">Reversed time gaps</a><a class="path-link" href="#imaging/deadline">Late glare frame</a><a class="path-link" href="#imaging/paired">Camera cover</a><a class="path-link" href="#imaging/signal">Glare and timing</a><a class="path-link" href="#imaging/log">Bending ring</a><a class="path-link" href="#imaging/order">Frame swaps</a><a class="path-link" href="#imaging/recovery">Lost marks</a><a class="path-link" href="#imaging/partial">One visible mark</a><a class="path-link" href="#imaging/angle">Opposing views</a><a class="path-link" href="#imaging/scan">Row timing</a><a class="path-link" href="#imaging/bracket">Staggered scans</a></div></details></div>
 <a class="path-link" href="#models/annular">Compare two filters on simulated marks →</a>
 <div class="refs" data-refs="S170 S171 S172"></div><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/annular-points.md">AP1 geometry and scoring</a></div></section>
 <section id="mr-study" aria-labelledby="mr-title">
@@ -754,13 +2674,13 @@
 <p>In the second simulation (LR1), we used visibility labels from the same trials to set each reader’s cutoff after the fact. Both readers made a call on 75% of visible ticks by design. This comparison tests what happens at equal coverage. It cannot predict how a preset cutoff would perform.</p>
 <p>With camera and local motion, camera correction raised recoveries within three visible ticks from 4 to 10 out of 16. The corrected reader also reported a target in all 16 trials where none returned.</p>
 <div class="refs"><a data-study="motion-factorial">MF1 · Marker loss</a><a data-study="landmark-return">Return and false sightings</a><a data-study="specialty-video-design">Video benchmark plan</a></div></div></div>
-<a href="#urogynecology" class="next">Explore urogynecology <svg><use href="#arrow"/></svg></a>
+<a href="#urogynecology" class="next">Explore urogynecology <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </div></section>
 
 <section id="urogynecology" class="page specialty ur" hidden>
 <div class="ur-top"><div class="wrap">
 <h1>Urogynecology</h1>
-<p class="lead">Compare prolapse video labels, simulated sling placement and pelvic floor ultrasound.</p><a class="link" href="#memory/ports">Port simulation →</a><a class="link" href="#imaging/pelvis">Pelvic imaging →</a>
+<p class="lead">Compare prolapse video labels, simulated sling placement and pelvic floor ultrasound.</p><a class="link" href="#memory/ports">Port simulation →</a><a class="link" href="#imaging/pelvis">Pelvic imaging →</a><a class="link" href="#imaging/workbench/motion/ports">Model workbench →</a>
 <div class="sp-switch ur-switch" role="group" aria-label="Pelvic research area">
 <button aria-controls="ur-prolapse" aria-pressed="true">Prolapse</button>
 <button aria-controls="ur-continence" aria-pressed="false">Continence</button>
@@ -829,7 +2749,7 @@
 <div class="cite"><a href="https://obgyn.onlinelibrary.wiley.com/doi/abs/10.1111/1471-0528.17363">Zhao et al. · jet identification</a></div>
 <section class="me-ports" aria-labelledby="me-ports-title">
 <h3 id="me-ports-title">Pulse timing in a bladder phantom</h3>
-<a class="path-link" href="#imaging/paired/ports">Track a rotating inlet during camera cover →</a>
+<div class="im-special-links" role="group" aria-label="Simulated inlets"><a class="path-link" href="#imaging/fusion/ports">Scan overlay</a><a class="path-link" href="#imaging/visibility/ports">Rim depth</a><a class="path-link" href="#imaging/active/ports">Extra view</a><a class="path-link" href="#imaging/activity/ports">Tool activity</a><a class="path-link" href="#imaging/traces/ports">Motion matching</a><a class="path-link" href="#imaging/arrival/ports">Late frames</a><a class="path-link" href="#imaging/feedback/ports">Tracking errors</a><details><summary>More camera experiments</summary><div><a class="path-link" href="#imaging/stereo/ports">Stereo depth</a><a class="path-link" href="#imaging/reference/ports">Fixed reference</a><a class="path-link" href="#imaging/crossing/ports">Hidden crossing</a><a class="path-link" href="#imaging/attribution/ports">Competing marks</a><a class="path-link" href="#imaging/onset/ports">Tracer arrival</a><a class="path-link" href="#imaging/strips/ports">Glare and visible rows</a><a class="path-link" href="#imaging/reset/ports">Mid-scan reset</a><a class="path-link" href="#imaging/pulses/ports">Pulse matching</a><a class="path-link" href="#imaging/anchor/ports">Clock calibration</a><a class="path-link" href="#imaging/dual/ports">Two light cycles</a><a class="path-link" href="#imaging/readout/ports">Scan direction</a><a class="path-link" href="#imaging/patch/ports">Rolling exposure</a><a class="path-link" href="#imaging/beacon/ports">Light beacon</a><a class="path-link" href="#imaging/replay/ports">Trigger records</a><a class="path-link" href="#imaging/gaps/ports">Reversed time gaps</a><a class="path-link" href="#imaging/deadline/ports">Late glare frame</a><a class="path-link" href="#imaging/paired/ports">Camera cover</a><a class="path-link" href="#imaging/signal/ports">Glare and timing</a><a class="path-link" href="#imaging/log/ports">Exposure log</a><a class="path-link" href="#imaging/order/ports">Frame swaps</a><a class="path-link" href="#imaging/recovery/ports">Reversal</a><a class="path-link" href="#imaging/partial/ports">One visible inlet</a><a class="path-link" href="#imaging/angle/ports">Opposing views</a><a class="path-link" href="#imaging/scan/ports">Row timing</a><a class="path-link" href="#imaging/bracket/ports">Staggered scans</a></div></details></div>
 <p>Mohammadi and colleagues built a silicone phantom with two independently controlled inlets. The thesis reports a 4.00 s programmed duration and a 3.8 s mean measured duration for one waveform. The difference cannot tell us the onset time of an individual pulse.</p>
 <ol>
 <li><b>Command</b> Which inlet received a signal?</li>
@@ -1004,7 +2924,7 @@
 <p>A separate synthetic test shows why visible frames alone can mislead. Even with a two-tick check, a tracker made a false call in 104 of 512 trials where a point never returned. These were simulated points, with no surgical footage.</p>
 <div class="refs" data-refs="S026 S153"></div><div class="cite"><a href="https://github.com/pranava0x0/surgerysi/blob/d30dbcc5e65be075dee1f77ffef388ec1870fe0d/reports/cardiac-gyn-evidence-expansion.md">Motion count comparison</a></div><div class="refs"><a data-study="specialty-video-design">Benchmark and rights</a><a href="#models/proxy">Check hysterectomy pretraining</a><a data-study="landmark-calibration">False sightings in simulation</a><a data-study="motion-factorial">Missing references</a><a href="#models/drift">Porcine motion · When shorter steps missed</a></div></div></div>
 <p class="small">In 2023 the specialty changed its name from Female Pelvic Medicine and Reconstructive Surgery (FPMRS) to URPS.</p><div class="refs" data-refs="S147"></div>
-<a class="next" href="#cardiothoracic">Explore cardiothoracic surgery <svg><use href="#arrow"/></svg></a>
+<a class="next" href="#cardiothoracic">Explore cardiothoracic surgery <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </div></section>
 <section id="organizations" class="page wrap inner" hidden>
 <h1>Organizations, models and funding</h1>
@@ -1228,7 +3148,7 @@
 <div class="subnav studies-nav" role="navigation" aria-label="Experiment results">
 <a href="#experiments">Video questions</a><a href="#experiments/heart">Heart surgery</a><a href="#experiments/gyn">Gynecology</a><a href="#experiments/motion">Motion</a><a href="#experiments/robot">Robot failures</a><a href="#experiments/checks">Test design</a>
 </div>
-<a class="link" href="screening.html">Checks for missed events <svg><use href="#arrow"/></svg></a>
+<a class="link" href="screening.html">Checks for missed events <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 <div id="bench">
 <div class="view-head"><h2 id="result-title"></h2><select id="result-pick" aria-label="Comparison"></select></div>
 <div id="result-body" aria-live="polite"></div>
@@ -1427,9 +3347,9 @@ if (location.protocol==='file:') {
 </div>
 </section>
 <section id="build" class="page wrap inner" hidden>
-<h1>Training a scissors detector</h1><a class="link" href="#memory">Tracking lab →</a><a class="link" href="#glimpse">Pick one extra frame →</a><a href="#imaging/match" class="link">Compare two image encoders →</a>
+<h1>Training a scissors detector</h1><a class="link" href="#memory">Tracking lab →</a><a class="link" href="#glimpse">Pick one extra frame →</a><a href="#imaging/match" class="link">Compare two image encoders →</a><a class="link" href="#imaging/workbench/motion">Model workbench →</a>
 <p class="lead">Suppose you photograph surgical scissors on a blue towel and every other instrument on a white one. An AI model could get every photo right just by checking the color of the towel.</p>
-<div class="section split"><div><h2>Testing for background bias</h2><p>Put the scissors on white and a pair of tweezers on blue. If the model now calls the tweezers “scissors,” it may be relying on the background.</p><p>You can run this experiment at home with a phone, a laptop and household tools.</p><a href="#experiment" class="link">Check for repeated videos <svg><use href="#arrow"/></svg></a></div>
+<div class="section split"><div><h2>Testing for background bias</h2><p>Put the scissors on white and a pair of tweezers on blue. If the model now calls the tweezers “scissors,” it may be relying on the background.</p><p>You can run this experiment at home with a phone, a laptop and household tools.</p><a href="#experiment" class="link">Check for repeated videos <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
 <div class="steps">
 <details open><summary>1. Train with labeled photos</summary><p>Label each photo “scissors” or “other.” The model predicts a label. Training software compares that prediction with yours and adjusts how much different clues count. Here, color alone can give the right answer.</p></details>
 <details><summary>2. Test with new photos</summary><p>Photograph each tool on both towels. Keep these photos out of training. Count how often the model misses scissors and how often it mistakes another tool for scissors. Compare the counts for each towel.</p></details>
@@ -1454,5 +3374,5 @@ if (location.protocol==='file:') {
 </section>
 </main>
 <footer><div class="wrap"><a href="#overview" class="brand"><img src="assets/mark.svg" alt="" width="28" height="28">surgery<span>si</span></a><span>Educational guide · December 2026 · No medical advice</span><button data-glossary>Glossary</button><a href="#sources">Sources</a></div></footer>
-<dialog aria-labelledby="dialog-title"><button class="close" aria-label="Close"><svg><use href="#plus"/></svg></button><div id="pop"></div></dialog>
+<dialog aria-labelledby="dialog-title"><button class="close" aria-label="Close"><svg aria-hidden="true"><use href="#plus"/></svg></button><div id="pop"></div></dialog>
 </body></html>

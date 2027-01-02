@@ -8,6 +8,72 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 ## Imaging lab
 
+[Training and evaluation workbench](reports/workbench.md) connects motion attribution, transfer to nonhuman robot recordings, view selection and scan registration. Open the local site and choose **Model workbench**. The motion test pairs tool, surface and camera movement at identical local image flow.
+
+[Visual detection of activity changes](reports/activity.md) compares camera-only predictions with measured robot motion. Mark a clip from the [nonhuman recording](https://pranava0x0.github.io/surgerysi/#imaging/activity/robot), [simulated mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/activity) or [simulated cystoscopy](https://pranava0x0.github.io/surgerysi/#imaging/activity/ports).
+
+[Scan-to-camera registration](reports/section-fusion.md) follows a buried mark under deformation. Compare shallow and deep sections in the synthetic [mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/fusion) and [cystoscopy inlets](https://pranava0x0.github.io/surgerysi/#imaging/fusion/ports).
+
+[Contrastive motion matching](reports/trace-pair.md) tests missing partners, occlusion and partial stream swaps. Compare [synthetic paths](https://pranava0x0.github.io/surgerysi/#imaging/traces) with [nonhuman robot measurements](https://pranava0x0.github.io/surgerysi/#imaging/traces/robot).
+
+[Choosing one extra image](reports/active-view.md) compares an opposite view with a calibration pattern. Inspect decisions on the [synthetic mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/active) or [paired cystoscopy inlets](https://pranava0x0.github.io/surgerysi/#imaging/active/ports).
+
+[Reconstructing a partially hidden rim](reports/rim-visibility.md) compares patch matching, learned rejection and a second viewpoint. Explore the [synthetic mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/visibility) or [paired cystoscopy inlets](https://pranava0x0.github.io/surgerysi/#imaging/visibility/ports).
+
+[Stereo depth during a clock jump](reports/stereo-delay.md) compares frame pairing on a simulated [mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/stereo) and [bladder inlets](https://pranava0x0.github.io/surgerysi/#imaging/stereo/ports). A separate robot video control measures how often mismatched motion still reproduces an imposed delay.
+
+[Camera shift and motion correspondence](reports/stereo-match.md) tests a fixed mark in both synthetic views and measures false matches on recorded robot motion. Open Calibration or Robot match in the stereo lab.
+
+[Distinguishing a second crossing from an inverted tag](reports/paired-reference.md) tests a fixed reference at successive deadlines. [Compare the tag readings](https://pranava0x0.github.io/surgerysi/#imaging/reference).
+
+[Mark identity after a hidden crossing](reports/paired-crossing.md) tests independent identity tags and shared readout errors. [Compare crossing and return paths](https://pranava0x0.github.io/surgerysi/#imaging/crossing).
+
+[Assigning a switch time to the wrong mark](reports/paired-attribution.md) tests timing after a tracker selects a brighter copy. [Inspect the choices](https://pranava0x0.github.io/surgerysi/#imaging/attribution).
+
+[Estimating a switch time from two optical arrivals](reports/paired-onset.md) compares direct ring illumination with a delayed inlet signal. [Inspect the exposures](https://pranava0x0.github.io/surgerysi/#imaging/onset/ports).
+
+[Clock jumps under glare](reports/paired-strips.md) compares three layouts with eight visible rows each. [Inspect the timing residuals](https://pranava0x0.github.io/surgerysi/#imaging/strips).
+
+[A clock reset during a rolling scan](reports/paired-reset.md) compares a light timing fault with a real change in row delay. [Inspect the scan row by row](https://pranava0x0.github.io/surgerysi/#imaging/reset).
+
+[Matching pulses across two clocks](reports/paired-pulses.md) tests whether short codes help when records disappear. [Inspect the links between pulses](https://pranava0x0.github.io/surgerysi/#imaging/pulses).
+
+[Clock calibration between frames](reports/paired-anchor.md) measures how a separate recorder changes estimated exposure times and tracking. [Compare pulse timing faults](https://pranava0x0.github.io/surgerysi/#imaging/anchor).
+
+[Two light cycles and shared drift](reports/paired-dual.md) tests how often two timing signals agree on an incorrect exposure time. [Inspect accepted readings and fallbacks](https://pranava0x0.github.io/surgerysi/#imaging/dual).
+
+[Scan direction under glare](reports/paired-readout.md) measures when gaps in a flashing light strip reverse apparent motion through the rows. [Compare two gap widths](https://pranava0x0.github.io/surgerysi/#imaging/readout).
+
+[Rolling exposure and clock drift](reports/paired-patch.md) compares correcting one camera with correcting both. [Read the simulated light patches](https://pranava0x0.github.io/surgerysi/#imaging/patch) row by row.
+
+[Periodic light and clock shifts](reports/paired-beacon.md) tests a third timing reference during irregular capture. [Change the beacon period](https://pranava0x0.github.io/surgerysi/#imaging/beacon) to compare clock assignments and tracking.
+
+[Late trigger records](reports/paired-replay.md) compares timestamp corrections with replay of earlier choices. [Check the image clock](https://pranava0x0.github.io/surgerysi/#imaging/replay) under missed records and shared clock faults.
+
+[Reversed time gaps](reports/paired-gaps.md) isolates how a tracker handles out-of-order observations. [Compare gains and losses](https://pranava0x0.github.io/surgerysi/#imaging/gaps) with the same four positions or each tracker’s own history.
+
+[Timing of an ambiguous frame](reports/paired-deadline.md) compares a frozen tracker with interpolation when the next clear view arrives first. [Compare both cameras](https://pranava0x0.github.io/surgerysi/#imaging/deadline) on the ring and inlet.
+
+[Tracking after a wrong choice](reports/paired-feedback.md) tests whether a reflection can influence later decisions. [Compare the two histories](https://pranava0x0.github.io/surgerysi/#imaging/feedback) with identical images and different starting positions.
+
+[Tracking at frame delivery](reports/paired-arrival.md) tests a small motion model against simple forecasts and a look-ahead reference. [Delay a frame](https://pranava0x0.github.io/surgerysi/#imaging/arrival) to see which peak each tracker selects.
+
+[Staggered scans and nearby glare](reports/paired-bracket.md) keeps the target positions fixed while changing the camera schedule. The [timing replay](https://pranava0x0.github.io/surgerysi/#imaging/bracket) shows which observations the tracker keeps.
+
+[Row timing and motion](reports/paired-scan.md) compares opposing scan directions and measures how the choice of target time changes the result. The [scan replay](https://pranava0x0.github.io/surgerysi/#imaging/scan) shows the clock strip beside each view.
+
+[Opposing views and mismatched exposures](reports/paired-angle.md) tests whether a second projection helps retain identity during rotation. The [interactive replay](https://pranava0x0.github.io/surgerysi/#imaging/angle) distinguishes a late view of the same mark from a late view of its neighbor.
+
+[Identity under partial cover](reports/paired-partial.md) compares trackers when the visible mark switches. The [six-frame replay](https://pranava0x0.github.io/surgerysi/#imaging/partial) shows how glare and a clock jump affect the choice at return.
+
+[Tracking after a hidden reversal](reports/paired-recovery.md) separates temporary errors from final identity. The [replay](https://pranava0x0.github.io/surgerysi/#imaging/recovery) shows which point each tracker selects when the two clocks disagree or the motion reverses.
+
+[Frame swaps and target identity](reports/paired-order.md) compares a trained ordering rule with optical codes and motion alone. The [paired replay](https://pranava0x0.github.io/surgerysi/#imaging/order) follows two marks through different motions with identical camera endpoints.
+
+[Exposure logs and clock changes](reports/paired-log.md) tests when a delayed pulse hides a backward clock jump. The [replay](https://pranava0x0.github.io/surgerysi/#imaging/log) compares tracking errors with moving or stationary reference dots and two glare intensities.
+
+[Clock jumps, glare and spatial distortion](reports/paired-signal.md) compares the same trajectories under early, late and accurate timestamps. The [interactive replay](https://pranava0x0.github.io/surgerysi/#imaging/signal) shows how a delayed reference pulse can introduce a timing error on an accurate clock.
+
 [Paired camera and section replay](https://pranava0x0.github.io/surgerysi/#imaging/paired) follows a mark on a moving ring or rotating inlets. [PV1](reports/paired-view.md) compares clock fitting, interpolation and confidence during camera cover. [MG1](reports/mask-grid.md) checks how sampling infrared masks changes measured displacement in porcine endoscopy.
 
 [Can matching timestamps be wrong?](https://pranava0x0.github.io/surgerysi/#imaging/rings) In Rings, try a late frame with a rounded clock. [RP4](reports/exposure-gap.md) tests irregular motion, missing stamps and repeated exposures. Exact capture IDs caught every simulated timing fault but left unrelated content undetected.
@@ -88,7 +154,7 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 ## What could a second check catch?
 
-[Interactive guide](docs/screening.html) · [Research priorities](reports/screening/README.md) · [Astra, Nemotron and Gemma](reports/screening/models.md)
+[Interactive guide](https://pranava0x0.github.io/surgerysi/screening.html) · [Research priorities](reports/screening/README.md) · [Astra, Nemotron and Gemma](reports/screening/models.md)
 
 A hysterectomy team questioned a vessel seal before an instrument fault appeared. We compared FDA descriptions with follow-up investigations, tested how models read the reports and recalculated published results for endometriosis and heart bypass.
 

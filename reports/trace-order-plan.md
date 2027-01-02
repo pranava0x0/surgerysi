@@ -1,0 +1,3 @@
+# Keeping disagreement before thresholding
+
+Exploratory diagnostic using the saved scores. Inspection of the wrong-right condition showed that increasing the cutoff can turn a disagreement into a wrong call. Compare the original rule with a veto that preserves any disagreement between unique usable winners even if one later misses the cutoff. Use identical scores and cutoffs. Count removed correct, supported and wrong calls, and remaining coverage by condition. The veto may discard a valid left answer when the other eye is covered. It cannot help an identical cover or resolve agreement on an absent candidate. Reuse the same examples for explanation only. No additional held-out evidence.

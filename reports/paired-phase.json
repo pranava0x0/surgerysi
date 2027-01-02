@@ -1,0 +1,166 @@
+{
+  "plan_sha256": "8df5de4360464790cc8642c0f8f2bb87dbb3384a051ce52ac25d01192d0de90e",
+  "trajectories": 64,
+  "results": {
+    "ring": {
+      "opposed/fitted": {
+        "center_center": 0.14813715,
+        "center_row": 0.30959862,
+        "center_difference": -0.16146147,
+        "midpoint_center": 0.8290337,
+        "midpoint_row": 0.74286939,
+        "midpoint_difference": 0.08616431,
+        "change": 0.24762578,
+        "interval": [
+          0.2064933,
+          0.29069317
+        ]
+      },
+      "opposed/exact": {
+        "center_center": 0.14334575,
+        "center_row": 0.3072682,
+        "center_difference": -0.16392245,
+        "midpoint_center": 0.82886851,
+        "midpoint_row": 0.74353455,
+        "midpoint_difference": 0.08533396,
+        "change": 0.24925642,
+        "interval": [
+          0.20739944,
+          0.29296484
+        ]
+      },
+      "same/fitted": {
+        "center_center": 0.59414305,
+        "center_row": 0.32607362,
+        "center_difference": 0.26806944,
+        "midpoint_center": 0.97583856,
+        "midpoint_row": 0.74604353,
+        "midpoint_difference": 0.22979504,
+        "change": -0.0382744,
+        "interval": [
+          -0.05949774,
+          -0.01647702
+        ]
+      },
+      "same/exact": {
+        "center_center": 0.59457534,
+        "center_row": 0.32448995,
+        "center_difference": 0.2700854,
+        "midpoint_center": 0.9751852,
+        "midpoint_row": 0.74548838,
+        "midpoint_difference": 0.22969682,
+        "change": -0.04038857,
+        "interval": [
+          -0.06191295,
+          -0.0187574
+        ]
+      },
+      "global/fitted": {
+        "center_center": 0.12383424,
+        "center_row": 0.1241418,
+        "center_difference": -0.00030756,
+        "midpoint_center": 0.78805375,
+        "midpoint_row": 0.78822041,
+        "midpoint_difference": -0.00016666,
+        "change": 0.0001409,
+        "interval": [
+          -0.00056476,
+          0.00085541
+        ]
+      },
+      "global/exact": {
+        "center_center": 0.12321412,
+        "center_row": 0.12321412,
+        "center_difference": 0.0,
+        "midpoint_center": 0.78800195,
+        "midpoint_row": 0.78800195,
+        "midpoint_difference": 0.0,
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "ports": {
+      "opposed/fitted": {
+        "center_center": 0.18796259,
+        "center_row": 0.52976548,
+        "center_difference": -0.34180288,
+        "midpoint_center": 1.53994077,
+        "midpoint_row": 1.43170451,
+        "midpoint_difference": 0.10823626,
+        "change": 0.45003914,
+        "interval": [
+          0.39145732,
+          0.50833839
+        ]
+      },
+      "opposed/exact": {
+        "center_center": 0.18235935,
+        "center_row": 0.52696005,
+        "center_difference": -0.3446007,
+        "midpoint_center": 1.5396841,
+        "midpoint_row": 1.4319917,
+        "midpoint_difference": 0.10769239,
+        "change": 0.45229309,
+        "interval": [
+          0.39319302,
+          0.5106984
+        ]
+      },
+      "same/fitted": {
+        "center_center": 0.73053869,
+        "center_row": 0.57523852,
+        "center_difference": 0.15530017,
+        "midpoint_center": 1.59935368,
+        "midpoint_row": 1.43338468,
+        "midpoint_difference": 0.165969,
+        "change": 0.01066883,
+        "interval": [
+          -0.02844938,
+          0.05288007
+        ]
+      },
+      "same/exact": {
+        "center_center": 0.73210543,
+        "center_row": 0.57253981,
+        "center_difference": 0.15956562,
+        "midpoint_center": 1.59910696,
+        "midpoint_row": 1.43362841,
+        "midpoint_difference": 0.16547855,
+        "change": 0.00591293,
+        "interval": [
+          -0.03287141,
+          0.04745368
+        ]
+      },
+      "global/fitted": {
+        "center_center": 0.12734254,
+        "center_row": 0.12833387,
+        "center_difference": -0.00099133,
+        "midpoint_center": 1.49523969,
+        "midpoint_row": 1.49552641,
+        "midpoint_difference": -0.00028671,
+        "change": 0.00070462,
+        "interval": [
+          -0.00033203,
+          0.00177623
+        ]
+      },
+      "global/exact": {
+        "center_center": 0.12477793,
+        "center_row": 0.12477793,
+        "center_difference": 0.0,
+        "midpoint_center": 1.49523681,
+        "midpoint_row": 1.49523681,
+        "midpoint_difference": 0.0,
+        "change": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,2855 @@
+{
+  "protocol_sha256": "2bad0b887cffbd7522df61b60481b24c42f8f7310bdb157fb672592667cfae86",
+  "paper": {
+    "summary": {
+      "100": {
+        "both_specimens": {
+          "total": 78,
+          "strict": 70,
+          "reversal": 8,
+          "unresolved": 0
+        },
+        "second_only": {
+          "total": 78,
+          "strict": 76,
+          "reversal": 2,
+          "unresolved": 0
+        },
+        "specimen_change": {
+          "total": 13,
+          "strict": 12,
+          "reversal": 1,
+          "unresolved": 0
+        }
+      },
+      "99": {
+        "both_specimens": {
+          "total": 78,
+          "strict": 66,
+          "reversal": 8,
+          "unresolved": 4
+        },
+        "second_only": {
+          "total": 78,
+          "strict": 75,
+          "reversal": 2,
+          "unresolved": 1
+        },
+        "specimen_change": {
+          "total": 13,
+          "strict": 11,
+          "reversal": 1,
+          "unresolved": 1
+        }
+      },
+      "95": {
+        "both_specimens": {
+          "total": 78,
+          "strict": 58,
+          "reversal": 8,
+          "unresolved": 12
+        },
+        "second_only": {
+          "total": 78,
+          "strict": 66,
+          "reversal": 2,
+          "unresolved": 10
+        },
+        "specimen_change": {
+          "total": 13,
+          "strict": 8,
+          "reversal": 1,
+          "unresolved": 4
+        }
+      },
+      "90": {
+        "both_specimens": {
+          "total": 78,
+          "strict": 49,
+          "reversal": 8,
+          "unresolved": 21
+        },
+        "second_only": {
+          "total": 78,
+          "strict": 59,
+          "reversal": 2,
+          "unresolved": 17
+        },
+        "specimen_change": {
+          "total": 13,
+          "strict": 5,
+          "reversal": 1,
+          "unresolved": 7
+        }
+      },
+      "75": {
+        "both_specimens": {
+          "total": 78,
+          "strict": 26,
+          "reversal": 8,
+          "unresolved": 44
+        },
+        "second_only": {
+          "total": 78,
+          "strict": 42,
+          "reversal": 2,
+          "unresolved": 34
+        },
+        "specimen_change": {
+          "total": 13,
+          "strict": 2,
+          "reversal": 1,
+          "unresolved": 10
+        }
+      },
+      "50": {
+        "both_specimens": {
+          "total": 78,
+          "strict": 7,
+          "reversal": 8,
+          "unresolved": 63
+        },
+        "second_only": {
+          "total": 78,
+          "strict": 15,
+          "reversal": 2,
+          "unresolved": 61
+        },
+        "specimen_change": {
+          "total": 13,
+          "strict": 0,
+          "reversal": 1,
+          "unresolved": 12
+        }
+      }
+    },
+    "both_specimens": [
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "DeepPruner(SceneFlow)",
+        "range_pp": [
+          -71.75,
+          -39.09
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 60.92
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "DispNetC(KITTI)",
+        "range_pp": [
+          -32.93,
+          -25.61
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 74.4
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "DispNetC(SceneFlow)",
+        "range_pp": [
+          -32.68,
+          -13.82
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 86.19
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "HSM(level1)",
+        "range_pp": [
+          4.16,
+          15.36
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 95.85
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          0.22,
+          10.9
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 99.79
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -51.4,
+          -25.19
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 74.82
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "Hapnet",
+        "range_pp": [
+          -11.76,
+          -3.13
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 96.88
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          -24.97,
+          -12.91
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 87.1
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -52.94,
+          -21.51
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 78.5
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          -0.19,
+          5.0
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -85.81,
+          -71.8
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 28.21
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -28.41,
+          -17.25
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 82.76
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "DispNetC(KITTI)",
+        "range_pp": [
+          13.48,
+          39.86
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 86.53
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "DispNetC(SceneFlow)",
+        "range_pp": [
+          25.27,
+          40.13
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 74.74
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "HSM(level1)",
+        "range_pp": [
+          45.29,
+          82.27
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 54.72
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          41.35,
+          78.0
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 58.66
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -10.27,
+          40.78
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "Hapnet",
+        "range_pp": [
+          34.92,
+          64.09
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 65.09
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          26.18,
+          49.49
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 73.83
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          16.75,
+          19.62
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 83.26
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          38.9,
+          73.01
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 61.11
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -44.68,
+          -7.39
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 92.62
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          20.39,
+          45.94
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 79.62
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "DispNetC(SceneFlow)",
+        "range_pp": [
+          0.25,
+          13.31
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 99.76
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "HSM(level1)",
+        "range_pp": [
+          31.75,
+          42.41
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 68.26
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          27.81,
+          38.14
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 72.2
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -23.81,
+          0.95
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "Hapnet",
+        "range_pp": [
+          19.9,
+          24.23
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 80.11
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          7.96,
+          13.51
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 92.05
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -21.62,
+          6.08
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          25.42,
+          34.19
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 74.59
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -58.22,
+          -45.42
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 54.59
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          4.52,
+          8.36
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 95.49
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "HSM(level1)",
+        "range_pp": [
+          18.44,
+          42.14
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 81.57
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          14.5,
+          37.87
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 85.51
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -37.12,
+          0.65
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "Hapnet",
+        "range_pp": [
+          8.93,
+          23.96
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 91.08
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          0.2,
+          9.86
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 99.81
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -21.89,
+          -7.23
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 92.78
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          13.63,
+          33.94
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 86.38
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -71.53,
+          -45.99
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 54.02
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -6.46,
+          7.2
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          -4.72,
+          -3.92
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 96.09
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -55.56,
+          -40.55
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 59.46
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "Hapnet",
+        "range_pp": [
+          -20.75,
+          -9.51
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 90.5
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          -33.7,
+          -18.24
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 81.77
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -64.03,
+          -25.67
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 74.34
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          -10.36,
+          -3.82
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 96.19
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -90.72,
+          -86.07
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 13.94
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -37.28,
+          -23.59
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 76.42
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -51.62,
+          -36.09
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 63.92
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "Hapnet",
+        "range_pp": [
+          -16.09,
+          -5.57
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 94.44
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          -29.3,
+          -14.3
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 85.71
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -59.76,
+          -21.73
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 78.28
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          -5.9,
+          0.12
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -86.45,
+          -81.35
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 18.66
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -33.01,
+          -19.67
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 80.34
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "Hapnet",
+        "range_pp": [
+          21.15,
+          46.05
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 78.86
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          8.71,
+          37.32
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 91.3
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -22.54,
+          29.89
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          30.19,
+          51.74
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 69.82
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -49.23,
+          -34.41
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 65.6
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          4.21,
+          30.66
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 95.8
+      },
+      {
+        "a": "Hapnet",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          -14.6,
+          -8.73
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 91.28
+      },
+      {
+        "a": "Hapnet",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -45.85,
+          -16.16
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 83.85
+      },
+      {
+        "a": "Hapnet",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          3.98,
+          13.02
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 96.03
+      },
+      {
+        "a": "Hapnet",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -80.46,
+          -65.32
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 34.69
+      },
+      {
+        "a": "Hapnet",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -19.1,
+          -12.87
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 87.14
+      },
+      {
+        "a": "MADNet(KITTI)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -31.25,
+          -7.43
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 92.58
+      },
+      {
+        "a": "MADNet(KITTI)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          12.72,
+          26.23
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 87.29
+      },
+      {
+        "a": "MADNet(KITTI)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -71.73,
+          -54.2
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 45.81
+      },
+      {
+        "a": "MADNet(KITTI)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -6.66,
+          -1.75
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 98.26
+      },
+      {
+        "a": "MADNet(SceneFlow)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          21.85,
+          54.2
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 78.16
+      },
+      {
+        "a": "MADNet(SceneFlow)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -64.3,
+          -24.77
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 75.24
+      },
+      {
+        "a": "MADNet(SceneFlow)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          0.77,
+          28.56
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 99.24
+      },
+      {
+        "a": "PSMNet(KITTI)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -86.15,
+          -76.8
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 23.21
+      },
+      {
+        "a": "PSMNet(KITTI)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -29.67,
+          -17.06
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 82.95
+      },
+      {
+        "a": "PSMNet(SceneFlow)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          52.45,
+          65.07
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 47.56
+      }
+    ],
+    "second_only": [
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "DeepPruner(SceneFlow)",
+        "range_pp": [
+          -71.75,
+          -64.41
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 35.6
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "DispNetC(KITTI)",
+        "range_pp": [
+          -32.93,
+          -26.14
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 73.87
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "DispNetC(SceneFlow)",
+        "range_pp": [
+          -32.68,
+          -25.67
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 74.34
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "HSM(level1)",
+        "range_pp": [
+          8.73,
+          15.36
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 91.28
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          4.33,
+          10.9
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 95.68
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -34.47,
+          -25.19
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 74.82
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "Hapnet",
+        "range_pp": [
+          -11.76,
+          -3.13
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 96.88
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          -24.97,
+          -15.81
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 84.2
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -52.94,
+          -47.03
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 52.98
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          1.26,
+          5.0
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 98.75
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -80.95,
+          -71.8
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 28.21
+      },
+      {
+        "a": "DeepPruner(KITTI)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -28.41,
+          -18.47
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 81.54
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "DispNetC(KITTI)",
+        "range_pp": [
+          37.39,
+          39.86
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 62.62
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "DispNetC(SceneFlow)",
+        "range_pp": [
+          37.96,
+          40.13
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 62.05
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "HSM(level1)",
+        "range_pp": [
+          78.04,
+          82.27
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 21.97
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          73.32,
+          78.0
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 26.69
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          36.14,
+          40.78
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 63.87
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "Hapnet",
+        "range_pp": [
+          57.29,
+          64.09
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 42.72
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          46.17,
+          49.49
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 53.84
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          17.38,
+          18.81
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 82.63
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          69.41,
+          73.01
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 30.6
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -9.2,
+          -7.39
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 92.62
+      },
+      {
+        "a": "DeepPruner(SceneFlow)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          43.34,
+          45.94
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 56.67
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "DispNetC(SceneFlow)",
+        "range_pp": [
+          0.25,
+          0.57
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 99.76
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "HSM(level1)",
+        "range_pp": [
+          40.65,
+          42.41
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 59.36
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          35.93,
+          38.14
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 64.08
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -1.54,
+          0.95
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "Hapnet",
+        "range_pp": [
+          19.9,
+          24.23
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 80.11
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          7.96,
+          10.33
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 92.05
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -21.62,
+          -19.53
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 80.48
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          31.14,
+          34.19
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 68.87
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -48.31,
+          -45.42
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 54.59
+      },
+      {
+        "a": "DispNetC(KITTI)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          4.52,
+          7.67
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 95.49
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "HSM(level1)",
+        "range_pp": [
+          40.08,
+          42.14
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 59.93
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          35.36,
+          37.87
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 64.65
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -1.82,
+          0.65
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "Hapnet",
+        "range_pp": [
+          19.33,
+          23.96
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 80.68
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          7.71,
+          9.86
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 92.3
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -21.89,
+          -20.1
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 79.91
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          30.67,
+          33.94
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 69.34
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -48.58,
+          -45.99
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 54.02
+      },
+      {
+        "a": "DispNetC(SceneFlow)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          4.27,
+          7.2
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 95.74
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "HSM(level2)",
+        "range_pp": [
+          -4.72,
+          -4.27
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 95.74
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -43.2,
+          -40.55
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 59.46
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "Hapnet",
+        "range_pp": [
+          -20.75,
+          -18.18
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 81.83
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          -33.7,
+          -31.17
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 68.84
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -64.03,
+          -60.18
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 39.83
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          -10.36,
+          -7.47
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 92.54
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -90.72,
+          -86.07
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 13.94
+      },
+      {
+        "a": "HSM(level1)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -37.28,
+          -33.62
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 66.39
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "HSM(level3)",
+        "range_pp": [
+          -38.8,
+          -36.09
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 63.92
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "Hapnet",
+        "range_pp": [
+          -16.09,
+          -13.91
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 86.1
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          -29.3,
+          -26.71
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 73.3
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -59.76,
+          -55.46
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 44.55
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          -5.9,
+          -3.07
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 96.94
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -86.45,
+          -81.35
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 18.66
+      },
+      {
+        "a": "HSM(level2)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -33.01,
+          -28.9
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 71.11
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "Hapnet",
+        "range_pp": [
+          21.15,
+          23.31
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 78.86
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          8.71,
+          10.03
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 91.3
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -22.54,
+          -18.28
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 81.73
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          30.19,
+          35.73
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 69.82
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -49.23,
+          -44.17
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 55.84
+      },
+      {
+        "a": "HSM(level3)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          4.21,
+          8.28
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 95.8
+      },
+      {
+        "a": "Hapnet",
+        "b": "MADNet(KITTI)",
+        "range_pp": [
+          -14.6,
+          -11.12
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 88.89
+      },
+      {
+        "a": "Hapnet",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -45.85,
+          -39.43
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 60.58
+      },
+      {
+        "a": "Hapnet",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          8.13,
+          13.02
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 91.88
+      },
+      {
+        "a": "Hapnet",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -72.54,
+          -65.32
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 34.69
+      },
+      {
+        "a": "Hapnet",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -19.1,
+          -12.87
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 87.14
+      },
+      {
+        "a": "MADNet(KITTI)",
+        "b": "MADNet(SceneFlow)",
+        "range_pp": [
+          -31.25,
+          -27.97
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 72.04
+      },
+      {
+        "a": "MADNet(KITTI)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          20.81,
+          26.23
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 79.2
+      },
+      {
+        "a": "MADNet(KITTI)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -57.94,
+          -54.2
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 45.81
+      },
+      {
+        "a": "MADNet(KITTI)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -4.5,
+          -1.75
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 98.26
+      },
+      {
+        "a": "MADNet(SceneFlow)",
+        "b": "PSMNet(KITTI)",
+        "range_pp": [
+          52.03,
+          54.2
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 47.98
+      },
+      {
+        "a": "MADNet(SceneFlow)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -28.01,
+          -24.77
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 75.24
+      },
+      {
+        "a": "MADNet(SceneFlow)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          24.53,
+          28.56
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 75.48
+      },
+      {
+        "a": "PSMNet(KITTI)",
+        "b": "PSMNet(SceneFlow)",
+        "range_pp": [
+          -82.21,
+          -76.8
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 23.21
+      },
+      {
+        "a": "PSMNet(KITTI)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          -29.67,
+          -23.47
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 76.54
+      },
+      {
+        "a": "PSMNet(SceneFlow)",
+        "b": "Stereo-UCL",
+        "range_pp": [
+          52.45,
+          53.44
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 47.56
+      }
+    ],
+    "specimen_change": [
+      {
+        "method": "DeepPruner(KITTI)",
+        "changes_pp": [
+          6.63,
+          7.4,
+          2.81,
+          4.44
+        ],
+        "range_pp": [
+          2.81,
+          7.4
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 97.2
+      },
+      {
+        "method": "DeepPruner(SceneFlow)",
+        "changes_pp": [
+          34.1,
+          32.72,
+          33.43,
+          32.17
+        ],
+        "range_pp": [
+          32.17,
+          34.1
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 67.84
+      },
+      {
+        "method": "DispNetC(KITTI)",
+        "changes_pp": [
+          7.78,
+          7.93,
+          8.15,
+          8.26
+        ],
+        "range_pp": [
+          7.78,
+          8.26
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 92.23
+      },
+      {
+        "method": "DispNetC(SceneFlow)",
+        "changes_pp": [
+          20.82,
+          19.25,
+          21.21,
+          19.48
+        ],
+        "range_pp": [
+          19.25,
+          21.21
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 80.76
+      },
+      {
+        "method": "HSM(level1)",
+        "changes_pp": [
+          -2.88,
+          -1.62,
+          -1.76,
+          -0.44
+        ],
+        "range_pp": [
+          -2.88,
+          -0.44
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 99.57
+      },
+      {
+        "method": "HSM(level2)",
+        "changes_pp": [
+          -2.55,
+          -1.08,
+          -1.3,
+          0.36
+        ],
+        "range_pp": [
+          -2.55,
+          0.36
+        ],
+        "direction": "reversal",
+        "coverage_above_pct": null
+      },
+      {
+        "method": "HSM(level3)",
+        "changes_pp": [
+          -16.95,
+          -13.23,
+          -14.12,
+          -10.7
+        ],
+        "range_pp": [
+          -16.95,
+          -10.7
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 89.31
+      },
+      {
+        "method": "Hapnet",
+        "changes_pp": [
+          5.79,
+          6.36,
+          9.22,
+          9.8
+        ],
+        "range_pp": [
+          5.79,
+          9.8
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 94.22
+      },
+      {
+        "method": "MADNet(KITTI)",
+        "changes_pp": [
+          11.66,
+          10.3,
+          13.7,
+          12.18
+        ],
+        "range_pp": [
+          10.3,
+          13.7
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 89.71
+      },
+      {
+        "method": "MADNet(SceneFlow)",
+        "changes_pp": [
+          35.48,
+          32.09,
+          34.24,
+          31.06
+        ],
+        "range_pp": [
+          31.06,
+          35.48
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 68.95
+      },
+      {
+        "method": "PSMNet(KITTI)",
+        "changes_pp": [
+          3.25,
+          2.21,
+          1.89,
+          1.1
+        ],
+        "range_pp": [
+          1.1,
+          3.25
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 98.91
+      },
+      {
+        "method": "PSMNet(SceneFlow)",
+        "changes_pp": [
+          -2.13,
+          -1.73,
+          -2.05,
+          -1.64
+        ],
+        "range_pp": [
+          -2.13,
+          -1.64
+        ],
+        "direction": "lower",
+        "coverage_above_pct": 98.37
+      },
+      {
+        "method": "Stereo-UCL",
+        "changes_pp": [
+          9.5,
+          8.62,
+          10.48,
+          9.59
+        ],
+        "range_pp": [
+          8.62,
+          10.48
+        ],
+        "direction": "higher",
+        "coverage_above_pct": 91.39
+      }
+    ],
+    "cell_order": [
+      "ct1_without",
+      "ct1_with",
+      "ct2_without",
+      "ct2_with",
+      "rgb2_without",
+      "rgb2_with"
+    ],
+    "rank_bounds": {
+      "100": {
+        "DeepPruner(KITTI)": {
+          "best": 3,
+          "worst": 4,
+          "worst_cells": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DeepPruner(SceneFlow)": {
+          "best": 11,
+          "worst": 12,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DispNetC(KITTI)": {
+          "best": 9,
+          "worst": 10,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "DispNetC(SceneFlow)": {
+          "best": 7,
+          "worst": 9,
+          "worst_cells": [
+            2,
+            3
+          ]
+        },
+        "HSM(level1)": {
+          "best": 1,
+          "worst": 1,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "HSM(level2)": {
+          "best": 2,
+          "worst": 3,
+          "worst_cells": [
+            0
+          ]
+        },
+        "HSM(level3)": {
+          "best": 8,
+          "worst": 12,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "Hapnet": {
+          "best": 5,
+          "worst": 5,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "MADNet(KITTI)": {
+          "best": 6,
+          "worst": 6,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "MADNet(SceneFlow)": {
+          "best": 9,
+          "worst": 11,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "PSMNet(KITTI)": {
+          "best": 2,
+          "worst": 4,
+          "worst_cells": [
+            1
+          ]
+        },
+        "PSMNet(SceneFlow)": {
+          "best": 13,
+          "worst": 13,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "Stereo-UCL": {
+          "best": 7,
+          "worst": 8,
+          "worst_cells": [
+            0,
+            1
+          ]
+        }
+      },
+      "99": {
+        "DeepPruner(KITTI)": {
+          "best": 2,
+          "worst": 4,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DeepPruner(SceneFlow)": {
+          "best": 11,
+          "worst": 12,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DispNetC(KITTI)": {
+          "best": 8,
+          "worst": 10,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "DispNetC(SceneFlow)": {
+          "best": 6,
+          "worst": 10,
+          "worst_cells": [
+            2,
+            3
+          ]
+        },
+        "HSM(level1)": {
+          "best": 1,
+          "worst": 1,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "HSM(level2)": {
+          "best": 2,
+          "worst": 4,
+          "worst_cells": [
+            0
+          ]
+        },
+        "HSM(level3)": {
+          "best": 8,
+          "worst": 12,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "Hapnet": {
+          "best": 5,
+          "worst": 5,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "MADNet(KITTI)": {
+          "best": 6,
+          "worst": 7,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "MADNet(SceneFlow)": {
+          "best": 8,
+          "worst": 11,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "PSMNet(KITTI)": {
+          "best": 2,
+          "worst": 4,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "PSMNet(SceneFlow)": {
+          "best": 13,
+          "worst": 13,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "Stereo-UCL": {
+          "best": 7,
+          "worst": 9,
+          "worst_cells": [
+            0
+          ]
+        }
+      },
+      "95": {
+        "DeepPruner(KITTI)": {
+          "best": 1,
+          "worst": 5,
+          "worst_cells": [
+            1,
+            2,
+            3
+          ]
+        },
+        "DeepPruner(SceneFlow)": {
+          "best": 11,
+          "worst": 12,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DispNetC(KITTI)": {
+          "best": 7,
+          "worst": 10,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DispNetC(SceneFlow)": {
+          "best": 6,
+          "worst": 10,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "HSM(level1)": {
+          "best": 1,
+          "worst": 4,
+          "worst_cells": [
+            0
+          ]
+        },
+        "HSM(level2)": {
+          "best": 1,
+          "worst": 4,
+          "worst_cells": [
+            0,
+            1,
+            4
+          ]
+        },
+        "HSM(level3)": {
+          "best": 7,
+          "worst": 12,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "Hapnet": {
+          "best": 3,
+          "worst": 5,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "MADNet(KITTI)": {
+          "best": 6,
+          "worst": 8,
+          "worst_cells": [
+            1
+          ]
+        },
+        "MADNet(SceneFlow)": {
+          "best": 8,
+          "worst": 11,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "PSMNet(KITTI)": {
+          "best": 1,
+          "worst": 5,
+          "worst_cells": [
+            1
+          ]
+        },
+        "PSMNet(SceneFlow)": {
+          "best": 13,
+          "worst": 13,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "Stereo-UCL": {
+          "best": 6,
+          "worst": 9,
+          "worst_cells": [
+            0,
+            2,
+            4
+          ]
+        }
+      },
+      "90": {
+        "DeepPruner(KITTI)": {
+          "best": 1,
+          "worst": 5,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        "DeepPruner(SceneFlow)": {
+          "best": 11,
+          "worst": 13,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DispNetC(KITTI)": {
+          "best": 6,
+          "worst": 10,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DispNetC(SceneFlow)": {
+          "best": 5,
+          "worst": 10,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "HSM(level1)": {
+          "best": 1,
+          "worst": 5,
+          "worst_cells": [
+            0
+          ]
+        },
+        "HSM(level2)": {
+          "best": 1,
+          "worst": 5,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "HSM(level3)": {
+          "best": 6,
+          "worst": 12,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "Hapnet": {
+          "best": 1,
+          "worst": 7,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "MADNet(KITTI)": {
+          "best": 5,
+          "worst": 10,
+          "worst_cells": [
+            2,
+            4
+          ]
+        },
+        "MADNet(SceneFlow)": {
+          "best": 6,
+          "worst": 11,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "PSMNet(KITTI)": {
+          "best": 1,
+          "worst": 5,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "PSMNet(SceneFlow)": {
+          "best": 12,
+          "worst": 13,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "Stereo-UCL": {
+          "best": 6,
+          "worst": 10,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      "75": {
+        "DeepPruner(KITTI)": {
+          "best": 1,
+          "worst": 9,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "DeepPruner(SceneFlow)": {
+          "best": 8,
+          "worst": 13,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DispNetC(KITTI)": {
+          "best": 5,
+          "worst": 12,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "DispNetC(SceneFlow)": {
+          "best": 1,
+          "worst": 11,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "HSM(level1)": {
+          "best": 1,
+          "worst": 8,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "HSM(level2)": {
+          "best": 1,
+          "worst": 9,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "HSM(level3)": {
+          "best": 5,
+          "worst": 12,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "Hapnet": {
+          "best": 1,
+          "worst": 10,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "MADNet(KITTI)": {
+          "best": 1,
+          "worst": 10,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "MADNet(SceneFlow)": {
+          "best": 2,
+          "worst": 13,
+          "worst_cells": [
+            3
+          ]
+        },
+        "PSMNet(KITTI)": {
+          "best": 1,
+          "worst": 9,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "PSMNet(SceneFlow)": {
+          "best": 11,
+          "worst": 13,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "Stereo-UCL": {
+          "best": 1,
+          "worst": 11,
+          "worst_cells": [
+            0,
+            1,
+            4
+          ]
+        }
+      },
+      "50": {
+        "DeepPruner(KITTI)": {
+          "best": 1,
+          "worst": 12,
+          "worst_cells": [
+            1
+          ]
+        },
+        "DeepPruner(SceneFlow)": {
+          "best": 1,
+          "worst": 13,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DispNetC(KITTI)": {
+          "best": 1,
+          "worst": 13,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "DispNetC(SceneFlow)": {
+          "best": 1,
+          "worst": 13,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "HSM(level1)": {
+          "best": 1,
+          "worst": 11,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "HSM(level2)": {
+          "best": 1,
+          "worst": 12,
+          "worst_cells": [
+            1
+          ]
+        },
+        "HSM(level3)": {
+          "best": 1,
+          "worst": 13,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "Hapnet": {
+          "best": 1,
+          "worst": 12,
+          "worst_cells": [
+            0,
+            1
+          ]
+        },
+        "MADNet(KITTI)": {
+          "best": 1,
+          "worst": 12,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "MADNet(SceneFlow)": {
+          "best": 1,
+          "worst": 13,
+          "worst_cells": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "PSMNet(KITTI)": {
+          "best": 1,
+          "worst": 12,
+          "worst_cells": [
+            1
+          ]
+        },
+        "PSMNet(SceneFlow)": {
+          "best": 8,
+          "worst": 13,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "Stereo-UCL": {
+          "best": 1,
+          "worst": 12,
+          "worst_cells": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    }
+  },
+  "synthetic_motion": {
+    "cutoff": 3.295716985338474,
+    "causes": [
+      "tool",
+      "surface",
+      "camera"
+    ],
+    "cases": {
+      "coherent": {
+        "ring": {
+          "issued": 148,
+          "per_cause": 100,
+          "kept": [
+            36,
+            77,
+            35
+          ],
+          "coverage_pct": 49.33,
+          "correct": 148,
+          "wins": 0,
+          "losses": 0,
+          "ties": 148,
+          "withheld": {
+            "paired": 152,
+            "wins": 11,
+            "losses": 0
+          },
+          "gain_pp": 0.0,
+          "coverage_ok": false,
+          "passes": false
+        },
+        "ports": {
+          "issued": 160,
+          "per_cause": 100,
+          "kept": [
+            34,
+            95,
+            31
+          ],
+          "coverage_pct": 53.33,
+          "correct": 160,
+          "wins": 0,
+          "losses": 0,
+          "ties": 160,
+          "withheld": {
+            "paired": 140,
+            "wins": 2,
+            "losses": 0
+          },
+          "gain_pp": 0.0,
+          "coverage_ok": false,
+          "passes": false
+        },
+        "consistent_gain": false
+      },
+      "local": {
+        "ring": {
+          "issued": 107,
+          "per_cause": 100,
+          "kept": [
+            36,
+            36,
+            35
+          ],
+          "coverage_pct": 35.67,
+          "correct": 71,
+          "wins": 0,
+          "losses": 0,
+          "ties": 107,
+          "withheld": {
+            "paired": 193,
+            "wins": 0,
+            "losses": 0
+          },
+          "gain_pp": 0.0,
+          "coverage_ok": false,
+          "passes": false
+        },
+        "ports": {
+          "issued": 99,
+          "per_cause": 100,
+          "kept": [
+            34,
+            34,
+            31
+          ],
+          "coverage_pct": 33.0,
+          "correct": 65,
+          "wins": 0,
+          "losses": 0,
+          "ties": 99,
+          "withheld": {
+            "paired": 201,
+            "wins": 1,
+            "losses": 0
+          },
+          "gain_pp": 0.0,
+          "coverage_ok": false,
+          "passes": false
+        },
+        "consistent_gain": false
+      },
+      "frozen": {
+        "ring": {
+          "issued": 113,
+          "per_cause": 100,
+          "kept": [
+            36,
+            77,
+            0
+          ],
+          "coverage_pct": 37.67,
+          "correct": 113,
+          "wins": 0,
+          "losses": 0,
+          "ties": 113,
+          "withheld": {
+            "paired": 187,
+            "wins": 100,
+            "losses": 0
+          },
+          "gain_pp": 0.0,
+          "coverage_ok": false,
+          "passes": false
+        },
+        "ports": {
+          "issued": 129,
+          "per_cause": 100,
+          "kept": [
+            34,
+            95,
+            0
+          ],
+          "coverage_pct": 43.0,
+          "correct": 129,
+          "wins": 0,
+          "losses": 0,
+          "ties": 129,
+          "withheld": {
+            "paired": 171,
+            "wins": 92,
+            "losses": 0
+          },
+          "gain_pp": 0.0,
+          "coverage_ok": false,
+          "passes": false
+        },
+        "consistent_gain": false
+      },
+      "missing": {
+        "ring": {
+          "issued": 0,
+          "per_cause": 100,
+          "kept": [
+            0,
+            0,
+            0
+          ],
+          "coverage_pct": 0.0,
+          "correct": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "withheld": {
+            "paired": 0,
+            "wins": 0,
+            "losses": 0
+          },
+          "gain_pp": null,
+          "coverage_ok": false,
+          "passes": false
+        },
+        "ports": {
+          "issued": 0,
+          "per_cause": 100,
+          "kept": [
+            0,
+            0,
+            0
+          ],
+          "coverage_pct": 0.0,
+          "correct": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "withheld": {
+            "paired": 0,
+            "wins": 0,
+            "losses": 0
+          },
+          "gain_pp": null,
+          "coverage_ok": false,
+          "passes": false
+        },
+        "consistent_gain": false
+      }
+    }
+  },
+  "pixel_coverage": "unmeasured"
+}

@@ -1,0 +1,11 @@
+# PV12 design before scoring
+
+PV11 delayed the clear camera. Here the uncertain camera is late. Test both choices of target camera on the same paths. Does one more clear image help when its nominal capture slot follows the target? Compare the frozen PV10 predictor to interpolation. No tuning or path selection.
+
+Use 96 new paths per geometry, starting at 30100000 for the ring and 30110000 for the inlet. Use the PV10 camera generator with opposing row scans. Score target frames 4 through 8 after three clean pairs. Add either 1.49 or 1.51 ticks to each target delivery starting at frame 4. Decide at arrival. The other camera delivers its next image 1.50 ticks after the target's ordinary arrival. Never revise a decision or use undelivered packets.
+
+Add a bright point one intensity level above the clean maximum in the peak row, six columns to a seeded side held throughout the sequence. Separately use the horizontal coordinate from a second generated path (seed plus 100000) on the same row, retaining collisions. Use the existing peak detector and the original clean peak column as label, including when absent from the candidates. Also test a clean image, a two-tick target stamp jump from frame 5, the same jump copied to the strip, changing horizontal row distortion in both views and distortion with the copied jump. Each fault uses the fixed-offset bright point. Keep transport independent of clocks.
+
+Compare the latest clear point, frozen tracker with all deliveries, frozen tracker with only nominally earlier captures in capture order, midpoint of adjacent clear points, and linear interpolation by stamp or strip time. Interpolators hold the earlier point without a later one. Clip fractions to the segment and use the midpoint for reversed or equal endpoints. Resolve ties left. Score exact columns, paths correct throughout and at the end, absent labels and coincident points. Do not infer physical identity at crossings.
+
+Primary contrasts on the fixed and independent points, by geometry and target camera, are late minus early for the frozen tracker and midpoint, and late midpoint minus late tracker. Report paired changes in percentage points with descriptive 95% percentile intervals from 2000 whole-path draws (seed 1212). Report clock and distortion controls separately. Show all settings without choosing a favorable example.

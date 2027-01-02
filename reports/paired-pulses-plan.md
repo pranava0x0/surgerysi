@@ -1,0 +1,21 @@
+# PV20 design before scoring
+
+[PV19](paired-anchor.md) assumed calibration events were paired correctly. Here two streams arrive separately without event identities. Test whether a noisy three-bit pulse code adds information beyond timing. Use no patient or device data.
+
+## Observations
+
+Per path simulate 14 electrical pulses at 1 + 1.65i ticks for i from zero to 13, with independent uniform jitter ±0.28. Use a uniform three-bit code per pulse and independent recorder bit flips with probability 0.10. The controller and recorder measure the same pulse with independent uniform jitter ±0.03 and ±0.08 ticks. Both lights and the controller run 4% fast from time zero. The recorder is accurate except in specified controls. Deliver each reading independently after 0.2 to 2.8 ticks. Drop readings independently with probability 0.20 per stream. Use random seed 100 times the sequence seed plus 88. The matcher receives only the delivered readings and codes. Use the five [withheld events](../research/paired_anchor.py) separately to score controller time conversion at their delivery deadlines. Never match or fit on these probes.
+
+Train on 64 new event sequences starting at 38100000 with default faults. Evaluate on 96 new whole paths per geometry beginning at 38110000 for ring and 38120000 for inlet. Use the [rolling cameras and dual reader](../research/paired_dual.py), [delivery order and switch tracker](../research/paired_gaps.py), frozen weights, both target assignments, three warm-up pairs and frames four through eight. Default to a signed one-tick target clock jump, outer glare mask and competing point six columns from the original mark.
+
+## Comparisons
+
+Fit logistic scores on all training pairs within 2.5 ticks. Inputs are intercept, absolute and signed controller minus recorder time difference, and controller time divided by 24. Compare this time-only fit with one adding fraction of code bits different. Start at zero. Take 200 full-batch mean gradient updates at step size one with 0.001 L2 on non-intercept weights. No class balancing or test tuning. Use scores as weights, not calibrated probabilities.
+
+At each target or probe deadline sort received observations by their own timestamps. Compare zipping by rank, a fixed link score of 1 minus absolute time difference divided by 1.25, learned time only, learned time with code, and known event identity as a diagnostic. For scored readers find a maximum total positive score alignment preserving order and using each reading at most once. Allow free skips. Limit candidate differences to 2.5 ticks. Prefer skipping the latest controller reading, then the latest recorder reading on ties. Use the median slope calibration on inferred pairs, applying it to all delivered views for the current decision. Never revise a past column. Include uncorrected light time as a baseline.
+
+In addition to default, test complete streams, loss at recorder only, loss at controller only, extra four ticks of recorder latency, exact codes, random independent recorder codes, an extra recorder echo of pulse four 0.35 ticks later, a persistent +1 tick recorder step starting at pulse six, and a recorder sharing the fast controller rate. Keep default drops except when specified. The echo is an extra unpaired observation when pulse four is delivered by the recorder. Separately test no camera jump, inner strips, horizontal nonrigid distortion and no competing point. All other factors remain paired.
+
+## Outcomes
+
+At each target decision count correct, inferred and available true pairs and exact recovery of the available set. Aggregate counts across deadlines, explicitly allowing a pulse to recur. Measure mean absolute error at held-out events, row time and signed interval to the last delivered other view, and correct columns. Show the first path at frame eight without selection by outcome. Primary contrasts by geometry and role are coded minus time-only exact recovery in percentage points and time-only minus coded row time error for default, independent random codes and recorder step. Also compare fixed minus coded held-out error under default and recorder step. Resample 96 whole paths 2000 times with seed 2020 and sorted ranks 50 and 1950. Report descriptive intervals without multiplicity adjustment.

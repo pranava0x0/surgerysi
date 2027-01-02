@@ -1,0 +1,19 @@
+# PV24 design before scoring
+
+[PV23](paired-onset.md) sampled at a known moving mark. [PV10](paired-arrival.md) chose between two peaks. Test whether a tracker following the wrong peak can assign a plausible switch interval to an inactive target. Compare geometry errors, missing intervals and false source attribution separately.
+
+## Fixed acquisition
+
+Generate 96 fresh paths per geometry from 42100000 for the ring and 42110000 for the inlet. Reuse the [PV23 source and noise](../research/paired_onset.py) and [moving mark renderer](../research/paired_readout.py) with the same signed row delays. Both cameras have a single mark in slots one to three. From slot four through nine add a brighter copy six columns away using the [PV10 image pair and peak detector](../research/paired_arrival.py). Keep its side fixed for a path using a random sign from seed 100 times path seed plus 99. Keep observed mark rows, camera assignments and calibrated row offsets available. Do not give true columns or optical activation channels to trackers.
+
+The target and copy have separate optical channels for switch timing. The copy switches 2.5 ticks before or after the target, with sign drawn from seed 100 times path seed plus 72. Use the same transit per unit and matched noise at either probe. Both ring channels respond at once, while inlet readings use distances one and three. A selected column samples only its own signal. When an emitter is off it produces background noise. Keep the tracking images unchanged by activation. Use physical capture order as delivered, with no packet loss.
+
+Cross target only, both active, copy only and neither active on normal motion. Repeat both active and copy only with nonrigid distortion. Separately test both active with a signed camera B clock jump from slot five, both clocks jumping, and flagged glare hiding optical readings in slots four to six while leaving the tracking image available. Include both active with a 50 percent response at the copy probe. Use the PV23 clock sign. Each comparison shares motion seeds.
+
+## Tracking and attribution
+
+Compare brightest peak, closest to the previous selected column, and the frozen PV10 ridge predictor using the previous four selected columns and row times in capture order. Choose the candidate closest to the prediction, breaking distance ties left. Use no refitting. A selective variant keeps those same predictions and history but discards the optical samples when the absolute difference of the two prediction distances is below two pixels. Include a known-column control.
+
+For every reader use the [PV23 joint interval](../research/paired_onset.py) over all available samples. This is retrospective timing with causal column selection. Score correct peak choices out of 1152 ambiguous images per geometry and condition, samples used among those images, paths with all choices correct, estimates issued, intervals containing the target switch and midpoint hits within 0.5 ticks out of 96. Count every estimate on an inactive target as false. Also count estimates within 0.5 ticks of the copy switch when that source is active. Withheld estimates cannot be hits. Show a fixed example, the first path with a wrong ridge choice under both-active normal motion, or the first path if none. Keep that same path across controls. Label this selection.
+
+Primary differences in percentage points are ridge minus nearest and selective minus ridge for target midpoint hits with both active, and for false estimates with copy only. Also compare ridge against its normal both-active result for midpoint hits under distortion, B clock step, shared step, flagged glare and half copy response. Use matched whole-path bootstrap with 2000 draws from seed 2424, sorted ranks 50 and 1950. These are descriptive synthetic results. No patient images or clinical claims.

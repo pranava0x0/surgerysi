@@ -95,7 +95,14 @@ class ExposureTest(unittest.TestCase):
                 self.assertEqual(row['missed'],row['wrong']+row['withheld'])
         old = (g.ROOT/'reports/exposure-gap-receipt.json').read_text()
         expected = json.loads(old)
-        self.assertEqual(expected['prospective'],r['prospective'])
+        # Different numerical builds can differ in the last bits of the fitted
+        # cutoff. All decisions, counts, rates and subgroup results stay exact.
+        self.assertEqual(expected['prospective'].keys(), r['prospective'].keys())
+        for key, reference in expected['prospective'].items():
+            recorded = reference.copy()
+            observed = r['prospective'][key].copy()
+            self.assertAlmostEqual(recorded.pop('cut'), observed.pop('cut'), delta=1e-13)
+            self.assertEqual(recorded, observed, key)
         if (expected['python'],expected['numpy'])==(sys.version.split()[0],np.__version__):
             self.assertTrue(old==text,'Numerical receipt changed')
             self.assertTrue((g.ROOT/'docs/exposure-data.js').read_text()==g.demo(),'Practice changed')

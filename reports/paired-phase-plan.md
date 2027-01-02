@@ -1,0 +1,7 @@
+# Follow-up on target time within a scan interval
+
+Local follow-up specified after seeing [the center-time results](paired-scan.json). Opposing readouts favored center estimates at the seven center ticks. This could depend on the scoring grid. Reuse the frozen [row scan generator](../research/paired_scan.py) with fresh seeds 26400000–26400063 for the ring and 26410000–26410063 for the inlets, without fitting. Use only clean opposing, same-direction and simultaneous exposures. Keep frames, noisy strips and detections identical across scoring grids.
+
+Compare target times 6, 9, …, 24 and those times plus 1.5 ticks. Use the same number of targets with a half-interval shift forward. Both grids fall inside the sampled interval for every row. Compare the two fitted-strip readers from the first test. Separately give them exact center times and exact sample times at the detected rows without changing centroid locations. These latter clocks are diagnostic oracles.
+
+For each clock source report mean Euclidean position errors, center minus row differences on each grid, and the change in that difference from centers to midpoints. Resample the 64 complete paired trajectories 2,000 times per geometry using seed 864. Report 95% descriptive intervals for changes. Keep all trajectories. This one shift changes motion phases as well as interpolation weights. It cannot isolate every source of bias.

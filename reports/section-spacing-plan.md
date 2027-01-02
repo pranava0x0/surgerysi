@@ -1,0 +1,7 @@
+# Checking the location of a deep section
+
+Exploratory follow-up to the missed scan-plane slip. Use 100 fresh wide parents per shape starting at 874000 and 884000. Retain the original pose, motion, covered landmarks and noise levels. Use the reversed shear stress for all moving cases. Keep the first study frozen.
+
+Budget two scalar readings at target depth. Compare two repeats at +1/3 patch radius with a symmetric pair at −1/3 and +1/3. Add the same signed localization error to both locations. Cases are aligned, 0.35 radius slip, 1.5 radii slip (both outside support), a narrower actual kernel (0.6 radius, aligned) and stationary. Reuse noise and parents. Neither rule knows the fault or direction.
+
+Estimate motion from the mean divided by nominal response. Compare unconditional output and rejection on absolute disagreement greater than three noise standard deviations of a difference. In a third reader invert the ratio of square roots of the absolute symmetric readings for a common shift in ±0.5 radii. Require matching signs, each magnitude above twice its noise SD and an interior solution. Fit amplitude at the recovered shift. Use the original visible fit gate. Compare coverage, unsupported misses beyond 2 pixels, good estimates withheld and median error of issued overlays. Count identical observations under full slip versus stationary. Seek fewer accepted misses on moderate slip than repeats while retaining at least 90 of 100 aligned cases and missing at most 10 of those accepted per shape. No claim outside the modeled kernel.

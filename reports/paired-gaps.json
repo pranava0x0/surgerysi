@@ -1,0 +1,2851 @@
+{
+  "plan_sha256": "c568bda32a17a976eea3a63558e0daaa3185c46d1dcafcbb0c044f5b5b4746e7",
+  "model_sha256": "80b22e8afbd77f90e6da0348e464d29fc575a1fe7bcd23cc12e4bc52327be0af",
+  "n": 96,
+  "results": {
+    "ring": {
+      "A/fixed/jitter": {
+        "later": 259,
+        "negative": 257,
+        "counts": {
+          "own/fit": {
+            "hits": 386,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 433,
+            "gained": 50,
+            "lost": 3
+          },
+          "own/past": {
+            "hits": 432,
+            "gained": 50,
+            "lost": 4
+          },
+          "own/both": {
+            "hits": 465,
+            "gained": 80,
+            "lost": 1
+          },
+          "own/absolute": {
+            "hits": 389,
+            "gained": 12,
+            "lost": 9
+          },
+          "own/signed": {
+            "hits": 453,
+            "gained": 82,
+            "lost": 15
+          },
+          "own/latest": {
+            "hits": 435,
+            "gained": 62,
+            "lost": 13
+          },
+          "own/row": {
+            "hits": 463,
+            "gained": 90,
+            "lost": 13
+          },
+          "own/prior": {
+            "hits": 474,
+            "gained": 92,
+            "lost": 4
+          },
+          "own/switch": {
+            "hits": 477,
+            "gained": 92,
+            "lost": 1
+          },
+          "shared/fit": {
+            "hits": 386,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 420,
+            "gained": 36,
+            "lost": 2
+          },
+          "shared/past": {
+            "hits": 431,
+            "gained": 49,
+            "lost": 4
+          },
+          "shared/both": {
+            "hits": 465,
+            "gained": 81,
+            "lost": 2
+          },
+          "shared/absolute": {
+            "hits": 386,
+            "gained": 9,
+            "lost": 9
+          },
+          "shared/signed": {
+            "hits": 451,
+            "gained": 82,
+            "lost": 17
+          }
+        },
+        "effects": {
+          "shared/both-shared/fit": [
+            16.45833333,
+            12.91666667,
+            20.41666667
+          ],
+          "own/both-own/fit": [
+            16.45833333,
+            12.91666667,
+            20.20833333
+          ],
+          "shared/signed-shared/absolute": [
+            13.54166667,
+            9.375,
+            17.70833333
+          ],
+          "own/switch-own/prior": [
+            0.625,
+            0.0,
+            1.45833333
+          ]
+        }
+      },
+      "A/fixed/early": {
+        "later": 0,
+        "negative": 4,
+        "counts": {
+          "own/fit": {
+            "hits": 474,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 474,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/past": {
+            "hits": 475,
+            "gained": 1,
+            "lost": 0
+          },
+          "own/both": {
+            "hits": 475,
+            "gained": 1,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 474,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/signed": {
+            "hits": 475,
+            "gained": 1,
+            "lost": 0
+          },
+          "own/latest": {
+            "hits": 449,
+            "gained": 5,
+            "lost": 30
+          },
+          "own/row": {
+            "hits": 449,
+            "gained": 5,
+            "lost": 30
+          },
+          "own/prior": {
+            "hits": 474,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/switch": {
+            "hits": 474,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 474,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 474,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 474,
+            "gained": 1,
+            "lost": 1
+          },
+          "shared/both": {
+            "hits": 474,
+            "gained": 1,
+            "lost": 1
+          },
+          "shared/absolute": {
+            "hits": 474,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/signed": {
+            "hits": 474,
+            "gained": 1,
+            "lost": 1
+          }
+        }
+      },
+      "A/fixed/late": {
+        "later": 480,
+        "negative": 476,
+        "counts": {
+          "own/fit": {
+            "hits": 405,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 451,
+            "gained": 54,
+            "lost": 8
+          },
+          "own/past": {
+            "hits": 405,
+            "gained": 6,
+            "lost": 6
+          },
+          "own/both": {
+            "hits": 457,
+            "gained": 52,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 395,
+            "gained": 2,
+            "lost": 12
+          },
+          "own/signed": {
+            "hits": 408,
+            "gained": 66,
+            "lost": 63
+          },
+          "own/latest": {
+            "hits": 431,
+            "gained": 26,
+            "lost": 0
+          },
+          "own/row": {
+            "hits": 480,
+            "gained": 75,
+            "lost": 0
+          },
+          "own/prior": {
+            "hits": 474,
+            "gained": 75,
+            "lost": 6
+          },
+          "own/switch": {
+            "hits": 480,
+            "gained": 75,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 405,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 449,
+            "gained": 51,
+            "lost": 7
+          },
+          "shared/past": {
+            "hits": 405,
+            "gained": 6,
+            "lost": 6
+          },
+          "shared/both": {
+            "hits": 457,
+            "gained": 52,
+            "lost": 0
+          },
+          "shared/absolute": {
+            "hits": 394,
+            "gained": 0,
+            "lost": 11
+          },
+          "shared/signed": {
+            "hits": 418,
+            "gained": 74,
+            "lost": 61
+          }
+        }
+      },
+      "A/clean/jitter": {
+        "later": 259,
+        "negative": 257,
+        "counts": {
+          "own/fit": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/past": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/both": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/signed": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/latest": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/row": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/prior": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/switch": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/both": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/absolute": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/signed": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/jump/jitter": {
+        "later": 259,
+        "negative": 257,
+        "counts": {
+          "own/fit": {
+            "hits": 386,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 433,
+            "gained": 50,
+            "lost": 3
+          },
+          "own/past": {
+            "hits": 432,
+            "gained": 50,
+            "lost": 4
+          },
+          "own/both": {
+            "hits": 465,
+            "gained": 80,
+            "lost": 1
+          },
+          "own/absolute": {
+            "hits": 389,
+            "gained": 12,
+            "lost": 9
+          },
+          "own/signed": {
+            "hits": 453,
+            "gained": 82,
+            "lost": 15
+          },
+          "own/latest": {
+            "hits": 435,
+            "gained": 62,
+            "lost": 13
+          },
+          "own/row": {
+            "hits": 463,
+            "gained": 90,
+            "lost": 13
+          },
+          "own/prior": {
+            "hits": 474,
+            "gained": 92,
+            "lost": 4
+          },
+          "own/switch": {
+            "hits": 477,
+            "gained": 92,
+            "lost": 1
+          },
+          "shared/fit": {
+            "hits": 386,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 420,
+            "gained": 36,
+            "lost": 2
+          },
+          "shared/past": {
+            "hits": 431,
+            "gained": 49,
+            "lost": 4
+          },
+          "shared/both": {
+            "hits": 465,
+            "gained": 81,
+            "lost": 2
+          },
+          "shared/absolute": {
+            "hits": 386,
+            "gained": 9,
+            "lost": 9
+          },
+          "shared/signed": {
+            "hits": 451,
+            "gained": 82,
+            "lost": 17
+          }
+        }
+      },
+      "A/copied/jitter": {
+        "later": 259,
+        "negative": 114,
+        "counts": {
+          "own/fit": {
+            "hits": 380,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 395,
+            "gained": 20,
+            "lost": 5
+          },
+          "own/past": {
+            "hits": 381,
+            "gained": 33,
+            "lost": 32
+          },
+          "own/both": {
+            "hits": 394,
+            "gained": 41,
+            "lost": 27
+          },
+          "own/absolute": {
+            "hits": 387,
+            "gained": 8,
+            "lost": 1
+          },
+          "own/signed": {
+            "hits": 394,
+            "gained": 40,
+            "lost": 26
+          },
+          "own/latest": {
+            "hits": 435,
+            "gained": 68,
+            "lost": 13
+          },
+          "own/row": {
+            "hits": 441,
+            "gained": 74,
+            "lost": 13
+          },
+          "own/prior": {
+            "hits": 432,
+            "gained": 81,
+            "lost": 29
+          },
+          "own/switch": {
+            "hits": 441,
+            "gained": 67,
+            "lost": 6
+          },
+          "shared/fit": {
+            "hits": 380,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 392,
+            "gained": 13,
+            "lost": 1
+          },
+          "shared/past": {
+            "hits": 386,
+            "gained": 33,
+            "lost": 27
+          },
+          "shared/both": {
+            "hits": 397,
+            "gained": 43,
+            "lost": 26
+          },
+          "shared/absolute": {
+            "hits": 385,
+            "gained": 6,
+            "lost": 1
+          },
+          "shared/signed": {
+            "hits": 397,
+            "gained": 41,
+            "lost": 24
+          }
+        }
+      },
+      "A/warp/jitter": {
+        "later": 259,
+        "negative": 257,
+        "counts": {
+          "own/fit": {
+            "hits": 342,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 407,
+            "gained": 70,
+            "lost": 5
+          },
+          "own/past": {
+            "hits": 390,
+            "gained": 57,
+            "lost": 9
+          },
+          "own/both": {
+            "hits": 438,
+            "gained": 100,
+            "lost": 4
+          },
+          "own/absolute": {
+            "hits": 341,
+            "gained": 8,
+            "lost": 9
+          },
+          "own/signed": {
+            "hits": 435,
+            "gained": 109,
+            "lost": 16
+          },
+          "own/latest": {
+            "hits": 392,
+            "gained": 68,
+            "lost": 18
+          },
+          "own/row": {
+            "hits": 442,
+            "gained": 118,
+            "lost": 18
+          },
+          "own/prior": {
+            "hits": 450,
+            "gained": 129,
+            "lost": 21
+          },
+          "own/switch": {
+            "hits": 468,
+            "gained": 129,
+            "lost": 3
+          },
+          "shared/fit": {
+            "hits": 342,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 390,
+            "gained": 49,
+            "lost": 1
+          },
+          "shared/past": {
+            "hits": 392,
+            "gained": 55,
+            "lost": 5
+          },
+          "shared/both": {
+            "hits": 442,
+            "gained": 103,
+            "lost": 3
+          },
+          "shared/absolute": {
+            "hits": 341,
+            "gained": 7,
+            "lost": 8
+          },
+          "shared/signed": {
+            "hits": 437,
+            "gained": 110,
+            "lost": 15
+          }
+        }
+      },
+      "A/both/jitter": {
+        "later": 259,
+        "negative": 114,
+        "counts": {
+          "own/fit": {
+            "hits": 324,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 349,
+            "gained": 25,
+            "lost": 0
+          },
+          "own/past": {
+            "hits": 338,
+            "gained": 51,
+            "lost": 37
+          },
+          "own/both": {
+            "hits": 354,
+            "gained": 68,
+            "lost": 38
+          },
+          "own/absolute": {
+            "hits": 323,
+            "gained": 6,
+            "lost": 7
+          },
+          "own/signed": {
+            "hits": 357,
+            "gained": 67,
+            "lost": 34
+          },
+          "own/latest": {
+            "hits": 392,
+            "gained": 86,
+            "lost": 18
+          },
+          "own/row": {
+            "hits": 401,
+            "gained": 95,
+            "lost": 18
+          },
+          "own/prior": {
+            "hits": 402,
+            "gained": 118,
+            "lost": 40
+          },
+          "own/switch": {
+            "hits": 408,
+            "gained": 94,
+            "lost": 10
+          },
+          "shared/fit": {
+            "hits": 324,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 340,
+            "gained": 16,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 335,
+            "gained": 45,
+            "lost": 34
+          },
+          "shared/both": {
+            "hits": 354,
+            "gained": 64,
+            "lost": 34
+          },
+          "shared/absolute": {
+            "hits": 324,
+            "gained": 4,
+            "lost": 4
+          },
+          "shared/signed": {
+            "hits": 356,
+            "gained": 63,
+            "lost": 31
+          }
+        }
+      },
+      "B/fixed/jitter": {
+        "later": 234,
+        "negative": 234,
+        "counts": {
+          "own/fit": {
+            "hits": 394,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 432,
+            "gained": 40,
+            "lost": 2
+          },
+          "own/past": {
+            "hits": 433,
+            "gained": 46,
+            "lost": 7
+          },
+          "own/both": {
+            "hits": 464,
+            "gained": 73,
+            "lost": 3
+          },
+          "own/absolute": {
+            "hits": 391,
+            "gained": 15,
+            "lost": 18
+          },
+          "own/signed": {
+            "hits": 449,
+            "gained": 64,
+            "lost": 9
+          },
+          "own/latest": {
+            "hits": 435,
+            "gained": 56,
+            "lost": 15
+          },
+          "own/row": {
+            "hits": 447,
+            "gained": 68,
+            "lost": 15
+          },
+          "own/prior": {
+            "hits": 457,
+            "gained": 77,
+            "lost": 14
+          },
+          "own/switch": {
+            "hits": 466,
+            "gained": 75,
+            "lost": 3
+          },
+          "shared/fit": {
+            "hits": 394,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 424,
+            "gained": 31,
+            "lost": 1
+          },
+          "shared/past": {
+            "hits": 436,
+            "gained": 45,
+            "lost": 3
+          },
+          "shared/both": {
+            "hits": 466,
+            "gained": 73,
+            "lost": 1
+          },
+          "shared/absolute": {
+            "hits": 393,
+            "gained": 13,
+            "lost": 14
+          },
+          "shared/signed": {
+            "hits": 454,
+            "gained": 66,
+            "lost": 6
+          }
+        },
+        "effects": {
+          "shared/both-shared/fit": [
+            15.0,
+            11.875,
+            18.75
+          ],
+          "own/both-own/fit": [
+            14.58333333,
+            11.45833333,
+            18.125
+          ],
+          "shared/signed-shared/absolute": [
+            12.70833333,
+            9.375,
+            16.25
+          ],
+          "own/switch-own/prior": [
+            1.875,
+            0.83333333,
+            3.125
+          ]
+        }
+      },
+      "B/fixed/early": {
+        "later": 0,
+        "negative": 4,
+        "counts": {
+          "own/fit": {
+            "hits": 457,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 457,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/past": {
+            "hits": 455,
+            "gained": 0,
+            "lost": 2
+          },
+          "own/both": {
+            "hits": 455,
+            "gained": 0,
+            "lost": 2
+          },
+          "own/absolute": {
+            "hits": 457,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/signed": {
+            "hits": 455,
+            "gained": 0,
+            "lost": 2
+          },
+          "own/latest": {
+            "hits": 423,
+            "gained": 3,
+            "lost": 37
+          },
+          "own/row": {
+            "hits": 423,
+            "gained": 3,
+            "lost": 37
+          },
+          "own/prior": {
+            "hits": 457,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/switch": {
+            "hits": 457,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 457,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 457,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 1
+          },
+          "shared/both": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 1
+          },
+          "shared/absolute": {
+            "hits": 457,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/signed": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 1
+          }
+        }
+      },
+      "B/fixed/late": {
+        "later": 480,
+        "negative": 477,
+        "counts": {
+          "own/fit": {
+            "hits": 414,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 471,
+            "gained": 63,
+            "lost": 6
+          },
+          "own/past": {
+            "hits": 413,
+            "gained": 6,
+            "lost": 7
+          },
+          "own/both": {
+            "hits": 478,
+            "gained": 64,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 395,
+            "gained": 3,
+            "lost": 22
+          },
+          "own/signed": {
+            "hits": 449,
+            "gained": 61,
+            "lost": 26
+          },
+          "own/latest": {
+            "hits": 451,
+            "gained": 41,
+            "lost": 4
+          },
+          "own/row": {
+            "hits": 480,
+            "gained": 66,
+            "lost": 0
+          },
+          "own/prior": {
+            "hits": 457,
+            "gained": 66,
+            "lost": 23
+          },
+          "own/switch": {
+            "hits": 480,
+            "gained": 66,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 414,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 473,
+            "gained": 64,
+            "lost": 5
+          },
+          "shared/past": {
+            "hits": 413,
+            "gained": 6,
+            "lost": 7
+          },
+          "shared/both": {
+            "hits": 478,
+            "gained": 64,
+            "lost": 0
+          },
+          "shared/absolute": {
+            "hits": 392,
+            "gained": 0,
+            "lost": 22
+          },
+          "shared/signed": {
+            "hits": 462,
+            "gained": 66,
+            "lost": 18
+          }
+        }
+      },
+      "B/clean/jitter": {
+        "later": 234,
+        "negative": 234,
+        "counts": {
+          "own/fit": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/past": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/both": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/signed": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/latest": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/row": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/prior": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/switch": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/both": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/absolute": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/signed": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/jump/jitter": {
+        "later": 234,
+        "negative": 234,
+        "counts": {
+          "own/fit": {
+            "hits": 394,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 432,
+            "gained": 40,
+            "lost": 2
+          },
+          "own/past": {
+            "hits": 433,
+            "gained": 46,
+            "lost": 7
+          },
+          "own/both": {
+            "hits": 464,
+            "gained": 73,
+            "lost": 3
+          },
+          "own/absolute": {
+            "hits": 391,
+            "gained": 15,
+            "lost": 18
+          },
+          "own/signed": {
+            "hits": 449,
+            "gained": 64,
+            "lost": 9
+          },
+          "own/latest": {
+            "hits": 435,
+            "gained": 56,
+            "lost": 15
+          },
+          "own/row": {
+            "hits": 447,
+            "gained": 68,
+            "lost": 15
+          },
+          "own/prior": {
+            "hits": 457,
+            "gained": 77,
+            "lost": 14
+          },
+          "own/switch": {
+            "hits": 466,
+            "gained": 75,
+            "lost": 3
+          },
+          "shared/fit": {
+            "hits": 394,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 424,
+            "gained": 31,
+            "lost": 1
+          },
+          "shared/past": {
+            "hits": 436,
+            "gained": 45,
+            "lost": 3
+          },
+          "shared/both": {
+            "hits": 466,
+            "gained": 73,
+            "lost": 1
+          },
+          "shared/absolute": {
+            "hits": 393,
+            "gained": 13,
+            "lost": 14
+          },
+          "shared/signed": {
+            "hits": 454,
+            "gained": 66,
+            "lost": 6
+          }
+        }
+      },
+      "B/copied/jitter": {
+        "later": 234,
+        "negative": 94,
+        "counts": {
+          "own/fit": {
+            "hits": 373,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 388,
+            "gained": 17,
+            "lost": 2
+          },
+          "own/past": {
+            "hits": 381,
+            "gained": 41,
+            "lost": 33
+          },
+          "own/both": {
+            "hits": 391,
+            "gained": 50,
+            "lost": 32
+          },
+          "own/absolute": {
+            "hits": 377,
+            "gained": 6,
+            "lost": 2
+          },
+          "own/signed": {
+            "hits": 393,
+            "gained": 50,
+            "lost": 30
+          },
+          "own/latest": {
+            "hits": 435,
+            "gained": 76,
+            "lost": 14
+          },
+          "own/row": {
+            "hits": 438,
+            "gained": 79,
+            "lost": 14
+          },
+          "own/prior": {
+            "hits": 430,
+            "gained": 86,
+            "lost": 29
+          },
+          "own/switch": {
+            "hits": 443,
+            "gained": 76,
+            "lost": 6
+          },
+          "shared/fit": {
+            "hits": 373,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 384,
+            "gained": 11,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 379,
+            "gained": 37,
+            "lost": 31
+          },
+          "shared/both": {
+            "hits": 388,
+            "gained": 46,
+            "lost": 31
+          },
+          "shared/absolute": {
+            "hits": 377,
+            "gained": 5,
+            "lost": 1
+          },
+          "shared/signed": {
+            "hits": 388,
+            "gained": 45,
+            "lost": 30
+          }
+        }
+      },
+      "B/warp/jitter": {
+        "later": 234,
+        "negative": 234,
+        "counts": {
+          "own/fit": {
+            "hits": 366,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 410,
+            "gained": 56,
+            "lost": 12
+          },
+          "own/past": {
+            "hits": 399,
+            "gained": 41,
+            "lost": 8
+          },
+          "own/both": {
+            "hits": 446,
+            "gained": 85,
+            "lost": 5
+          },
+          "own/absolute": {
+            "hits": 367,
+            "gained": 7,
+            "lost": 6
+          },
+          "own/signed": {
+            "hits": 423,
+            "gained": 81,
+            "lost": 24
+          },
+          "own/latest": {
+            "hits": 404,
+            "gained": 58,
+            "lost": 20
+          },
+          "own/row": {
+            "hits": 442,
+            "gained": 96,
+            "lost": 20
+          },
+          "own/prior": {
+            "hits": 448,
+            "gained": 101,
+            "lost": 19
+          },
+          "own/switch": {
+            "hits": 462,
+            "gained": 99,
+            "lost": 3
+          },
+          "shared/fit": {
+            "hits": 366,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 403,
+            "gained": 46,
+            "lost": 9
+          },
+          "shared/past": {
+            "hits": 399,
+            "gained": 41,
+            "lost": 8
+          },
+          "shared/both": {
+            "hits": 451,
+            "gained": 88,
+            "lost": 3
+          },
+          "shared/absolute": {
+            "hits": 369,
+            "gained": 7,
+            "lost": 4
+          },
+          "shared/signed": {
+            "hits": 429,
+            "gained": 85,
+            "lost": 22
+          }
+        }
+      },
+      "B/both/jitter": {
+        "later": 234,
+        "negative": 94,
+        "counts": {
+          "own/fit": {
+            "hits": 352,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 368,
+            "gained": 23,
+            "lost": 7
+          },
+          "own/past": {
+            "hits": 352,
+            "gained": 38,
+            "lost": 38
+          },
+          "own/both": {
+            "hits": 365,
+            "gained": 50,
+            "lost": 37
+          },
+          "own/absolute": {
+            "hits": 352,
+            "gained": 2,
+            "lost": 2
+          },
+          "own/signed": {
+            "hits": 368,
+            "gained": 51,
+            "lost": 35
+          },
+          "own/latest": {
+            "hits": 404,
+            "gained": 74,
+            "lost": 22
+          },
+          "own/row": {
+            "hits": 416,
+            "gained": 86,
+            "lost": 22
+          },
+          "own/prior": {
+            "hits": 395,
+            "gained": 95,
+            "lost": 52
+          },
+          "own/switch": {
+            "hits": 418,
+            "gained": 78,
+            "lost": 12
+          },
+          "shared/fit": {
+            "hits": 352,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 364,
+            "gained": 15,
+            "lost": 3
+          },
+          "shared/past": {
+            "hits": 357,
+            "gained": 41,
+            "lost": 36
+          },
+          "shared/both": {
+            "hits": 374,
+            "gained": 56,
+            "lost": 34
+          },
+          "shared/absolute": {
+            "hits": 351,
+            "gained": 2,
+            "lost": 3
+          },
+          "shared/signed": {
+            "hits": 373,
+            "gained": 57,
+            "lost": 36
+          }
+        }
+      }
+    },
+    "ports": {
+      "A/fixed/jitter": {
+        "later": 237,
+        "negative": 238,
+        "counts": {
+          "own/fit": {
+            "hits": 387,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 422,
+            "gained": 38,
+            "lost": 3
+          },
+          "own/past": {
+            "hits": 431,
+            "gained": 47,
+            "lost": 3
+          },
+          "own/both": {
+            "hits": 458,
+            "gained": 72,
+            "lost": 1
+          },
+          "own/absolute": {
+            "hits": 383,
+            "gained": 5,
+            "lost": 9
+          },
+          "own/signed": {
+            "hits": 445,
+            "gained": 72,
+            "lost": 14
+          },
+          "own/latest": {
+            "hits": 429,
+            "gained": 56,
+            "lost": 14
+          },
+          "own/row": {
+            "hits": 449,
+            "gained": 75,
+            "lost": 13
+          },
+          "own/prior": {
+            "hits": 453,
+            "gained": 80,
+            "lost": 14
+          },
+          "own/switch": {
+            "hits": 467,
+            "gained": 80,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 387,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 415,
+            "gained": 30,
+            "lost": 2
+          },
+          "shared/past": {
+            "hits": 428,
+            "gained": 45,
+            "lost": 4
+          },
+          "shared/both": {
+            "hits": 459,
+            "gained": 74,
+            "lost": 2
+          },
+          "shared/absolute": {
+            "hits": 385,
+            "gained": 4,
+            "lost": 6
+          },
+          "shared/signed": {
+            "hits": 446,
+            "gained": 71,
+            "lost": 12
+          }
+        },
+        "effects": {
+          "shared/both-shared/fit": [
+            15.0,
+            11.45833333,
+            18.75
+          ],
+          "own/both-own/fit": [
+            14.79166667,
+            11.45833333,
+            18.33333333
+          ],
+          "shared/signed-shared/absolute": [
+            12.70833333,
+            9.16666667,
+            16.25
+          ],
+          "own/switch-own/prior": [
+            2.91666667,
+            1.66666667,
+            4.375
+          ]
+        }
+      },
+      "A/fixed/early": {
+        "later": 0,
+        "negative": 2,
+        "counts": {
+          "own/fit": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/past": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/both": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/signed": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/latest": {
+            "hits": 425,
+            "gained": 7,
+            "lost": 35
+          },
+          "own/row": {
+            "hits": 425,
+            "gained": 7,
+            "lost": 35
+          },
+          "own/prior": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/switch": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/both": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/absolute": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/signed": {
+            "hits": 453,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/fixed/late": {
+        "later": 480,
+        "negative": 475,
+        "counts": {
+          "own/fit": {
+            "hits": 415,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 446,
+            "gained": 53,
+            "lost": 22
+          },
+          "own/past": {
+            "hits": 414,
+            "gained": 5,
+            "lost": 6
+          },
+          "own/both": {
+            "hits": 467,
+            "gained": 56,
+            "lost": 4
+          },
+          "own/absolute": {
+            "hits": 408,
+            "gained": 1,
+            "lost": 8
+          },
+          "own/signed": {
+            "hits": 429,
+            "gained": 61,
+            "lost": 47
+          },
+          "own/latest": {
+            "hits": 448,
+            "gained": 36,
+            "lost": 3
+          },
+          "own/row": {
+            "hits": 479,
+            "gained": 65,
+            "lost": 1
+          },
+          "own/prior": {
+            "hits": 453,
+            "gained": 65,
+            "lost": 27
+          },
+          "own/switch": {
+            "hits": 479,
+            "gained": 65,
+            "lost": 1
+          },
+          "shared/fit": {
+            "hits": 415,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 448,
+            "gained": 53,
+            "lost": 20
+          },
+          "shared/past": {
+            "hits": 414,
+            "gained": 5,
+            "lost": 6
+          },
+          "shared/both": {
+            "hits": 466,
+            "gained": 55,
+            "lost": 4
+          },
+          "shared/absolute": {
+            "hits": 407,
+            "gained": 0,
+            "lost": 8
+          },
+          "shared/signed": {
+            "hits": 441,
+            "gained": 65,
+            "lost": 39
+          }
+        }
+      },
+      "A/clean/jitter": {
+        "later": 237,
+        "negative": 238,
+        "counts": {
+          "own/fit": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/past": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/both": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/signed": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/latest": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/row": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/prior": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/switch": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/both": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/absolute": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/signed": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "A/jump/jitter": {
+        "later": 237,
+        "negative": 238,
+        "counts": {
+          "own/fit": {
+            "hits": 387,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 422,
+            "gained": 38,
+            "lost": 3
+          },
+          "own/past": {
+            "hits": 431,
+            "gained": 47,
+            "lost": 3
+          },
+          "own/both": {
+            "hits": 458,
+            "gained": 72,
+            "lost": 1
+          },
+          "own/absolute": {
+            "hits": 383,
+            "gained": 5,
+            "lost": 9
+          },
+          "own/signed": {
+            "hits": 445,
+            "gained": 72,
+            "lost": 14
+          },
+          "own/latest": {
+            "hits": 429,
+            "gained": 56,
+            "lost": 14
+          },
+          "own/row": {
+            "hits": 449,
+            "gained": 75,
+            "lost": 13
+          },
+          "own/prior": {
+            "hits": 453,
+            "gained": 80,
+            "lost": 14
+          },
+          "own/switch": {
+            "hits": 467,
+            "gained": 80,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 387,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 415,
+            "gained": 30,
+            "lost": 2
+          },
+          "shared/past": {
+            "hits": 428,
+            "gained": 45,
+            "lost": 4
+          },
+          "shared/both": {
+            "hits": 459,
+            "gained": 74,
+            "lost": 2
+          },
+          "shared/absolute": {
+            "hits": 385,
+            "gained": 4,
+            "lost": 6
+          },
+          "shared/signed": {
+            "hits": 446,
+            "gained": 71,
+            "lost": 12
+          }
+        }
+      },
+      "A/copied/jitter": {
+        "later": 237,
+        "negative": 96,
+        "counts": {
+          "own/fit": {
+            "hits": 378,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 395,
+            "gained": 22,
+            "lost": 5
+          },
+          "own/past": {
+            "hits": 380,
+            "gained": 37,
+            "lost": 35
+          },
+          "own/both": {
+            "hits": 391,
+            "gained": 49,
+            "lost": 36
+          },
+          "own/absolute": {
+            "hits": 376,
+            "gained": 1,
+            "lost": 3
+          },
+          "own/signed": {
+            "hits": 392,
+            "gained": 50,
+            "lost": 36
+          },
+          "own/latest": {
+            "hits": 429,
+            "gained": 66,
+            "lost": 15
+          },
+          "own/row": {
+            "hits": 435,
+            "gained": 71,
+            "lost": 14
+          },
+          "own/prior": {
+            "hits": 406,
+            "gained": 77,
+            "lost": 49
+          },
+          "own/switch": {
+            "hits": 439,
+            "gained": 65,
+            "lost": 4
+          },
+          "shared/fit": {
+            "hits": 378,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 392,
+            "gained": 15,
+            "lost": 1
+          },
+          "shared/past": {
+            "hits": 380,
+            "gained": 35,
+            "lost": 33
+          },
+          "shared/both": {
+            "hits": 394,
+            "gained": 48,
+            "lost": 32
+          },
+          "shared/absolute": {
+            "hits": 377,
+            "gained": 1,
+            "lost": 2
+          },
+          "shared/signed": {
+            "hits": 393,
+            "gained": 49,
+            "lost": 34
+          }
+        }
+      },
+      "A/warp/jitter": {
+        "later": 237,
+        "negative": 238,
+        "counts": {
+          "own/fit": {
+            "hits": 359,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 389,
+            "gained": 45,
+            "lost": 15
+          },
+          "own/past": {
+            "hits": 399,
+            "gained": 52,
+            "lost": 12
+          },
+          "own/both": {
+            "hits": 428,
+            "gained": 82,
+            "lost": 13
+          },
+          "own/absolute": {
+            "hits": 363,
+            "gained": 7,
+            "lost": 3
+          },
+          "own/signed": {
+            "hits": 416,
+            "gained": 87,
+            "lost": 30
+          },
+          "own/latest": {
+            "hits": 391,
+            "gained": 58,
+            "lost": 26
+          },
+          "own/row": {
+            "hits": 428,
+            "gained": 93,
+            "lost": 24
+          },
+          "own/prior": {
+            "hits": 427,
+            "gained": 101,
+            "lost": 33
+          },
+          "own/switch": {
+            "hits": 448,
+            "gained": 98,
+            "lost": 9
+          },
+          "shared/fit": {
+            "hits": 359,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 379,
+            "gained": 31,
+            "lost": 11
+          },
+          "shared/past": {
+            "hits": 397,
+            "gained": 50,
+            "lost": 12
+          },
+          "shared/both": {
+            "hits": 430,
+            "gained": 80,
+            "lost": 9
+          },
+          "shared/absolute": {
+            "hits": 363,
+            "gained": 6,
+            "lost": 2
+          },
+          "shared/signed": {
+            "hits": 418,
+            "gained": 85,
+            "lost": 26
+          }
+        }
+      },
+      "A/both/jitter": {
+        "later": 237,
+        "negative": 96,
+        "counts": {
+          "own/fit": {
+            "hits": 342,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 358,
+            "gained": 21,
+            "lost": 5
+          },
+          "own/past": {
+            "hits": 350,
+            "gained": 42,
+            "lost": 34
+          },
+          "own/both": {
+            "hits": 362,
+            "gained": 57,
+            "lost": 37
+          },
+          "own/absolute": {
+            "hits": 345,
+            "gained": 3,
+            "lost": 0
+          },
+          "own/signed": {
+            "hits": 368,
+            "gained": 60,
+            "lost": 34
+          },
+          "own/latest": {
+            "hits": 391,
+            "gained": 76,
+            "lost": 27
+          },
+          "own/row": {
+            "hits": 396,
+            "gained": 80,
+            "lost": 26
+          },
+          "own/prior": {
+            "hits": 374,
+            "gained": 95,
+            "lost": 63
+          },
+          "own/switch": {
+            "hits": 403,
+            "gained": 75,
+            "lost": 14
+          },
+          "shared/fit": {
+            "hits": 342,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 354,
+            "gained": 15,
+            "lost": 3
+          },
+          "shared/past": {
+            "hits": 351,
+            "gained": 40,
+            "lost": 31
+          },
+          "shared/both": {
+            "hits": 368,
+            "gained": 57,
+            "lost": 31
+          },
+          "shared/absolute": {
+            "hits": 345,
+            "gained": 3,
+            "lost": 0
+          },
+          "shared/signed": {
+            "hits": 368,
+            "gained": 58,
+            "lost": 32
+          }
+        }
+      },
+      "B/fixed/jitter": {
+        "later": 237,
+        "negative": 236,
+        "counts": {
+          "own/fit": {
+            "hits": 381,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 418,
+            "gained": 42,
+            "lost": 5
+          },
+          "own/past": {
+            "hits": 421,
+            "gained": 48,
+            "lost": 8
+          },
+          "own/both": {
+            "hits": 456,
+            "gained": 82,
+            "lost": 7
+          },
+          "own/absolute": {
+            "hits": 366,
+            "gained": 7,
+            "lost": 22
+          },
+          "own/signed": {
+            "hits": 442,
+            "gained": 76,
+            "lost": 15
+          },
+          "own/latest": {
+            "hits": 439,
+            "gained": 65,
+            "lost": 7
+          },
+          "own/row": {
+            "hits": 461,
+            "gained": 87,
+            "lost": 7
+          },
+          "own/prior": {
+            "hits": 456,
+            "gained": 92,
+            "lost": 17
+          },
+          "own/switch": {
+            "hits": 470,
+            "gained": 91,
+            "lost": 2
+          },
+          "shared/fit": {
+            "hits": 381,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 412,
+            "gained": 34,
+            "lost": 3
+          },
+          "shared/past": {
+            "hits": 422,
+            "gained": 47,
+            "lost": 6
+          },
+          "shared/both": {
+            "hits": 458,
+            "gained": 83,
+            "lost": 6
+          },
+          "shared/absolute": {
+            "hits": 370,
+            "gained": 6,
+            "lost": 17
+          },
+          "shared/signed": {
+            "hits": 442,
+            "gained": 76,
+            "lost": 15
+          }
+        },
+        "effects": {
+          "shared/both-shared/fit": [
+            16.04166667,
+            12.70833333,
+            19.58333333
+          ],
+          "own/both-own/fit": [
+            15.625,
+            12.29166667,
+            19.16666667
+          ],
+          "shared/signed-shared/absolute": [
+            15.0,
+            11.25,
+            19.16666667
+          ],
+          "own/switch-own/prior": [
+            2.91666667,
+            1.45833333,
+            4.375
+          ]
+        }
+      },
+      "B/fixed/early": {
+        "later": 0,
+        "negative": 5,
+        "counts": {
+          "own/fit": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/past": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/both": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/signed": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/latest": {
+            "hits": 438,
+            "gained": 5,
+            "lost": 23
+          },
+          "own/row": {
+            "hits": 438,
+            "gained": 5,
+            "lost": 23
+          },
+          "own/prior": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/switch": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/both": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/absolute": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/signed": {
+            "hits": 456,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/fixed/late": {
+        "later": 480,
+        "negative": 478,
+        "counts": {
+          "own/fit": {
+            "hits": 403,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 447,
+            "gained": 60,
+            "lost": 16
+          },
+          "own/past": {
+            "hits": 400,
+            "gained": 5,
+            "lost": 8
+          },
+          "own/both": {
+            "hits": 468,
+            "gained": 65,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 391,
+            "gained": 8,
+            "lost": 20
+          },
+          "own/signed": {
+            "hits": 418,
+            "gained": 66,
+            "lost": 51
+          },
+          "own/latest": {
+            "hits": 439,
+            "gained": 37,
+            "lost": 1
+          },
+          "own/row": {
+            "hits": 479,
+            "gained": 76,
+            "lost": 0
+          },
+          "own/prior": {
+            "hits": 456,
+            "gained": 77,
+            "lost": 24
+          },
+          "own/switch": {
+            "hits": 479,
+            "gained": 76,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 403,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 448,
+            "gained": 60,
+            "lost": 15
+          },
+          "shared/past": {
+            "hits": 400,
+            "gained": 5,
+            "lost": 8
+          },
+          "shared/both": {
+            "hits": 467,
+            "gained": 64,
+            "lost": 0
+          },
+          "shared/absolute": {
+            "hits": 381,
+            "gained": 2,
+            "lost": 24
+          },
+          "shared/signed": {
+            "hits": 434,
+            "gained": 72,
+            "lost": 41
+          }
+        }
+      },
+      "B/clean/jitter": {
+        "later": 237,
+        "negative": 236,
+        "counts": {
+          "own/fit": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/past": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/both": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/absolute": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/signed": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/latest": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/row": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/prior": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/switch": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/fit": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/both": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/absolute": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/signed": {
+            "hits": 480,
+            "gained": 0,
+            "lost": 0
+          }
+        }
+      },
+      "B/jump/jitter": {
+        "later": 237,
+        "negative": 236,
+        "counts": {
+          "own/fit": {
+            "hits": 381,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 418,
+            "gained": 42,
+            "lost": 5
+          },
+          "own/past": {
+            "hits": 421,
+            "gained": 48,
+            "lost": 8
+          },
+          "own/both": {
+            "hits": 456,
+            "gained": 82,
+            "lost": 7
+          },
+          "own/absolute": {
+            "hits": 366,
+            "gained": 7,
+            "lost": 22
+          },
+          "own/signed": {
+            "hits": 442,
+            "gained": 76,
+            "lost": 15
+          },
+          "own/latest": {
+            "hits": 439,
+            "gained": 65,
+            "lost": 7
+          },
+          "own/row": {
+            "hits": 461,
+            "gained": 87,
+            "lost": 7
+          },
+          "own/prior": {
+            "hits": 456,
+            "gained": 92,
+            "lost": 17
+          },
+          "own/switch": {
+            "hits": 470,
+            "gained": 91,
+            "lost": 2
+          },
+          "shared/fit": {
+            "hits": 381,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 412,
+            "gained": 34,
+            "lost": 3
+          },
+          "shared/past": {
+            "hits": 422,
+            "gained": 47,
+            "lost": 6
+          },
+          "shared/both": {
+            "hits": 458,
+            "gained": 83,
+            "lost": 6
+          },
+          "shared/absolute": {
+            "hits": 370,
+            "gained": 6,
+            "lost": 17
+          },
+          "shared/signed": {
+            "hits": 442,
+            "gained": 76,
+            "lost": 15
+          }
+        }
+      },
+      "B/copied/jitter": {
+        "later": 237,
+        "negative": 103,
+        "counts": {
+          "own/fit": {
+            "hits": 366,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 385,
+            "gained": 21,
+            "lost": 2
+          },
+          "own/past": {
+            "hits": 385,
+            "gained": 39,
+            "lost": 20
+          },
+          "own/both": {
+            "hits": 399,
+            "gained": 53,
+            "lost": 20
+          },
+          "own/absolute": {
+            "hits": 362,
+            "gained": 1,
+            "lost": 5
+          },
+          "own/signed": {
+            "hits": 397,
+            "gained": 53,
+            "lost": 22
+          },
+          "own/latest": {
+            "hits": 439,
+            "gained": 80,
+            "lost": 7
+          },
+          "own/row": {
+            "hits": 448,
+            "gained": 89,
+            "lost": 7
+          },
+          "own/prior": {
+            "hits": 406,
+            "gained": 85,
+            "lost": 45
+          },
+          "own/switch": {
+            "hits": 438,
+            "gained": 83,
+            "lost": 11
+          },
+          "shared/fit": {
+            "hits": 366,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 383,
+            "gained": 17,
+            "lost": 0
+          },
+          "shared/past": {
+            "hits": 386,
+            "gained": 40,
+            "lost": 20
+          },
+          "shared/both": {
+            "hits": 404,
+            "gained": 58,
+            "lost": 20
+          },
+          "shared/absolute": {
+            "hits": 364,
+            "gained": 1,
+            "lost": 3
+          },
+          "shared/signed": {
+            "hits": 405,
+            "gained": 57,
+            "lost": 18
+          }
+        }
+      },
+      "B/warp/jitter": {
+        "later": 237,
+        "negative": 236,
+        "counts": {
+          "own/fit": {
+            "hits": 358,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 390,
+            "gained": 41,
+            "lost": 9
+          },
+          "own/past": {
+            "hits": 402,
+            "gained": 52,
+            "lost": 8
+          },
+          "own/both": {
+            "hits": 434,
+            "gained": 83,
+            "lost": 7
+          },
+          "own/absolute": {
+            "hits": 351,
+            "gained": 7,
+            "lost": 14
+          },
+          "own/signed": {
+            "hits": 414,
+            "gained": 87,
+            "lost": 31
+          },
+          "own/latest": {
+            "hits": 406,
+            "gained": 65,
+            "lost": 17
+          },
+          "own/row": {
+            "hits": 436,
+            "gained": 98,
+            "lost": 20
+          },
+          "own/prior": {
+            "hits": 433,
+            "gained": 105,
+            "lost": 30
+          },
+          "own/switch": {
+            "hits": 449,
+            "gained": 101,
+            "lost": 10
+          },
+          "shared/fit": {
+            "hits": 358,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 383,
+            "gained": 32,
+            "lost": 7
+          },
+          "shared/past": {
+            "hits": 404,
+            "gained": 52,
+            "lost": 6
+          },
+          "shared/both": {
+            "hits": 438,
+            "gained": 86,
+            "lost": 6
+          },
+          "shared/absolute": {
+            "hits": 354,
+            "gained": 6,
+            "lost": 10
+          },
+          "shared/signed": {
+            "hits": 420,
+            "gained": 87,
+            "lost": 25
+          }
+        }
+      },
+      "B/both/jitter": {
+        "later": 237,
+        "negative": 102,
+        "counts": {
+          "own/fit": {
+            "hits": 338,
+            "gained": 0,
+            "lost": 0
+          },
+          "own/horizon": {
+            "hits": 346,
+            "gained": 15,
+            "lost": 7
+          },
+          "own/past": {
+            "hits": 344,
+            "gained": 33,
+            "lost": 27
+          },
+          "own/both": {
+            "hits": 347,
+            "gained": 39,
+            "lost": 30
+          },
+          "own/absolute": {
+            "hits": 333,
+            "gained": 1,
+            "lost": 6
+          },
+          "own/signed": {
+            "hits": 352,
+            "gained": 44,
+            "lost": 30
+          },
+          "own/latest": {
+            "hits": 406,
+            "gained": 86,
+            "lost": 18
+          },
+          "own/row": {
+            "hits": 417,
+            "gained": 97,
+            "lost": 18
+          },
+          "own/prior": {
+            "hits": 375,
+            "gained": 106,
+            "lost": 69
+          },
+          "own/switch": {
+            "hits": 406,
+            "gained": 88,
+            "lost": 20
+          },
+          "shared/fit": {
+            "hits": 338,
+            "gained": 0,
+            "lost": 0
+          },
+          "shared/horizon": {
+            "hits": 343,
+            "gained": 10,
+            "lost": 5
+          },
+          "shared/past": {
+            "hits": 347,
+            "gained": 31,
+            "lost": 22
+          },
+          "shared/both": {
+            "hits": 354,
+            "gained": 42,
+            "lost": 26
+          },
+          "shared/absolute": {
+            "hits": 334,
+            "gained": 1,
+            "lost": 5
+          },
+          "shared/signed": {
+            "hits": 361,
+            "gained": 47,
+            "lost": 24
+          }
+        }
+      }
+    }
+  }
+}

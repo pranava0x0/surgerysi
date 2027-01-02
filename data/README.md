@@ -34,7 +34,7 @@ The E-ledger uses its documented source fields; the export script accepts both s
 | `funding.csv` | Agent-defined funding-event identifier | Round, grant, commitment ceiling, acquisition and valuation must remain separate. Do not sum unlike categories or currencies. |
 | `ecosystem_edges.csv` | Agent-defined edge identifier | Relationship type, evidence and date distinguish announced, completed and uncertain relationships. |
 | `people.csv` | `person_id` | Publicly credited professional roles at source date; no private contact information. |
-| `dataset_relations.csv` | `relation_id` | Full27-pair published CAMMA split matrix plus selected derivative/component relations; not all surgical datasets. |
+| `dataset_relations.csv` | `relation_id` | Full 27-pair published CAMMA split matrix plus selected derivative/component relations; not all surgical datasets. |
 
 `source_ids` fields use semicolon-delimited identifiers. A linked source supports only the row's qualified statement, not every possible use of that organization or technology. `training_data_reference` may point to D identifiers; several models share a corpus and several corpora overlap.
 
@@ -55,7 +55,7 @@ Counts in the integrity audit are counts of records, not distinct studies, indep
 
 The annotation table is a focused metadata extraction, not a complete PROBAST+AI score. None of these tables authorizes data access or establishes patient-level independence from absence of a reported overlap.
 
-`research_registries.csv` records three non-device research plans with indexed update dates, status and actual-versus-estimated enrollment. Direct registry reading failed; no current status beyond that dated scope is asserted. A withdrawn zero-enrollment plan is not a negative model-performance trial.
+`research_registries.csv` records four non-device research plans with indexed update dates, status and actual-versus-estimated enrollment. Direct registry reading failed; no current status beyond that dated scope is asserted. A withdrawn zero-enrollment plan is not a negative model-performance trial.
 
 ## Phase C extensions
 
@@ -63,3 +63,13 @@ The annotation table is a focused metadata extraction, not a complete PROBAST+AI
 - [Registry scan](registry_scan.csv) uses registry_id as key. query denotes broad search matches, follow_up denotes additional targeted records. Results is the registry posting flag, independent of publication. Enrollment type is essential. Individual URLs and the API vintage accompany each row. The selected research registry table also includes Japan.
 - [Simulation scorecards](simulation_runs.csv) use one row per reported operation attempt, excluding missing runs and the separate peg task. Minutes and scores are developer reports. No grades were independently reconstructed.
 - F026–F032 reference the same program as F019. Start dates belong in notes where announcement dates are unknown. A program ceiling cannot be added to its component awards. Their discrepancy is open.
+
+## Independent evaluation & guide tables
+
+- `cardiac_eval.csv`, `cardiac_shift.csv`: aggregate cardiac bypass risk-model evaluations and monthly update replay scores.
+- `gyn_eval.csv`, `gyn_refresh.csv`: aggregate hysterectomy phase-prediction evaluations and refresh checks.
+- `language_eval.csv`, `choice_audit.csv`: multiple-choice surgical QA model scores and answer-letter distribution audit.
+- `vision_eval.csv`, `vision_check.csv`, `vision_format.csv`: synthetic motion-frame vision model evaluations and format checks.
+- `robot_eval.csv`, `peg_audit.csv`: tabletop peg-transfer failure prediction scores and failure-split audit.
+- `split_tradeoff.csv`: CholecT50 fold-purge training-size vs. overlap tradeoff counts.
+- `guide_deals.csv`: additional financing/alliance entries rendered in the interactive field guide charts.

@@ -1,0 +1,2819 @@
+{
+  "plan_sha256": "2fe9066a2a67a43b0b5bfd9fb0d568caa3577cca085d87552f0c0f73d5da121c",
+  "model_sha256": "80b22e8afbd77f90e6da0348e464d29fc575a1fe7bcd23cc12e4bc52327be0af",
+  "n": 96,
+  "results": {
+    "ring": {
+      "table": {
+        "A/stable/4": {
+          "right": 272,
+          "wrong": 0,
+          "unresolved": 208,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          }
+        },
+        "A/stable/5": {
+          "right": 271,
+          "wrong": 0,
+          "unresolved": 209,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          }
+        },
+        "A/strip/4": {
+          "right": 58,
+          "wrong": 0,
+          "unresolved": 422,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 473
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 469
+          }
+        },
+        "A/strip/5": {
+          "right": 271,
+          "wrong": 0,
+          "unresolved": 209,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 473
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 422,
+            "false": 0,
+            "hits": 470
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 469
+          }
+        },
+        "A/trigger/4": {
+          "right": 58,
+          "wrong": 0,
+          "unresolved": 422,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 202,
+            "false": 278,
+            "hits": 452
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          }
+        },
+        "A/trigger/5": {
+          "right": 271,
+          "wrong": 9,
+          "unresolved": 200,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 202,
+            "false": 278,
+            "hits": 452
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          }
+        },
+        "A/shared/4": {
+          "right": 58,
+          "wrong": 0,
+          "unresolved": 422,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          }
+        },
+        "A/shared/5": {
+          "right": 271,
+          "wrong": 9,
+          "unresolved": 200,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 422,
+            "false": 0,
+            "hits": 470
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          }
+        },
+        "A/beacon/4": {
+          "right": 58,
+          "wrong": 0,
+          "unresolved": 422,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          }
+        },
+        "A/beacon/5": {
+          "right": 57,
+          "wrong": 224,
+          "unresolved": 199,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 323,
+            "exact": 157,
+            "false": 323,
+            "hits": 457
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 475
+          }
+        },
+        "A/all/4": {
+          "right": 58,
+          "wrong": 216,
+          "unresolved": 206,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 323,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 232,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          }
+        },
+        "A/all/5": {
+          "right": 57,
+          "wrong": 215,
+          "unresolved": 208,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 323,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 232,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          }
+        },
+        "A/offgrid/4": {
+          "right": 58,
+          "wrong": 0,
+          "unresolved": 422,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 458
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 470
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 458
+          },
+          "agree": {
+            "accepted": 82,
+            "errors": 16,
+            "exact": 99,
+            "false": 0,
+            "hits": 458
+          }
+        },
+        "A/offgrid/5": {
+          "right": 57,
+          "wrong": 15,
+          "unresolved": 408,
+          "clean": 475,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 458
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 470
+          },
+          "beacon": {
+            "accepted": 125,
+            "errors": 36,
+            "exact": 99,
+            "false": 0,
+            "hits": 460
+          },
+          "agree": {
+            "accepted": 83,
+            "errors": 17,
+            "exact": 99,
+            "false": 0,
+            "hits": 458
+          }
+        },
+        "A/warp/4": {
+          "right": 272,
+          "wrong": 0,
+          "unresolved": 208,
+          "clean": 464,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 464
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 464
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 464
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 464
+          }
+        },
+        "A/warp/5": {
+          "right": 271,
+          "wrong": 0,
+          "unresolved": 209,
+          "clean": 464,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 464
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 464
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 464
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 464
+          }
+        },
+        "A/warped_step/4": {
+          "right": 58,
+          "wrong": 0,
+          "unresolved": 422,
+          "clean": 464,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 423
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 450
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 423
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 443
+          }
+        },
+        "A/warped_step/5": {
+          "right": 271,
+          "wrong": 0,
+          "unresolved": 209,
+          "clean": 464,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 423
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 450
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 422,
+            "false": 0,
+            "hits": 455
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 443
+          }
+        },
+        "A/clear/4": {
+          "right": 58,
+          "wrong": 0,
+          "unresolved": 422,
+          "clean": 480,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 480
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 480
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 480
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 480
+          }
+        },
+        "A/clear/5": {
+          "right": 271,
+          "wrong": 0,
+          "unresolved": 209,
+          "clean": 480,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 480
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 480
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 422,
+            "false": 0,
+            "hits": 480
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 480
+          }
+        },
+        "B/stable/4": {
+          "right": 272,
+          "wrong": 0,
+          "unresolved": 208,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          }
+        },
+        "B/stable/5": {
+          "right": 274,
+          "wrong": 0,
+          "unresolved": 206,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          }
+        },
+        "B/strip/4": {
+          "right": 57,
+          "wrong": 0,
+          "unresolved": 423,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 458
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 458
+          }
+        },
+        "B/strip/5": {
+          "right": 274,
+          "wrong": 0,
+          "unresolved": 206,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 458
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 422,
+            "false": 0,
+            "hits": 462
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 458
+          }
+        },
+        "B/trigger/4": {
+          "right": 57,
+          "wrong": 0,
+          "unresolved": 423,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 202,
+            "false": 278,
+            "hits": 447
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          }
+        },
+        "B/trigger/5": {
+          "right": 274,
+          "wrong": 9,
+          "unresolved": 197,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 202,
+            "false": 278,
+            "hits": 447
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          }
+        },
+        "B/shared/4": {
+          "right": 57,
+          "wrong": 0,
+          "unresolved": 423,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          }
+        },
+        "B/shared/5": {
+          "right": 274,
+          "wrong": 7,
+          "unresolved": 199,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 422,
+            "false": 0,
+            "hits": 462
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          }
+        },
+        "B/beacon/4": {
+          "right": 57,
+          "wrong": 0,
+          "unresolved": 423,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          }
+        },
+        "B/beacon/5": {
+          "right": 58,
+          "wrong": 223,
+          "unresolved": 199,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 323,
+            "exact": 157,
+            "false": 323,
+            "hits": 447
+          },
+          "agree": {
+            "accepted": 66,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 463
+          }
+        },
+        "B/all/4": {
+          "right": 57,
+          "wrong": 214,
+          "unresolved": 209,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 323,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 232,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          }
+        },
+        "B/all/5": {
+          "right": 58,
+          "wrong": 215,
+          "unresolved": 207,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 323,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 232,
+            "exact": 99,
+            "false": 0,
+            "hits": 447
+          }
+        },
+        "B/offgrid/4": {
+          "right": 57,
+          "wrong": 0,
+          "unresolved": 423,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 457
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "agree": {
+            "accepted": 91,
+            "errors": 25,
+            "exact": 99,
+            "false": 0,
+            "hits": 454
+          }
+        },
+        "B/offgrid/5": {
+          "right": 58,
+          "wrong": 22,
+          "unresolved": 400,
+          "clean": 463,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 278,
+            "exact": 99,
+            "false": 0,
+            "hits": 457
+          },
+          "beacon": {
+            "accepted": 132,
+            "errors": 43,
+            "exact": 99,
+            "false": 0,
+            "hits": 454
+          },
+          "agree": {
+            "accepted": 90,
+            "errors": 24,
+            "exact": 99,
+            "false": 0,
+            "hits": 454
+          }
+        },
+        "B/warp/4": {
+          "right": 272,
+          "wrong": 0,
+          "unresolved": 208,
+          "clean": 453,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 453
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 453
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 453
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 453
+          }
+        },
+        "B/warp/5": {
+          "right": 274,
+          "wrong": 0,
+          "unresolved": 206,
+          "clean": 453,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 453
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 453
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 453
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 453
+          }
+        },
+        "B/warped_step/4": {
+          "right": 57,
+          "wrong": 0,
+          "unresolved": 423,
+          "clean": 453,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 418
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 446
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 418
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 444
+          }
+        },
+        "B/warped_step/5": {
+          "right": 274,
+          "wrong": 0,
+          "unresolved": 206,
+          "clean": 453,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 418
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 446
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 422,
+            "false": 0,
+            "hits": 451
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 444
+          }
+        },
+        "B/clear/4": {
+          "right": 57,
+          "wrong": 0,
+          "unresolved": 423,
+          "clean": 480,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 480
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 480
+          },
+          "beacon": {
+            "accepted": 89,
+            "errors": 0,
+            "exact": 99,
+            "false": 0,
+            "hits": 480
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 480
+          }
+        },
+        "B/clear/5": {
+          "right": 274,
+          "wrong": 0,
+          "unresolved": 206,
+          "clean": 480,
+          "raw": {
+            "accepted": 480,
+            "errors": 381,
+            "exact": 99,
+            "false": 0,
+            "hits": 480
+          },
+          "trigger": {
+            "accepted": 352,
+            "errors": 0,
+            "exact": 377,
+            "false": 0,
+            "hits": 480
+          },
+          "beacon": {
+            "accepted": 412,
+            "errors": 0,
+            "exact": 422,
+            "false": 0,
+            "hits": 480
+          },
+          "agree": {
+            "accepted": 298,
+            "errors": 0,
+            "exact": 331,
+            "false": 0,
+            "hits": 480
+          }
+        }
+      },
+      "effects": {
+        "A/shared/5/beacon-5/trigger": [
+          3.75,
+          2.08333333,
+          5.625
+        ],
+        "A/trigger/5/beacon-5/trigger": [
+          4.79166667,
+          2.70833333,
+          6.875
+        ],
+        "A/strip/5/beacon-4/beacon": [
+          3.75,
+          2.08333333,
+          5.625
+        ],
+        "A/strip/4/agree-4/beacon": [
+          3.54166667,
+          1.875,
+          5.41666667
+        ],
+        "B/shared/5/beacon-5/trigger": [
+          3.125,
+          1.45833333,
+          5.0
+        ],
+        "B/trigger/5/beacon-5/trigger": [
+          3.33333333,
+          1.66666667,
+          5.41666667
+        ],
+        "B/strip/5/beacon-4/beacon": [
+          3.125,
+          1.45833333,
+          5.0
+        ],
+        "B/strip/4/agree-4/beacon": [
+          2.29166667,
+          1.04166667,
+          3.54166667
+        ]
+      }
+    },
+    "ports": {
+      "table": {
+        "A/stable/4": {
+          "right": 292,
+          "wrong": 0,
+          "unresolved": 188,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          }
+        },
+        "A/stable/5": {
+          "right": 297,
+          "wrong": 0,
+          "unresolved": 183,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          }
+        },
+        "A/strip/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 467
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 465
+          }
+        },
+        "A/strip/5": {
+          "right": 297,
+          "wrong": 0,
+          "unresolved": 183,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 467
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 426,
+            "false": 0,
+            "hits": 467
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 465
+          }
+        },
+        "A/trigger/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 188,
+            "false": 292,
+            "hits": 448
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          }
+        },
+        "A/trigger/5": {
+          "right": 297,
+          "wrong": 9,
+          "unresolved": 174,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 188,
+            "false": 292,
+            "hits": 448
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          }
+        },
+        "A/shared/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          }
+        },
+        "A/shared/5": {
+          "right": 297,
+          "wrong": 12,
+          "unresolved": 171,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 426,
+            "false": 0,
+            "hits": 467
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          }
+        },
+        "A/beacon/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          }
+        },
+        "A/beacon/5": {
+          "right": 68,
+          "wrong": 233,
+          "unresolved": 179,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 329,
+            "exact": 151,
+            "false": 329,
+            "hits": 457
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 470
+          }
+        },
+        "A/all/4": {
+          "right": 67,
+          "wrong": 227,
+          "unresolved": 186,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 329,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 250,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          }
+        },
+        "A/all/5": {
+          "right": 68,
+          "wrong": 225,
+          "unresolved": 187,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 329,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 250,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          }
+        },
+        "A/offgrid/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 462
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 460
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 462
+          },
+          "agree": {
+            "accepted": 108,
+            "errors": 34,
+            "exact": 97,
+            "false": 0,
+            "hits": 464
+          }
+        },
+        "A/offgrid/5": {
+          "right": 68,
+          "wrong": 28,
+          "unresolved": 384,
+          "clean": 470,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 462
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 460
+          },
+          "beacon": {
+            "accepted": 138,
+            "errors": 51,
+            "exact": 97,
+            "false": 0,
+            "hits": 465
+          },
+          "agree": {
+            "accepted": 106,
+            "errors": 32,
+            "exact": 97,
+            "false": 0,
+            "hits": 465
+          }
+        },
+        "A/warp/4": {
+          "right": 292,
+          "wrong": 0,
+          "unresolved": 188,
+          "clean": 444,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          }
+        },
+        "A/warp/5": {
+          "right": 297,
+          "wrong": 0,
+          "unresolved": 183,
+          "clean": 444,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          }
+        },
+        "A/warped_step/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 444,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 418
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 437
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 418
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 434
+          }
+        },
+        "A/warped_step/5": {
+          "right": 297,
+          "wrong": 0,
+          "unresolved": 183,
+          "clean": 444,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 418
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 437
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 426,
+            "false": 0,
+            "hits": 438
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 434
+          }
+        },
+        "A/clear/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 480,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 480
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 480
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 480
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 480
+          }
+        },
+        "A/clear/5": {
+          "right": 297,
+          "wrong": 0,
+          "unresolved": 183,
+          "clean": 480,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 480
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 480
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 426,
+            "false": 0,
+            "hits": 480
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 480
+          }
+        },
+        "B/stable/4": {
+          "right": 294,
+          "wrong": 0,
+          "unresolved": 186,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          }
+        },
+        "B/stable/5": {
+          "right": 293,
+          "wrong": 0,
+          "unresolved": 187,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          }
+        },
+        "B/strip/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 456
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 455
+          }
+        },
+        "B/strip/5": {
+          "right": 293,
+          "wrong": 0,
+          "unresolved": 187,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 456
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 426,
+            "false": 0,
+            "hits": 458
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 455
+          }
+        },
+        "B/trigger/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 188,
+            "false": 292,
+            "hits": 445
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          }
+        },
+        "B/trigger/5": {
+          "right": 293,
+          "wrong": 8,
+          "unresolved": 179,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 188,
+            "false": 292,
+            "hits": 445
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          }
+        },
+        "B/shared/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          }
+        },
+        "B/shared/5": {
+          "right": 293,
+          "wrong": 16,
+          "unresolved": 171,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 426,
+            "false": 0,
+            "hits": 458
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          }
+        },
+        "B/beacon/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          }
+        },
+        "B/beacon/5": {
+          "right": 67,
+          "wrong": 235,
+          "unresolved": 178,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 329,
+            "exact": 151,
+            "false": 329,
+            "hits": 445
+          },
+          "agree": {
+            "accepted": 74,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 459
+          }
+        },
+        "B/all/4": {
+          "right": 67,
+          "wrong": 226,
+          "unresolved": 187,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 329,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 250,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          }
+        },
+        "B/all/5": {
+          "right": 67,
+          "wrong": 225,
+          "unresolved": 188,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 329,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 250,
+            "exact": 97,
+            "false": 0,
+            "hits": 443
+          }
+        },
+        "B/offgrid/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 453
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 452
+          },
+          "agree": {
+            "accepted": 111,
+            "errors": 37,
+            "exact": 97,
+            "false": 0,
+            "hits": 451
+          }
+        },
+        "B/offgrid/5": {
+          "right": 67,
+          "wrong": 32,
+          "unresolved": 381,
+          "clean": 459,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 452
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 292,
+            "exact": 97,
+            "false": 0,
+            "hits": 453
+          },
+          "beacon": {
+            "accepted": 145,
+            "errors": 58,
+            "exact": 97,
+            "false": 0,
+            "hits": 454
+          },
+          "agree": {
+            "accepted": 111,
+            "errors": 37,
+            "exact": 97,
+            "false": 0,
+            "hits": 452
+          }
+        },
+        "B/warp/4": {
+          "right": 294,
+          "wrong": 0,
+          "unresolved": 186,
+          "clean": 444,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          }
+        },
+        "B/warp/5": {
+          "right": 293,
+          "wrong": 0,
+          "unresolved": 187,
+          "clean": 444,
+          "raw": {
+            "accepted": 480,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 480,
+            "false": 0,
+            "hits": 444
+          }
+        },
+        "B/warped_step/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 444,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 412
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 437
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 412
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 434
+          }
+        },
+        "B/warped_step/5": {
+          "right": 293,
+          "wrong": 0,
+          "unresolved": 187,
+          "clean": 444,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 412
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 437
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 426,
+            "false": 0,
+            "hits": 441
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 434
+          }
+        },
+        "B/clear/4": {
+          "right": 67,
+          "wrong": 0,
+          "unresolved": 413,
+          "clean": 480,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 480
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 480
+          },
+          "beacon": {
+            "accepted": 87,
+            "errors": 0,
+            "exact": 97,
+            "false": 0,
+            "hits": 480
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 480
+          }
+        },
+        "B/clear/5": {
+          "right": 293,
+          "wrong": 0,
+          "unresolved": 187,
+          "clean": 480,
+          "raw": {
+            "accepted": 480,
+            "errors": 383,
+            "exact": 97,
+            "false": 0,
+            "hits": 480
+          },
+          "trigger": {
+            "accepted": 374,
+            "errors": 0,
+            "exact": 389,
+            "false": 0,
+            "hits": 480
+          },
+          "beacon": {
+            "accepted": 416,
+            "errors": 0,
+            "exact": 426,
+            "false": 0,
+            "hits": 480
+          },
+          "agree": {
+            "accepted": 324,
+            "errors": 0,
+            "exact": 347,
+            "false": 0,
+            "hits": 480
+          }
+        }
+      },
+      "effects": {
+        "A/shared/5/beacon-5/trigger": [
+          2.70833333,
+          1.04166667,
+          4.58333333
+        ],
+        "A/trigger/5/beacon-5/trigger": [
+          4.58333333,
+          2.91666667,
+          6.25
+        ],
+        "A/strip/5/beacon-4/beacon": [
+          2.70833333,
+          1.04166667,
+          4.58333333
+        ],
+        "A/strip/4/agree-4/beacon": [
+          2.29166667,
+          0.625,
+          4.16666667
+        ],
+        "B/shared/5/beacon-5/trigger": [
+          3.125,
+          1.45833333,
+          4.79166667
+        ],
+        "B/trigger/5/beacon-5/trigger": [
+          2.91666667,
+          1.04166667,
+          4.79166667
+        ],
+        "B/strip/5/beacon-4/beacon": [
+          3.125,
+          1.45833333,
+          4.79166667
+        ],
+        "B/strip/4/agree-4/beacon": [
+          2.5,
+          1.04166667,
+          4.16666667
+        ]
+      }
+    }
+  }
+}
