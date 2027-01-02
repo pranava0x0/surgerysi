@@ -135,9 +135,15 @@
   const psRoot = location.protocol==='file:'?'../':'https://github.com/pranava0x0/surgerysi/blob/main/'
   document.querySelectorAll('[data-ps-path]').forEach(a=>{ a.href=psRoot+a.dataset.psPath })
 
-  // Declarative registry for all 26 paired imaging labs (lazy-loaded on route activation).
+  // Declarative registry for all paired imaging labs (lazy-loaded on route activation).
   const PAIRED_LABS = [
     {key:'paired', file:'paired.js', get:()=>typeof showPaired==='function'?showPaired:null, title:'Camera cover & clock fitting', cat:'Clock & timing', tags:['clock','cover','interpolation','PV1']},
+    {key:'visibility', file:'rim-visibility.js', get:()=>typeof showVisibility==='function'?showVisibility:null, title:'Rim depth behind an obstruction', cat:'Identity & occlusion', tags:['stereo','depth','glare','visibility','calibration','mitral','cystoscopy','STIRC','SERV-CT']},
+    {key:'fusion', file:'section-fusion.js', get:()=>typeof showFusion==='function'?showFusion:null, title:'Overlay from a preoperative scan', cat:'Identity & occlusion', tags:['radiology','registration','mitral','cystoscopy','projection','section','uncertainty','deformation']},
+    {key:'activity', file:'activity.js', get:()=>typeof showActivity==='function'?showActivity:null, title:'Changes in tool activity', cat:'Identity & occlusion', tags:['activity','events','CRCD','kinematics','motion','rise','fall','occlusion','mitral','cystoscopy','annotation']},
+    {key:'traces', file:'trace-pair.js', get:()=>typeof showTracePair==='function'?showTracePair:null, title:'Matching stereo video to motion', cat:'Identity & occlusion', tags:['contrastive','training','robot','CRCD','mitral','cystoscopy','occlusion','retrieval']},
+    {key:'active', file:'active-view.js', get:()=>typeof showActiveView==='function'?showActiveView:null, title:'Choosing one extra image', cat:'Identity & occlusion', tags:['active','policy','calibration','glare','uncertainty','mitral','cystoscopy','viewpoint','reference']},
+    {key:'stereo', file:'stereo.js', get:()=>typeof showStereo==='function'?showStereo:null, title:'Stereo depth during a clock jump', cat:'Clock & timing', tags:['CRCD','lag','mitral','bladder','delay','ridge','glare','calibration','abstention','robot match']},
     {key:'signal', file:'paired-signal.js', get:()=>typeof showSignal==='function'?showSignal:null, title:'Clock jumps, glare & warp', cat:'Clock & timing', tags:['clock jump','glare','distortion','pulse']},
     {key:'log', file:'paired-log.js', get:()=>typeof showExposure==='function'?showExposure:null, title:'Exposure logs & backward jumps', cat:'Clock & timing', tags:['log','clock jump','glare','pulse']},
     {key:'beacon', file:'paired-beacon.js', get:()=>typeof showBeacon==='function'?showBeacon:null, title:'Periodic beacon & clock shifts', cat:'Clock & timing', tags:['beacon','clock','irregular']},
@@ -202,17 +208,18 @@
     const host = at('experiments')
     const box = document.createElement('div')
     box.id = 'im-explorer'
+    const count = PAIRED_LABS.length
     box.innerHTML = `<div class="im-pager" aria-label="Paired lab navigation">
       <a id="im-prev-lab" class="im-step" href="#imaging/paired">← Prev</a>
       <span id="im-lab-pos" class="im-pos"></span>
       <a id="im-next-lab" class="im-step" href="#imaging/signal">Next →</a>
-      <button type="button" id="im-all-toggle" aria-expanded="false" aria-controls="im-catalog">All 26 labs ▾</button>
+      <button type="button" id="im-all-toggle" aria-expanded="false" aria-controls="im-catalog">All ${count} labs ▾</button>
     </div>
     <div id="im-catalog" hidden>
       <div class="im-cat-bar">
-        <input id="im-lab-search" type="search" aria-label="Filter 26 paired labs" placeholder="Filter 26 labs (e.g. glare, clock jump, crossing)…">
+        <input id="im-lab-search" type="search" aria-label="Filter ${count} paired labs" placeholder="Filter ${count} labs (e.g. glare, clock jump, crossing)…">
         <div class="im-cats" role="group" aria-label="Lab category">
-          <button type="button" data-cat="All" aria-pressed="true">All (26)</button>
+          <button type="button" data-cat="All" aria-pressed="true">All (${count})</button>
           <button type="button" data-cat="Clock & timing" aria-pressed="false">Clock &amp; timing</button>
           <button type="button" data-cat="Rolling scan & glare" aria-pressed="false">Rolling scan</button>
           <button type="button" data-cat="Identity & occlusion" aria-pressed="false">Identity</button>
@@ -227,7 +234,7 @@
       const open = catalog.hidden
       catalog.hidden = !open
       toggle.setAttribute('aria-expanded', String(open))
-      toggle.textContent = open ? 'Hide labs ▴' : 'All 26 labs ▾'
+      toggle.textContent = open ? 'Hide labs ▴' : `All ${count} labs ▾`
       if(open){ renderCatalog(); search.focus({preventScroll:true}) }
     }
     search.oninput = ()=>{ activeQuery = search.value.trim().toLowerCase(); renderCatalog() }
@@ -272,7 +279,7 @@
     if(!at('catalog').hidden) renderCatalog()
   }
 
-  // Keyboard shortcuts [ and ] to step through the 26 paired imaging labs.
+  // Keyboard shortcuts [ and ] to step through the paired imaging labs.
   document.addEventListener('keydown', e=>{
     if(e.metaKey || e.ctrlKey || e.altKey) return
     const tag = e.target && e.target.tagName
@@ -292,9 +299,42 @@
     if(page!=='imaging')return
     const special=key==='heart'||key==='pelvis'
     const paired=LAB_MAP.has(key)
+    const bench=key==='workbench'
+    at('workbench').hidden=!bench
+    at('tabs').hidden=bench
+    write('title',bench?'Model workbench':'Imaging lab')
+    at('work-link').textContent=bench?'Imaging labs →':'Model workbench →'
+    at('work-link').href=bench?'#imaging':'#imaging/workbench'+
+      (location.hash.endsWith('/ports')||key==='pelvis'?'/motion/ports':'')
+    if(bench){
+      document.title='Model workbench · surgerysi'
+      loadAndShow({key, file:'workbench.js', get:()=>typeof showWorkbench==='function'?showWorkbench:null})
+    }
     const ports=location.hash.endsWith('/ports')
+    // Carry a comparison into the detailed replay, including its held-out condition.
+    const [, , condition, training]=location.hash.slice(1).split('/')
+    const control={activity:'ac',active:'av',fusion:'sf'}[key]
+    if(['activity','active','fusion'].includes(key)){
+      const target=key==='activity'?'activity':key==='active'?'view':'overlay'
+      at('work-link').href='#imaging/workbench/'+target+
+        (ports?'/ports':key==='activity'&&location.hash.endsWith('/robot')?'/robot':'')
+    }
+    if(control && condition && !['ports','robot','ring'].includes(condition)){
+      const select=document.getElementById(control+'-case')
+      if(select && Array.from(select.options).some(o=>o.value===condition)){
+        select.value=condition
+        if(key==='activity' && ['sim','robot'].includes(training))
+          document.getElementById('ac-train').value=training
+        if(key==='active'){
+          document.getElementById('av-all').checked=false
+          document.getElementById('av-rule').value='ridge'
+        }
+      }
+    }
     at('experiments').hidden=!paired
+    at('experiments').classList.toggle('stereo-nav',['stereo','visibility','active','traces','fusion','activity'].includes(key))
     for(const [link,view] of [['original-link','paired'],['signal-link','signal'],['log-link','log'],['order-link','order']]){
+      at(link).hidden=['stereo','visibility','active','traces','fusion','activity'].includes(key)
       at(link).href='#imaging/'+view+(ports?'/ports':'')
       if(key===view)at(link).setAttribute('aria-current','page')
       else if(view==='log'&&['scan','bracket','arrival','feedback','deadline','gaps','replay','beacon','patch','readout','dual','anchor','pulses','reset','strips','onset','attribution','crossing','reference'].includes(key))at(link).setAttribute('aria-current','location')
@@ -306,18 +346,18 @@
       if(link) link.href = '#imaging/'+lab.key+(ports?'/ports':'')
       const panel = at(lab.key)
       if(panel) panel.hidden = key !== lab.key
-      if(key === lab.key) loadAndShow(lab, ports ? 'ports' : 'ring')
+      if(key === lab.key) loadAndShow(lab, ['traces','activity'].includes(key) && location.hash.endsWith('/robot') ? 'crcd' : ports ? 'ports' : 'ring')
     }
     if(paired) updateExplorer(key, ports)
     at('special').hidden=!special
     at('match').hidden=key!=='match'
     at('rings').hidden=key!=='rings'
     at('inside').hidden=key!=='inside'
-    at('time').hidden=special||paired||key==='depth'||key==='match'||key==='inside'||key==='rings'
+    at('time').hidden=bench||special||paired||key==='depth'||key==='match'||key==='inside'||key==='rings'
     at('depth').hidden=key!=='depth'
     const timeActive = !at('time').hidden
     document.querySelectorAll('.im-tabs a').forEach(a=>{
-      if (a.hash===location.hash || (paired && a.hash==='#imaging/paired') || (timeActive && a.hash==='#imaging')) a.setAttribute('aria-current','page')
+      if (a.hash===location.hash || (paired && !['visibility','active','traces','fusion','activity'].includes(key) && a.hash==='#imaging/paired') || (['visibility','active','traces','fusion','activity'].includes(key) && a.hash==='#imaging/visibility') || (timeActive && a.hash==='#imaging')) a.setAttribute('aria-current','page')
       else a.removeAttribute('aria-current')
     })
     if(paired){

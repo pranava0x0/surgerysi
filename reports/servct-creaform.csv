@@ -1,0 +1,14 @@
+method,rgb2_without,rgb2_with
+DeepPruner(KITTI),15.31,21.62
+DeepPruner(SceneFlow),87.06,88.44
+DispNetC(KITTI),48.24,51.05
+DispNetC(SceneFlow),47.99,50.48
+HSM(level1),6.58,10.40
+HSM(level2),10.98,15.12
+HSM(level3),49.78,52.30
+Hapnet,27.07,31.15
+MADNet(KITTI),40.28,42.27
+MADNet(SceneFlow),68.25,70.58
+PSMNet(KITTI),14.05,18.47
+PSMNet(SceneFlow),96.26,96.47
+Stereo-UCL,43.72,44.02

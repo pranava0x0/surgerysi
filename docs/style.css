@@ -296,3 +296,11 @@ body main .cite a,body main #imaging .cite a{display:inline-block;color:inherit;
   .page[hidden]{display:none!important}
   a{text-decoration:underline!important}
 }
+
+@media(max-width:375px){
+ header .bar{width:96%;gap:4px}
+ header .brand{font-size:19px}
+ header .brand img{width:24px;height:24px;margin-right:4px}
+ header .glossary{font-size:0;gap:0;padding:7px}
+ header .icon-btn,#hamburger{min-width:34px;min-height:34px}
+}

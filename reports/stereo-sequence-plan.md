@@ -1,0 +1,7 @@
+# Exploratory sequence test after the single-window failure
+
+Freeze before scoring this follow-up. B_1 has already informed the question. Keep the isolated-window failure unchanged.
+
+Assume a candidate stream spans five successive 100-frame windows with one common small lag. Preserve order within each window. Compare the two disjoint halves of B_1 separately. Use the original A_1 ridge on all ten training windows. For each half and shift (−4, −2, 0, +2, +4), average the five within-window Pearson correlations at each common lag from −8 to +8. Maximize this average. Compare with all 120 assignments of the same five joint windows, maximizing over lags afresh for each assignment. Use pessimistic ranks for ties. Accept a proposed assignment only at rank 6 or better. Treat ranks as descriptive because adjacent windows need not be exchangeable.
+
+Compare correct order with all 44 assignments per half that move every window. Also challenge the rule with the opposite half of the recording in its original order and with each joint trace reversed in time. Include the ungated sum-of-joints correlation at a common lag and zero change. A useful result requires both native correct sequences, at most 4/88 native derangements accepted, at least 6/8 nonzero changes recovered within one frame with both estimates accepted and no native opposite-half or reversed acceptances. Report all shifted controls. A match of this kind cannot certify individual windows or absolute latency.

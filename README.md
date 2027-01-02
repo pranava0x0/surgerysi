@@ -8,6 +8,22 @@ The package contains **236 source records, 159 organizations, 75 people, 32 fina
 
 ## Imaging lab
 
+[Training and evaluation workbench](reports/workbench.md) connects motion attribution, transfer to nonhuman robot recordings, view selection and scan registration. Open the local site and choose **Model workbench**. The motion test pairs tool, surface and camera movement at identical local image flow.
+
+[Visual detection of activity changes](reports/activity.md) compares camera-only predictions with measured robot motion. Mark a clip from the [nonhuman recording](https://pranava0x0.github.io/surgerysi/#imaging/activity/robot), [simulated mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/activity) or [simulated cystoscopy](https://pranava0x0.github.io/surgerysi/#imaging/activity/ports).
+
+[Scan-to-camera registration](reports/section-fusion.md) follows a buried mark under deformation. Compare shallow and deep sections in the synthetic [mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/fusion) and [cystoscopy inlets](https://pranava0x0.github.io/surgerysi/#imaging/fusion/ports).
+
+[Contrastive motion matching](reports/trace-pair.md) tests missing partners, occlusion and partial stream swaps. Compare [synthetic paths](https://pranava0x0.github.io/surgerysi/#imaging/traces) with [nonhuman robot measurements](https://pranava0x0.github.io/surgerysi/#imaging/traces/robot).
+
+[Choosing one extra image](reports/active-view.md) compares an opposite view with a calibration pattern. Inspect decisions on the [synthetic mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/active) or [paired cystoscopy inlets](https://pranava0x0.github.io/surgerysi/#imaging/active/ports).
+
+[Reconstructing a partially hidden rim](reports/rim-visibility.md) compares patch matching, learned rejection and a second viewpoint. Explore the [synthetic mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/visibility) or [paired cystoscopy inlets](https://pranava0x0.github.io/surgerysi/#imaging/visibility/ports).
+
+[Stereo depth during a clock jump](reports/stereo-delay.md) compares frame pairing on a simulated [mitral ring](https://pranava0x0.github.io/surgerysi/#imaging/stereo) and [bladder inlets](https://pranava0x0.github.io/surgerysi/#imaging/stereo/ports). A separate robot video control measures how often mismatched motion still reproduces an imposed delay.
+
+[Camera shift and motion correspondence](reports/stereo-match.md) tests a fixed mark in both synthetic views and measures false matches on recorded robot motion. Open Calibration or Robot match in the stereo lab.
+
 [Distinguishing a second crossing from an inverted tag](reports/paired-reference.md) tests a fixed reference at successive deadlines. [Compare the tag readings](https://pranava0x0.github.io/surgerysi/#imaging/reference).
 
 [Mark identity after a hidden crossing](reports/paired-crossing.md) tests independent identity tags and shared readout errors. [Compare crossing and return paths](https://pranava0x0.github.io/surgerysi/#imaging/crossing).

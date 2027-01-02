@@ -1,0 +1,5 @@
+# Independent moving mark after the local distortion failure
+
+Exploratory follow-up. Freeze before scoring on 64 new trajectories per geometry from seeds 75100000 and 75200000. Use the same three fixed-reference correction, limits, noise and signed lag schedule as the spatial calibration challenge. The candidate is still vertex zero. Use vertex 18 as an independently measured moving witness on the far side of the ring or the other inlet. Share the physical camera field and reference observations. Apply independent pixel noise to the witness. Require both gated lag estimates and exact agreement. No timestamps or truth labels enter the rule.
+
+Compare clean shear, a local false lag on the target alone, the same false lag on both moving points, and a missing witness. Run each under synchronization and under signed four-frame delay. Require at least 56/64 exact estimates on clean paths and at most 3/64 false acceptances for target-only faults per surface and timing condition. Report withholding separately. Shared corruption is a deliberate identifiability limit. Save the actual first trajectory's lag profiles for visualization.

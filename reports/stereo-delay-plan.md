@@ -1,0 +1,29 @@
+# Stereo motion and an imposed frame delay
+
+## Fixed sampling and scoring
+
+Use only rows 1000 through 1999 (zero based, first shard) from each of A_1 and B_1 in [UIC SITL CRCD](https://huggingface.co/datasets/SITL-Eng/CRCD/tree/f597d230356f4e6d46516b83c2baa4f52c923358/data). Use A for fitting, B for evaluation. Keep each group of 100 frames intact. Check increasing timestamps and consecutive frame numbers. No images, absolute timestamps, instrument paths or operator metadata in the release. Keep mean absolute grayscale change per eye and absolute first differences in the six measured joints of each arm, averaged over each window only for reporting. Use the frame differences internally. Record byte range hashes. Abort over 260 MB of dataset payload.
+
+Compare four readers over the central 60 differences per window. Zero always predicts no change on eligible inputs. Correlation searches lags −8 through +8 between average stereo change and summed joint change. Ridge uses the same search with a prediction of stereo change from the 12 normalized joint changes, fitted with penalty 20 on A alone. Peak pairs the strongest image and joint change in each of four 15-sample bins and passes their times to the existing [median clock fit](../research/paired_anchor.py), evaluated at the center. Use the joint sum for Peak. Require finite, nonconstant inputs. Check rejection with missing image samples, frozen images and motionless joints.
+
+Shift the image signal by −4, −2, 0, +2 and +4 samples without wrapping. Positive means image later. Record native alignment separately. Score change in estimated alignment relative to the corresponding unmodified window, within one frame inclusive. Also report error without subtracting native alignment. Repeated shifts share the same window. No independent clock labels or absolute latency claims.
+
+## Synthetic transfer
+
+Use fresh independent motion paths in each of two geometries. Render rectified projections of a saddle-shaped mitral ring and paired inlets on a curved bladder wall. Track the same labeled surface mark in both views. Inject a right-camera delay of four frames starting halfway through each path, with separate unchanged, glare and local deformation controls. Compare direct triangulation, a global motion lag and separate half-window lags. Measure depth error and coverage on a common interior span. Include a missing-motion control. Dimensions and motion are simulation inputs. No extrapolation from cholecystectomy to either specialty.
+
+## Follow-up after reading the first scores
+
+Recovery may reflect translation of a chance correlation peak. Pair each B image window with every other B joint window. Hold the fit, crops, shifts, gates and score fixed. Compare all 90 mismatches with the 10 aligned windows. Report each cyclic reassignment separately. This exploratory control shares observations and cannot establish population uncertainty.
+
+For the geometry study fix 64 paths per shape starting at seeds 48100000 and 48110000, 128 frames per path, two 64-frame halves, 40 interior frames per half. Lag range ±6. Compare horizontal image velocities using normalized correlation. Hold the midpoint fixed for all cases. In a separate unannounced transition control start the delay at frame 88. Report median absolute depth error over issued frames, withheld counts and the number of paths with lower median error than direct pairing. The known-delay reader has access to the schedule. The split reader knows only the candidate boundary.
+
+## Unknown transition follow-up
+
+The fixed split lost accuracy under a later jump. Keep the first cohort as a pilot. Test one additional reader on new paths with seeds 48200000–48200063 and 48210000–48210063. Keep all earlier methods and controls. Search every boundary from 24 through 103 and shifts from one through six frames, plus no shift. Compare absolute horizontal velocity differences before and after a candidate boundary, matching each left velocity to the corresponding shifted right velocity. Compare candidates on the same left indices with all right candidates observed. Charge a fixed four pixels for introducing a step. Require at least 50 usable velocities, at least 12 on each side of a proposed step and variation in both views. No ground truth timing or geometry enters the reader. Score recovery of the exact four-frame delay within three frames of the true boundary. Also count false steps under steady timing. This is a one-sided search for a delay after an initially aligned period.
+
+## Correspondence and vertical alignment follow-up
+
+The wrong-window result motivates a different target. For each native B image window, rank all ten B joint windows by their best Pearson correlation over the same 17 lags and central 60 samples. Use the frozen ridge predictor and the unweighted sum separately. Count unique first places for the matching window and report its rank, using the worst tied position. No added shift, retraining, time labels or enforced one-to-one match. The candidates share a recording.
+
+The horizontal displacement of the mark mixes motion with disparity. Test a vertical coordinate shared by rectified cameras on new ring seeds 48300000–48300063 and inlet seeds 48310000–48310063. Reuse the jump search limits, missing-data rule and step cost. Compare horizontal velocity with vertical position. Use independent vertical noise at the horizontal noise scale. Compare steady, late jump, glare and bend as before. Repeat with a constant one-pixel vertical offset in the right camera. Also try removing the median right-minus-left offset over the first 20 observations, assumed aligned. Keep all depth calculations horizontal. Report median absolute depth error, exact lag with boundary within three frames, false steps and coverage. No thresholds fitted on these paths.

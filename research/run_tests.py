@@ -2,7 +2,7 @@
 
 Eliminates sequential CI timeout risk by running test modules concurrently
 across available CPU cores and partitioning pure-stdlib tests from optional
-numpy-dependent tests.
+NumPy and Pillow tests.
 """
 
 import argparse
@@ -17,6 +17,9 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT / 'research'
 
+# Includes indirect imports through motion_subset and visual_holdout.
+PILLOW_TESTS = {'test_motion_factorial.py', 'test_motion_subset.py',
+                'test_specialty_checks.py', 'test_visual_holdout.py'}
 NUMPY_IMPORT_RE = re.compile(r'^\s*(?:import|from)\s+numpy\b', re.MULTILINE)
 
 
@@ -40,8 +43,10 @@ def discover_tests(suite, patterns=None):
         return [p for p in all_tests if p.name in wanted]
     if suite == 'paired':
         return [p for p in all_tests if p.name.startswith('test_paired_')]
+    if suite == 'pillow':
+        return [p for p in all_tests if p.name in PILLOW_TESTS]
     if suite == 'stdlib':
-        return [p for p in all_tests if not uses_numpy(p)]
+        return [p for p in all_tests if p.name not in PILLOW_TESTS and not uses_numpy(p)]
     if suite == 'numpy':
         return [p for p in all_tests if uses_numpy(p)]
     return all_tests
@@ -57,7 +62,7 @@ def run_one(test_name):
 
 def main():
     parser = argparse.ArgumentParser(description='Run research/ unit tests in parallel.')
-    parser.add_argument('--suite', choices=('paired', 'stdlib', 'numpy', 'all'), default='paired')
+    parser.add_argument('--suite', choices=('paired', 'stdlib', 'numpy', 'pillow', 'all'), default='paired')
     parser.add_argument('--only', help='Comma-separated list of test filenames to run.')
     parser.add_argument('--workers', type=int, default=max(1, min(8, os.cpu_count() or 2)))
     args = parser.parse_args()

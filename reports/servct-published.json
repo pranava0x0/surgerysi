@@ -1,0 +1,282 @@
+{
+  "source": "SERV-CT Tables 2 to 4, published mean bad3 (%)",
+  "method_pairs": 78,
+  "specimen_change_without": {
+    "ct1_to_ct2": {
+      "reversals": [
+        [
+          "DeepPruner(SceneFlow)",
+          "HSM(level3)"
+        ],
+        [
+          "DispNetC(KITTI)",
+          "HSM(level3)"
+        ],
+        [
+          "DispNetC(KITTI)",
+          "MADNet(SceneFlow)"
+        ],
+        [
+          "DispNetC(SceneFlow)",
+          "HSM(level3)"
+        ],
+        [
+          "DispNetC(SceneFlow)",
+          "Stereo-UCL"
+        ],
+        [
+          "HSM(level2)",
+          "PSMNet(KITTI)"
+        ],
+        [
+          "HSM(level3)",
+          "MADNet(SceneFlow)"
+        ]
+      ],
+      "median_abs_pp": "7.78",
+      "change_pp": {
+        "DeepPruner(KITTI)": "6.63",
+        "DeepPruner(SceneFlow)": "34.10",
+        "DispNetC(KITTI)": "7.78",
+        "DispNetC(SceneFlow)": "20.82",
+        "HSM(level1)": "-2.88",
+        "HSM(level2)": "-2.55",
+        "HSM(level3)": "-16.95",
+        "Hapnet": "5.79",
+        "MADNet(KITTI)": "11.66",
+        "MADNet(SceneFlow)": "35.48",
+        "PSMNet(KITTI)": "3.25",
+        "PSMNet(SceneFlow)": "-2.13",
+        "Stereo-UCL": "9.50"
+      }
+    },
+    "ct1_to_rgb2": {
+      "reversals": [
+        [
+          "DeepPruner(SceneFlow)",
+          "HSM(level3)"
+        ],
+        [
+          "DispNetC(KITTI)",
+          "MADNet(SceneFlow)"
+        ],
+        [
+          "DispNetC(SceneFlow)",
+          "Stereo-UCL"
+        ],
+        [
+          "HSM(level2)",
+          "PSMNet(KITTI)"
+        ],
+        [
+          "HSM(level3)",
+          "MADNet(SceneFlow)"
+        ]
+      ],
+      "median_abs_pp": "9.22",
+      "change_pp": {
+        "DeepPruner(KITTI)": "2.81",
+        "DeepPruner(SceneFlow)": "33.43",
+        "DispNetC(KITTI)": "8.15",
+        "DispNetC(SceneFlow)": "21.21",
+        "HSM(level1)": "-1.76",
+        "HSM(level2)": "-1.30",
+        "HSM(level3)": "-14.12",
+        "Hapnet": "9.22",
+        "MADNet(KITTI)": "13.70",
+        "MADNet(SceneFlow)": "34.24",
+        "PSMNet(KITTI)": "1.89",
+        "PSMNet(SceneFlow)": "-2.05",
+        "Stereo-UCL": "10.48"
+      }
+    },
+    "direction_reversals": []
+  },
+  "specimen_change_with": {
+    "ct1_to_ct2": {
+      "reversals": [
+        [
+          "DeepPruner(KITTI)",
+          "PSMNet(KITTI)"
+        ],
+        [
+          "DeepPruner(SceneFlow)",
+          "HSM(level3)"
+        ],
+        [
+          "DispNetC(KITTI)",
+          "HSM(level3)"
+        ],
+        [
+          "DispNetC(KITTI)",
+          "MADNet(SceneFlow)"
+        ],
+        [
+          "DispNetC(SceneFlow)",
+          "HSM(level3)"
+        ],
+        [
+          "DispNetC(SceneFlow)",
+          "Stereo-UCL"
+        ],
+        [
+          "HSM(level3)",
+          "MADNet(SceneFlow)"
+        ]
+      ],
+      "median_abs_pp": "7.93",
+      "change_pp": {
+        "DeepPruner(KITTI)": "7.40",
+        "DeepPruner(SceneFlow)": "32.72",
+        "DispNetC(KITTI)": "7.93",
+        "DispNetC(SceneFlow)": "19.25",
+        "HSM(level1)": "-1.62",
+        "HSM(level2)": "-1.08",
+        "HSM(level3)": "-13.23",
+        "Hapnet": "6.36",
+        "MADNet(KITTI)": "10.30",
+        "MADNet(SceneFlow)": "32.09",
+        "PSMNet(KITTI)": "2.21",
+        "PSMNet(SceneFlow)": "-1.73",
+        "Stereo-UCL": "8.62"
+      }
+    },
+    "ct1_to_rgb2": {
+      "reversals": [
+        [
+          "DeepPruner(KITTI)",
+          "PSMNet(KITTI)"
+        ],
+        [
+          "DeepPruner(SceneFlow)",
+          "HSM(level3)"
+        ],
+        [
+          "DispNetC(KITTI)",
+          "MADNet(SceneFlow)"
+        ],
+        [
+          "DispNetC(SceneFlow)",
+          "Stereo-UCL"
+        ],
+        [
+          "HSM(level3)",
+          "MADNet(SceneFlow)"
+        ]
+      ],
+      "median_abs_pp": "9.59",
+      "change_pp": {
+        "DeepPruner(KITTI)": "4.44",
+        "DeepPruner(SceneFlow)": "32.17",
+        "DispNetC(KITTI)": "8.26",
+        "DispNetC(SceneFlow)": "19.48",
+        "HSM(level1)": "-0.44",
+        "HSM(level2)": "0.36",
+        "HSM(level3)": "-10.70",
+        "Hapnet": "9.80",
+        "MADNet(KITTI)": "12.18",
+        "MADNet(SceneFlow)": "31.06",
+        "PSMNet(KITTI)": "1.10",
+        "PSMNet(SceneFlow)": "-1.64",
+        "Stereo-UCL": "9.59"
+      }
+    },
+    "direction_reversals": [
+      "HSM(level2)"
+    ]
+  },
+  "ct_to_rgb_without": {
+    "reversals": [
+      [
+        "DispNetC(KITTI)",
+        "HSM(level3)"
+      ],
+      [
+        "DispNetC(SceneFlow)",
+        "HSM(level3)"
+      ]
+    ],
+    "median_abs_pp": "1.24",
+    "change_pp": {
+      "DeepPruner(KITTI)": "-3.82",
+      "DeepPruner(SceneFlow)": "-0.67",
+      "DispNetC(KITTI)": "0.37",
+      "DispNetC(SceneFlow)": "0.39",
+      "HSM(level1)": "1.12",
+      "HSM(level2)": "1.25",
+      "HSM(level3)": "2.83",
+      "Hapnet": "3.43",
+      "MADNet(KITTI)": "2.04",
+      "MADNet(SceneFlow)": "-1.24",
+      "PSMNet(KITTI)": "-1.36",
+      "PSMNet(SceneFlow)": "0.08",
+      "Stereo-UCL": "0.98"
+    }
+  },
+  "ct_to_rgb_with": {
+    "reversals": [
+      [
+        "DispNetC(KITTI)",
+        "HSM(level3)"
+      ],
+      [
+        "DispNetC(SceneFlow)",
+        "HSM(level3)"
+      ]
+    ],
+    "median_abs_pp": "1.11",
+    "change_pp": {
+      "DeepPruner(KITTI)": "-2.96",
+      "DeepPruner(SceneFlow)": "-0.55",
+      "DispNetC(KITTI)": "0.33",
+      "DispNetC(SceneFlow)": "0.23",
+      "HSM(level1)": "1.18",
+      "HSM(level2)": "1.44",
+      "HSM(level3)": "2.53",
+      "Hapnet": "3.44",
+      "MADNet(KITTI)": "1.88",
+      "MADNet(SceneFlow)": "-1.03",
+      "PSMNet(KITTI)": "-1.11",
+      "PSMNet(SceneFlow)": "0.09",
+      "Stereo-UCL": "0.97"
+    }
+  },
+  "include_occlusions_ct": {
+    "reversals": [],
+    "median_abs_pp": "2.82",
+    "change_pp": {
+      "DeepPruner(KITTI)": "5.45",
+      "DeepPruner(SceneFlow)": "1.26",
+      "DispNetC(KITTI)": "2.85",
+      "DispNetC(SceneFlow)": "2.65",
+      "HSM(level1)": "3.76",
+      "HSM(level2)": "3.95",
+      "HSM(level3)": "2.82",
+      "Hapnet": "4.07",
+      "MADNet(KITTI)": "2.15",
+      "MADNet(SceneFlow)": "2.12",
+      "PSMNet(KITTI)": "4.17",
+      "PSMNet(SceneFlow)": "0.20",
+      "Stereo-UCL": "0.31"
+    }
+  },
+  "include_occlusions_rgb": {
+    "reversals": [],
+    "median_abs_pp": "2.52",
+    "change_pp": {
+      "DeepPruner(KITTI)": "6.31",
+      "DeepPruner(SceneFlow)": "1.38",
+      "DispNetC(KITTI)": "2.81",
+      "DispNetC(SceneFlow)": "2.49",
+      "HSM(level1)": "3.82",
+      "HSM(level2)": "4.14",
+      "HSM(level3)": "2.52",
+      "Hapnet": "4.08",
+      "MADNet(KITTI)": "1.99",
+      "MADNet(SceneFlow)": "2.33",
+      "PSMNet(KITTI)": "4.42",
+      "PSMNet(SceneFlow)": "0.21",
+      "Stereo-UCL": "0.30"
+    }
+  }
+}

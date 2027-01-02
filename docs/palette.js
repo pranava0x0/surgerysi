@@ -44,6 +44,7 @@
     {title:'Adult heart surgery', sub:'Mitral & aortic benchmarks', group:'Specialties', href:'#cardiothoracic/adult', tags:'mitral aortic valve doppler'},
     {title:'Thoracic VATS', sub:'Airflow, phase boundaries & bronchoscopy', group:'Specialties', href:'#cardiothoracic/thorax', tags:'thoracic bronchoscopy airflow'},
     {title:'Urogynecology', sub:'Prolapse, continence & pelvic anatomy', group:'Specialties', href:'#urogynecology', tags:'pelvic prolapse continence sling bladder'},
+    {title:'Model workbench', sub:'Motion attribution, transfer, view choice and overlays', group:'Imaging', href:'#imaging/workbench', tags:'model comparison stereo registration'},
     {title:'Imaging lab · Timing', sub:'Dual-clock synchronization (IC1)', group:'Imaging', href:'#imaging', tags:'timing clock witness ic1'},
     {title:'Imaging lab · Depth', sub:'Hidden depth interactive exhibit', group:'Imaging', href:'#imaging/depth', tags:'depth projection slice'},
     {title:'Imaging lab · Match', sub:'Projection-to-echo encoder (EE1)', group:'Imaging', href:'#imaging/match', tags:'echo encoder ee1'},
@@ -98,8 +99,8 @@
         });
       });
     }
-    if(typeof glossary !== 'undefined' && Array.isArray(glossary)){
-      for(const [term, def] of glossary){
+    if(typeof glossary !== 'undefined'){
+      for(const [term, def] of Object.entries(glossary)){
         items.push({
           title: term,
           sub: def.slice(0, 96) + (def.length > 96 ? '…' : ''),
@@ -121,7 +122,7 @@
     dialog.id = 'cmd-palette';
     dialog.setAttribute('aria-label', 'Quick jump and search');
     dialog.innerHTML = `<div class="cp-head">
-      <input id="cp-input" type="search" autocomplete="off" spellcheck="false" aria-label="Search labs, pages, models, organizations and glossary" placeholder="Jump to any of 26 imaging labs, 42 models, 159 orgs, or glossary…">
+      <input id="cp-input" type="search" autocomplete="off" spellcheck="false" aria-label="Search labs, pages, models, organizations and glossary" placeholder="Search labs, models, organizations and glossary…">
       <button type="button" class="cp-close" aria-label="Close search">Esc</button>
     </div>
     <p id="cp-status" class="cp-status" role="status"></p>
